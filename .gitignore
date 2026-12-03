@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.astro/
+tools/migrate/.cache/
+*.sql
+*.sql.gz
+*.tar.gz
+wp-config.php
+.env*
+.superpowers/
+.DS_Store
