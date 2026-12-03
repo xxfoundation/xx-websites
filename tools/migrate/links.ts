@@ -1,0 +1,80 @@
+import { readFileSync } from 'node:fs';
+import { join } from 'node:path';
+import sanitizeHtml from 'sanitize-html';
+import { REPO_ROOT, SITES } from './sites.ts';
+import type { SiteId } from './types.ts';
+
+interface BadDestinations {
+  hosts: string[];
+  urlPrefixes: string[];
+  urlContains: string[];
+}
+
+const BAD: BadDestinations = JSON.parse(readFileSync(join(REPO_ROOT, 'tools/migrate/data/bad-destinations.json'), 'utf8'));
+
+const bareHost = (host: string) => host.toLowerCase().replace(/^www\./, '');
+
+export function isBadDestination(href: string): boolean {
+  if (BAD.urlPrefixes.some((p) => href.startsWith(p)) || BAD.urlContains.some((s) => href.includes(s))) return true;
+  try {
+    const host = bareHost(new URL(href).hostname);
+    return BAD.hosts.some((h) => host === h || host.endsWith(`.${h}`));
+  } catch {
+    return false;
+  }
+}
+
+/** Rewrite a link from the old site. Returns null when the link must go (its text stays). */
+export function rewriteHref(href: string, site: SiteId): string | null {
+  const h = href.trim();
+  if (!h) return null;
+  if (/^javascript:/i.test(h)) return null;
+  if (h.startsWith('#') || /^(mailto|tel):/i.test(h)) return h;
+  if (!/^[a-z][a-z0-9+.-]*:\/\//i.test(h) && !h.startsWith('//')) return h; // already relative
+  const absolute = h.startsWith('//') ? `https:${h}` : h;
+  if (isBadDestination(absolute)) return null;
+  let url: URL;
+  try {
+    url = new URL(absolute);
+  } catch {
+    return null;
+  }
+  const info = SITES[site];
+  const host = bareHost(url.hostname);
+  if (host === info.domain || info.stagingHosts.includes(host)) return `${url.pathname}${url.search}${url.hash}`;
+  return absolute;
+}
+
+const YOUTUBE = /(?:youtube(?:-nocookie)?\.com\/(?:embed\/|watch\?v=)|youtu\.be\/)([A-Za-z0-9_-]{6,})/;
+
+export function youtubeId(src: string): string | null {
+  return YOUTUBE.exec(src)?.[1] ?? null;
+}
+
+const ALLOWED_TAGS = [
+  'p', 'h2', 'h3', 'h4', 'ul', 'ol', 'li', 'a', 'strong', 'em', 'b', 'i', 'br', 'blockquote', 'code', 'pre', 'img',
+  'figure', 'figcaption', 'table', 'thead', 'tbody', 'tr', 'th', 'td', 'hr', 'span',
+];
+const MARKER = 'xx-youtube';
+
+/** Sanitize HTML from the old site: allowlisted tags only, links rewritten, YouTube iframes turned into markers. */
+export function cleanHtml(html: string, site: SiteId): string {
+  const out = sanitizeHtml(html, {
+    allowedTags: [...ALLOWED_TAGS, MARKER],
+    allowedAttributes: { a: ['href'], img: ['src', 'alt', 'width', 'height'], [MARKER]: ['data-youtube'] },
+    allowedSchemes: ['http', 'https', 'mailto', 'tel'],
+    transformTags: {
+      a: (tagName, attribs) => {
+        const href = attribs.href === undefined ? null : rewriteHref(attribs.href, site);
+        return href === null ? { tagName: 'span', attribs: {} } : { tagName, attribs: { href } };
+      },
+      img: (tagName, attribs) => ({ tagName, attribs: { ...attribs, src: rewriteHref(attribs.src ?? '', site) ?? '' } }),
+      iframe: (tagName, attribs) => {
+        const id = youtubeId(attribs.src ?? '');
+        return id ? { tagName: MARKER, attribs: { 'data-youtube': id } } : { tagName, attribs };
+      },
+    },
+    exclusiveFilter: (frame) => frame.tag === 'img' && !frame.attribs.src,
+  });
+  return out.replace(/<xx-youtube data-youtube="([^"]+)"><\/xx-youtube>/g, '<div data-youtube="$1"></div>');
+}

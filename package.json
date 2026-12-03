@@ -2,8 +2,13 @@
   "name": "xx-websites",
   "private": true,
   "type": "module",
-  "workspaces": ["packages/*", "sites/*"],
-  "engines": { "node": ">=22.18" },
+  "workspaces": [
+    "packages/*",
+    "sites/*"
+  ],
+  "engines": {
+    "node": ">=22.18"
+  },
   "scripts": {
     "test": "vitest run --passWithNoTests",
     "build": "npm run build:xxn && npm run build:xxf",
@@ -13,6 +18,7 @@
     "dev:xxf": "npm run dev -w sites/xxfoundation"
   },
   "devDependencies": {
+    "sanitize-html": "^2.13.1",
     "vitest": "2.1.8"
   }
 }

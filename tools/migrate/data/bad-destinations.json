@@ -1,0 +1,10 @@
+{
+  "_why": "Domains and listings the xx Foundation no longer controls, or that are dead. Links to them are removed (text kept). See spec section 6.6.",
+  "hosts": ["phoenixx.io", "xxmessenger.io", "links.xx.network", "sale.xx-coin.io"],
+  "urlPrefixes": [
+    "https://play.google.com/store/apps/details?id=io.xxlabs.messenger",
+    "https://apps.apple.com/us/app/xx-messenger/id1593670957",
+    "https://apps.apple.com/app/id1593670957"
+  ],
+  "urlContains": ["id1593670957", "io.xxlabs.messenger"]
+}
