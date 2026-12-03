@@ -1,0 +1,84 @@
+{
+  "path": "/rick-carback/",
+  "title": "Rick Carback",
+  "source": "elementor",
+  "blocks": [
+    {
+      "kind": "image",
+      "src": "/wp-content/uploads/2021/10/team-photo-richard-carback@2x.png",
+      "alt": ""
+    },
+    {
+      "kind": "heading",
+      "level": 1,
+      "text": "Richard T. Carback III, PhD"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Chief Cryptographer"
+    },
+    {
+      "kind": "text",
+      "html": "<p><a href=\"https://carback.us/rick\">Dr. Richard T. Carback III</a> is a mission oriented, hands-on technical leader who is currently the Vice President of Software Engineering at <a href=\"http://elixxir.io/\">Elixxir</a>. He is a <a href=\"http://umbc.edu/\">UMBC</a> Alumnus (CS PhD, 2010) who has led teams to build SaaS CVE scanner, novel crypto messaging and election systems, and embedded security tools.</p><p>Before joining <a href=\"http://elixxir.io/\">Elixxir</a>, Richard led the embedded systems security group at <a href=\"https://draper.com/\">Charles Stark Draper Laboratories</a> where he later spun out a startup, <a href=\"https://www.crunchbase.com/organization/lexumo\">Lexumo</a>, that provided the only automated service that continuously monitored IoT software platforms for the latest public vulnerabilities. Before Draper, he was the Chief Scientist at <a href=\"http://www.cti-usa.net/\">Convergent Technologies, Inc</a>, a contractor that provides highly qualified engineering, support, and consulting services to the government. At <a href=\"https://cisa.umbc.edu/\">UMBC’s Center for Information Security and Assurance</a>, he worked with <a href=\"https://www.csee.umbc.edu/~sherman/\">Alan Sherman</a> on Scantegrity, a practical end-to-end voter verifiable election system. </p>"
+    },
+    {
+      "kind": "button",
+      "text": "Watch David Chaum and the team break down xx",
+      "href": "https://www.youtube.com/c/xxnetwork"
+    },
+    {
+      "kind": "button",
+      "text": "Follow @xx_network on Twitter for the latest news",
+      "href": "https://twitter.com/xx_network"
+    },
+    {
+      "kind": "button",
+      "text": "Discord: The best place for all things technical",
+      "href": "https://discord.gg/Y8pCkbK"
+    },
+    {
+      "kind": "button",
+      "text": "Connect with others in the community on Telegram",
+      "href": "https://t.me/xxnetwork"
+    },
+    {
+      "kind": "card",
+      "title": "David Chaum",
+      "html": "<p>Founder and CEO</p>",
+      "image": "/wp-content/uploads/2021/10/team-photo-david-chaum@2x.png",
+      "href": "/david-chaum/"
+    },
+    {
+      "kind": "card",
+      "title": "William Carter",
+      "html": "<p>Chief Technical Officer</p>",
+      "image": "/wp-content/uploads/2021/10/team-photo-william-carter@2x.png",
+      "href": "/william-carter/"
+    },
+    {
+      "kind": "card",
+      "title": "Jim Dolbear",
+      "html": "<p>Chief Strategy Officer/Chief Financial Officer</p>",
+      "image": "/wp-content/uploads/2021/10/team-photo-jim-dolbear@2x.png",
+      "href": "/james-dolbear/"
+    },
+    {
+      "kind": "card",
+      "title": "Benjamin Wenger",
+      "html": "<p>Chief Engineer</p>",
+      "image": "/wp-content/uploads/2021/10/team-photo-benjamin-wegner@2x.png",
+      "href": "/ben-wenger/"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Resources"
+    },
+    {
+      "kind": "button",
+      "text": "+ READ ALL",
+      "href": "https://xx-fdn.site.strattic.io/resources/"
+    }
+  ]
+}

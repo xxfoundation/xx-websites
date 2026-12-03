@@ -1,0 +1,192 @@
+{
+  "path": "/versions/messenger-1-6-2/",
+  "title": "Messenger-1.6.2",
+  "source": "elementor",
+  "blocks": [
+    {
+      "kind": "image",
+      "src": "/wp-content/uploads/2022/01/xx-messenger_logotype_white-1.1.svg",
+      "alt": ""
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "A quantum leap in privacy"
+    },
+    {
+      "kind": "text",
+      "html": "<p>An ultra-private messaging app, powered by the quantum-resistant and decentralized xx network</p>"
+    },
+    {
+      "kind": "image",
+      "src": "/wp-content/uploads/2021/12/Download_on_the_App_Store_Badge_US-UK_RGB_blk_092917.svg",
+      "alt": ""
+    },
+    {
+      "kind": "image",
+      "src": "/wp-content/uploads/2021/12/google-play-badge.svg",
+      "alt": ""
+    },
+    {
+      "kind": "image",
+      "src": "/wp-content/uploads/2022/02/Chat-1.jpg",
+      "alt": ""
+    },
+    {
+      "kind": "heading",
+      "level": 3,
+      "text": "Total privacy - powered by our metadata-shredding tech"
+    },
+    {
+      "kind": "text",
+      "html": "<p>Many messenger apps claim to protect your privacy by using end-to-end encryption to obscure the information in your messages. This is not enough to protect you. Crucial metadata in your apps can link you to who you’re talking to, and when – data that can be used to uncover a lot of personal information about you, manipulate your opinions, and more.</p><p>xx messenger protects you from this type of surveillance by using its one-of-a-kind metadata shredding algorithm, cMix. Your communications on xx messenger belong to you and only you.</p>"
+    },
+    {
+      "kind": "heading",
+      "level": 3,
+      "text": "Quantum-secure messaging"
+    },
+    {
+      "kind": "text",
+      "html": "<p>All modern messaging solutions rely on cryptography that may be vulnerable to nation-state adversaries and the emerging threat of quantum computers. Data that is encrypted now can be cracked in the future with this technology.</p>\n<p>xx messenger, built on the xx network blockchain, simultaneously achieves the decentralization, speed, privacy, and long-term security required to protect your communications long-term.</p>"
+    },
+    {
+      "kind": "image",
+      "src": "/wp-content/uploads/2021/12/Download_on_the_App_Store_Badge_US-UK_RGB_blk_092917.svg",
+      "alt": ""
+    },
+    {
+      "kind": "image",
+      "src": "/wp-content/uploads/2021/12/google-play-badge.svg",
+      "alt": ""
+    },
+    {
+      "kind": "image",
+      "src": "/wp-content/uploads/2022/02/Chat-2.jpg",
+      "alt": ""
+    },
+    {
+      "kind": "heading",
+      "level": 3,
+      "text": "Join the xx movement"
+    },
+    {
+      "kind": "text",
+      "html": "<p>Switch to xx messenger today to take back control of your digital world.</p>"
+    },
+    {
+      "kind": "image",
+      "src": "/wp-content/uploads/2022/01/xx-messenger_logotype_white-1.1.svg",
+      "alt": ""
+    },
+    {
+      "kind": "video",
+      "youtubeId": "XHOmBV4js_E"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "xx messenger"
+    },
+    {
+      "kind": "text",
+      "html": "<p>is the first and only messenger that truly protects communication between sender and receiver. All messages are not only end-to-end encrypted, but no metadata is ever - or can be - collected.</p>"
+    },
+    {
+      "kind": "video",
+      "youtubeId": "eDF2N1eD0rg"
+    },
+    {
+      "kind": "image",
+      "src": "/wp-content/uploads/2021/10/side-image-07-copy.png",
+      "alt": ""
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "With xx messenger, your life stays yours"
+    },
+    {
+      "kind": "text",
+      "html": "<p>xx messenger protects you from surveillance by using its one-of-a-kind metadata shredding algorithm, cMix. Your communications on xx messenger belong to you and only you.</p>"
+    },
+    {
+      "kind": "video",
+      "youtubeId": "wu7_w8xsenw"
+    },
+    {
+      "kind": "image",
+      "src": "/wp-content/uploads/2021/10/side-image-07-copy-2.png",
+      "alt": ""
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "See how xx network provides real-time metadata protection"
+    },
+    {
+      "kind": "heading",
+      "level": 3,
+      "text": "Employing multiple nodes with compounded and continually reconfigured shuffling."
+    },
+    {
+      "kind": "video",
+      "youtubeId": "eDF2N1eD0rg"
+    },
+    {
+      "kind": "image",
+      "src": "/wp-content/uploads/2021/10/side-image-07-copy.png",
+      "alt": ""
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Open-source code"
+    },
+    {
+      "kind": "text",
+      "html": "<p>The xx messenger is currently, and will always be completely open-source. This is part of our mission to make our tech accessible and transparent.</p>"
+    },
+    {
+      "kind": "list",
+      "items": [
+        {
+          "text": "Technical Specifications",
+          "href": "/messenger/tech-specs/"
+        }
+      ]
+    },
+    {
+      "kind": "toggle",
+      "items": [
+        {
+          "title": "Android Source Code",
+          "html": "<p>[elementor-template id=\"21635\"]</p>"
+        },
+        {
+          "title": "iOS Source Code",
+          "html": "<p>[elementor-template id=\"21638\"]</p>"
+        }
+      ]
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Passionate about privacy & technology?"
+    },
+    {
+      "kind": "text",
+      "html": "<p>Get in touch and learn more about partnerships, career opportunities, and more.</p>"
+    },
+    {
+      "kind": "image",
+      "src": "/wp-content/uploads/2021/10/the-future-of-communication-bg-detail@2x-1.png",
+      "alt": ""
+    },
+    {
+      "kind": "button",
+      "text": "Get in Touch",
+      "href": "/contact/"
+    }
+  ]
+}

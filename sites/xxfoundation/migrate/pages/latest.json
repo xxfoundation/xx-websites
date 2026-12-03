@@ -1,0 +1,95 @@
+{
+  "path": "/latest/",
+  "title": "Latest",
+  "source": "elementor",
+  "blocks": [
+    {
+      "kind": "list",
+      "items": [
+        {
+          "text": "Announcements",
+          "href": "/category/announcements"
+        },
+        {
+          "text": "Events",
+          "href": "/category/events"
+        },
+        {
+          "text": "Insights",
+          "href": "/category/insights"
+        },
+        {
+          "text": "News",
+          "href": "/category/news"
+        },
+        {
+          "text": "Project Updates",
+          "href": "/category/project-updates"
+        },
+        {
+          "text": "Node Info",
+          "href": "/category/node-info"
+        },
+        {
+          "text": "For Developers",
+          "href": "/category/for-developers"
+        },
+        {
+          "text": "Videos",
+          "href": "/category/video-library"
+        }
+      ]
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Latest"
+    },
+    {
+      "kind": "text",
+      "html": "<p>READ MORE ABOUT OUR TECHNOLOGY BELOW</p>"
+    },
+    {
+      "kind": "list",
+      "items": [
+        {
+          "text": "Whitepaper: Network",
+          "href": null
+        }
+      ]
+    },
+    {
+      "kind": "list",
+      "items": [
+        {
+          "text": "Whitepaper: Consensus",
+          "href": null
+        }
+      ]
+    },
+    {
+      "kind": "list",
+      "items": [
+        {
+          "text": "Whitepaper: cMix",
+          "href": null
+        }
+      ]
+    },
+    {
+      "kind": "button",
+      "text": "Read FAQs",
+      "href": "https://xx-fdn.site.strattic.io/faq/"
+    },
+    {
+      "kind": "button",
+      "text": "Join the Network",
+      "href": "https://xx-fdn.site.strattic.io/join-the-network/"
+    },
+    {
+      "kind": "button",
+      "text": "+ ALL ANNOUNCEMENTS",
+      "href": "https://xx-fdn.site.strattic.io/category/announcements/"
+    }
+  ]
+}

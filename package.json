@@ -18,6 +18,7 @@
     "dev:xxf": "npm run dev -w sites/xxfoundation"
   },
   "devDependencies": {
+    "node-html-parser": "^6.1.13",
     "sanitize-html": "^2.13.1",
     "vitest": "2.1.8"
   }

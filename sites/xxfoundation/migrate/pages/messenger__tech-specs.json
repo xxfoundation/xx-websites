@@ -1,0 +1,88 @@
+{
+  "path": "/messenger/tech-specs/",
+  "title": "Tech Specs",
+  "source": "elementor",
+  "blocks": [
+    {
+      "kind": "heading",
+      "level": 1,
+      "text": "xx messenger Technical Specifications"
+    },
+    {
+      "kind": "text",
+      "html": "<p>Brief summary of key security and performance aspects</p>"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Unlinkability"
+    },
+    {
+      "kind": "text",
+      "html": "<p>The xx messenger unlinks sender and recipient data and protects against traffic-analysis attacks that undermine many other privacy approaches found in <a href=\"https://en.wikipedia.org/wiki/Onion_routing\">onion routing</a>, <a href=\"https://en.wikipedia.org/wiki/Proxy_server\">proxies</a>, and other mixnets. All messages are routed through a decentralized batch mixnet managed by a blockchain. Five node teams are randomly assembled and assigned to process a batch every third second, all of which would need to be compromised in order to break sender-receiver unlinkability. You can read more about this process from our <a href=\"https://xxnetwork.wiki/What_is_cMix%3F\">What is cMix?</a> wiki page.<span> </span></p>"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "End-to-End Encryption"
+    },
+    {
+      "kind": "text",
+      "html": "<p>Each message in the xx messenger is encrypted with <a href=\"https://cr.yp.to/chacha/chacha-20080128.pdf\">XChaCha20 symmetric encryption</a>. The encryption is quantum secured by using encryption keys derived from a combination of a <a href=\"https://sike.org/files/SIDH-spec.pdf\">Supersingular Isogeny Diffie–Helman</a> (SIDH) 3024 bit algorithm for post-quantum key exchange and the classic <a href=\"https://en.wikipedia.org/wiki/Diffie%E2%80%93Hellman_key_exchange\">Diffie–Helman</a> (DH) 3072 bit algorithm. The xx messenger also provides <a href=\"https://en.wikipedia.org/wiki/Forward_secrecy\">forward secrecy</a> and <a href=\"https://eprint.iacr.org/2016/221.pdf\">post-compromise security</a> with a periodic re-keying mechanism in a process sometimes known as <a href=\"http://cryptowiki.net/index.php?title=Ratcheted_encryption\">ratcheting</a>.<span> </span></p><p>A full explanation of End-to-End encryption, with links to relevant source code, is available on our wiki here: <a href=\"https://xxnetwork.wiki/End-to-End_Encrypted_Messaging_in_xx_Messenger\">End-to-End Encrypted Messaging in xx Messenger</a>.</p><p>Notice - 7/30/2022: SIDH has been found to be vulnerable conventionally as of 7/30/2022. Details can be found <a href=\"https://forum.xx.network/t/paper-an-efficient-key-recovery-attack-on-sidh-preliminary-version-affects-xx-messenger-quantum-security/6835 https://forum.xx.network/t/paper-an-efficient-key-recovery-attack-on-sidh-preliminary-version-affects-xx-messenger-quantum-security/6835\">here</a>. The team is working on a fix.</p><h3><span>Message Authentication</span></h3><p>We use a 256 bit keyed hash <a href=\"https://en.wikipedia.org/wiki/Message_authentication_code\">message authentication code</a>, <a href=\"https://datatracker.ietf.org/doc/html/rfc2104\">HMAC-SHA256</a> in the xx messenger.<span> </span></p>"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "User Authentication and Discovery"
+    },
+    {
+      "kind": "text",
+      "html": "<p>Users can choose to build out their profile by adding and registering their email address or phone number. We use <a href=\"https://www.twilio.com/\">Twilio</a>, a third-party service, to complete the verification process over e-mail or phone with SMS messages. Once the user confirms their verification code, a salted hash (256 bit <a href=\"https://en.wikipedia.org/wiki/BLAKE_(hash_function)\">Blake2b</a>) of their email or phone number is stored in the database. The xx messenger protects users’ personal information and never stores unencrypted plain text on any servers.</p><h3><span>Use without user authentication</span></h3><p>Users can choose to use only their unique username through user discovery.<span>  </span>They can also directly use QR codes to bypass the User Discovery service entirely.</p><p>A full description of User discovery is available on the wiki: <a href=\"https://xxnetwork.wiki/User_Discovery\">User Discovery</a></p>"
+    },
+    {
+      "kind": "list",
+      "items": [
+        {
+          "text": "Privacy Preserving Notifications",
+          "href": null
+        }
+      ]
+    },
+    {
+      "kind": "text",
+      "html": "<p>We use android or IOS firebase when the mobile app is closed. However, not all messages are real, thereby obscuring who gets which notifications. You can read more about our privacy preserving notifications system here on our wiki: <a href=\"https://xxnetwork.wiki/ID_Collisions_and_Notifications\">ID Collisions and Notifications</a><span> </span></p>"
+    },
+    {
+      "kind": "list",
+      "items": [
+        {
+          "text": "3-second Performance​",
+          "href": null
+        }
+      ]
+    },
+    {
+      "kind": "text",
+      "html": "<p>Typically, messages sent with xx messenger travel through the network in a few seconds. You can see which teams are processing messages and how fast they process them at the dashboard: <a href=\"https://dashboard.xx.network\">https://dashboard.xx.network</a></p>"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Connect With Us"
+    },
+    {
+      "kind": "text",
+      "html": "<p>Join our communities on <a href=\"https://discord.com/invite/Y8pCkbK\">Discord</a>, <a href=\"https://t.me/xxnetwork\">Telegram</a>, the <a href=\"https://forum.xx.network/\">Technical Forum</a>, and <a href=\"https://xx-fdn.site.strattic.io/contact/\">more</a>.</p>"
+    },
+    {
+      "kind": "image",
+      "src": "https://xx-fdn.site.strattic.io/wp-content/uploads/2021/10/the-future-of-communication-bg-detail@3x-2.png",
+      "alt": ""
+    },
+    {
+      "kind": "button",
+      "text": "Get in Touch",
+      "href": "https://xx-fdn.site.strattic.io/contact/"
+    }
+  ]
+}

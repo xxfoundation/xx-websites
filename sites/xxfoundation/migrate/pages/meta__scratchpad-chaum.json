@@ -1,0 +1,31 @@
+{
+  "path": "/meta/scratchpad-chaum/",
+  "title": "SCRATCHPAD-Chaum",
+  "source": "elementor",
+  "blocks": [
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Elementor GIF overlay with Elementor Video player"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Elementor Video player (using Vimeo GIF default image)"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Vimeo Embed using Vimeo embed script"
+    },
+    {
+      "kind": "text",
+      "html": "<pre><code>&lt;a style=\"display: block; text-align:center;\" href=\"https://xxfoundation.org/scratchpad-chaum/\"&gt;&lt;img src=\"https://videoapi-muybridge.vimeocdn.com/animated-thumbnails/image/97fad129-bcb6-443d-9737-2ec923b8f984.gif?ClientID=vimeo-core-prod&amp;Date=1636515036&amp;Signature=a4dfe056a5c2236d4362798ae88b6e12a524d7f2\" alt=\"01_xx Keynote (2021).mp4\" style=\" max-height:100%; max-width:100%;\"/&gt;&lt;/a&gt;</code></pre>"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Vimeo embeddable GIF that links to URL"
+    }
+  ]
+}

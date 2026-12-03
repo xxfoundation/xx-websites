@@ -1,0 +1,262 @@
+{
+  "path": "/versions/coin-2-1/",
+  "title": "Coin-2.1",
+  "source": "elementor",
+  "blocks": [
+    {
+      "kind": "image",
+      "src": "/wp-content/uploads/2021/11/xx-coin_icon-2.0.svg",
+      "alt": ""
+    },
+    {
+      "kind": "heading",
+      "level": 1,
+      "text": "xx coin"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "A quantum leap in digital currency"
+    },
+    {
+      "kind": "text",
+      "html": "<p>A new easy-to-use digital currency enables fast, low-fee payments protected by the strongest quantum cryptography and private communications network available today.</p>"
+    },
+    {
+      "kind": "heading",
+      "level": 6,
+      "text": "Please note: xx coins are neither available to nor being marketed to US persons at this time."
+    },
+    {
+      "kind": "button",
+      "text": "Receive Listing Information",
+      "href": "/contact/"
+    },
+    {
+      "kind": "button",
+      "text": "Learn More",
+      "href": "/contact/"
+    },
+    {
+      "kind": "image",
+      "src": "/wp-content/uploads/2022/05/side-image-09.svg",
+      "alt": ""
+    },
+    {
+      "kind": "video",
+      "youtubeId": "VOsa5kTtcIo"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "About xx coin"
+    },
+    {
+      "kind": "text",
+      "html": "<p>xx coin is the high-performance, quantum-secure digital currency that underpins the entire xx network. Not only does xx coin enable private communications and payments, you can also use it to secure xx network in exchange for ongoing rewards or propose and vote on new ecosystem developments.</p>"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "xx coin and the Future of Privacy"
+    },
+    {
+      "kind": "text",
+      "html": "<p>Your financial life and activity should be enriched - not monitored - by technology. xx coin takes us one step closer to this vision by enabling two core privacy-enhancing functions within the xx ecosystem:</p>"
+    },
+    {
+      "kind": "heading",
+      "level": 3,
+      "text": "Private Communications"
+    },
+    {
+      "kind": "text",
+      "html": "<p>xx network’s private communication layer is designed to be freely accessible to anyone with a suitable mobile phone. That’s why all verified xx users will be given a steady amount of free bandwidth for day-to-day communications.</p><p>Beyond that, organizations and independent developers who want to deploy and operate dApps and smart contracts on the xx network will pay for additional bandwidth using xx coins. We enable a global community of privacy-minded businesses and builders to spin up private communication capabilities en masse, and xx coin is key to this growth.</p>"
+    },
+    {
+      "kind": "image",
+      "src": "/wp-content/uploads/2022/07/private_communications_image.svg",
+      "alt": ""
+    },
+    {
+      "kind": "heading",
+      "level": 3,
+      "text": "Private Transactions"
+    },
+    {
+      "kind": "text",
+      "html": "<p>xx network’s novel approach to private payments involves splitting each transfer into multiple individual transactions that are untraceable, indistinguishable from one another, and undecipherable to all external parties – even to xx network’s own internal validators.</p><p>Like communicating on xx network, payments can also be free. But private payments made using xx coins accelerate the speed at which they are executed and finalized.</p>"
+    },
+    {
+      "kind": "button",
+      "text": "Learn More about xx cMix",
+      "href": "/wp-content/uploads/2021/10/xxcMixwhitepaper.pdf"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "How to Earn xx coins"
+    },
+    {
+      "kind": "text",
+      "html": "<p>xx network is designed to encourage multiple forms of collaborative governance and ecosystem participation. There are four main ways to contribute to the xx network and start earning xx coins:</p>"
+    },
+    {
+      "kind": "heading",
+      "level": 3,
+      "text": "Run an active node"
+    },
+    {
+      "kind": "text",
+      "html": "<p>Become an xx network node operator and earn xx coins in exchange for helping secure the network.</p>"
+    },
+    {
+      "kind": "heading",
+      "level": 3,
+      "text": "Nominate an active node"
+    },
+    {
+      "kind": "text",
+      "html": "<p>Stake your xx coins and nominate validators to vote on governance proposals, nominate nodes in the network, and receive rewards.</p>"
+    },
+    {
+      "kind": "heading",
+      "level": 3,
+      "text": "Provide liquidity"
+    },
+    {
+      "kind": "text",
+      "html": "<p>Participate in a liquidity pool during the first year of xx network’s mainnet deployment to receive high-interest rates funded by the xx Foundation.</p>"
+    },
+    {
+      "kind": "heading",
+      "level": 3,
+      "text": "Grow the xx ecosystem"
+    },
+    {
+      "kind": "text",
+      "html": "<p>Contribute to xx network’s codebase or community initiatives and receive funding from xx network’s on-chain treasury.</p>"
+    },
+    {
+      "kind": "button",
+      "text": "Learn More about tokenomics",
+      "href": "/wp-content/uploads/2021/12/xx-economics-v1.2.pdf"
+    },
+    {
+      "kind": "image",
+      "src": "/wp-content/uploads/2022/07/private_transactions_image.svg",
+      "alt": ""
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Why xx coin"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Protect your assets and your metadata"
+    },
+    {
+      "kind": "text",
+      "html": "<p>Metadata is the who, what, when, where, and how of all your activity online. From messages to transactions to website visits and more, metadata tracks everything you do and is analyzed by corporations and governments all the time.</p><p>Quantum computing is developing at a consistent and alarming pace and stands to threaten the security and privacy of many of our online infrastructure, including blockchain.</p><p>We believe that your financial life and activity should be enriched, not threatened by technology. Protected by our innovative metadata-shredding technology, no personal information is sent with your transactions. All xx coin wallets are embedded with quantum-secure keys which will protect your assets in the event of a quantum computing breakthrough.</p>"
+    },
+    {
+      "kind": "button",
+      "text": "Learn More",
+      "href": "/wp-content/uploads/2021/10/xxcMixwhitepaper.pdf"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "The only digital currency protected from quantum computing attacks"
+    },
+    {
+      "kind": "text",
+      "html": "<p>Designed by leading experts in cryptography, blockchain technology, and privacy. Read more in our whitepapers.</p>"
+    },
+    {
+      "kind": "image",
+      "src": "/wp-content/uploads/2021/10/horizontal-line-detail-bg@3x.png",
+      "alt": ""
+    },
+    {
+      "kind": "text",
+      "html": "<p>WHITEPAPER</p>"
+    },
+    {
+      "kind": "text",
+      "html": "<p>Network</p>"
+    },
+    {
+      "kind": "text",
+      "html": "<p>WHITEPAPER</p>"
+    },
+    {
+      "kind": "text",
+      "html": "<p>Consensus</p>"
+    },
+    {
+      "kind": "text",
+      "html": "<p>WHITEPAPER</p>"
+    },
+    {
+      "kind": "text",
+      "html": "<p>cMix</p>"
+    },
+    {
+      "kind": "text",
+      "html": "<p>WHITEPAPER</p>"
+    },
+    {
+      "kind": "text",
+      "html": "<p>Economics</p>"
+    },
+    {
+      "kind": "text",
+      "html": "<p>WHITEPAPER</p>"
+    },
+    {
+      "kind": "text",
+      "html": "<p>xxMPC</p>"
+    },
+    {
+      "kind": "card",
+      "title": "The best place for all things technical",
+      "html": "",
+      "image": "/wp-content/uploads/2021/10/icon-discord.png",
+      "href": "https://discord.gg/Y8pCkbK"
+    },
+    {
+      "kind": "card",
+      "title": "Connect with others in the community",
+      "html": "",
+      "image": "/wp-content/uploads/2021/10/icon-telegram.png",
+      "href": "https://t.me/xxnetwork"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "FAQ"
+    },
+    {
+      "kind": "card",
+      "title": "How does xx coin work with the xx blockchain network?",
+      "html": "<p>xx coin is a secure digital currency that can be traded among users and businesses as a quantum-ready payment mechanism. xx coin is also used to incentivize governance that enforces transparent operation of the network and empowers users to participate in the ecosystem. xx coin is also used to pay for high-volume messaging and for dApp incentivization.</p>",
+      "image": "/wp-content/uploads/2021/10/icon-forward-slash.png",
+      "href": null
+    },
+    {
+      "kind": "card",
+      "title": "How can I purchase xx coins?",
+      "html": "<p>Prior to MainNet, the xx coin has been available to non-U.S. persons in limited public sales. More than 500 coin holders from 55 countries on 5 continents have already participated in a $9.7M initial sale, totalling approximately 3.5% of the overall xx coin supply. Join our Discord and Telegram channels below to stay informed!\n</p>",
+      "image": "/wp-content/uploads/2021/10/icon-forward-slash.png",
+      "href": null
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Join The Conversation"
+    }
+  ]
+}

@@ -1,0 +1,195 @@
+{
+  "path": "/versions/developers-blockchain-1-0/",
+  "title": "Blockchain dev-1.0",
+  "source": "elementor",
+  "blocks": [
+    {
+      "kind": "heading",
+      "level": 1,
+      "text": "Develop on the xx network"
+    },
+    {
+      "kind": "text",
+      "html": "<p>Build the future we need.</p>"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Build on the xx development kit (xxDK)"
+    },
+    {
+      "kind": "text",
+      "html": "<p>Run your own local cMix network for the development and testing of next-generation metadata-protected apps.</p>"
+    },
+    {
+      "kind": "card",
+      "title": "xxDK (cMix Client API Library) (Git)",
+      "html": "",
+      "image": "/wp-content/uploads/2021/10/icon-api-library.png",
+      "href": null
+    },
+    {
+      "kind": "card",
+      "title": "xxDK Docs",
+      "html": "",
+      "image": "/wp-content/uploads/2022/03/icon_xx_dk_docs.svg",
+      "href": null
+    },
+    {
+      "kind": "card",
+      "title": "Integration",
+      "html": "",
+      "image": "/wp-content/uploads/2021/11/icon-local-environment-inv.png",
+      "href": null
+    },
+    {
+      "kind": "card",
+      "title": "Codebase Overview",
+      "html": "",
+      "image": "/wp-content/uploads/2021/10/icon-codebase.png",
+      "href": "https://xxnetwork.wiki/Xx_network_Software_Overview"
+    },
+    {
+      "kind": "card",
+      "title": "Source Code elixir (Git)",
+      "html": "",
+      "image": "/wp-content/uploads/2021/10/icon-source-code.png",
+      "href": null
+    },
+    {
+      "kind": "card",
+      "title": "Source Code xx network (Git)",
+      "html": "",
+      "image": "/wp-content/uploads/2021/10/icon-source-code.png",
+      "href": null
+    },
+    {
+      "kind": "card",
+      "title": "Source Code xx labs (Git)",
+      "html": "",
+      "image": "/wp-content/uploads/2021/10/icon-source-code.png",
+      "href": null
+    },
+    {
+      "kind": "card",
+      "title": "Join Our Developer Forum",
+      "html": "",
+      "image": "/wp-content/uploads/2021/10/icon-join-developer-forum.png",
+      "href": "https://forum.xx.network/"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Explore the xx network"
+    },
+    {
+      "kind": "image",
+      "src": "/wp-content/uploads/2021/10/the-future-of-communication-bg-detail@3x-2.png",
+      "alt": ""
+    },
+    {
+      "kind": "text",
+      "html": "<p>Explore the MainNet dashboard to see the xx network operating in real time including statistics on performance, uptime, and transactions per second. Visit the Explorer Dashboard to see the xx network blockchain via our custom block explorer.</p>"
+    },
+    {
+      "kind": "button",
+      "text": "MainNet Dashboard",
+      "href": "https://dashboard.xx.network"
+    },
+    {
+      "kind": "button",
+      "text": "Block Explorer",
+      "href": "https://explorer.xx.network/"
+    },
+    {
+      "kind": "image",
+      "src": "/wp-content/uploads/2021/12/Targets_v2.gif",
+      "alt": ""
+    },
+    {
+      "kind": "image",
+      "src": "/wp-content/uploads/2021/12/Staking_Overview_v2.gif",
+      "alt": ""
+    },
+    {
+      "kind": "image",
+      "src": "/wp-content/uploads/2021/12/RoundsView_2.gif",
+      "alt": ""
+    },
+    {
+      "kind": "image",
+      "src": "/wp-content/uploads/2021/12/QuickView_v2.gif",
+      "alt": ""
+    },
+    {
+      "kind": "image",
+      "src": "/wp-content/uploads/2021/12/QuickView_Performance_v2.gif",
+      "alt": ""
+    },
+    {
+      "kind": "image",
+      "src": "/wp-content/uploads/2021/12/NodesView_v2.gif",
+      "alt": ""
+    },
+    {
+      "kind": "image",
+      "src": "/wp-content/uploads/2021/12/ChainInfo_v2.gif",
+      "alt": ""
+    },
+    {
+      "kind": "image",
+      "src": "/wp-content/uploads/2021/12/BlockDetails_v2.gif",
+      "alt": ""
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Open-source code"
+    },
+    {
+      "kind": "text",
+      "html": "<p>The xx messenger is currently, and will always be completely open-source. This is part of our mission to make our tech accessible and transparent.</p>"
+    },
+    {
+      "kind": "list",
+      "items": [
+        {
+          "text": "Technical Specifications",
+          "href": "/messenger/tech-specs/"
+        }
+      ]
+    },
+    {
+      "kind": "toggle",
+      "items": [
+        {
+          "title": "Android Source Code",
+          "html": "<p>[elementor-template id=\"21635\"]</p>"
+        },
+        {
+          "title": "iOS Source Code",
+          "html": "<p>[elementor-template id=\"21638\"]</p>"
+        }
+      ]
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Connect With Us"
+    },
+    {
+      "kind": "text",
+      "html": "<p>Join our communities on <a href=\"https://discord.com/invite/Y8pCkbK\">Discord</a>, <a href=\"https://t.me/xxnetwork\">Telegram</a>, the <a href=\"https://forum.xx.network/\">Technical Forum</a>, and <a href=\"/contact/\">more</a>.</p>"
+    },
+    {
+      "kind": "image",
+      "src": "/wp-content/uploads/2021/10/the-future-of-communication-bg-detail@3x-2.png",
+      "alt": ""
+    },
+    {
+      "kind": "button",
+      "text": "Get in Touch",
+      "href": "/contact/"
+    }
+  ]
+}

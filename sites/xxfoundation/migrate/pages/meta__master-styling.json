@@ -1,0 +1,52 @@
+{
+  "path": "/meta/master-styling/",
+  "title": "MASTER STYLING - Elementor",
+  "source": "elementor",
+  "blocks": [
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Site master styling settings:"
+    },
+    {
+      "kind": "text",
+      "html": "H1: xx network is the FUTURE 2.81rem"
+    },
+    {
+      "kind": "text",
+      "html": "H1: xx network is the FUTURE 45px 900wt"
+    },
+    {
+      "kind": "text",
+      "html": "<h2>H2: xx network is the FUTURE of Blockchain 2.25rem</h2>"
+    },
+    {
+      "kind": "text",
+      "html": "<h2>H2: xx network is the FUTURE of Blockchain 36px</h2>"
+    },
+    {
+      "kind": "text",
+      "html": "<h3>H3: xx network is the FUTURE of Blockchain​</h3>"
+    },
+    {
+      "kind": "text",
+      "html": "<h4>H4: xx network is the FUTURE of Blockchain​</h4>"
+    },
+    {
+      "kind": "text",
+      "html": "H5: xx network is the FUTURE of Blockchain"
+    },
+    {
+      "kind": "text",
+      "html": "H6: xx network is the FUTURE of Blockchain"
+    },
+    {
+      "kind": "text",
+      "html": "<p>Paragraph: xx network is the FUTURE of Blockchain</p><p><span>font-size 16 PX, line-height 1.4 em</span></p><p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Quam pellentesque nec nam aliquam sem et tortor consequat. Morbi non arcu risus quis. Cursus eget nunc scelerisque viverra mauris in aliquam. At urna condimentum mattis pellentesque id nibh tortor id aliquet.</p><p>Nunc sed id semper risus. Consequat mauris nunc congue nisi vitae suscipit. Rutrum quisque non tellus orci ac. Orci ac auctor augue mauris augue neque gravida in. Scelerisque viverra mauris in aliquam sem fringilla. Adipiscing diam donec adipiscing tristique risus nec. Non sodales neque sodales ut etiam sit amet nisl. Id velit ut tortor pretium viverra suspendisse potenti nullam. Nulla facilisi nullam vehicula ipsum a. Nulla pellentesque dignissim enim sit. Dolor sit amet consectetur adipiscing elit duis tristique sollicitudin nibh.</p>"
+    },
+    {
+      "kind": "text",
+      "html": "<pre>Preformatted: xx network is the FUTURE of Blockchain<br />Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Quam pellentesque nec nam aliquam sem et tortor consequat. Morbi non arcu risus quis. Cursus eget nunc scelerisque viverra mauris in aliquam. At urna condimentum mattis pellentesque id nibh tortor id aliquet. Nunc sed id semper risus. Consequat mauris nunc congue nisi vitae suscipit. Rutrum quisque non tellus orci ac. Orci ac auctor augue mauris augue neque gravida in. Scelerisque viverra mauris in aliquam sem fringilla. Adipiscing diam donec adipiscing tristique risus nec. Non sodales neque sodales ut etiam sit amet nisl. Id velit ut tortor pretium viverra suspendisse potenti nullam. Nulla facilisi nullam vehicula ipsum a. Nulla pellentesque dignissim enim sit. Dolor sit amet consectetur adipiscing elit duis tristique sollicitudin nibh.</pre>"
+    }
+  ]
+}

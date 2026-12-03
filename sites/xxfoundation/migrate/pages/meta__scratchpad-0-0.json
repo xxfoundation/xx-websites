@@ -1,0 +1,116 @@
+{
+  "path": "/meta/scratchpad-0-0/",
+  "title": "SCRATCHPAD-0.0",
+  "source": "elementor",
+  "blocks": [
+    {
+      "kind": "image",
+      "src": "/wp-content/uploads/2021/10/white.png",
+      "alt": ""
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Platform"
+    },
+    {
+      "kind": "text",
+      "html": "<p>The xx Message platform shreds meta data across many nodes before it can even be constituted. The xx consensus supports a quantum-resistant <span>consensus protocol.</span></p>"
+    },
+    {
+      "kind": "button",
+      "text": "+ LEARN MORE",
+      "href": "/join-the-network/"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "xx Nodes"
+    },
+    {
+      "kind": "text",
+      "html": "<p>Learn how to run an xx Node and participate in the future of private communication and transaction. Earn 7,000 xx coins a month as part of the xx BetaNet.</p>"
+    },
+    {
+      "kind": "button",
+      "text": "+ SETUP AN XX NODE",
+      "href": "/join-the-network/"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Created by the inventor of digital money"
+    },
+    {
+      "kind": "text",
+      "html": "<p>Inventor of the first-ever digital cash system (Digicash), David Chaum is the founder and CEO of the xx network. He is supported by a world-class team of experts and engineers who are building the future of communication.</p>"
+    },
+    {
+      "kind": "button",
+      "text": "+ LEARN MORE",
+      "href": "/david-chaum/"
+    },
+    {
+      "kind": "button",
+      "text": "+ LEARN MORE",
+      "href": "/team/"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Build the future we need. Join the xx network."
+    },
+    {
+      "kind": "text",
+      "html": "Learn how to run an xx node and help build the future of private communication."
+    },
+    {
+      "kind": "button",
+      "text": "Join xx network",
+      "href": "/join-the-network/"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Connect With Us"
+    },
+    {
+      "kind": "text",
+      "html": "<p>Join our communities on <a href=\"https://discord.com/invite/Y8pCkbK\">Discord</a>, <a href=\"https://t.me/xxnetwork\">Telegram</a>, the <a href=\"https://forum.xx.network/\">Technical Forum</a>, and <a href=\"/contact/\">more</a>.</p>"
+    },
+    {
+      "kind": "image",
+      "src": "/wp-content/uploads/2021/10/the-future-of-communication-bg-detail@3x-2.png",
+      "alt": ""
+    },
+    {
+      "kind": "button",
+      "text": "Get in Touch",
+      "href": "/contact/"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Connect With Us"
+    },
+    {
+      "kind": "image",
+      "src": "/wp-content/uploads/2021/10/the-future-of-communication-bg-detail@3x-2.png",
+      "alt": ""
+    },
+    {
+      "kind": "text",
+      "html": "<p>Join our communities on <a href=\"https://discord.com/invite/Y8pCkbK\">Discord</a>, <a href=\"https://t.me/xxnetwork\">Telegram</a>, the <a href=\"https://forum.xx.network/\">Technical Forum</a>, and <a href=\"/contact/\">more</a>.</p>"
+    },
+    {
+      "kind": "button",
+      "text": "Get in Touch",
+      "href": "/contact/"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Nodes Worldwide: 324"
+    }
+  ]
+}

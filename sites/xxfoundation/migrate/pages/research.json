@@ -1,0 +1,127 @@
+{
+  "path": "/research/",
+  "title": "Research",
+  "source": "elementor",
+  "blocks": [
+    {
+      "kind": "heading",
+      "level": 1,
+      "text": "Research"
+    },
+    {
+      "kind": "text",
+      "html": "<p>The Foundation supports fundamental cryptographic research in areas critical to driving progress in the performance and useability of decentralized networks, blockchain technology and privacy platforms including supporting discoveries in digital signatures, consensus protocols, mix networks and MPC and smart contract computing.</p>"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Current"
+    },
+    {
+      "kind": "heading",
+      "level": 3,
+      "text": "cMixx Plus Efficient, Continuous Queryable Re-encrypted codes"
+    },
+    {
+      "kind": "text",
+      "html": "<p>cMixx+ is an advanced digital privacy tool that uses a unique re-encryption method to continuously &amp; anonymously \"mix\" and query distinctive codes, enhancing security in applications such as digital currency transactions and identity authentication in a fast and efficient way.</p>"
+    },
+    {
+      "kind": "button",
+      "text": "+ Read More",
+      "href": "/wp-content/uploads/2023/11/cmixx.pdf"
+    },
+    {
+      "kind": "heading",
+      "level": 3,
+      "text": "Private User Discovery"
+    },
+    {
+      "kind": "text",
+      "html": "<p>A new user discovery protocol that minimizes information disclosed to the system in anonymous communication systems.</p>"
+    },
+    {
+      "kind": "button",
+      "text": "+ Read More",
+      "href": "https://www.tandfonline.com/doi/abs/10.1080/01611194.2021.1911876"
+    },
+    {
+      "kind": "heading",
+      "level": 3,
+      "text": "W-OTS(+) Up my Sleeve [w/ IOHK/Cardano]"
+    },
+    {
+      "kind": "text",
+      "html": "<p>Integration of quantum-resistant signatures into existing cryptocurrency wallets which creates a fallback mechanism in the event of an attack on legacy signatures.</p>"
+    },
+    {
+      "kind": "button",
+      "text": "+ Read More",
+      "href": "https://eprint.iacr.org/2021/872.pdf"
+    },
+    {
+      "kind": "heading",
+      "level": 3,
+      "text": "Tweakable Sleeve [w/ IOHK/Cardano]"
+    },
+    {
+      "kind": "text",
+      "html": "<p>Improved version of original Sleeve (a mechanism to integrate a quantum-secure fallback into existing cryptocurrency wallets). This work provides a cleaner and more modular construction.<br /></p>"
+    },
+    {
+      "kind": "toggle",
+      "items": [
+        {
+          "title": "Status",
+          "html": "<p>Research paper accepted, to be published in coordination with conference announcement.</p>"
+        }
+      ]
+    },
+    {
+      "kind": "heading",
+      "level": 3,
+      "text": "E-Cash 2.0"
+    },
+    {
+      "kind": "text",
+      "html": "<p>A reference CBDC implementation that features support for macroeconomic policy-making based on transaction trends combined with unprecedented privacy.</p>"
+    },
+    {
+      "kind": "button",
+      "text": "+ Read More",
+      "href": "https://www.bis.org/about/bisih/topics/cbdc/tourbillon.htm"
+    },
+    {
+      "kind": "heading",
+      "level": 3,
+      "text": "Votexx (Submitted, waiting for potential acceptance) [w/ many academic powerhouse names]"
+    },
+    {
+      "kind": "text",
+      "html": "<p>Novel voting scheme that meets the security and privacy challenges of remote and online voting including addressing the threat of manipulation through vote selling.</p>"
+    },
+    {
+      "kind": "toggle",
+      "items": [
+        {
+          "title": "Status",
+          "html": "<p>Paper submitted, waiting for potential acceptance. Published with multiple well-known academic authors. <a href=\"https://votexx.org/\">A useable voting system</a> has been developed based on this work.</p>"
+        }
+      ]
+    },
+    {
+      "kind": "heading",
+      "level": 3,
+      "text": "xx Foundation grant program"
+    },
+    {
+      "kind": "text",
+      "html": "<p>This program has been released to support continued work to make blockchain technology faster, more secure, more reliable and more private.</p>"
+    },
+    {
+      "kind": "button",
+      "text": "Review guidelines HERE",
+      "href": "/blog/xx-grants-program-reboot/"
+    }
+  ]
+}

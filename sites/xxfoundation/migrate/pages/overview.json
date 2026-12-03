@@ -1,0 +1,94 @@
+{
+  "path": "/overview/",
+  "title": "Overview",
+  "source": "elementor",
+  "blocks": [
+    {
+      "kind": "heading",
+      "level": 1,
+      "text": "Welcome to the future"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Learn more about the technology of the xx network and how it supports a more private and protected world."
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Truly private and secure messaging"
+    },
+    {
+      "kind": "text",
+      "html": "<p>Introducing xx messenger. Imagine a world where no one – no one – can read your messages and sell your data.</p>"
+    },
+    {
+      "kind": "image",
+      "src": "/wp-content/uploads/2022/01/xx-messenger_logotype_color-1.1.svg",
+      "alt": ""
+    },
+    {
+      "kind": "image",
+      "src": "/wp-content/uploads/2021/12/Download_on_the_App_Store_Badge_US-UK_RGB_blk_092917.svg",
+      "alt": ""
+    },
+    {
+      "kind": "image",
+      "src": "/wp-content/uploads/2021/12/google-play-badge.svg",
+      "alt": ""
+    },
+    {
+      "kind": "image",
+      "src": "/wp-content/uploads/2021/10/side-image-02.png",
+      "alt": ""
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "xx blockchain"
+    },
+    {
+      "kind": "text",
+      "html": "<p>Efficiency shouldn’t come at the cost of security. Using quantum cryptography and scalable consensus to provide an efficient decentralized network for developers.</p>"
+    },
+    {
+      "kind": "button",
+      "text": "Learn More",
+      "href": "/blockchain/"
+    },
+    {
+      "kind": "image",
+      "src": "/wp-content/uploads/2021/10/side-image-05.png",
+      "alt": ""
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Be a part of building the xx network:"
+    },
+    {
+      "kind": "button",
+      "text": "Become a Node Runner",
+      "href": "/nodes/"
+    },
+    {
+      "kind": "button",
+      "text": "Develop on xx network",
+      "href": "/developers/"
+    },
+    {
+      "kind": "heading",
+      "level": 3,
+      "text": "We are on a mission to protect and strengthen digital rights in communications of all kinds."
+    },
+    {
+      "kind": "text",
+      "html": "<p>Join the xx network today to help support our work.</p>"
+    },
+    {
+      "kind": "button",
+      "text": "Join Today",
+      "href": "/contact/"
+    }
+  ]
+}

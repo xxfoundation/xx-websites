@@ -1,0 +1,135 @@
+{
+  "path": "/nodes/",
+  "title": "Nodes",
+  "source": "elementor",
+  "blocks": [
+    {
+      "kind": "heading",
+      "level": 1,
+      "text": "Run a Node on the xx network"
+    },
+    {
+      "kind": "text",
+      "html": "<p>Resources for Node Operators</p>"
+    },
+    {
+      "kind": "toggle",
+      "items": [
+        {
+          "title": "Joining the MainNet",
+          "html": "<p>Joining the xx network MainNet requires two computers that meet the minimum required hardware specifications a <a href=\"https://handbook.xx.network/specifications#node-computer\">cMixx node computer</a> and a <a href=\"https://handbook.xx.network/specifications#gateway-computer\">cMixx gateway computer</a>.</p><p>The cMixx node and gateway computers run the <a href=\"https://learn.xx.network/overview/xxnetwork#current-xx-network-architecture\">cMixx software</a>. Additionally, each cMixx node computer acts as an <a href=\"https://learn.xx.network/overview/xxchain\">xx network chain</a> validator and each cMixx gateway computer acts as an <a href=\"https://learn.xx.network/overview/xxchain\">xx network chain</a> node.</p><p>The <a href=\"https://handbook.xx.network/\">Node Handbook</a> details the procedure and instructions for configuring the OS, installing the required dependencies of the cMixx and xx network chain software, and staking the node.</p><p><strong>Stake</strong><br />Staking requires a native <a href=\"https://wallet.xx.network/#/accounts/generate\">xx network wallet</a> for the stash and controller accounts to <a href=\"https://handbook.xx.network/category/staking-the-validator\">stake the node</a> with the minimum stake (15,000 xx) through the <a href=\"https://wallet.xx.network/\">xx network wallet</a>.</p><p><strong>Get Nominated</strong><br />Get <a href=\"https://learn.xx.network/tools/webWallet/staking/nominate\">nominated</a>, which helps maintain the status of an Active Node. Find nominators through the various xx community channels such as our <a href=\"https://t.me/xxnetwork\">Telegram</a> and <a href=\"https://discord.xx.network/\">Discord</a> channels and the <a href=\"https://forum.xx.network/\">xx network Forum</a>.</p><p>Once your node and gateway are live, you can see how your node is doing on the <a href=\"https://dashboard.xx.network/\">cMixx Dashboard</a>.</p>"
+        }
+      ]
+    },
+    {
+      "kind": "list",
+      "items": [
+        {
+          "text": "Node and Gateway Tarballs",
+          "href": null
+        }
+      ]
+    },
+    {
+      "kind": "list",
+      "items": [
+        {
+          "text": "xx network Documentation",
+          "href": "https://learn.xx.network"
+        }
+      ]
+    },
+    {
+      "kind": "list",
+      "items": [
+        {
+          "text": "Technical Forum",
+          "href": "https://forum.xx.network/"
+        }
+      ]
+    },
+    {
+      "kind": "list",
+      "items": [
+        {
+          "text": "Discord",
+          "href": "https://discord.xx.network"
+        }
+      ]
+    },
+    {
+      "kind": "list",
+      "items": [
+        {
+          "text": "Develop on xx network",
+          "href": "/developers-blockchain/"
+        }
+      ]
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Explore the xx network"
+    },
+    {
+      "kind": "text",
+      "html": "<p>We’ve built powerful tools to help you use the xx network. Whether you want to see real time mixnet metrics, access blockchain transaction history, or use your xx coins to stake or vote in the network, we've got you covered.</p>"
+    },
+    {
+      "kind": "card",
+      "title": "cMixx Dashboard",
+      "html": "<p>Visit the cMixx dashboard to see nodes processing messages in real time while checking statistics on their performance, uptime, and network throughput.</p>",
+      "image": "/wp-content/uploads/2022/07/image-edit.png",
+      "href": "https://dashboard.xx.network"
+    },
+    {
+      "kind": "card",
+      "title": "xxChain Explorer",
+      "html": "<p>Explorer to learn more about xx network blockchain and to inspect on-chain data, such as transfers, votes and staking activity.</p>",
+      "image": "/wp-content/uploads/2022/07/image-edit-2.png",
+      "href": "https://explorer.xx.network"
+    },
+    {
+      "kind": "card",
+      "title": "Web Wallet",
+      "html": "<p>Use the official web-based wallet app to create quantum-ready wallets, stake your xx coins, and vote on network issues.</p>",
+      "image": "/wp-content/uploads/2022/07/image-edit-3.png",
+      "href": "https://wallet.xx.network"
+    },
+    {
+      "kind": "card",
+      "title": "Simple Staking",
+      "html": "<p>Simple Staking helps you stake your xx coins and redeem your rewards with only a handful of clicks while ensuring you retain control and custody of your coins at all times.</p>",
+      "image": "/wp-content/uploads/2024/07/ss4template.png",
+      "href": "https://staking.xx.network"
+    },
+    {
+      "kind": "text",
+      "html": "<p>Visit the xx Hub for all of the xx network <a href=\"https://hub.xx.network/exchanges\">exchanges</a>, <a href=\"https://hub.xx.network/wallets\">mobile wallets</a>, <a href=\"https://hub.xx.network/partners\">partners</a> and <a href=\"https://hub.xx.network\">more</a>!</p>"
+    },
+    {
+      "kind": "button",
+      "text": "Visit the xx Hub!",
+      "href": "https://hub.xx.network/"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Connect With Us"
+    },
+    {
+      "kind": "text",
+      "html": "<p>Join our communities on <a href=\"https://discord.xx.network\">Discord</a>, <a href=\"https://t.me/xxnetwork\">Telegram</a>, the <a href=\"https://forum.xx.network/\">Technical Forum</a>, and <a href=\"/contact/\">more</a>.</p>"
+    },
+    {
+      "kind": "image",
+      "src": "/wp-content/uploads/2021/10/the-future-of-communication-bg-detail@3x-2.png",
+      "alt": ""
+    },
+    {
+      "kind": "button",
+      "text": "Get in Touch",
+      "href": "/contact/"
+    }
+  ]
+}

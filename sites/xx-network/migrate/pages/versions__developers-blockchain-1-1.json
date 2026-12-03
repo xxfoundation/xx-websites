@@ -1,0 +1,145 @@
+{
+  "path": "/versions/developers-blockchain-1-1/",
+  "title": "Blockchain dev-1.1",
+  "source": "elementor",
+  "blocks": [
+    {
+      "kind": "heading",
+      "level": 1,
+      "text": "Code Repositories"
+    },
+    {
+      "kind": "text",
+      "html": "<p>Run your own local xx network blockchain for the development and testing of our groundbreaking quantum-ready wallets in a nPoS environment.</p>"
+    },
+    {
+      "kind": "image",
+      "src": "/wp-content/uploads/2022/07/lines_drawing_6.png",
+      "alt": "lines_drawing_6"
+    },
+    {
+      "kind": "card",
+      "title": "Wallet Generator",
+      "html": "",
+      "href": null
+    },
+    {
+      "kind": "card",
+      "title": "BLOCKCHAIN xx chain",
+      "html": "",
+      "href": null
+    },
+    {
+      "kind": "card",
+      "title": "BLOCKCHAIN Substrate Fork",
+      "html": "",
+      "href": null
+    },
+    {
+      "kind": "card",
+      "title": "SCRIPTS Javascript",
+      "html": "",
+      "href": null
+    },
+    {
+      "kind": "card",
+      "title": "SCRIPTS Python",
+      "html": "",
+      "href": null
+    },
+    {
+      "kind": "card",
+      "title": "Sleeve",
+      "html": "",
+      "href": null
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Documentation"
+    },
+    {
+      "kind": "text",
+      "html": "<p>Learn more about our open API which allows you to integrate your wallet, exchange, or app with the xx network blockchain.</p>"
+    },
+    {
+      "kind": "button",
+      "text": "Hosted Markdown",
+      "href": "https://blockchainapi.xx.network/"
+    },
+    {
+      "kind": "image",
+      "src": "/wp-content/uploads/2022/07/doc-image.png",
+      "alt": ""
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Developer community"
+    },
+    {
+      "kind": "card",
+      "title": "Discord",
+      "html": "",
+      "href": "https://discord.gg/Y8pCkbK"
+    },
+    {
+      "kind": "card",
+      "title": "Forum",
+      "html": "",
+      "href": "https://forum.xx.network/"
+    },
+    {
+      "kind": "card",
+      "title": "Grants",
+      "html": "",
+      "href": "https://xxfoundation.org/archive/xx-grants/"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Explore the xx network"
+    },
+    {
+      "kind": "text",
+      "html": "<p>We’ve built powerful tools to help you use the xx network. Whether you want to see real time mixnet metrics, access blockchain transaction history, or use your xx coins to stake or vote in the network, we've got you covered.</p>"
+    },
+    {
+      "kind": "card",
+      "title": "cMixx Dashboard",
+      "html": "<p>Visit the cMixx dashboard to see nodes processing messages in real time while checking statistics on their performance, uptime, and network throughput.</p>",
+      "image": "/wp-content/uploads/2022/07/image-edit.png",
+      "href": "https://dashboard.xx.network"
+    },
+    {
+      "kind": "card",
+      "title": "xxChain Explorer",
+      "html": "<p>Explorer to learn more about xx network blockchain and to inspect on-chain data, such as transfers, votes and staking activity.</p>",
+      "image": "/wp-content/uploads/2022/07/image-edit-2.png",
+      "href": "https://explorer.xx.network"
+    },
+    {
+      "kind": "card",
+      "title": "Web Wallet",
+      "html": "<p>Use the official web-based wallet app to create quantum-ready wallets, stake your xx coins, and vote on network issues.</p>",
+      "image": "/wp-content/uploads/2022/07/image-edit-3.png",
+      "href": "https://wallet.xx.network"
+    },
+    {
+      "kind": "card",
+      "title": "Simple Staking",
+      "html": "<p>Simple Staking helps you stake your xx coins and redeem your rewards with only a handful of clicks while ensuring you retain control and custody of your coins at all times.</p>",
+      "image": "/wp-content/uploads/2024/07/ss4template.png",
+      "href": "https://staking.xx.network"
+    },
+    {
+      "kind": "text",
+      "html": "<p>Visit the xx Hub for all of the xx network <a href=\"https://hub.xx.network/exchanges\">exchanges</a>, <a href=\"https://hub.xx.network/wallets\">mobile wallets</a>, <a href=\"https://hub.xx.network/partners\">partners</a> and <a href=\"https://hub.xx.network\">more</a>!</p>"
+    },
+    {
+      "kind": "button",
+      "text": "Visit the xx Hub!",
+      "href": "https://hub.xx.network/"
+    }
+  ]
+}

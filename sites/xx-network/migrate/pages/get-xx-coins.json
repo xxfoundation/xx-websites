@@ -1,0 +1,16 @@
+{
+  "path": "/get-xx-coins/",
+  "title": "Get xx coins",
+  "source": "elementor",
+  "blocks": [
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Where to get XX"
+    },
+    {
+      "kind": "text",
+      "html": "<h4><img src=\"/wp-content/uploads/2024/11/centralized-exchange-icon.png\" alt=\"\" width=\"100\" height=\"108\" /></h4>\n<h4><strong>Centralized Exchanges</strong></h4>\n<strong><br /></strong>\n<p>Exchanges are businesses where you can purchase crypto using traditional currencies. They have custody over any cryptocurrencies you purchase until you send it to a wallet you control.</p><p><br /></p>"
+    }
+  ]
+}

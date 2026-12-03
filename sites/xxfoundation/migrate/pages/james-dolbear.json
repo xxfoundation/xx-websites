@@ -1,0 +1,84 @@
+{
+  "path": "/james-dolbear/",
+  "title": "James Dolbear",
+  "source": "elementor",
+  "blocks": [
+    {
+      "kind": "image",
+      "src": "/wp-content/uploads/2021/10/team-photo-jim-dolbear@2x.png",
+      "alt": ""
+    },
+    {
+      "kind": "heading",
+      "level": 1,
+      "text": "Jim Dolbear"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Chief Strategy Officer/Chief Financial Officer"
+    },
+    {
+      "kind": "text",
+      "html": "<p>Jim Dolbear is President of Elixxir Corp. which is the creator of David Chaum’s Elixxir Blockchain platform.  He also established the Voting Systems Institute with Chaum and USC’s Information Sciences Institute and he was a partner in the Perspectiva Fund focused on developing and exploiting breakthrough optical and augmented reality technology. He earlier ran a 20-person executive search and consulting firm, the Larkin Group, focused on the emerging new media and internet industries. He founded the Digital Coast Roundtable with then Mayor Richard Riordan and also ran LAWNMOWER, a tradeshow and publishing company that held events in Los Angeles, New York and San Francisco. His clients included Webex, Sun Microsystems, IAC, Microsoft, Activision, Harcourt Brace, Cisco, Exodus, Warner Brothers, andFox Internet Group.  </p><p>He was a technology advisor to the State of California and sat on theAdvisory Board of USC’s Integrated Media Systems Center, an NSF research center. Dolbear worked in project finance and mergers &amp; acquisitions at New York investment banks Lehman Brothers and Morgan Stanley.  He also worked in corporate finance and cost accounting at Avery Dennison Corporation where he led a world class manufacturing implementation producing a financial impact that was significant enough to warrant an explanatory disclosure footnote in the Avery annual report.  He held successively the titles ofJust-in Time Project Manager, Production Manager, Safety Manager and Total QualityManager. Jim was a successful 100% commission salesperson at the Boston franchise of Management Recruiters International where he specialized in transitioning Ph.D.’s into the financial services industry. He is a graduate of Harvard University and he received an MBA from the Yale Schoolof Management. </p>"
+    },
+    {
+      "kind": "button",
+      "text": "Watch David Chaum and the team break down xx",
+      "href": "https://www.youtube.com/c/xxnetwork"
+    },
+    {
+      "kind": "button",
+      "text": "Follow @xx_network on Twitter for the latest news",
+      "href": "https://twitter.com/xx_network"
+    },
+    {
+      "kind": "button",
+      "text": "Discord: The best place for all things technical",
+      "href": "https://discord.gg/Y8pCkbK"
+    },
+    {
+      "kind": "button",
+      "text": "Connect with others in the community on Telegram",
+      "href": "https://t.me/xxnetwork"
+    },
+    {
+      "kind": "card",
+      "title": "David Chaum",
+      "html": "<p>Founder and CEO</p>",
+      "image": "/wp-content/uploads/2021/10/team-photo-david-chaum@2x.png",
+      "href": "/david-chaum-new/"
+    },
+    {
+      "kind": "card",
+      "title": "Richard T. Carback III, PhD",
+      "html": "<p>Chief Cryptographer</p>",
+      "image": "/wp-content/uploads/2021/10/team-photo-richard-carback@2x.png",
+      "href": "/rick-carback-new/"
+    },
+    {
+      "kind": "card",
+      "title": "William Carter",
+      "html": "<p>Chief Technical Officer</p>",
+      "image": "/wp-content/uploads/2021/10/team-photo-william-carter@2x.png",
+      "href": "/william-carter/"
+    },
+    {
+      "kind": "card",
+      "title": "Benjamin Wenger",
+      "html": "<p>Chief Engineer</p>",
+      "image": "/wp-content/uploads/2021/10/team-photo-benjamin-wegner@2x.png",
+      "href": "/ben-wenger"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Resources"
+    },
+    {
+      "kind": "button",
+      "text": "+ READ ALL",
+      "href": "https://xx-fdn.site.strattic.io/resources/"
+    }
+  ]
+}

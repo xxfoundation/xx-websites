@@ -1,0 +1,93 @@
+{
+  "path": "/ben-wenger/",
+  "title": "Ben Wenger",
+  "source": "elementor",
+  "blocks": [
+    {
+      "kind": "image",
+      "src": "/wp-content/uploads/2021/10/team-photo-benjamin-wegner@2x.png",
+      "alt": ""
+    },
+    {
+      "kind": "heading",
+      "level": 1,
+      "text": "Ben Wenger"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Chief Engineer"
+    },
+    {
+      "kind": "text",
+      "html": "<p>Ben architected xx cMix and leads cMix software development; he also is responsible for recruiting xx nodes and for launching the xx network itself.  He studied electrical engineering at Cal Poly Pomona and was recruited by Dr. David Chaum as a key member of a rapid prototyping team  focused on Augmented Reality solutions. He developed embedded software, designed electrical and optical systems and was responsible for scientific computing.</p><p>In 2017, Mr. Wenger joined Chaum’s stealth blockchain project as VP of Architecture.  He focused on designing real world applications of cryptography including cMix precomputation and node team processing in order to deliver revolutionary scaling and performance. Alongside his technical responsibilities, Ben is also intimately involved in system design of the xx platform including provisions for long term stability and growth through Governance and Tokenomics.</p>"
+    },
+    {
+      "kind": "list",
+      "items": [
+        {
+          "text": "FOLLOW BEN ON TWITTER",
+          "href": "https://twitter.com/BengerMarques"
+        }
+      ]
+    },
+    {
+      "kind": "button",
+      "text": "Watch David Chaum and the team break down xx",
+      "href": "https://www.youtube.com/c/xxnetwork"
+    },
+    {
+      "kind": "button",
+      "text": "Follow @xx_network on Twitter for the latest news",
+      "href": "https://twitter.com/xx_network"
+    },
+    {
+      "kind": "button",
+      "text": "Discord: The best place for all things technical",
+      "href": "https://discord.gg/Y8pCkbK"
+    },
+    {
+      "kind": "button",
+      "text": "Connect with others in the community on Telegram",
+      "href": "https://t.me/xxnetwork"
+    },
+    {
+      "kind": "card",
+      "title": "David Chaum",
+      "html": "<p>Founder and CEO</p>",
+      "image": "/wp-content/uploads/2021/10/team-photo-david-chaum@2x.png",
+      "href": "/david-chaum/"
+    },
+    {
+      "kind": "card",
+      "title": "Richard T. Carback III, PhD",
+      "html": "<p>Chief Cryptographer</p>",
+      "image": "/wp-content/uploads/2021/10/team-photo-richard-carback@2x.png",
+      "href": "/rick-carback/"
+    },
+    {
+      "kind": "card",
+      "title": "William Carter",
+      "html": "<p>Chief Technical Officer</p>",
+      "image": "/wp-content/uploads/2021/10/team-photo-william-carter@2x.png",
+      "href": "/william-carter/"
+    },
+    {
+      "kind": "card",
+      "title": "Jim Dolbear",
+      "html": "<p>Chief Strategy Officer/Chief Financial Officer</p>",
+      "image": "/wp-content/uploads/2021/10/team-photo-jim-dolbear@2x.png",
+      "href": "/rick-carback/"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Resources"
+    },
+    {
+      "kind": "button",
+      "text": "+ READ ALL",
+      "href": "https://xx-fdn.site.strattic.io/resources/"
+    }
+  ]
+}

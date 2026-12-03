@@ -1,0 +1,25 @@
+{
+  "path": "/more-on-mixnets/",
+  "title": "cMixx - More on Mixnets",
+  "source": "elementor",
+  "blocks": [
+    {
+      "kind": "heading",
+      "level": 1,
+      "text": "More On Mixnets..."
+    },
+    {
+      "kind": "toggle",
+      "items": [
+        {
+          "title": "What, in General, is a Mixnet?",
+          "html": "<p><span>cMixx is a very fast mixnet.  More generally, mixnets, also known as mixing networks, were first described by xx network Founder David Chaum in 1979. A mixnet lays down cryptographic rules for messages or transactions to be relayed by a sequence of trusted intermediaries known as mix nodes. These mix nodes receive a batch of encrypted pieces of data from users, randomly permute or “mix” them, and then send the reordered, encrypted data forward to the next mix node.</span></p>\n<p><span>This “mixing” obscures the metadata associated with user activity, creating a privacy-protecting communication system. Metadata is the​ who​,what​, ​when​, ​where​, and ​how​ details associated with any message or activity. </span></p>\n<p><span>The main drawback to existing mixnets is that the public key operations necessary for the mixing operation require intensive computing.  In fact, in 1979, the computations originally described in Chaum’s paper exceeded the power of most existing computers.  Even now, the required computation for typical mixnets is resource intensive and time-consuming.  As a result, when performed at scale, mixnets are too slow for most consumer uses.</span></p>"
+        },
+        {
+          "title": "How was cMixx “invented”?",
+          "html": "<p><span>In 2016, Chaum and a team of researchers published a design for an “accelerated” mix net called “cmix”.  “Precomputation” was proposed as the solution to the slowness of typical mix nets.</span></p>\n<p><span>Precomputation allows mix nodes to execute the time-consuming public key cryptography before the real-time phase of handling messages or data transmission between senders and recipients. The result is a very efficient type of mixnet that allows users to send and receive in real-time without compromising security or privacy.</span></p>\n<p><span>Part of the initial research project was an academic reference implementation that served as a proof of concept for cmix; it included a backend team of mix nodes and a rudimentary smartphone client.</span></p>\n<p><span>In August 2017, under Chaum’s leadership, a development group began creating a decentralized, secure and scalable implementation called cMixx.  The  team included pioneers who developed early  practical, anonymous, and verifiable cryptographic systems. Its members were among  the first to propose and deploy digital currencies, mix networks, un-permissioned  cryptography, verifiable voting systems, and many other advances in cryptography.</span></p>"
+        }
+      ]
+    }
+  ]
+}

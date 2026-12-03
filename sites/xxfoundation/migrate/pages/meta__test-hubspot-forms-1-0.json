@@ -1,0 +1,63 @@
+{
+  "path": "/meta/test-hubspot-forms-1-0/",
+  "title": "Test-HubSpot Forms-1.0",
+  "source": "elementor",
+  "blocks": [
+    {
+      "kind": "text",
+      "html": "<pre><code>&lt;!--[if lte IE 8]&gt;\n&lt;script charset=\"utf-8\" type=\"text/javascript\" src=\"//js.hsforms.net/forms/v2-legacy.js\"&gt;&lt;/script&gt;\n&lt;![endif]--&gt;\n&lt;script charset=\"utf-8\" type=\"text/javascript\" src=\"//js.hsforms.net/forms/v2.js\"&gt;&lt;/script&gt;\n&lt;script&gt;\n  hbspt.forms.create({\n\tregion: \"na1\",\n\tportalId: \"4816439\",\n\tformId: \"e07e7c88-1f46-4550-afd6-e3ccb08f53cc\"\n});\n&lt;/script&gt;</code></pre>"
+    },
+    {
+      "kind": "heading",
+      "level": 3,
+      "text": "Instances of the form below where the styling has to be matched"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Newsletter"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Stay up to date with xx network as we continue our work in the ecosystem."
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Newsletter"
+    },
+    {
+      "kind": "text",
+      "html": "<p>Stay up to date with xx network as we continue our work in the ecosystem.</p>"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Subscribe to our newsletter"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Subscribe to our newsletter"
+    },
+    {
+      "kind": "text",
+      "html": "<pre><code>&lt;!--[if lte IE 8]&gt;\n&lt;script charset=\"utf-8\" type=\"text/javascript\" src=\"//js.hsforms.net/forms/v2-legacy.js\"&gt;&lt;/script&gt;\n&lt;![endif]--&gt;\n&lt;script charset=\"utf-8\" type=\"text/javascript\" src=\"//js.hsforms.net/forms/v2.js\"&gt;&lt;/script&gt;\n&lt;script&gt;\n  hbspt.forms.create({\n\tregion: \"na1\",\n\tportalId: \"4816439\",\n\tformId: \"18352ee0-0c70-46b6-982b-da98aaf15a9a\"\n});\n&lt;/script&gt;</code></pre>"
+    },
+    {
+      "kind": "heading",
+      "level": 3,
+      "text": "Once instance of the form where the styling has to be matched"
+    },
+    {
+      "kind": "text",
+      "html": "Can we hide or move the giant reCAPTCHA banner? - and add this just under the Message line with the hyperlinks a slightly lighter gray:\n<p>This site is protected by reCAPTCHA and the Google <a href=\"https://policies.google.com/privacy\">Privacy Policy</a> and <a href=\"https://policies.google.com/terms\">Terms of Service</a> apply.</p>"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Contact the Team"
+    }
+  ]
+}

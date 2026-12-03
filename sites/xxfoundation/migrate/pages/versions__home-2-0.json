@@ -1,0 +1,183 @@
+{
+  "path": "/versions/home-2-0/",
+  "title": "Home-2.0",
+  "source": "elementor",
+  "blocks": [
+    {
+      "kind": "heading",
+      "level": 1,
+      "text": "Building a world where your life belongs to you."
+    },
+    {
+      "kind": "text",
+      "html": "<p>Introducing the xx network, the first and only quantum-resistant and privacy-focused blockchain ecosystem. Now offering the ultra-secure messaging application, xx messenger.</p>"
+    },
+    {
+      "kind": "button",
+      "text": "Join xx network",
+      "href": "https://xx-fdn.site.strattic.io/overview/"
+    },
+    {
+      "kind": "image",
+      "src": "https://xx-fdn.site.strattic.io/wp-content/uploads/2022/01/xx-messenger_logotype_color-1.1.svg",
+      "alt": ""
+    },
+    {
+      "kind": "heading",
+      "level": 3,
+      "text": "A quantum leap in privacy."
+    },
+    {
+      "kind": "text",
+      "html": "<p>Introducing the first and only messenger app that truly protects communication between sender and receiver. All messages are end-to-end encrypted, and no metadata is ever collected. Powered by the xx network.</p>"
+    },
+    {
+      "kind": "text",
+      "html": "<p>Start using xx messenger:</p>"
+    },
+    {
+      "kind": "image",
+      "src": "https://xx-fdn.site.strattic.io/wp-content/uploads/2021/12/Download_on_the_App_Store_Badge_US-UK_RGB_blk_092917.svg",
+      "alt": ""
+    },
+    {
+      "kind": "image",
+      "src": "https://xx-fdn.site.strattic.io/wp-content/uploads/2021/12/google-play-badge.svg",
+      "alt": ""
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Built on the xx network"
+    },
+    {
+      "kind": "text",
+      "html": "<p>Start using the blockchain of the future – the only Layer One protocol protected against quantum computing attacks.</p>"
+    },
+    {
+      "kind": "button",
+      "text": "Discover xx network",
+      "href": "https://xx-fdn.site.strattic.io/blockchain/"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Powered by xx coin"
+    },
+    {
+      "kind": "text",
+      "html": "<p>A new easy-to-use digital currency. Designed to be the most secure and usable digital currency available today.</p>"
+    },
+    {
+      "kind": "button",
+      "text": "See xx coin",
+      "href": "https://xx-fdn.site.strattic.io/coin/"
+    },
+    {
+      "kind": "heading",
+      "level": 3,
+      "text": "Created by the inventor of digital money, David Chaum"
+    },
+    {
+      "kind": "text",
+      "html": "<p>Inventor of the first-ever digital cash system (Digicash), David Chaum is the founder and CEO of xx labs, the creators of the xx network. He is supported by a world-class team of experts and engineers who are building the future of communication.</p>"
+    },
+    {
+      "kind": "button",
+      "text": "Read More",
+      "href": "https://xx-fdn.site.strattic.io/david-chaum/"
+    },
+    {
+      "kind": "video",
+      "youtubeId": "XHOmBV4js_E"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "As featured in:"
+    },
+    {
+      "kind": "image",
+      "src": "https://xx-fdn.site.strattic.io/wp-content/uploads/2022/04/CoinDesk-logo-gray-1.1.png",
+      "alt": ""
+    },
+    {
+      "kind": "image",
+      "src": "https://xx-fdn.site.strattic.io/wp-content/uploads/2022/04/cointelegraph-logo-gray-1.1.png",
+      "alt": ""
+    },
+    {
+      "kind": "image",
+      "src": "https://xx-fdn.site.strattic.io/wp-content/uploads/2022/04/Forbes-logo-gray-1.1.png",
+      "alt": ""
+    },
+    {
+      "kind": "image",
+      "src": "https://xx-fdn.site.strattic.io/wp-content/uploads/2022/04/Fortune-logo-gray-1.1.png",
+      "alt": ""
+    },
+    {
+      "kind": "image",
+      "src": "https://xx-fdn.site.strattic.io/wp-content/uploads/2022/04/tech-times-logo-gray-1.1.png",
+      "alt": ""
+    },
+    {
+      "kind": "image",
+      "src": "https://xx-fdn.site.strattic.io/wp-content/uploads/2022/04/techcrunch-logo-gray-1.1.png",
+      "alt": ""
+    },
+    {
+      "kind": "image",
+      "src": "https://xx-fdn.site.strattic.io/wp-content/uploads/2022/04/Wired-logo-gray-1.1.png",
+      "alt": ""
+    },
+    {
+      "kind": "image",
+      "src": "https://xx-fdn.site.strattic.io/wp-content/uploads/2022/04/WSJ-logo-gray-1.1.png",
+      "alt": ""
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Resources"
+    },
+    {
+      "kind": "button",
+      "text": "+ READ ALL",
+      "href": "https://xx-fdn.site.strattic.io/resources/"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Nodes Worldwide: 344"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Download"
+    },
+    {
+      "kind": "image",
+      "src": "https://xx-fdn.site.strattic.io/wp-content/uploads/2022/01/xx-messenger_logotype_color-1.1.svg",
+      "alt": ""
+    },
+    {
+      "kind": "text",
+      "html": "<p>xx messenger keeps all user activity private. No tracking. No profiling. No surveillance. With end to end encryption, of course.</p>"
+    },
+    {
+      "kind": "text",
+      "html": "<p><span>Download it today.</span></p>"
+    },
+    {
+      "kind": "image",
+      "src": "https://xx-fdn.site.strattic.io/wp-content/uploads/2021/12/Download_on_the_App_Store_Badge_US-UK_RGB_blk_092917.svg",
+      "alt": ""
+    },
+    {
+      "kind": "image",
+      "src": "https://xx-fdn.site.strattic.io/wp-content/uploads/2021/12/google-play-badge.svg",
+      "alt": ""
+    }
+  ]
+}

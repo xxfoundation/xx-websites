@@ -1,0 +1,11 @@
+{
+  "path": "/non-participants/",
+  "title": "non-participants",
+  "source": "elementor",
+  "blocks": [
+    {
+      "kind": "text",
+      "html": "<h3> </h3><h3> </h3><h3><b>Citizens of the following countries are prohibited from participating in this event.</b></h3> United States, American Samoa, Guam, Northern Mariana Islands, Puerto Rico, United States Minor Outlying Islands, Virgin Islands, North Korea, Cuba, and Iran.<p> </p><p>Return to <a href=\"/\">xx.network</a></p>"
+    }
+  ]
+}

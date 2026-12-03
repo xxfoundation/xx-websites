@@ -1,0 +1,84 @@
+{
+  "path": "/william-carter/",
+  "title": "William Carter",
+  "source": "elementor",
+  "blocks": [
+    {
+      "kind": "image",
+      "src": "/wp-content/uploads/2021/10/team-photo-william-carter@2x.png",
+      "alt": ""
+    },
+    {
+      "kind": "heading",
+      "level": 1,
+      "text": "William Carter"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "CTO"
+    },
+    {
+      "kind": "text",
+      "html": "<p>Will established the Cayman-based xx team responsible for original research in consensus and blockchain solutions. He earned a BS in Computer Science, with honors, from California Polytechnic State University. As a student, he did research in FPGA and GPU accelerated computer vision at NASA JPL.  At Parsons Corporation, he helped manage engineering projects with $200M+ budgets, in partnership with Raytheon and the US Air Force. </p><p>Will joined David Chaum’s optics research lab in 2013 and was responsible for optical modeling and for exploring and prototyping laser and holographic designs for high performance headworn displays.  He also led productization of low-cost, high performance 4k cinematic headset.  He developed the original business case for xx network with Chaum and has been part of the executive team since founding.  In addition to leading the xx consensus software development team, Will has led the design and implementation of the xx approach to tokenomics, staking and governance.  </p>"
+    },
+    {
+      "kind": "button",
+      "text": "Watch David Chaum and the team break down xx",
+      "href": "https://www.youtube.com/c/xxnetwork"
+    },
+    {
+      "kind": "button",
+      "text": "Follow @xx_network on Twitter for the latest news",
+      "href": "https://twitter.com/xx_network"
+    },
+    {
+      "kind": "button",
+      "text": "Discord: The best place for all things technical",
+      "href": "https://discord.gg/Y8pCkbK"
+    },
+    {
+      "kind": "button",
+      "text": "Connect with others in the community on Telegram",
+      "href": "https://t.me/xxnetwork"
+    },
+    {
+      "kind": "card",
+      "title": "David Chaum",
+      "html": "<p>Founder and CEO</p>",
+      "image": "/wp-content/uploads/2021/10/team-photo-david-chaum@2x.png",
+      "href": "/david-chaum/"
+    },
+    {
+      "kind": "card",
+      "title": "Richard T. Carback III, PhD",
+      "html": "<p>Chief Cryptographer</p>",
+      "image": "/wp-content/uploads/2021/10/team-photo-richard-carback@2x.png",
+      "href": "/rick-carback/"
+    },
+    {
+      "kind": "card",
+      "title": "Jim Dolbear",
+      "html": "<p>Chief Strategy Officer/Chief Financial Officer</p>",
+      "image": "/wp-content/uploads/2021/10/team-photo-jim-dolbear@2x.png",
+      "href": "/james-dolbear/"
+    },
+    {
+      "kind": "card",
+      "title": "Benjamin Wenger",
+      "html": "<p>Chief Engineer</p>",
+      "image": "/wp-content/uploads/2021/10/team-photo-benjamin-wegner@2x.png",
+      "href": "/ben-wenger/"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Resources"
+    },
+    {
+      "kind": "button",
+      "text": "+ READ ALL",
+      "href": "https://xx-fdn.site.strattic.io/resources/"
+    }
+  ]
+}

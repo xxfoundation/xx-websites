@@ -1,0 +1,304 @@
+{
+  "path": "/nodes-developers/",
+  "title": "Nodes &amp; Developers",
+  "source": "elementor",
+  "blocks": [
+    {
+      "kind": "heading",
+      "level": 1,
+      "text": "Join thexx network"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Build the future we need."
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Build on the xx development kit (xxDK)"
+    },
+    {
+      "kind": "text",
+      "html": "<p>Run an entire cMix network locally for the development and testing of either the protocol or applications with the client.</p>"
+    },
+    {
+      "kind": "card",
+      "title": "cMix Client API Library (GitLab)",
+      "html": "",
+      "image": "/wp-content/uploads/2021/10/icon-api-library.png",
+      "href": null
+    },
+    {
+      "kind": "card",
+      "title": "Local Environment (GitLab)",
+      "html": "",
+      "image": "/wp-content/uploads/2021/10/icon-local-environment.png",
+      "href": null
+    },
+    {
+      "kind": "card",
+      "title": "Integration",
+      "html": "",
+      "image": "/wp-content/uploads/2021/11/icon-local-environment-inv.png",
+      "href": null
+    },
+    {
+      "kind": "card",
+      "title": "Codebase Overview",
+      "html": "",
+      "image": "/wp-content/uploads/2021/10/icon-codebase.png",
+      "href": "https://xx.network/blog/codebase-overview"
+    },
+    {
+      "kind": "card",
+      "title": "Source Code elixir (GitLab)",
+      "html": "",
+      "image": "/wp-content/uploads/2021/10/icon-source-code.png",
+      "href": null
+    },
+    {
+      "kind": "card",
+      "title": "Source Code xx network (GitLab)",
+      "html": "",
+      "image": "/wp-content/uploads/2021/10/icon-source-code.png",
+      "href": null
+    },
+    {
+      "kind": "card",
+      "title": "Source Code xx labs (GitLab)",
+      "html": "",
+      "image": "/wp-content/uploads/2021/10/icon-source-code.png",
+      "href": null
+    },
+    {
+      "kind": "card",
+      "title": "Join Our Developer Forum",
+      "html": "",
+      "image": "/wp-content/uploads/2021/10/icon-join-developer-forum.png",
+      "href": "https://forum.xx.network/"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Explore the xx network"
+    },
+    {
+      "kind": "text",
+      "html": "<p>Visit the MainNet dashboard.</p>"
+    },
+    {
+      "kind": "button",
+      "text": "MainNet Dashboard",
+      "href": "https://dashboard.xx.network"
+    },
+    {
+      "kind": "image",
+      "src": "/wp-content/uploads/2021/10/the-future-of-communication-bg-detail@3x-2.png",
+      "alt": ""
+    },
+    {
+      "kind": "image",
+      "src": "/wp-content/uploads/2021/12/Targets_v2.gif",
+      "alt": ""
+    },
+    {
+      "kind": "image",
+      "src": "/wp-content/uploads/2021/12/Staking_Overview_v2.gif",
+      "alt": ""
+    },
+    {
+      "kind": "image",
+      "src": "/wp-content/uploads/2021/12/RoundsView_2.gif",
+      "alt": ""
+    },
+    {
+      "kind": "image",
+      "src": "/wp-content/uploads/2021/12/QuickView_v2.gif",
+      "alt": ""
+    },
+    {
+      "kind": "image",
+      "src": "/wp-content/uploads/2021/12/QuickView_Performance_v2.gif",
+      "alt": ""
+    },
+    {
+      "kind": "image",
+      "src": "/wp-content/uploads/2021/12/NodesView_v2.gif",
+      "alt": ""
+    },
+    {
+      "kind": "image",
+      "src": "/wp-content/uploads/2021/12/Forks_v2.gif",
+      "alt": ""
+    },
+    {
+      "kind": "image",
+      "src": "/wp-content/uploads/2021/12/ChainInfo_v2.gif",
+      "alt": ""
+    },
+    {
+      "kind": "image",
+      "src": "/wp-content/uploads/2021/12/BlockDetails_v2.gif",
+      "alt": ""
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "About MainNet"
+    },
+    {
+      "kind": "text",
+      "html": "<p>Meet MainNet: the successful live version of xx network.</p><p><span>Learn more:</span></p>"
+    },
+    {
+      "kind": "list",
+      "items": [
+        {
+          "text": "Join the MainNet",
+          "href": null
+        }
+      ]
+    },
+    {
+      "kind": "list",
+      "items": [
+        {
+          "text": "MainNet Block Explorer",
+          "href": null
+        }
+      ]
+    },
+    {
+      "kind": "list",
+      "items": [
+        {
+          "text": "MainNet cMix Dashboard",
+          "href": null
+        }
+      ]
+    },
+    {
+      "kind": "list",
+      "items": [
+        {
+          "text": "Node Handbook",
+          "href": null
+        }
+      ]
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "CanaryNet Resources"
+    },
+    {
+      "kind": "text",
+      "html": "<p>Resources for CanaryNet node operators.</p>"
+    },
+    {
+      "kind": "list",
+      "items": [
+        {
+          "text": "CanaryNet Dashboard",
+          "href": "https://dashboard.xx.network"
+        }
+      ]
+    },
+    {
+      "kind": "list",
+      "items": [
+        {
+          "text": "Distribution",
+          "href": "https://xx.network/xx.network-tokensoft-betanet-package-non-deferred-settlement.pdf"
+        }
+      ]
+    },
+    {
+      "kind": "text",
+      "html": "<p>Distribution of xx coin rewards based on monthly vesting and distribution schedule</p>"
+    },
+    {
+      "kind": "list",
+      "items": [
+        {
+          "text": "Deferred Distribution",
+          "href": "https://xx.network/xx.network-tokensoft-betanet-package-deferred-settlement.pdf"
+        }
+      ]
+    },
+    {
+      "kind": "text",
+      "html": "<p>Deferred distribution of xx coin rewards for Canary Net Node participation prior to MainNet</p>"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Resources for Node Operators"
+    },
+    {
+      "kind": "list",
+      "items": [
+        {
+          "text": "Review the Latest Node Submissions",
+          "href": "https://forum.xx.network/c/betanet/node-runner-applications/5"
+        }
+      ]
+    },
+    {
+      "kind": "toggle",
+      "items": [
+        {
+          "title": "Node and Gateway Tarballs",
+          "html": "<p>[elementor-template id=\"8122\"]</p>"
+        }
+      ]
+    },
+    {
+      "kind": "list",
+      "items": [
+        {
+          "text": "Wiki",
+          "href": "https://xxnetwork.wiki/"
+        }
+      ]
+    },
+    {
+      "kind": "list",
+      "items": [
+        {
+          "text": "Forum",
+          "href": "https://forum.xx.network/c/betanet/15"
+        }
+      ]
+    },
+    {
+      "kind": "list",
+      "items": [
+        {
+          "text": "Discord",
+          "href": "https://discord.com/invite/Y8pCkbK"
+        }
+      ]
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Connect With Us"
+    },
+    {
+      "kind": "text",
+      "html": "<p>Join our communities on <a href=\"https://discord.com/invite/Y8pCkbK\">Discord</a>, <a href=\"https://t.me/xxnetwork\">Telegram</a>, the <a href=\"https://forum.xx.network/\">Forum</a>, and <a href=\"/contact/\">more</a>.</p>"
+    },
+    {
+      "kind": "image",
+      "src": "/wp-content/uploads/2021/10/the-future-of-communication-bg-detail@3x-2.png",
+      "alt": ""
+    },
+    {
+      "kind": "button",
+      "text": "Get in Touch",
+      "href": "/contact/"
+    }
+  ]
+}

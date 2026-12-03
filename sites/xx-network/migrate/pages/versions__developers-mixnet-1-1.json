@@ -1,0 +1,259 @@
+{
+  "path": "/versions/developers-mixnet-1-1/",
+  "title": "xxDK-1.1",
+  "source": "elementor",
+  "blocks": [
+    {
+      "kind": "heading",
+      "level": 1,
+      "text": "Getting started"
+    },
+    {
+      "kind": "text",
+      "html": "<p>Want to build a privacy dApp or just integrate next generation privacy into your app? Start here.</p><p>And don’t forget to check out the xx Foundation’s <a href=\"https://xxfoundation.org/archive/xx-foundation-announces-the-xx-dapps-grant-program/\">privacy dApp grants</a> to learn just a little more about how you can help build out the xx network platform!</p>"
+    },
+    {
+      "kind": "heading",
+      "level": 3,
+      "text": "Getting Started"
+    },
+    {
+      "kind": "text",
+      "html": "<p>A guide on the basics of using the xxDK.</p>"
+    },
+    {
+      "kind": "button",
+      "text": "Read the Guide",
+      "href": "https://xxdk-dev.xx.network/getting-started"
+    },
+    {
+      "kind": "heading",
+      "level": 3,
+      "text": "Learn About cMix"
+    },
+    {
+      "kind": "text",
+      "html": "<p>The one place with the basics on cMix, the mixnet protocol powering privacy in the xx network.</p>"
+    },
+    {
+      "kind": "button",
+      "text": "Visit the wiki",
+      "href": "https://xxnetwork.wiki/Main_Page"
+    },
+    {
+      "kind": "heading",
+      "level": 3,
+      "text": "Codebase Overview"
+    },
+    {
+      "kind": "text",
+      "html": "<p>An introduction to how the cMix codebase is organized</p>"
+    },
+    {
+      "kind": "button",
+      "text": "Read Overview",
+      "href": "https://xxnetwork.wiki/index.php/Xx_network_Software_Overview"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Libraries"
+    },
+    {
+      "kind": "text",
+      "html": "<p>Now that you are ready to get started, download the right library and codebase!</p>"
+    },
+    {
+      "kind": "card",
+      "title": "xxDK - go library",
+      "html": "<p>Library for go, the underlying implementation</p>",
+      "href": "https://pkg.go.dev/gitlab.com/elixxir/client/xxdk"
+    },
+    {
+      "kind": "card",
+      "title": "Local testnet",
+      "html": "<p>Runs a local cMix network for testing</p>",
+      "href": "https://git.xx.network/elixxir/localenvironment"
+    },
+    {
+      "kind": "card",
+      "title": "iOS",
+      "html": "<p>Library for iOS, built on go implementation</p>",
+      "href": "https://git.xx.network/elixxir/client-ios"
+    },
+    {
+      "kind": "card",
+      "title": "Android",
+      "html": "<p>Llibrary for Android, built on go implementation</p>",
+      "href": "https://git.xx.network/elixxir/client-android"
+    },
+    {
+      "kind": "card",
+      "title": "Integration",
+      "html": "<p>End-to-end tests of the entire mixing platform</p>",
+      "href": "https://git.xx.network/elixxir/integration/-/tree/release"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Examples"
+    },
+    {
+      "kind": "text",
+      "html": "<p>With our <a href=\"https://git.xx.network/elixxir/xxdk-examples/-/tree/master\">Examples</a> repo, you can find examples and documentation of more than a dozen of the countless ways the xxDK can be used for development in the real world. We’ve selected some highlights included below:</p>"
+    },
+    {
+      "kind": "list",
+      "items": [
+        {
+          "text": "Shielded Help - iOS",
+          "href": "https://git.xx.network/elixxir/shielded-help-demo"
+        },
+        {
+          "text": "Connection Client",
+          "href": "https://git.xx.network/elixxir/xxdk-examples/-/tree/master/connectClient"
+        },
+        {
+          "text": "Connection Server",
+          "href": "https://git.xx.network/elixxir/xxdk-examples/-/tree/master/connectServer"
+        },
+        {
+          "text": "Authenticated Connection Client",
+          "href": "https://git.xx.network/elixxir/xxdk-examples/-/tree/master/connectAuthClient"
+        },
+        {
+          "text": "Authenticated Connection Server",
+          "href": "https://git.xx.network/elixxir/xxdk-examples/-/tree/master/connectAuthServer"
+        },
+        {
+          "text": "Restlike Connection Client",
+          "href": "https://git.xx.network/elixxir/xxdk-examples/-/tree/master/restConnectClient"
+        },
+        {
+          "text": "Restlike Connection Server",
+          "href": "https://git.xx.network/elixxir/xxdk-examples/-/tree/master/restConnectServer"
+        },
+        {
+          "text": "Restlike Single-Use Client",
+          "href": "https://git.xx.network/elixxir/xxdk-examples/-/tree/master/restSingleUseClient"
+        },
+        {
+          "text": "Restlike Single-Use Server",
+          "href": "https://git.xx.network/elixxir/xxdk-examples/-/tree/master/restSingleUseServer"
+        },
+        {
+          "text": "File Transfer Client",
+          "href": "https://git.xx.network/elixxir/xxdk-examples/-/tree/master/fileTransferConnectClient"
+        },
+        {
+          "text": "File Transfer Server",
+          "href": "https://git.xx.network/elixxir/xxdk-examples/-/tree/master/fileTransferConnectServer"
+        },
+        {
+          "text": "Channels GUI Example",
+          "href": "https://git.xx.network/elixxir/cli-client"
+        }
+      ]
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Developer community"
+    },
+    {
+      "kind": "card",
+      "title": "Discord",
+      "html": "",
+      "href": "https://discord.gg/Y8pCkbK"
+    },
+    {
+      "kind": "card",
+      "title": "Forum",
+      "html": "",
+      "href": "https://forum.xx.network/"
+    },
+    {
+      "kind": "card",
+      "title": "Grants",
+      "html": "",
+      "href": "https://xxfoundation.org/archive/xx-grants/"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "xx messenger source code"
+    },
+    {
+      "kind": "text",
+      "html": "<p>The xx messenger is currently, and will always be completely open-source. This is part of our mission to make our tech accessible and transparent.</p><p>Check it out to see a real world use case of the xxdk in action!</p>"
+    },
+    {
+      "kind": "list",
+      "items": [
+        {
+          "text": "Technical Specifications",
+          "href": "/messenger/tech-specs/"
+        }
+      ]
+    },
+    {
+      "kind": "toggle",
+      "items": [
+        {
+          "title": "Android Source Code",
+          "html": "<p>[elementor-template id=\"21635\"]</p>"
+        },
+        {
+          "title": "iOS Source Code",
+          "html": "<p>[elementor-template id=\"21638\"]</p>"
+        }
+      ]
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Explore the xx network"
+    },
+    {
+      "kind": "text",
+      "html": "<p>We’ve built powerful tools to help you use the xx network. Whether you want to see real time mixnet metrics, access blockchain transaction history, or use your xx coins to stake or vote in the network, we've got you covered.</p>"
+    },
+    {
+      "kind": "card",
+      "title": "cMixx Dashboard",
+      "html": "<p>Visit the cMixx dashboard to see nodes processing messages in real time while checking statistics on their performance, uptime, and network throughput.</p>",
+      "image": "/wp-content/uploads/2022/07/image-edit.png",
+      "href": "https://dashboard.xx.network"
+    },
+    {
+      "kind": "card",
+      "title": "xxChain Explorer",
+      "html": "<p>Explorer to learn more about xx network blockchain and to inspect on-chain data, such as transfers, votes and staking activity.</p>",
+      "image": "/wp-content/uploads/2022/07/image-edit-2.png",
+      "href": "https://explorer.xx.network"
+    },
+    {
+      "kind": "card",
+      "title": "Web Wallet",
+      "html": "<p>Use the official web-based wallet app to create quantum-ready wallets, stake your xx coins, and vote on network issues.</p>",
+      "image": "/wp-content/uploads/2022/07/image-edit-3.png",
+      "href": "https://wallet.xx.network"
+    },
+    {
+      "kind": "card",
+      "title": "Simple Staking",
+      "html": "<p>Simple Staking helps you stake your xx coins and redeem your rewards with only a handful of clicks while ensuring you retain control and custody of your coins at all times.</p>",
+      "image": "/wp-content/uploads/2024/07/ss4template.png",
+      "href": "https://staking.xx.network"
+    },
+    {
+      "kind": "text",
+      "html": "<p>Visit the xx Hub for all of the xx network <a href=\"https://hub.xx.network/exchanges\">exchanges</a>, <a href=\"https://hub.xx.network/wallets\">mobile wallets</a>, <a href=\"https://hub.xx.network/partners\">partners</a> and <a href=\"https://hub.xx.network\">more</a>!</p>"
+    },
+    {
+      "kind": "button",
+      "text": "Visit the xx Hub!",
+      "href": "https://hub.xx.network/"
+    }
+  ]
+}

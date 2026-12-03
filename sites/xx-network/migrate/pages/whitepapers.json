@@ -1,0 +1,100 @@
+{
+  "path": "/whitepapers/",
+  "title": "Whitepapers",
+  "source": "wayback",
+  "blocks": [
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "xx blockchain"
+    },
+    {
+      "kind": "text",
+      "html": "<p>Efficiency shouldn’t come at the cost of security. Using quantum cryptography and scalable consensus to provide an efficient decentralized network for developers.</p>"
+    },
+    {
+      "kind": "button",
+      "text": "Learn More",
+      "href": "/quantum-resistant-decentralized-blockchain/"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Learn how we protect and strengthen digital rights in communications of all kinds"
+    },
+    {
+      "kind": "text",
+      "html": "<p>Designed by leading experts in cryptography, blockchain technology, and privacy. Read more in our whitepapers.</p>"
+    },
+    {
+      "kind": "image",
+      "src": "/wp-content/uploads/2021/10/horizontal-line-detail-bg@3x-1030x135.png",
+      "alt": ""
+    },
+    {
+      "kind": "text",
+      "html": "<p>WHITEPAPER</p>"
+    },
+    {
+      "kind": "text",
+      "html": "<p>Network</p>"
+    },
+    {
+      "kind": "text",
+      "html": "<p>WHITEPAPER</p>"
+    },
+    {
+      "kind": "text",
+      "html": "<p>Consensus</p>"
+    },
+    {
+      "kind": "text",
+      "html": "<p>WHITEPAPER</p>"
+    },
+    {
+      "kind": "text",
+      "html": "<p>cMix</p>"
+    },
+    {
+      "kind": "text",
+      "html": "<p>WHITEPAPER</p>"
+    },
+    {
+      "kind": "text",
+      "html": "<p>Economics</p>"
+    },
+    {
+      "kind": "text",
+      "html": "<p>WHITEPAPER</p>"
+    },
+    {
+      "kind": "text",
+      "html": "<p>xxMPC</p>"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Join The Conversation"
+    },
+    {
+      "kind": "image",
+      "src": "/wp-content/uploads/2021/10/side-image-05.png",
+      "alt": ""
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Be a part of building the xx network:"
+    },
+    {
+      "kind": "button",
+      "text": "Become a Node Runner",
+      "href": "/nodes/"
+    },
+    {
+      "kind": "button",
+      "text": "Develop on xx network",
+      "href": "/developers-mixnet/"
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "path": "/contact-xx-network/",
+  "title": "Contact Us",
+  "source": "elementor",
+  "blocks": [
+    {
+      "kind": "heading",
+      "level": 1,
+      "text": "Contact Us!"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Explore our documentation or contact us via the social media and email links below."
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Here's how you can get in touch."
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "For general inquiries, please email us."
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "To report a technical issue, please open a support ticket."
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "For inquiries regarding past sales and/or distributions of xx coin, please email xx-coin.io."
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "For partnership and business inquiries, please email xx Foundation."
+    },
+    {
+      "kind": "button",
+      "text": "Watch David Chaum and the team break down xx",
+      "href": "https://www.youtube.com/c/xxnetwork"
+    },
+    {
+      "kind": "button",
+      "text": "Follow @xx_network on Twitter for the latest news",
+      "href": "https://twitter.com/xx_network"
+    },
+    {
+      "kind": "button",
+      "text": "Discord: The best place for all things technical",
+      "href": "https://discord.xx.network"
+    },
+    {
+      "kind": "button",
+      "text": "Connect with others in the community on Telegram",
+      "href": "https://t.me/xxnetwork"
+    },
+    {
+      "kind": "button",
+      "text": "Download Media Kit",
+      "href": "/wp-content/uploads/2022/11/xx-network_media-kit.zip"
+    }
+  ]
+}

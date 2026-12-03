@@ -1,0 +1,230 @@
+{
+  "path": "/quantum-resistant-decentralized-blockchain/",
+  "title": "Blockchain",
+  "source": "elementor",
+  "blocks": [
+    {
+      "kind": "image",
+      "src": "/wp-content/uploads/2021/11/Blockchain-Icon-2.0.svg",
+      "alt": ""
+    },
+    {
+      "kind": "heading",
+      "level": 1,
+      "text": "xx network"
+    },
+    {
+      "kind": "text",
+      "html": "<p>The first truly Quantum-Resistant Decentralized Blockchain system.</p>"
+    },
+    {
+      "kind": "button",
+      "text": "Explore the Blockchain",
+      "href": "https://explorer.xx.network/"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "The xx network is a quantum-resistant decentralized blockchain that facilitates thousands of transactions per second and protects against cryptography-breaking quantum computing."
+    },
+    {
+      "kind": "text",
+      "html": "<p>The xx network’s blockchain enables digital sovereignty by putting the users in control of the messaging and payments infrastructure. The xx blockchain utilizes breakthroughs in stake-based consensus protocols to provide energy-efficient and quantum-secure transactions at a scale to meet the needs for global payments.</p>"
+    },
+    {
+      "kind": "text",
+      "html": "<p>READ MORE ABOUT OUR TECHNOLOGY BELOW</p>"
+    },
+    {
+      "kind": "list",
+      "items": [
+        {
+          "text": "Whitepaper: Network",
+          "href": null
+        }
+      ]
+    },
+    {
+      "kind": "list",
+      "items": [
+        {
+          "text": "Whitepaper: Consensus",
+          "href": null
+        }
+      ]
+    },
+    {
+      "kind": "list",
+      "items": [
+        {
+          "text": "Whitepaper: cMix",
+          "href": null
+        }
+      ]
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Decentralized global node network"
+    },
+    {
+      "kind": "text",
+      "html": "<p>The xx network is supported by a robust, decentralized, global network of nodes, each independently owned/operated and running the xx network software. </p>"
+    },
+    {
+      "kind": "button",
+      "text": "Explore Our Node Network",
+      "href": "https://dashboard.xx.network/"
+    },
+    {
+      "kind": "button",
+      "text": "Become a Node Runner",
+      "href": "/nodes/"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Need Some Help?"
+    },
+    {
+      "kind": "text",
+      "html": "<p>You can connect in real time with the team and other nodes on the official xx forum.</p>"
+    },
+    {
+      "kind": "button",
+      "text": "Visit the Technical Forum",
+      "href": "https://forum.xx.network/"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Breakthrough consensus algorithm​"
+    },
+    {
+      "kind": "text",
+      "html": "<p>Building on the pioneering work of others in the blockchain space, the xx network has developed a new consensus protocol, called xxBFT consensus, that achieves linear scalability. xxBFT consensus has quantum resistance, high transaction throughput, and the ability to scale to thousands of nodes.</p>"
+    },
+    {
+      "kind": "text",
+      "html": "<p>READ THE CONSENSUS WHITEPAPER</p>"
+    },
+    {
+      "kind": "list",
+      "items": [
+        {
+          "text": "Whitepaper: Consensus",
+          "href": null
+        }
+      ]
+    },
+    {
+      "kind": "heading",
+      "level": 3,
+      "text": "Resistant to Attack"
+    },
+    {
+      "kind": "text",
+      "html": "<p>Nodes must commit to unmanipulatable, unpredictable randomness when joining – thereby sacrificing the ability to control node and endorser selection.</p>"
+    },
+    {
+      "kind": "heading",
+      "level": 3,
+      "text": "Constant Number of Endorsers"
+    },
+    {
+      "kind": "text",
+      "html": "<p>Slashes communication/time requirements, resulting in linear scaling for the network.</p>"
+    },
+    {
+      "kind": "heading",
+      "level": 3,
+      "text": "Compact Signatures"
+    },
+    {
+      "kind": "text",
+      "html": "<p>Breakthrough compact signatures support unprecedented efficiency in endorsing blocks. Signatures can easily be created, sent, and checked even by smartphones for each block.</p>"
+    },
+    {
+      "kind": "heading",
+      "level": 3,
+      "text": "Quantum Secure"
+    },
+    {
+      "kind": "text",
+      "html": "<p>National-lab-level cryptography secures the network and consensus against emerging quantum computing.</p>"
+    },
+    {
+      "kind": "heading",
+      "level": 3,
+      "text": "Advanced Computational Approach"
+    },
+    {
+      "kind": "text",
+      "html": "<p>xxMPC is our approach to multiparty computation, a form of data validation that ensures security and privacy. Unlike traditional smart contracts, xxMPC does not disclose confidential information to undesired parties. Your data has never been safer.</p>"
+    },
+    {
+      "kind": "text",
+      "html": "<p>READ THE xxMPC WHITEPAPER</p>"
+    },
+    {
+      "kind": "list",
+      "items": [
+        {
+          "text": "Whitepaper: xxMPC",
+          "href": null
+        }
+      ]
+    },
+    {
+      "kind": "button",
+      "text": "Join the xx network",
+      "href": "/welcome/"
+    },
+    {
+      "kind": "heading",
+      "level": 3,
+      "text": "Learn More About xx Quantum-Resistant Consensus Technology"
+    },
+    {
+      "kind": "video",
+      "youtubeId": "XHOmBV4js_E"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Sustainable & equitable blockchain governance"
+    },
+    {
+      "kind": "text",
+      "html": "<p>Many believe energy usage of PoW systems such as bitcoin is too extreme, but PoS systems can easily exclude smaller coin-holders from running nodes or earning incentives.</p><p>The xx network uses a nominated proof of stake approach, which provides an inclusive governance mechanism incentivizing active participation in the community while ensuring that nodes are held accountable for their actions.</p>"
+    },
+    {
+      "kind": "list",
+      "items": [
+        {
+          "text": "Whitepaper: Network",
+          "href": null
+        }
+      ]
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Want to start developing your dApp on the xx network?"
+    },
+    {
+      "kind": "image",
+      "src": "/wp-content/uploads/2021/10/the-future-of-communication-bg-detail@3x-3.png",
+      "alt": ""
+    },
+    {
+      "kind": "text",
+      "html": "<p>Develop your privacy dApp on the xx network - or just integrate next-generation privacy into your app.</p>"
+    },
+    {
+      "kind": "button",
+      "text": "Start on xxDK",
+      "href": "/developers-mixnet/"
+    }
+  ]
+}

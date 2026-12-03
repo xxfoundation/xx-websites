@@ -1,0 +1,250 @@
+{
+  "path": "/versions/developers-mixnet-1-1/",
+  "title": "xxDK-1.1",
+  "source": "elementor",
+  "blocks": [
+    {
+      "kind": "heading",
+      "level": 1,
+      "text": "Getting started"
+    },
+    {
+      "kind": "text",
+      "html": "<p>Aliquam tristique tincidunt suscipit. Nullam eget mollis erat. Suspendisse aliquam accumsan dui vel tempus. Cras auctor vestibulum est, at faucibus neque ullamcorper et.</p>"
+    },
+    {
+      "kind": "heading",
+      "level": 3,
+      "text": "Getting Started"
+    },
+    {
+      "kind": "text",
+      "html": "Morbi vitae est ac erat faucibus volutpat ut in nibh elit velit commodo metus"
+    },
+    {
+      "kind": "button",
+      "text": "Read the Guide",
+      "href": null
+    },
+    {
+      "kind": "heading",
+      "level": 3,
+      "text": "Learn About cMix"
+    },
+    {
+      "kind": "text",
+      "html": "Morbi vitae est ac erat faucibus volutpat ut in nibh elit velit commodo metus"
+    },
+    {
+      "kind": "button",
+      "text": "Read the Guide",
+      "href": null
+    },
+    {
+      "kind": "heading",
+      "level": 3,
+      "text": "Codebase Overview"
+    },
+    {
+      "kind": "text",
+      "html": "Morbi vitae est ac erat faucibus volutpat ut in nibh elit velit commodo metus"
+    },
+    {
+      "kind": "button",
+      "text": "Read the Guide",
+      "href": null
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Libraries"
+    },
+    {
+      "kind": "text",
+      "html": "<p>Praesent laoreet, sapien a pharetra suscipit, enim tortor finibus quam, eu dapibus urna leo eget sem. Cras lacus felis, tristique sed congue id, dignissim ut ipsum.</p>"
+    },
+    {
+      "kind": "card",
+      "title": "xdk - go",
+      "html": "",
+      "href": "#"
+    },
+    {
+      "kind": "card",
+      "title": "Local Environment",
+      "html": "",
+      "href": "#"
+    },
+    {
+      "kind": "card",
+      "title": "iOS",
+      "html": "",
+      "href": "#"
+    },
+    {
+      "kind": "card",
+      "title": "Android",
+      "html": "",
+      "href": "#"
+    },
+    {
+      "kind": "card",
+      "title": "Integration",
+      "html": "",
+      "href": "#"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Examples"
+    },
+    {
+      "kind": "text",
+      "html": "<p>Praesent laoreet, sapien a pharetra suscipit, enim tortor finibus quam, eu dapibus urna leo eget sem. Cras lacus felis, tristique sed congue id, dignissim ut ipsum.</p>"
+    },
+    {
+      "kind": "list",
+      "items": [
+        {
+          "text": "Shielded Help - iOS",
+          "href": "#"
+        },
+        {
+          "text": "Persistant Rest",
+          "href": "#"
+        },
+        {
+          "text": "Connection",
+          "href": "#"
+        },
+        {
+          "text": "e2e Client",
+          "href": "#"
+        },
+        {
+          "text": "Shielded Help - Backend",
+          "href": "#"
+        },
+        {
+          "text": "Ephemeral Rest",
+          "href": "#"
+        },
+        {
+          "text": "Authenticated Connections",
+          "href": "#"
+        },
+        {
+          "text": "File Transfer",
+          "href": "#"
+        },
+        {
+          "text": "Bsic Channels",
+          "href": "#"
+        },
+        {
+          "text": "Custom User Discovery",
+          "href": "#"
+        }
+      ]
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Developer community"
+    },
+    {
+      "kind": "card",
+      "title": "Discord",
+      "html": "",
+      "href": "#"
+    },
+    {
+      "kind": "card",
+      "title": "Forum",
+      "html": "",
+      "href": "#"
+    },
+    {
+      "kind": "card",
+      "title": "Grants",
+      "html": "",
+      "href": "#"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Open-source code"
+    },
+    {
+      "kind": "text",
+      "html": "<p>The xx messenger is currently, and will always be completely open-source. This is part of our mission to make our tech accessible and transparent.</p>"
+    },
+    {
+      "kind": "list",
+      "items": [
+        {
+          "text": "Technical Specifications",
+          "href": "https://xx-fdn.site.strattic.io/messenger/tech-specs/"
+        }
+      ]
+    },
+    {
+      "kind": "toggle",
+      "items": [
+        {
+          "title": "Android Source Code",
+          "html": "<p>[elementor-template id=\"21635\"]</p>"
+        },
+        {
+          "title": "iOS Source Code",
+          "html": "<p>[elementor-template id=\"21638\"]</p>"
+        }
+      ]
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Explore the xx network"
+    },
+    {
+      "kind": "text",
+      "html": "<p>Explore the MainNet dashboard to see the xx network operating in real time including statistics on performance, uptime, and transactions per second. Visit the Explorer Dashboard to see the xx network blockchain via our custom block explorer.</p>"
+    },
+    {
+      "kind": "card",
+      "title": "Dashboard",
+      "html": "<p>cmix network (processing messages. on the mobile app)</p>",
+      "image": "https://xx-fdn.site.strattic.io/wp-content/uploads/2022/07/image-edit.png",
+      "href": null
+    },
+    {
+      "kind": "button",
+      "text": "View cMix Dahsboard",
+      "href": "https://dashboard.xx.network/"
+    },
+    {
+      "kind": "card",
+      "title": "Explorer",
+      "html": "<p>Purely display of on-chain data, tracking everything that took place on mainnet changing the state of the xx network blockchain.</p>",
+      "image": "https://xx-fdn.site.strattic.io/wp-content/uploads/2022/07/image-edit-2.png",
+      "href": null
+    },
+    {
+      "kind": "button",
+      "text": "View xx Explorer",
+      "href": "https://wallet.xx.network/"
+    },
+    {
+      "kind": "card",
+      "title": "Wallet",
+      "html": "<p>Web based wallet app to interact with xx network blockchain</p>",
+      "image": "https://xx-fdn.site.strattic.io/wp-content/uploads/2022/07/image-edit-3.png",
+      "href": null
+    },
+    {
+      "kind": "button",
+      "text": "View xx Wallet",
+      "href": "https://explorer.xx.network/"
+    }
+  ]
+}

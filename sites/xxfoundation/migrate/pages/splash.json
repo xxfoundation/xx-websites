@@ -1,0 +1,82 @@
+{
+  "path": "/splash/",
+  "title": "Splash Front",
+  "source": "elementor",
+  "blocks": [
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Your life should be yours"
+    },
+    {
+      "kind": "text",
+      "html": "<p>Private &amp; unhackable messaging, with built-in digital payments. Pioneered on the world’s safest blockchain.</p>"
+    },
+    {
+      "kind": "button",
+      "text": "Read More",
+      "href": "/projects/"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Are you looking for a better and more private way to communicate with your friends and family?"
+    },
+    {
+      "kind": "text",
+      "html": "<p>We got your back; in fact we invented it. And it’s now an easy-to-use app.</p>"
+    },
+    {
+      "kind": "button",
+      "text": "+ READ MORE",
+      "href": "/messenger/"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Do you want to know what the next big thing in crypto is?"
+    },
+    {
+      "kind": "text",
+      "html": "<p>That’s us! Here’s why:</p>"
+    },
+    {
+      "kind": "button",
+      "text": "+ READ MORE",
+      "href": "/coin/"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Are you looking for a quantum-secure and highly scalable blockchain protocol?"
+    },
+    {
+      "kind": "text",
+      "html": "<p>Our breakthrough technologies let us offer all that, plus smart contracts.</p>"
+    },
+    {
+      "kind": "button",
+      "text": "+ READ MORE",
+      "href": "/blockchain/"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Learn more about us."
+    },
+    {
+      "kind": "text",
+      "html": "<p> Start using the xx network today to take back control of your data.</p>"
+    },
+    {
+      "kind": "image",
+      "src": "/wp-content/uploads/2021/10/the-future-of-communication-bg-detail@3x.png",
+      "alt": ""
+    },
+    {
+      "kind": "button",
+      "text": "Learn More",
+      "href": null
+    }
+  ]
+}

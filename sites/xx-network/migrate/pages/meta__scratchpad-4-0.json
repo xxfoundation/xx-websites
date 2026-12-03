@@ -1,0 +1,52 @@
+{
+  "path": "/meta/scratchpad-4-0/",
+  "title": "SCRATCHPAD-4.0",
+  "source": "elementor",
+  "blocks": [
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "About MainNet"
+    },
+    {
+      "kind": "text",
+      "html": "<p>Meet MainNet: the successful live version of xx network.</p><p><span>Learn more:</span></p>"
+    },
+    {
+      "kind": "list",
+      "items": [
+        {
+          "text": "Join the MainNet",
+          "href": null
+        }
+      ]
+    },
+    {
+      "kind": "list",
+      "items": [
+        {
+          "text": "MainNet Block Explorer",
+          "href": null
+        }
+      ]
+    },
+    {
+      "kind": "list",
+      "items": [
+        {
+          "text": "MainNet cMix Dashboard",
+          "href": null
+        }
+      ]
+    },
+    {
+      "kind": "list",
+      "items": [
+        {
+          "text": "Node Handbook",
+          "href": null
+        }
+      ]
+    }
+  ]
+}

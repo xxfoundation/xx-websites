@@ -1,0 +1,283 @@
+{
+  "path": "/versions/dapps-1-0/",
+  "title": "dApps-1.0",
+  "source": "elementor",
+  "blocks": [
+    {
+      "kind": "heading",
+      "level": 1,
+      "text": "xx dApp Development Opportunities"
+    },
+    {
+      "kind": "text",
+      "html": "<p>There are many types of dApps that the xx network can support. The following is a list of categories, with some specific dApps that the team has provided RFPs for in order to show what the xxDK is capable of. The Foundation hopes to support the building of dApps in these categories and more through its grant program. </p>"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Private Communication​"
+    },
+    {
+      "kind": "text",
+      "html": "<p>Apps designed to allow for private person to person communication</p>"
+    },
+    {
+      "kind": "image",
+      "src": "https://xx-fdn.site.strattic.io/wp-content/uploads/2022/05/PrivateCommunication.svg",
+      "alt": ""
+    },
+    {
+      "kind": "toggle",
+      "items": [
+        {
+          "title": "xx messenger - Direct Messages",
+          "html": "<p><img src=\"https://xx-fdn.site.strattic.io/wp-content/uploads/2022/05/PrivateCommunication.svg\" alt=\"\" width=\"110\" />Send direct and private messages to individual contacts through xx messenger.</p>"
+        },
+        {
+          "title": "xx messenger - Small Group Chat",
+          "html": "<p><img src=\"https://xx-fdn.site.strattic.io/wp-content/uploads/2022/05/PrivateCommunication.svg\" alt=\"\" width=\"110\" />Send direct and private messages to groups of contacts through xx messenger.</p>"
+        }
+      ]
+    },
+    {
+      "kind": "toggle",
+      "items": [
+        {
+          "title": "xx Push to Talk",
+          "html": "<p><img src=\"https://xx-fdn.site.strattic.io/wp-content/uploads/2022/05/XxPushToTalk.svg\" alt=\"\" width=\"90\" />Push-to-talk voice channels are an important tool for people working together from different locations. Hold down the button while you send a short spoken message that your whole team online can hear.</p>"
+        },
+        {
+          "title": "Zero Knowledge Calendar",
+          "html": "<p><img src=\"https://xx-fdn.site.strattic.io/wp-content/uploads/2022/05/MutualCalendar.svg\" alt=\"\" width=\"90\" />Lets you schedule a meeting with someone, but only if you and they submit the same time for the meeting via the app. Otherwise, nothing more is revealed to anyone about either schedule.</p>"
+        },
+        {
+          "title": "xx on ABC",
+          "html": "<p><img src=\"https://xx-fdn.site.strattic.io/wp-content/uploads/2022/05/xxOnABC.svg\" alt=\"\" width=\"90\" />Lets you remain in another messenger—call it ABC—but route messages from it though xx messenger’s cMix, eliminating metadata. Use it for convenience with contacts that don’t have to be as ultra-secure as those you keep only within xx. In effect, you’re sharing some of your xx contacts with ABC messenger, so you still communicate with them over xx but from within ABC.</p>"
+        }
+      ]
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Private Social Media"
+    },
+    {
+      "kind": "text",
+      "html": "<p>Apps designed to allow people to be social while maintaining their privacy</p>"
+    },
+    {
+      "kind": "image",
+      "src": "https://xx-fdn.site.strattic.io/wp-content/uploads/2022/05/PrivateSocialMedia.svg",
+      "alt": ""
+    },
+    {
+      "kind": "toggle",
+      "items": [
+        {
+          "title": "xx messenger - Channels",
+          "html": "<p><img src=\"https://xx-fdn.site.strattic.io/wp-content/uploads/2022/05/PrivateSocialMedia.svg\" alt=\"\" width=\"110\" />Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut elit tellus, luctus nec ullamcorper mattis, pulvinar dapibus leo.</p>"
+        }
+      ]
+    },
+    {
+      "kind": "toggle",
+      "items": [
+        {
+          "title": "xx Forum",
+          "html": "<p><img src=\"https://xx-fdn.site.strattic.io/wp-content/uploads/2022/05/xxForum.svg\" alt=\"\" width=\"90\" />A forum system with true anonymity<br /><br /></p>"
+        },
+        {
+          "title": "Private Twitter",
+          "html": "<p><img src=\"https://xx-fdn.site.strattic.io/wp-content/uploads/2022/05/TweetRelay.svg\" alt=\"\" width=\"90\" />Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut elit tellus, luctus nec ullamcorper mattis, pulvinar dapibus leo.</p>"
+        },
+        {
+          "title": "Location-Based Anonymous Chat Rooms",
+          "html": "<p><img src=\"https://xx-fdn.site.strattic.io/wp-content/uploads/2022/05/Location-BasedAnonymousChatrooms.svg\" alt=\"\" width=\"90\" />Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut elit tellus, luctus nec ullamcorper mattis, pulvinar dapibus leo.</p>"
+        },
+        {
+          "title": "Pirate Radio",
+          "html": "<p><img src=\"https://xx-fdn.site.strattic.io/wp-content/uploads/2022/05/PirateRadio.svg\" alt=\"\" width=\"90\" />Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut elit tellus, luctus nec ullamcorper mattis, pulvinar dapibus leo.</p>"
+        }
+      ]
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Privacy Shielding"
+    },
+    {
+      "kind": "text",
+      "html": "<p>Apps designed to allow users to access the non-private internet while maintaining their privacy</p>"
+    },
+    {
+      "kind": "image",
+      "src": "https://xx-fdn.site.strattic.io/wp-content/uploads/2022/05/PrivacyShielding-1.svg",
+      "alt": ""
+    },
+    {
+      "kind": "toggle",
+      "items": [
+        {
+          "title": "Tweet Relay",
+          "html": "<p><img src=\"https://xx-fdn.site.strattic.io/wp-content/uploads/2022/05/TweetRelay.svg\" alt=\"\" width=\"90\" />Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut elit tellus, luctus nec ullamcorper mattis, pulvinar dapibus leo.</p>"
+        },
+        {
+          "title": "Feed Me (RSS feeds)",
+          "html": "<p><img src=\"https://xx-fdn.site.strattic.io/wp-content/uploads/2022/05/FeedMe.svg\" alt=\"\" width=\"90\" />Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut elit tellus, luctus nec ullamcorper mattis, pulvinar dapibus leo.</p>"
+        },
+        {
+          "title": "xxQuery",
+          "html": "<p><img src=\"https://xx-fdn.site.strattic.io/wp-content/uploads/2022/05/xxQuery.svg\" alt=\"\" width=\"90\" />Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut elit tellus, luctus nec ullamcorper mattis, pulvinar dapibus leo.</p>"
+        },
+        {
+          "title": "Fax It Over",
+          "html": "<p><img src=\"https://xx-fdn.site.strattic.io/wp-content/uploads/2022/05/FaxItOver.svg\" alt=\"\" width=\"90\" />Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut elit tellus, luctus nec ullamcorper mattis, pulvinar dapibus leo.</p>"
+        }
+      ]
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Shielded Help Services"
+    },
+    {
+      "kind": "text",
+      "html": "<p>Apps designed to allow private person-to-person communication for users needing various kinds of help (connected to back-end help desk that can guide you to ensure your safety and privacy)</p>"
+    },
+    {
+      "kind": "image",
+      "src": "https://xx-fdn.site.strattic.io/wp-content/uploads/2022/05/ShieldedHelpServices.svg",
+      "alt": ""
+    },
+    {
+      "kind": "toggle",
+      "items": [
+        {
+          "title": "WhistleBlower",
+          "html": "<p><img src=\"https://xx-fdn.site.strattic.io/wp-content/uploads/2022/05/WhitstleBlower.svg\" alt=\"\" width=\"90\" />Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut elit tellus, luctus nec ullamcorper mattis, pulvinar dapibus leo.</p>"
+        },
+        {
+          "title": "Women’s Health Advice",
+          "html": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut elit tellus, luctus nec ullamcorper mattis, pulvinar dapibus leo.</p>"
+        },
+        {
+          "title": "Civil Rights Defense",
+          "html": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut elit tellus, luctus nec ullamcorper mattis, pulvinar dapibus leo.</p>"
+        }
+      ]
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Private Games"
+    },
+    {
+      "kind": "text",
+      "html": "<p>Games that maintain privacy</p>"
+    },
+    {
+      "kind": "image",
+      "src": "https://xx-fdn.site.strattic.io/wp-content/uploads/2022/05/Games.svg",
+      "alt": ""
+    },
+    {
+      "kind": "toggle",
+      "items": [
+        {
+          "title": "Betting Pool",
+          "html": "<p><img src=\"https://xx-fdn.site.strattic.io/wp-content/uploads/2022/05/BettingPool.svg\" alt=\"\" width=\"90\" />Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut elit tellus, luctus nec ullamcorper mattis, pulvinar dapibus leo.</p>"
+        },
+        {
+          "title": "DeadDrop",
+          "html": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut elit tellus, luctus nec ullamcorper mattis, pulvinar dapibus leo.</p>"
+        }
+      ]
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Private Information Collection"
+    },
+    {
+      "kind": "text",
+      "html": "<p>Apps which facilitate the anonymous collection of information</p>"
+    },
+    {
+      "kind": "image",
+      "src": "https://xx-fdn.site.strattic.io/wp-content/uploads/2022/05/InformationCollection.svg",
+      "alt": ""
+    },
+    {
+      "kind": "toggle",
+      "items": [
+        {
+          "title": "Vote xx",
+          "html": "<p><img src=\"https://xx-fdn.site.strattic.io/wp-content/uploads/2022/05/VoteXx.svg\" alt=\"\" width=\"90\" />Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut elit tellus, luctus nec ullamcorper mattis, pulvinar dapibus leo.</p>"
+        },
+        {
+          "title": "Suggestion Box",
+          "html": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut elit tellus, luctus nec ullamcorper mattis, pulvinar dapibus leo.</p>"
+        }
+      ]
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "CryptoCurrency"
+    },
+    {
+      "kind": "text",
+      "html": "<p>Apps that allow users to interact with cryptocurrency or finance applications while maintaining their privacy. Cryptocurrency will be integrated into the xx messenger to allow sending to contacts or to any apps through external wallets.</p>"
+    },
+    {
+      "kind": "image",
+      "src": "https://xx-fdn.site.strattic.io/wp-content/uploads/2022/05/CryptoCurrency.svg",
+      "alt": ""
+    },
+    {
+      "kind": "toggle",
+      "items": [
+        {
+          "title": "xx messenger crypto integration",
+          "html": "<p><img src=\"https://xx-fdn.site.strattic.io/wp-content/uploads/2022/05/CryptoCurrency.svg\" alt=\"\" width=\"110\" />Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut elit tellus, luctus nec ullamcorper mattis, pulvinar dapibus leo.</p>"
+        },
+        {
+          "title": "xx network crypto backend",
+          "html": "<p><img src=\"https://xx-fdn.site.strattic.io/wp-content/uploads/2022/05/CryptoCurrency.svg\" alt=\"\" width=\"110\" />Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut elit tellus, luctus nec ullamcorper mattis, pulvinar dapibus leo.</p>"
+        }
+      ]
+    },
+    {
+      "kind": "toggle",
+      "items": [
+        {
+          "title": "Wallet Integration",
+          "html": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut elit tellus, luctus nec ullamcorper mattis, pulvinar dapibus leo.</p><p><img src=\"https://xx-fdn.site.strattic.io/wp-content/uploads/2022/05/Crypto-1-1030x518.png\" alt=\"\" width=\"640\" height=\"322\" /></p>"
+        },
+        {
+          "title": "Per Coin Backend integration",
+          "html": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut elit tellus, luctus nec ullamcorper mattis, pulvinar dapibus leo.</p>"
+        }
+      ]
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Connect With Us"
+    },
+    {
+      "kind": "text",
+      "html": "<p>Join our communities on <a href=\"https://discord.com/invite/Y8pCkbK\">Discord</a>, <a href=\"https://t.me/xxnetwork\">Telegram</a>, the <a href=\"https://forum.xx.network/\">Technical Forum</a>, and <a href=\"https://xx-fdn.site.strattic.io/contact/\">more</a>.</p>"
+    },
+    {
+      "kind": "image",
+      "src": "https://xx-fdn.site.strattic.io/wp-content/uploads/2021/10/the-future-of-communication-bg-detail@3x-2.png",
+      "alt": ""
+    },
+    {
+      "kind": "button",
+      "text": "Get in Touch",
+      "href": "https://xx-fdn.site.strattic.io/contact/"
+    }
+  ]
+}

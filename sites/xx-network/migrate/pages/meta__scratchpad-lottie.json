@@ -1,0 +1,319 @@
+{
+  "path": "/meta/scratchpad-lottie/",
+  "title": "SCRATCHPAD-Lottie",
+  "source": "elementor",
+  "blocks": [
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Created by the inventor of digital money"
+    },
+    {
+      "kind": "text",
+      "html": "<p>Inventor of the first-ever digital cash system (Digicash), David Chaum is the founder and CEO of the xx network. He is supported by a world-class team of experts and engineers that are building the future of communication.</p>"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Created by the inventor of digital money"
+    },
+    {
+      "kind": "text",
+      "html": "<p>Inventor of the first-ever digital cash system (Digicash), David Chaum is the founder and CEO of the xx network. He is supported by a world-class team of experts and engineers that are building the future of communication.</p>"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Created by the inventor of digital money"
+    },
+    {
+      "kind": "text",
+      "html": "<p>Inventor of the first-ever digital cash system (Digicash), David Chaum is the founder and CEO of the xx network. He is supported by a world-class team of experts and engineers that are building the future of communication.</p>"
+    },
+    {
+      "kind": "list",
+      "items": [
+        {
+          "text": "Whitepaper: Network",
+          "href": null
+        }
+      ]
+    },
+    {
+      "kind": "list",
+      "items": [
+        {
+          "text": "Whitepaper: Consensus",
+          "href": null
+        }
+      ]
+    },
+    {
+      "kind": "list",
+      "items": [
+        {
+          "text": "Whitepaper: cMix",
+          "href": null
+        }
+      ]
+    },
+    {
+      "kind": "list",
+      "items": [
+        {
+          "text": "Whitepaper: Network",
+          "href": null
+        }
+      ]
+    },
+    {
+      "kind": "list",
+      "items": [
+        {
+          "text": "Whitepaper: Consensus",
+          "href": null
+        }
+      ]
+    },
+    {
+      "kind": "list",
+      "items": [
+        {
+          "text": "Whitepaper: cMix",
+          "href": null
+        }
+      ]
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Explore the ProtoNet"
+    },
+    {
+      "kind": "text",
+      "html": "<p>Join us in preparing for xx MainNet by exploring the ProtoNet or requesting to join.</p>"
+    },
+    {
+      "kind": "card",
+      "title": "Join the Protonet",
+      "html": "",
+      "image": "/wp-content/uploads/2021/10/icon-protonet-01.png",
+      "href": null
+    },
+    {
+      "kind": "card",
+      "title": "ProtoNet Block Explorer",
+      "html": "",
+      "image": "/wp-content/uploads/2021/10/icon-protonet-02.png",
+      "href": null
+    },
+    {
+      "kind": "card",
+      "title": "ProtoNet cMix Dashboard",
+      "html": "",
+      "image": "/wp-content/uploads/2021/10/icon-protonet-03.png",
+      "href": null
+    },
+    {
+      "kind": "card",
+      "title": "Node Handbook",
+      "html": "",
+      "image": "/wp-content/uploads/2021/11/icon-protonet-04.1.png",
+      "href": null
+    },
+    {
+      "kind": "list",
+      "items": [
+        {
+          "text": "Join the MainNet",
+          "href": null
+        }
+      ]
+    },
+    {
+      "kind": "list",
+      "items": [
+        {
+          "text": "MainNet Block Explorer",
+          "href": null
+        }
+      ]
+    },
+    {
+      "kind": "list",
+      "items": [
+        {
+          "text": "MainNet cMix Dashboard",
+          "href": null
+        }
+      ]
+    },
+    {
+      "kind": "list",
+      "items": [
+        {
+          "text": "Node Handbook",
+          "href": null
+        }
+      ]
+    },
+    {
+      "kind": "heading",
+      "level": 3,
+      "text": "9"
+    },
+    {
+      "kind": "heading",
+      "level": 3,
+      "text": "10"
+    },
+    {
+      "kind": "heading",
+      "level": 3,
+      "text": "11"
+    },
+    {
+      "kind": "heading",
+      "level": 3,
+      "text": "12"
+    },
+    {
+      "kind": "heading",
+      "level": 3,
+      "text": "13"
+    },
+    {
+      "kind": "heading",
+      "level": 3,
+      "text": "1"
+    },
+    {
+      "kind": "heading",
+      "level": 3,
+      "text": "2"
+    },
+    {
+      "kind": "heading",
+      "level": 3,
+      "text": "3"
+    },
+    {
+      "kind": "heading",
+      "level": 3,
+      "text": "4"
+    },
+    {
+      "kind": "heading",
+      "level": 3,
+      "text": "5"
+    },
+    {
+      "kind": "heading",
+      "level": 3,
+      "text": "6"
+    },
+    {
+      "kind": "heading",
+      "level": 3,
+      "text": "7"
+    },
+    {
+      "kind": "heading",
+      "level": 3,
+      "text": "8"
+    },
+    {
+      "kind": "heading",
+      "level": 3,
+      "text": "14"
+    },
+    {
+      "kind": "heading",
+      "level": 3,
+      "text": "15"
+    },
+    {
+      "kind": "heading",
+      "level": 3,
+      "text": "16"
+    },
+    {
+      "kind": "card",
+      "title": "Whitepaper: Network",
+      "html": "",
+      "image": "/wp-content/uploads/2021/10/icon-twitter@3x.png",
+      "href": "/wp-content/uploads/2021/10/xx-whitepaper-v2.0.pdf"
+    },
+    {
+      "kind": "card",
+      "title": "Whitepaper: Consensus",
+      "html": "",
+      "image": "/wp-content/uploads/2021/10/icon-twitter@3x-1.png",
+      "href": "/wp-content/uploads/2021/10/xx-consensus-whitepaper.pdf"
+    },
+    {
+      "kind": "card",
+      "title": "Whitepaper: cMix",
+      "html": "",
+      "image": "/wp-content/uploads/2021/10/icon-twitter@3x-2.png",
+      "href": "/wp-content/uploads/2021/10/xxcMixwhitepaper.pdf"
+    },
+    {
+      "kind": "text",
+      "html": "<p>READ MORE ABOUT OUR TECHNOLOGY BELOW</p>"
+    },
+    {
+      "kind": "card",
+      "title": "Whitepaper: Network",
+      "html": "",
+      "image": "/wp-content/uploads/2021/10/icon-twitter@3x.png",
+      "href": "/wp-content/uploads/2021/10/xx-whitepaper-v2.0.pdf"
+    },
+    {
+      "kind": "card",
+      "title": "Whitepaper: Consensus",
+      "html": "",
+      "image": "/wp-content/uploads/2021/10/icon-twitter@3x-1.png",
+      "href": "/wp-content/uploads/2021/10/xx-consensus-whitepaper.pdf"
+    },
+    {
+      "kind": "card",
+      "title": "Whitepaper: cMix",
+      "html": "",
+      "image": "/wp-content/uploads/2021/10/icon-twitter@3x-2.png",
+      "href": "/wp-content/uploads/2021/10/xxcMixwhitepaper.pdf"
+    },
+    {
+      "kind": "list",
+      "items": [
+        {
+          "text": "Whitepaper: Network",
+          "href": null
+        }
+      ]
+    },
+    {
+      "kind": "list",
+      "items": [
+        {
+          "text": "Whitepaper: Consensus",
+          "href": null
+        }
+      ]
+    },
+    {
+      "kind": "list",
+      "items": [
+        {
+          "text": "Whitepaper: cMix",
+          "href": null
+        }
+      ]
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Test Lotties"
+    }
+  ]
+}

@@ -1,0 +1,170 @@
+{
+  "path": "/meta/scratchpad-3-0/",
+  "title": "SCRATCHPAD-3.0",
+  "source": "elementor",
+  "blocks": [
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "New V1 (loop)"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "New V2 (loop)"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Old V1 (loop)"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Old V2 (loop)"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "New V1 (3x then end)"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "New V2 (3x then end)"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Need Some Help?"
+    },
+    {
+      "kind": "text",
+      "html": "<p>You can connect in real-time with the team and other nodes on the official xx forum.</p>"
+    },
+    {
+      "kind": "button",
+      "text": "Visit the Forum",
+      "href": "https://forum.xx.network/"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Learn more about our full suite of game-changing technologies"
+    },
+    {
+      "kind": "image",
+      "src": "/wp-content/uploads/2021/10/full-suite-detail-bg@3x.png",
+      "alt": ""
+    },
+    {
+      "kind": "button",
+      "text": "Learn More",
+      "href": "/projects/"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "As featured in:"
+    },
+    {
+      "kind": "image",
+      "src": "/wp-content/uploads/2022/04/CoinDesk-logo-gray.png",
+      "alt": ""
+    },
+    {
+      "kind": "image",
+      "src": "/wp-content/uploads/2022/04/cointelegraph-logo-gray.png",
+      "alt": ""
+    },
+    {
+      "kind": "image",
+      "src": "/wp-content/uploads/2022/04/Forbes-logo-gray.png",
+      "alt": ""
+    },
+    {
+      "kind": "image",
+      "src": "/wp-content/uploads/2022/04/Fortune-logo-gray.png",
+      "alt": ""
+    },
+    {
+      "kind": "image",
+      "src": "/wp-content/uploads/2022/04/tech-times-logo-gray.png",
+      "alt": ""
+    },
+    {
+      "kind": "image",
+      "src": "/wp-content/uploads/2022/04/techcrunch-logo-gray.png",
+      "alt": ""
+    },
+    {
+      "kind": "image",
+      "src": "/wp-content/uploads/2022/04/Wired-logo-gray.png",
+      "alt": ""
+    },
+    {
+      "kind": "image",
+      "src": "/wp-content/uploads/2022/04/WSJ-logo-gray.png",
+      "alt": ""
+    },
+    {
+      "kind": "image",
+      "src": "/wp-content/uploads/2022/04/CoinDesk-logo-gray-1.1.png",
+      "alt": ""
+    },
+    {
+      "kind": "image",
+      "src": "/wp-content/uploads/2022/04/cointelegraph-logo-gray-1.1.png",
+      "alt": ""
+    },
+    {
+      "kind": "image",
+      "src": "/wp-content/uploads/2022/04/Forbes-logo-gray-1.1.png",
+      "alt": ""
+    },
+    {
+      "kind": "image",
+      "src": "/wp-content/uploads/2022/04/Fortune-logo-gray-1.1.png",
+      "alt": ""
+    },
+    {
+      "kind": "image",
+      "src": "/wp-content/uploads/2022/04/tech-times-logo-gray-1.1.png",
+      "alt": ""
+    },
+    {
+      "kind": "image",
+      "src": "/wp-content/uploads/2022/04/techcrunch-logo-gray-1.1.png",
+      "alt": ""
+    },
+    {
+      "kind": "image",
+      "src": "/wp-content/uploads/2022/04/Wired-logo-gray-1.1.png",
+      "alt": ""
+    },
+    {
+      "kind": "image",
+      "src": "/wp-content/uploads/2022/04/WSJ-logo-gray-1.1.png",
+      "alt": ""
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Join us for an illuminating conversation on web3, digital privacy & security"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Hosted by David Chaum, the inventor of digital cash, & xx network"
+    },
+    {
+      "kind": "text",
+      "html": "<p>Fri, June 10, 2022 | 4:30 PM – 8:00 PM CDT<br />P6 at the LINE Austin | 111 East Cesar Chavez St. | Austin, TX 78701</p>"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Register HERE"
+    }
+  ]
+}

@@ -1,0 +1,105 @@
+import { readFileSync } from 'node:fs';
+import { blocksFromRenderedHtml, extractBlocks, type ElementorNode } from './elementor.ts';
+
+const sample = JSON.parse(readFileSync(new URL('./fixtures/elementor-sample.json', import.meta.url), 'utf8')) as ElementorNode[];
+const templates: Record<string, ElementorNode[]> = {
+  '99': [{ id: 't1', elType: 'widget', widgetType: 'heading', settings: { title: 'From template' }, elements: [] }],
+};
+const ctx = { site: 'xxn' as const, resolveTemplate: (id: string) => templates[id] };
+const widget = (widgetType: string, settings: Record<string, unknown>): ElementorNode[] => [
+  { id: 'x', elType: 'widget', widgetType, settings, elements: [] },
+];
+
+test('walks the tree in order, resolves templates, skips decoration, reports unknown widgets', () => {
+  expect(extractBlocks(sample, ctx)).toEqual([
+    { kind: 'heading', level: 3, text: 'Hello' },
+    { kind: 'text', html: '<p>Hi <a href="/nodes/">nodes</a></p>' },
+    { kind: 'heading', level: 2, text: 'From template' },
+    { kind: 'unhandled', widgetType: 'premium-foo' },
+  ]);
+});
+
+test('buttons, lists, toggles, cards and videos', () => {
+  expect(extractBlocks(widget('button', { text: 'Run a node', link: { url: 'https://xx.network/nodes/' } }), ctx)).toEqual([
+    { kind: 'button', text: 'Run a node', href: '/nodes/' },
+  ]);
+  expect(extractBlocks(widget('icon-list', { icon_list: [{ text: 'A', link: { url: '' } }, { text: 'B', link: { url: 'https://phoenixx.io' } }] }), ctx)).toEqual([
+    { kind: 'list', items: [{ text: 'A', href: null }, { text: 'B', href: null }] },
+  ]);
+  expect(extractBlocks(widget('toggle', { tabs: [{ tab_title: 'Q', tab_content: '<p>A</p>' }] }), ctx)).toEqual([
+    { kind: 'toggle', items: [{ title: 'Q', html: '<p>A</p>' }] },
+  ]);
+  expect(extractBlocks(widget('image-box', { title_text: 'T', description_text: 'D', image: { url: 'https://xx.network/wp-content/uploads/a.png' }, link: { url: '' } }), ctx)).toEqual([
+    { kind: 'card', title: 'T', html: '<p>D</p>', image: '/wp-content/uploads/a.png', href: null },
+  ]);
+  expect(extractBlocks(widget('video', { youtube_url: 'https://www.youtube.com/watch?v=dQw4w9WgXcQ' }), ctx)).toEqual([
+    { kind: 'video', youtubeId: 'dQw4w9WgXcQ' },
+  ]);
+});
+
+test('heading text loses inline tags', () => {
+  expect(extractBlocks(widget('heading', { title: 'Quantum<br> <span>secure</span>', header_size: 'h1' }), ctx)).toEqual([
+    { kind: 'heading', level: 1, text: 'Quantum secure' },
+  ]);
+});
+
+test('rendered Elementor HTML from the Internet Archive', () => {
+  expect(
+    blocksFromRenderedHtml(
+      '<div class="elementor-widget-heading"><h2 class="elementor-heading-title">T</h2></div><div class="elementor-widget-text-editor"><p>B</p></div>',
+      'xxn',
+    ),
+  ).toEqual([
+    { kind: 'heading', level: 2, text: 'T' },
+    { kind: 'text', html: '<p>B</p>' },
+  ]);
+});
+
+test('a randomized hero keeps only its first variant', () => {
+  const hero: ElementorNode[] = [
+    {
+      id: 'r', elType: 'section', settings: { css_classes: 'js-randomize-hero' }, elements: [
+        { id: 'o1', elType: 'section', settings: { css_classes: 'js-hero-option hide-on-load' }, elements: widget('heading', { title: 'One' }) },
+        { id: 'o2', elType: 'section', settings: { css_classes: 'js-hero-option hide-on-load' }, elements: widget('heading', { title: 'Two' }) },
+      ],
+    },
+  ];
+  expect(extractBlocks(hero, ctx)).toEqual([{ kind: 'heading', level: 2, text: 'One' }]);
+});
+
+test('a modal box becomes a toggle with its title and content', () => {
+  expect(extractBlocks(widget('premium-addon-modal-box', { premium_modal_box_title: 'Status', premium_modal_box_content: '<p>Paper accepted.</p>', premium_modal_box_button_text: '+ Read More' }), ctx)).toEqual([
+    { kind: 'toggle', items: [{ title: 'Status', html: '<p>Paper accepted.</p>' }] },
+  ]);
+});
+
+test('hero variants nested inside a column are pruned too', () => {
+  const hero: ElementorNode[] = [
+    {
+      id: 'r', elType: 'section', settings: { css_classes: 'js-randomize-hero' }, elements: [
+        {
+          id: 'c', elType: 'column', settings: {}, elements: [
+            { id: 'o1', elType: 'section', settings: { css_classes: 'js-hero-option hide-on-load' }, elements: widget('heading', { title: 'One' }) },
+            { id: 'o2', elType: 'section', settings: { css_classes: 'js-hero-option' }, elements: widget('heading', { title: 'Two' }) },
+          ],
+        },
+      ],
+    },
+  ];
+  expect(extractBlocks(hero, ctx)).toEqual([{ kind: 'heading', level: 2, text: 'One' }]);
+});
+
+test('rendered pages are read from the page body, not the site header or footer', () => {
+  const html =
+    '<div data-elementor-type="header"><div class="elementor-widget-heading"><h2>Menu</h2></div></div>' +
+    '<div data-elementor-type="wp-page"><div class="elementor-widget-heading"><h1>Whitepapers</h1></div></div>' +
+    '<div data-elementor-type="footer"><div class="elementor-widget-text-editor"><p>© xx</p></div></div>';
+  expect(blocksFromRenderedHtml(html, 'xxn')).toEqual([{ kind: 'heading', level: 1, text: 'Whitepapers' }]);
+});
+
+test('a rendered single post is read from its single-post template', () => {
+  const html =
+    '<div data-elementor-type="header"><div class="elementor-widget-heading"><h2>Menu</h2></div></div>' +
+    '<div data-elementor-type="single-post"><div class="elementor-widget-theme-post-content"><div class="elementor-widget-container"><p>Body</p></div></div></div>';
+  expect(blocksFromRenderedHtml(html, 'xxn')).toEqual([{ kind: 'text', html: '<p>Body</p>' }]);
+});

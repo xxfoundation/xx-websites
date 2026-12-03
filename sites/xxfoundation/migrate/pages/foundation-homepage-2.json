@@ -1,0 +1,81 @@
+{
+  "path": "/foundation-homepage-2/",
+  "title": "Foundation - Homepage",
+  "source": "elementor",
+  "blocks": [
+    {
+      "kind": "heading",
+      "level": 1,
+      "text": "Working you to build a more secure future"
+    },
+    {
+      "kind": "text",
+      "html": "<p>The xx Foundation is dedicated to building a Web3 ecosystem that prioritizes privacy, security and transparency.</p>"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "The xx Foundation goal"
+    },
+    {
+      "kind": "text",
+      "html": "<p>To support the development of a privacy-oriented Web3 community</p>"
+    },
+    {
+      "kind": "text",
+      "html": "<p>The xx network is backed by a community of privacy-conscious, talented and passionate individuals around the world. The xx Foundation will be supporting the network through physical and virtual events, competitions, meetups, hackathons, and partnerships.</p>"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Featured Projects"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Research Grants"
+    },
+    {
+      "kind": "heading",
+      "level": 3,
+      "text": "Funding the development of privacy-focused apps"
+    },
+    {
+      "kind": "text",
+      "html": "<p>The Foundation supports fundamental cryptographic research in areas critical to driving progress in the performance and useability of decentralized networks, blockchain technology and privacy platforms including supporting discoveries in digital signatures, consensus protocols, mix networks and MPC and smart contract computing.</p>"
+    },
+    {
+      "kind": "button",
+      "text": "Learn More",
+      "href": "/archive/xx-grants"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "dApp Grants"
+    },
+    {
+      "kind": "heading",
+      "level": 3,
+      "text": "Supporting Web3 apps built on the xx network"
+    },
+    {
+      "kind": "text",
+      "html": "<p>Get funding for your world-changing idea. The Foundation is proud to offer grant funding for community members to develop their own dApps using xx network technology, especially related to promoting social good principles such as transparency, sustainability, access to information, open communication, and individual privacy. Be a part of our world-changing mission</p>"
+    },
+    {
+      "kind": "button",
+      "text": "Apply Here",
+      "href": "/archive/xx-foundation-announces-the-xx-dapps-grant-program/"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Our Commitment to Transparency"
+    },
+    {
+      "kind": "text",
+      "html": "<p>The xx network ecosystem maintains a transparent on-chain governance model where the community votes on all changes to the technology and network. The Foundation will expand and build new resources that make it easier and more accessible for xx network community members to participate in this vital process. We are building a community where everyone has a voice.</p>"
+    }
+  ]
+}

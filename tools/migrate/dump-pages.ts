@@ -1,0 +1,91 @@
+import { mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
+import { join, resolve } from 'node:path';
+import { pathToFileURL } from 'node:url';
+import { readCache } from './cache.ts';
+import { blocksFromRenderedHtml, extractBlocks, type Block, type ElementorNode, type ExtractContext } from './elementor.ts';
+import { readInventory } from './inventory.ts';
+import { cleanHtml } from './links.ts';
+import { REPO_ROOT, SITES, siteArg } from './sites.ts';
+import type { SiteId } from './types.ts';
+
+export interface PageDump {
+  path: string;
+  title: string;
+  source: 'elementor' | 'post_content' | 'wayback';
+  blocks: Block[];
+}
+
+/** `/messenger/tech-specs/` → `messenger__tech-specs`, `/` → `index`. */
+export function pageFile(path: string): string {
+  const trimmed = path.replace(/^\/+|\/+$/g, '');
+  return trimmed ? trimmed.split('/').join('__') : 'index';
+}
+
+/** Elementor data for published pages, posts and templates, plus a template resolver. */
+export function loadElementor(site: SiteId): { dataById: Map<number, ElementorNode[]>; ctx: ExtractContext; contentById: Map<number, string> } {
+  const wanted = new Set<string>();
+  const contentById = new Map<number, string>();
+  for (const p of readCache(site, 'posts')) {
+    if (p.post_status !== 'publish') continue;
+    if (p.post_type === 'page' || p.post_type === 'post' || p.post_type === 'elementor_library') {
+      wanted.add(p.ID ?? '');
+      contentById.set(Number(p.ID), p.post_content ?? '');
+    }
+  }
+  const dataById = new Map<number, ElementorNode[]>();
+  for (const m of readCache(site, 'postmeta', (r) => r.meta_key === '_elementor_data' && wanted.has(r.post_id ?? ''))) {
+    try {
+      dataById.set(Number(m.post_id), JSON.parse(m.meta_value ?? '[]'));
+    } catch {
+      console.warn(`${site}: unparseable _elementor_data on post ${m.post_id}`);
+    }
+  }
+  const ctx: ExtractContext = { site, resolveTemplate: (id) => dataById.get(Number(id)) };
+  return { dataById, ctx, contentById };
+}
+
+export function pagesDir(site: SiteId): string {
+  return join(REPO_ROOT, SITES[site].dir, 'migrate/pages');
+}
+
+export function readPageDump(site: SiteId, path: string): PageDump {
+  return JSON.parse(readFileSync(join(pagesDir(site), `${pageFile(path)}.json`), 'utf8'));
+}
+
+function overrides(argv: string[]): Map<string, string> {
+  const out = new Map<string, string>();
+  argv.forEach((a, i) => {
+    if (a !== '--override') return;
+    const [path, file] = (argv[i + 1] ?? '').split('=');
+    if (path && file) out.set(path, resolve(file));
+  });
+  return out;
+}
+
+if (import.meta.url === pathToFileURL(process.argv[1] ?? '').href) {
+  const site = siteArg();
+  const { dataById, ctx, contentById } = loadElementor(site);
+  const over = overrides(process.argv);
+  const dir = pagesDir(site);
+  rmSync(dir, { recursive: true, force: true });
+  mkdirSync(dir, { recursive: true });
+  const unhandled: Record<string, string[]> = {};
+  let count = 0;
+  for (const item of readInventory(site).filter((i) => i.type === 'page')) {
+    let dump: PageDump;
+    const overrideFile = over.get(item.path);
+    if (overrideFile) {
+      dump = { path: item.path, title: item.title, source: 'wayback', blocks: blocksFromRenderedHtml(readFileSync(overrideFile, 'utf8'), site) };
+    } else if (dataById.has(item.id)) {
+      dump = { path: item.path, title: item.title, source: 'elementor', blocks: extractBlocks(dataById.get(item.id)!, ctx) };
+    } else {
+      const html = cleanHtml(contentById.get(item.id) ?? '', site).trim();
+      dump = { path: item.path, title: item.title, source: 'post_content', blocks: html ? [{ kind: 'text', html }] : [] };
+    }
+    for (const b of dump.blocks) if (b.kind === 'unhandled') (unhandled[b.widgetType] ??= []).push(item.path);
+    writeFileSync(join(dir, `${pageFile(item.path)}.json`), JSON.stringify(dump, null, 2) + '\n');
+    count++;
+  }
+  writeFileSync(join(dir, '..', 'unhandled-widgets.json'), JSON.stringify(unhandled, null, 2) + '\n');
+  console.log(`${site}: ${count} pages dumped; unhandled widget types: ${Object.entries(unhandled).map(([k, v]) => `${k}(${v.length})`).join(' ') || 'none'}`);
+}

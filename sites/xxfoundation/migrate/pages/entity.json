@@ -1,0 +1,57 @@
+{
+  "path": "/entity/",
+  "title": "Entity",
+  "source": "elementor",
+  "blocks": [
+    {
+      "kind": "heading",
+      "level": 1,
+      "text": "The xx Foundation"
+    },
+    {
+      "kind": "text",
+      "html": "<p>is a registered Cayman foundation company formed in April 2022.</p>"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Board"
+    },
+    {
+      "kind": "text",
+      "html": "<p><span>The xx Foundation board is currently made up of 4 directors. One is an original node runner and community leader who joined the Foundation. One is an expert in DAO and crypto legal compliance. One is a core software developer for the xx network and one is an expert in corporate structuring and management.</span></p>"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Charter"
+    },
+    {
+      "kind": "text",
+      "html": "<p><span>The xx Foundation is a Cayman foundation company legally chartered to focus on supporting and marketing the xx network through backing community efforts in holding physical and virtual events, dApp development, competitions, research, hackathons and partnerships.</span></p>"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "xx Governance"
+    },
+    {
+      "kind": "text",
+      "html": "Control of the core software that is run by xx nodes and that underpins the xx network is vested in xx onchain governance that is ultimately controlled by and voted on by xx coinholders.  The xx Foundation is a support organization as laid out in its charter."
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Our Community"
+    },
+    {
+      "kind": "text",
+      "html": "<p>The xx Foundation supports the right to transfer value when and as needed and the right to control one's own data and personal information. We believe that online communication applications should be private, secure, and accessible to everyone.</p>"
+    },
+    {
+      "kind": "button",
+      "text": "Join the Community",
+      "href": "/welcome/"
+    }
+  ]
+}

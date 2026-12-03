@@ -1,0 +1,229 @@
+{
+  "path": "/meta/scratchpad-3-0/",
+  "title": "SCRATCHPAD-3.0",
+  "source": "elementor",
+  "blocks": [
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "New V1 (loop)"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "New V2 (loop)"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Old V1 (loop)"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Old V2 (loop)"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "New V1 (3x then end)"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "New V2 (3x then end)"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Need Some Help?"
+    },
+    {
+      "kind": "text",
+      "html": "<p>You can connect in real-time with the team and other nodes on the official xx forum.</p>"
+    },
+    {
+      "kind": "button",
+      "text": "Visit the Forum",
+      "href": "https://forum.xx.network/"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Learn more about our full suite of game-changing technologies"
+    },
+    {
+      "kind": "image",
+      "src": "/wp-content/uploads/2021/10/full-suite-detail-bg@3x.png",
+      "alt": ""
+    },
+    {
+      "kind": "button",
+      "text": "Learn More",
+      "href": "/projects/"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "As featured in:"
+    },
+    {
+      "kind": "image",
+      "src": "/wp-content/uploads/2022/04/CoinDesk-logo-gray.png",
+      "alt": ""
+    },
+    {
+      "kind": "image",
+      "src": "/wp-content/uploads/2022/04/cointelegraph-logo-gray.png",
+      "alt": ""
+    },
+    {
+      "kind": "image",
+      "src": "/wp-content/uploads/2022/04/Forbes-logo-gray.png",
+      "alt": ""
+    },
+    {
+      "kind": "image",
+      "src": "/wp-content/uploads/2022/04/Fortune-logo-gray.png",
+      "alt": ""
+    },
+    {
+      "kind": "image",
+      "src": "/wp-content/uploads/2022/04/tech-times-logo-gray.png",
+      "alt": ""
+    },
+    {
+      "kind": "image",
+      "src": "/wp-content/uploads/2022/04/techcrunch-logo-gray.png",
+      "alt": ""
+    },
+    {
+      "kind": "image",
+      "src": "/wp-content/uploads/2022/04/Wired-logo-gray.png",
+      "alt": ""
+    },
+    {
+      "kind": "image",
+      "src": "/wp-content/uploads/2022/04/WSJ-logo-gray.png",
+      "alt": ""
+    },
+    {
+      "kind": "image",
+      "src": "/wp-content/uploads/2022/04/CoinDesk-logo-gray-1.1.png",
+      "alt": ""
+    },
+    {
+      "kind": "image",
+      "src": "/wp-content/uploads/2022/04/cointelegraph-logo-gray-1.1.png",
+      "alt": ""
+    },
+    {
+      "kind": "image",
+      "src": "/wp-content/uploads/2022/04/Forbes-logo-gray-1.1.png",
+      "alt": ""
+    },
+    {
+      "kind": "image",
+      "src": "/wp-content/uploads/2022/04/Fortune-logo-gray-1.1.png",
+      "alt": ""
+    },
+    {
+      "kind": "image",
+      "src": "/wp-content/uploads/2022/04/tech-times-logo-gray-1.1.png",
+      "alt": ""
+    },
+    {
+      "kind": "image",
+      "src": "/wp-content/uploads/2022/04/techcrunch-logo-gray-1.1.png",
+      "alt": ""
+    },
+    {
+      "kind": "image",
+      "src": "/wp-content/uploads/2022/04/Wired-logo-gray-1.1.png",
+      "alt": ""
+    },
+    {
+      "kind": "image",
+      "src": "/wp-content/uploads/2022/04/WSJ-logo-gray-1.1.png",
+      "alt": ""
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Join us for an illuminating conversation on web3, digital privacy & security"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Hosted by David Chaum, the inventor of digital cash, & xx network"
+    },
+    {
+      "kind": "text",
+      "html": "<p>Fri, June 10, 2022 | 4:30 PM – 8:00 PM CDT<br />P6 at the LINE Austin | 111 East Cesar Chavez St. | Austin, TX 78701</p>"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Register HERE"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Resources"
+    },
+    {
+      "kind": "button",
+      "text": "+ READ ALL",
+      "href": "/resources/"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Explore the xx network"
+    },
+    {
+      "kind": "text",
+      "html": "<p>We’ve built powerful tools to help you use the xx network. Whether you want to see real time mixnet metrics, access blockchain transaction history, or use your xx coins to stake or vote in the network, we've got you covered.</p>"
+    },
+    {
+      "kind": "text",
+      "html": "<ul><li>Visit the <a href=\"https://dashboard.xx.network/\">cMix dashboard</a> to see nodes processing messages in real time while checking statistics on their performance, uptime, and network throughput.</li></ul><ul><li>Navigate through the <a href=\"https://explorer.xx.network/\">block explorer</a> to learn more about xx network blockchain and to inspect on-chain data, such as transfers, votes and staking activity.</li></ul><ul><li>Use the official web-based <a href=\"https://wallet.xx.network/\">wallet</a> app to create quantum-ready wallets, stake your xx coins, and vote on network issues.</li></ul>"
+    },
+    {
+      "kind": "card",
+      "title": "Dashboard",
+      "html": "<p>cMix network - processing messages on the mobile app.</p>",
+      "image": "/wp-content/uploads/2022/07/image-edit.png",
+      "href": null
+    },
+    {
+      "kind": "button",
+      "text": "View cMix Dahsboard",
+      "href": "https://dashboard.xx.network/"
+    },
+    {
+      "kind": "card",
+      "title": "Explorer",
+      "html": "<p>On-chain data, tracking everything on mainNet changing the state of the xx network blockchain.</p>",
+      "image": "/wp-content/uploads/2022/07/image-edit-2.png",
+      "href": null
+    },
+    {
+      "kind": "button",
+      "text": "View xx Explorer",
+      "href": "https://explorer.xx.network/"
+    },
+    {
+      "kind": "card",
+      "title": "Wallet",
+      "html": "<p>Web based wallet app to interact with xx network blockchain.</p>",
+      "image": "/wp-content/uploads/2022/07/image-edit-3.png",
+      "href": null
+    },
+    {
+      "kind": "button",
+      "text": "View xx Wallet",
+      "href": "https://wallet.xx.network/"
+    }
+  ]
+}

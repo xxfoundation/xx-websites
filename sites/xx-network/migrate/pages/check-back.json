@@ -1,0 +1,35 @@
+{
+  "path": "/check-back/",
+  "title": "Check Back Soon",
+  "source": "elementor",
+  "blocks": [
+    {
+      "kind": "text",
+      "html": "<p>This content may be temporarily unavailable.</p>"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "We are reorganizing our site."
+    },
+    {
+      "kind": "text",
+      "html": "<p>In the mean time, please use the top navigation links to select another page.</p>"
+    },
+    {
+      "kind": "button",
+      "text": "Return to Home page",
+      "href": "https://explorer.xx.network/#/explorer"
+    },
+    {
+      "kind": "button",
+      "text": "Visit the Technical Forum",
+      "href": "https://forum.xx.network/"
+    },
+    {
+      "kind": "button",
+      "text": "Contact Us",
+      "href": "/contact/"
+    }
+  ]
+}

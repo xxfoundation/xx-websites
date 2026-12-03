@@ -1,0 +1,188 @@
+{
+  "path": "/versions/resources-subnav-close-button/",
+  "title": "Resources - Subnav - close button",
+  "source": "elementor",
+  "blocks": [
+    {
+      "kind": "list",
+      "items": [
+        {
+          "text": "Announcements",
+          "href": "#announcements"
+        },
+        {
+          "text": "Events",
+          "href": "#events"
+        },
+        {
+          "text": "Insights",
+          "href": "#insights"
+        },
+        {
+          "text": "News",
+          "href": "#news"
+        },
+        {
+          "text": "Updates",
+          "href": "#project-updates"
+        },
+        {
+          "text": "Nodes",
+          "href": "#node-info"
+        },
+        {
+          "text": "Developers",
+          "href": "#for-developers"
+        },
+        {
+          "text": "Videos",
+          "href": "#video-library"
+        },
+        {
+          "text": "Whitepapers",
+          "href": "#whitepapers"
+        }
+      ]
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Announcements"
+    },
+    {
+      "kind": "button",
+      "text": "+ Read All [cat_count_number category=\"Announcements\" type=\"\"] Announcements",
+      "href": "/category/announcements/"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Events"
+    },
+    {
+      "kind": "button",
+      "text": "+ Read All [cat_count_number category=\"Events\" type=\"\"] Events",
+      "href": "/category/events/"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Insights"
+    },
+    {
+      "kind": "button",
+      "text": "+ Read All [cat_count_number category=\"Insights\" type=\"\"] Insights",
+      "href": "/category/insights/"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "News"
+    },
+    {
+      "kind": "button",
+      "text": "+ Read All [cat_count_number category=\"News\" type=\"\"] News",
+      "href": "/category/news/"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Project Updates"
+    },
+    {
+      "kind": "button",
+      "text": "+ Read All [cat_count_number category=\"Project Updates\" type=\"\"] Project Updates",
+      "href": "/category/project-updates/"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Node Info"
+    },
+    {
+      "kind": "button",
+      "text": "+ Read All [cat_count_number category=\"Node Info\" type=\"\"] Node Info",
+      "href": "/category/node-info/"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "For Developers"
+    },
+    {
+      "kind": "button",
+      "text": "+ Read All [cat_count_number category=\"For Developers\" type=\"\"] For Developers",
+      "href": "/category/for-developers/"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Video Library"
+    },
+    {
+      "kind": "button",
+      "text": "+ View All [cat_count_number category=\"Video Library\" type=\"\"] Videos",
+      "href": "/category/video-library/"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Whitepapers"
+    },
+    {
+      "kind": "list",
+      "items": [
+        {
+          "text": "Whitepaper: Network",
+          "href": null
+        }
+      ]
+    },
+    {
+      "kind": "list",
+      "items": [
+        {
+          "text": "Whitepaper: Consensus",
+          "href": null
+        }
+      ]
+    },
+    {
+      "kind": "list",
+      "items": [
+        {
+          "text": "Whitepaper: cMix",
+          "href": null
+        }
+      ]
+    },
+    {
+      "kind": "list",
+      "items": [
+        {
+          "text": "Whitepaper: Economics",
+          "href": null
+        }
+      ]
+    },
+    {
+      "kind": "list",
+      "items": [
+        {
+          "text": "Whitepaper: xxMPC",
+          "href": null
+        }
+      ]
+    },
+    {
+      "kind": "button",
+      "text": "Read FAQs",
+      "href": "https://xx-fdn.site.strattic.io/faq/"
+    },
+    {
+      "kind": "button",
+      "text": "Join the Network",
+      "href": "https://xx-fdn.site.strattic.io/overview/"
+    }
+  ]
+}

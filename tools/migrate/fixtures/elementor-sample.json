@@ -1,0 +1,22 @@
+[
+  {
+    "id": "s1",
+    "elType": "section",
+    "settings": {},
+    "elements": [
+      {
+        "id": "c1",
+        "elType": "column",
+        "settings": {},
+        "elements": [
+          { "id": "w1", "elType": "widget", "widgetType": "heading", "settings": { "title": "Hello", "header_size": "h3" }, "elements": [] },
+          { "id": "w2", "elType": "widget", "widgetType": "text-editor", "settings": { "editor": "<p>Hi <a href=\"https://pvrjousb.elementor.cloud/nodes/\">nodes</a></p>" }, "elements": [] },
+          { "id": "w3", "elType": "widget", "widgetType": "template", "settings": { "template_id": "99" }, "elements": [] },
+          { "id": "w4", "elType": "widget", "widgetType": "lottie", "settings": {}, "elements": [] },
+          { "id": "w5", "elType": "widget", "widgetType": "premium-foo", "settings": { "x": "y" }, "elements": [] },
+          { "id": "w6", "elType": "widget", "widgetType": "heading", "settings": { "title": "Mobile copy", "hide_desktop": "hidden-desktop" }, "elements": [] }
+        ]
+      }
+    ]
+  }
+]
