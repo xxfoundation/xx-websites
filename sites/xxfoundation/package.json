@@ -1,0 +1,19 @@
+{
+  "name": "@xx/site-xxfoundation",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview"
+  },
+  "dependencies": {
+    "@astrojs/rss": "4.0.17",
+    "@astrojs/sitemap": "3.7.0",
+    "@tailwindcss/vite": "4.2.1",
+    "@xx/design": "0.0.0",
+    "astro": "5.18.0",
+    "tailwindcss": "4.2.1"
+  }
+}
