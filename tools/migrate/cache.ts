@@ -20,11 +20,31 @@ export function cacheDir(site: SiteId): string {
   return join(REPO_ROOT, 'tools/migrate/.cache', site);
 }
 
-export function readCache(site: SiteId, table: string): Row[] {
+/**
+ * Read a JSONL file line by line from a Buffer. The postmeta cache is larger
+ * than the biggest string V8 can hold, so the file is never decoded whole.
+ */
+export function readJsonl(file: string, filter?: (row: Row) => boolean): Row[] {
+  const buf = readFileSync(file);
+  const rows: Row[] = [];
+  let start = 0;
+  while (start < buf.length) {
+    let end = buf.indexOf(0x0a, start);
+    if (end === -1) end = buf.length;
+    if (end > start) {
+      const row = JSON.parse(buf.toString('utf8', start, end)) as Row;
+      if (!filter || filter(row)) rows.push(row);
+    }
+    start = end + 1;
+  }
+  return rows;
+}
+
+export function readCache(site: SiteId, table: string, filter?: (row: Row) => boolean): Row[] {
   assertAllowedTable(table);
   const file = join(cacheDir(site), `${table}.jsonl`);
   if (!existsSync(file)) throw new Error(`no cache for ${site}/${table}; run: node tools/migrate/cache.ts --site ${site}`);
-  return readFileSync(file, 'utf8').split('\n').filter(Boolean).map((l) => JSON.parse(l) as Row);
+  return readJsonl(file, filter);
 }
 
 export async function buildCache(site: SiteId): Promise<Record<string, number>> {
