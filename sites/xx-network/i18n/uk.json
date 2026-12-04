@@ -1019,6 +1019,10 @@
     "t": "Ключові напрями:",
     "src": "machine"
   },
+  "Language": {
+    "t": "Мова",
+    "src": "machine"
+  },
   "Learn About cMixx": {
     "t": "Дізнайтеся більше про cMixx",
     "src": "trp-machine"

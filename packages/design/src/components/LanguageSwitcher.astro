@@ -1,0 +1,21 @@
+---
+// The page in the other languages, behind a globe icon. Names are written in their own language and never
+// translated; the localize step marks the current language on each translated copy.
+import { LOCALES, localePath } from '../i18n.ts';
+import Icon from './Icon.astro';
+interface Props { path: string }
+const { path } = Astro.props;
+const languages = [{ code: null, lang: 'en', name: 'English' }, ...LOCALES];
+---
+<details class="relative">
+  <summary class="cursor-pointer list-none rounded-md p-2 text-slate-600 hover:text-cyan-ink [&::-webkit-details-marker]:hidden" aria-label="Language">
+    <Icon name="globe" size={20} />
+  </summary>
+  <ul translate="no" class="absolute right-0 top-full z-50 mt-1 min-w-44 rounded-lg border border-slate-200 bg-white py-2 shadow-sm">
+    {languages.map((l) => (
+      <li>
+        <a href={localePath(l.code, path)} hreflang={l.lang} lang={l.lang} aria-current={l.code === null ? 'page' : undefined} class="block px-4 py-2 text-sm text-slate-700 hover:bg-slate-50 hover:text-cyan-ink aria-[current=page]:font-semibold aria-[current=page]:text-cyan-ink">{l.name}</a>
+      </li>
+    ))}
+  </ul>
+</details>

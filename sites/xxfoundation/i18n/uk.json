@@ -771,6 +771,10 @@
     "t": "Приєднуйтесь до xx network сьогодні, щоб підтримати нашу роботу.",
     "src": "trp-human"
   },
+  "Language": {
+    "t": "Мова",
+    "src": "machine"
+  },
   "Learn More": {
     "t": "Дізнатись більше",
     "src": "trp-human"

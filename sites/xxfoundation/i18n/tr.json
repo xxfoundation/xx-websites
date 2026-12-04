@@ -771,6 +771,10 @@
     "t": "Çalışmalarımızı desteklemeye yardımcı olmak için bugün xx network'ye katılın.",
     "src": "trp-machine"
   },
+  "Language": {
+    "t": "Dil",
+    "src": "machine"
+  },
   "Learn More": {
     "t": "Daha fazla bilgi edinin",
     "src": "trp-human"

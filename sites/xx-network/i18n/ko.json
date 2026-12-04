@@ -1019,6 +1019,10 @@
     "t": "주요 중점 분야:",
     "src": "machine"
   },
+  "Language": {
+    "t": "언어",
+    "src": "trp-machine"
+  },
   "Learn About cMixx": {
     "t": "cMixx에 대해 알아보기",
     "src": "trp-machine"

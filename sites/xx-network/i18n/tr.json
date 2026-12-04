@@ -1019,6 +1019,10 @@
     "t": "Başlıca Odak Alanları:",
     "src": "machine"
   },
+  "Language": {
+    "t": "Dil",
+    "src": "machine"
+  },
   "Learn About cMixx": {
     "t": "cMixx Hakkında Bilgi Edinin",
     "src": "trp-machine"

@@ -771,6 +771,10 @@
     "t": "지금 xx network에 참여하여 우리의 활동을 지원해 주십시오.",
     "src": "machine"
   },
+  "Language": {
+    "t": "언어",
+    "src": "trp-machine"
+  },
   "Learn More": {
     "t": "더 알아보기",
     "src": "trp-machine"

@@ -1019,6 +1019,10 @@
     "t": "Las principales áreas de enfoque son:",
     "src": "machine"
   },
+  "Language": {
+    "t": "Idioma",
+    "src": "machine"
+  },
   "Learn About cMixx": {
     "t": "Más información sobre cMixx",
     "src": "trp-machine"

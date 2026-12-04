@@ -1019,6 +1019,10 @@
     "t": "Zu den Schwerpunkten gehören:",
     "src": "machine"
   },
+  "Language": {
+    "t": "Sprache",
+    "src": "machine"
+  },
   "Learn About cMixx": {
     "t": "Erfahren Sie mehr über cMixx",
     "src": "trp-machine"

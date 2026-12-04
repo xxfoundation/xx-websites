@@ -771,6 +771,10 @@
     "t": "Tritt noch heute dem xx network bei, um unsere Arbeit zu unterstützen.",
     "src": "trp-human"
   },
+  "Language": {
+    "t": "Sprache",
+    "src": "machine"
+  },
   "Learn More": {
     "t": "Mehr erfahren",
     "src": "trp-human"

@@ -1,8 +1,9 @@
 ---
 import type { SiteConfig } from '../config.ts';
 import Icon from './Icon.astro';
-interface Props { site: SiteConfig; path: string }
-const { site, path } = Astro.props;
+import LanguageSwitcher from './LanguageSwitcher.astro';
+interface Props { site: SiteConfig; path: string; localized?: boolean }
+const { site, path, localized = false } = Astro.props;
 const isActive = (href: string) => href.startsWith('/') && href !== '/' && path.startsWith(href);
 ---
 <header class="sticky top-0 z-40 border-b border-slate-200 bg-white">
@@ -32,7 +33,10 @@ const isActive = (href: string) => href.startsWith('/') && href !== '/' && path.
       </ul>
     </nav>
 
-    <a href="/search/" class="ml-auto mr-1 rounded-md p-2 text-slate-600 hover:text-cyan-ink lg:order-last lg:ml-2 lg:mr-0" aria-label="Search"><Icon name="search" size={20} /></a>
+    <div class="ml-auto mr-1 flex items-center lg:order-last lg:ml-2 lg:mr-0">
+      {localized && <LanguageSwitcher path={path} />}
+      <a href="/search/" class="rounded-md p-2 text-slate-600 hover:text-cyan-ink" aria-label="Search"><Icon name="search" size={20} /></a>
+    </div>
 
     <details class="lg:hidden">
       <summary class="cursor-pointer list-none rounded-md p-2 text-slate-700 [&::-webkit-details-marker]:hidden" aria-label="Menu"><Icon name="menu" size={24} /></summary>

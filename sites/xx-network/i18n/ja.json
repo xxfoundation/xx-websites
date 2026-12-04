@@ -1019,6 +1019,10 @@
     "t": "主な重点分野：",
     "src": "machine"
   },
+  "Language": {
+    "t": "言語",
+    "src": "machine"
+  },
   "Learn About cMixx": {
     "t": "cMixxについて",
     "src": "trp-machine"

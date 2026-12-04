@@ -1019,6 +1019,10 @@
     "t": "重点领域包括：",
     "src": "machine"
   },
+  "Language": {
+    "t": "语言",
+    "src": "machine"
+  },
   "Learn About cMixx": {
     "t": "了解 cMixx",
     "src": "trp-machine"
