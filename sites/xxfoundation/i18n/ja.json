@@ -1,23 +1,23 @@
 {
   "(a) Applicability of Arbitration Agreement. All claims and disputes (excluding claims for injunctive or other equitable relief as set forth below) in connection with the Terms or the use of the Services provided by the Company that cannot be resolved informally or in small claims court shall be resolved by binding arbitration on an individual basis under the terms of this Arbitration Agreement. Unless otherwise agreed to, all arbitration proceedings shall be held in English. This Arbitration Agreement applies to you and the Company, and to any subsidiaries, affiliates, agents, employees, predecessors in interest, successors, and assigns, as well as all authorized or unauthorized users or beneficiaries of services or goods provided under the Terms.": {
-    "t": "(a) 仲裁合意の適用性。本規約または当社が提供するサービスの使用に関連し、非公式または少額裁判所で解決できないすべての請求および紛争（以下に定める差止命令またはその他の衡平法上の救済の請求を除く）は、この仲裁合意の条項に基づいて、個別に拘束力のある仲裁により解決されるものとします。別段の合意がない限り、すべての仲裁手続きは英語で行われるものとします。本仲裁契約は、お客様と当社、および子会社、関連会社、代理店、従業員、利害関係のある前任者、後継者および譲受人、ならびに本規約に基づいて提供されるサービスまたは商品の承認または未承認のすべてのユーザーまたは受益者に適用されます。",
-    "src": "trp-machine"
+    "t": "(a) 仲裁合意の適用範囲。本規約または当社が提供する本サービスの利用に関連するすべての請求および紛争（以下に定める差止命令その他の衡平法上の救済を求める請求を除きます）のうち、非公式に、または少額裁判所において解決できないものは、本仲裁合意の条項に従い、個別の拘束力のある仲裁により解決されるものとします。別段の合意がない限り、すべての仲裁手続きは英語で行われるものとします。本仲裁合意は、お客様および当社、ならびにその子会社、関連会社、代理人、従業員、権利の前主、承継人および譲受人、さらに本規約に基づいて提供されるサービスまたは商品の、権限の有無を問わないすべてのユーザーまたは受益者に適用されます。",
+    "src": "machine"
   },
   "(a) You agree not to use the Services to collect, upload, transmit, display, or distribute any User Content (i) that violates any third-party right, including any copyright, trademark, patent, trade secret, moral right, privacy right, right of publicity, or any other intellectual property or proprietary right; (ii) that is unlawful, harassing, abusive, tortious, threatening, harmful, invasive of another’s privacy, vulgar, defamatory, false, intentionally misleading, trade libelous, pornographic, obscene, patently offensive, promotes racism, bigotry, hatred, or physical harm of any kind against any group or individual or is otherwise objectionable; (iii) that is harmful to minors in any way; or (iv) that is in violation of any law, regulation, or obligations or restrictions imposed by any third party.": {
-    "t": "(a) お客様は、本サービスを使用して、以下のようなユーザーコンテンツを収集、アップロード、送信、表示、または配布しないことに同意します。 (i) 著作権、商標、特許、企業秘密、人格権、プライバシー権、肖像権、またはその他の知的財産権もしくは所有権を含む第三者のいかなる権利にも違反するもの。(ii) 違法、嫌がらせ、虐待、不法行為、脅迫、有害、他者のプライバシー侵害、下品、中傷的、虚偽、意図的に誤解を招く、取引上の名誉毀損、ポルノ、卑猥、明らかに不快、あらゆるグループまたは個人に対する人種差別、偏見、憎悪、あらゆる種類の身体的危害の助長、その他好ましくないもの (iii) あらゆる点で未成年者に有害なもの (iv) あらゆる法律、規制、第三者が課す義務または制限に違反するもの。",
-    "src": "trp-machine"
+    "t": "(a) お客様は、本サービスを利用して、次のいずれかに該当するユーザーコンテンツを収集、アップロード、送信、表示または配布しないことに同意します。(i) 著作権、商標、特許、営業秘密、著作者人格権、プライバシー権、パブリシティ権その他の知的財産権もしくは財産的権利を含む、第三者の権利を侵害するもの。(ii) 違法、嫌がらせ的、虐待的、不法、脅迫的、有害、他者のプライバシーを侵害する、下品、名誉毀損的、虚偽、意図的に誤解を招く、営業誹謗的、ポルノ的、わいせつ、もしくは明らかに不快なもの、いずれかの集団もしくは個人に対する人種差別、偏見、憎悪もしくはあらゆる種類の身体的危害を助長するもの、またはその他好ましくないもの。(iii) 何らかの形で未成年者に有害なもの。(iv) 法律、規制、または第三者によって課された義務もしくは制限に違反するもの。",
+    "src": "machine"
   },
   "(b) In addition, you agree not to: (i) upload, transmit, or distribute to or through the Services any computer viruses, worms, or any software intended to damage or alter a computer system or data; (ii) send through the Services unsolicited or unauthorized advertising, promotional materials, junk mail, spam, chain letters, pyramid schemes, or any other form of duplicative or unsolicited messages, whether commercial or otherwise; (iii) use the Services to harvest, collect, gather or assemble information or data regarding other users, including e-mail addresses, without their consent; (iv) interfere with, disrupt, or create an undue burden on servers or networks connected to the Services, or violate the regulations, policies or procedures of such networks; (v) attempt to gain unauthorized access to the Services (or to other computer systems or networks connected to or used together with the Services), whether through password mining or any other means; (vi) harass or interfere with any other user’s use and enjoyment of the Services; or (vi) use software or automated agents or scripts to produce multiple accounts on the Services, or to generate automated searches, requests, or queries to (or to strip, scrape, or mine data from) the Services (provided, however, that we conditionally grant to the operators of public search engines revocable permission to use spiders to copy materials from the Site for the sole purpose of and solely to the extent necessary for creating publicly available searchable indices of the materials, but not caches or archives of such materials, subject to the parameters set forth in our robots.txt file).": {
-    "t": "(b) さらに、お客様は以下の行為を行わないことに同意するものとします。(i) コンピュータ ウィルス、ワーム、またはコンピュータ システムやデータを損傷または変更することを意図したソフトウェアを本サービスにアップロード、送信、または本サービスを通じて配布すること、(ii) 本サービスを通じて、未承諾または不正な広告、販促資料、ジャンクメール、スパム、チェーン レター、マルチ商法、またはその他の形態の複製または未承諾メッセージを、商用か否かにかかわらず送信すること。(iii) 本サービスを利用して、電子メールアドレスを含む他のユーザーに関する情報またはデータを、本人の同意なしに採取、収集、集計すること (iv) 本サービスに接続しているサーバーまたはネットワークに干渉、中断、過度の負担をかけること、または当該ネットワークの規制、ポリシー、手続に違反すること。(v) パスワードマイニングまたはその他の手段により、本サービス（または本サービスに接続された、または本サービスとともに使用される他のコンピュータシステムまたはネットワーク）への不正アクセスを試みること。(vi) ソフトウェア、自動エージェント、スクリプトを使用して、本サービスに複数のアカウントを作成すること、または本サービスに対する自動検索、要求、クエリーを生成すること（あるいは本サービスからデータをストリップ、スクレイピング、またはマイニングすること）（ただし、当社は公的検索エンジンのオペレーターに対し、当社の robots.txt ファイルに規定されたパラメータに従い、そのような資料のキャッシュまたはアーカイブではなく、公に検索可能なインデックス作成のみを目的として、必要な範囲でサイトから資料をコピーするスパイダーを使用する取消可能許可を条件付きながら与えています。txtファイル)に設定されたパラメータに従うものとします。",
-    "src": "trp-machine"
+    "t": "(b) さらに、お客様は、以下の行為を行わないことに同意するものとします。(i) コンピューターウイルス、ワーム、またはコンピューターシステムもしくはデータを損傷もしくは改変することを意図したソフトウェアを、本サービスにアップロードもしくは送信し、または本サービスを通じて配布すること。(ii) 商用か否かを問わず、未承諾もしくは無許可の広告、販促資料、ジャンクメール、スパム、チェーンレター、ねずみ講、またはその他の形態の重複したメッセージもしくは未承諾のメッセージを、本サービスを通じて送信すること。(iii) 本サービスを利用して、電子メールアドレスを含む他のユーザーに関する情報またはデータを、本人の同意なく取得、収集、集積または集約すること。(iv) 本サービスに接続されたサーバーもしくはネットワークを妨害もしくは混乱させ、もしくはこれらに過度の負担をかけ、または当該ネットワークの規則、ポリシーもしくは手続きに違反すること。(v) パスワードマイニングその他の手段により、本サービス（または本サービスに接続され、もしくは本サービスとともに使用される他のコンピューターシステムもしくはネットワーク）への不正アクセスを試みること。(vi) 他のユーザーに嫌がらせをし、または他のユーザーによる本サービスの利用および享受を妨げること。(vi) ソフトウェアまたは自動化されたエージェントもしくはスクリプトを使用して、本サービス上で複数のアカウントを作成し、または本サービスに対する自動化された検索、リクエストもしくはクエリーを生成すること（または本サービスからデータを抽出、スクレイピングもしくはマイニングすること）（ただし、当社は、公開検索エンジンの運営者に対し、当社のrobots.txtファイルに定めるパラメーターに従うことを条件として、資料の公開された検索可能なインデックス（当該資料のキャッシュまたはアーカイブを除きます）を作成することのみを目的として、かつそのために必要な範囲に限り、スパイダーを使用して本サイトから資料をコピーすることについて、取り消し可能な許可を条件付きで付与します）。",
+    "src": "machine"
   },
   "(b) Notice Requirement and Informal Dispute Resolution. Before either party may seek arbitration, the party must first send to the other party a written Notice of Dispute (“Notice”) describing the nature and basis of the claim or dispute, and the requested relief. A Notice to the Company should be sent to: Privategrity Corporation, ATTN: Legal Department, c/o Hermes Corporate Services Ltd., P.O. Box 31493, George Town, Grand Cayman KY1 1206, Cayman Islands. After the Notice is received, you and the Company may attempt to resolve the claim or dispute informally. If you and the Company do not resolve the claim or dispute within thirty (30) days after the Notice is received, either party may begin an arbitration proceeding. The amount of any settlement offer made by any party may not be disclosed to the arbitrator until after the arbitrator has determined the amount of the award, if any, to which either party is entitled.": {
-    "t": "(b) 通知要件と非公式の紛争解決。いずれかの当事者が仲裁を求める前に、当事者はまず、請求または紛争の性質と根拠、および要求される救済を記述した書面による紛争通知（「通知」）を相手当事者に送付しなければなりません。当社への通知は、以下の宛先に送付してください。Privategrity Corporation, ATTN: Legal Department, c/o Hermes Corporate Services Ltd., P.O. Box 31493, George Town, Grand Cayman KY1 1206, Cayman Islands に送付してください。通知を受領した後、お客様と当社は、クレームまたは紛争を非公式に解決するよう試みることができます。通知が届いてから30日以内にお客様と当社が請求または紛争を解決しない場合、いずれかの当事者は仲裁手続を開始することができます。いずれかの当事者によって提示された和解案の金額は、仲裁人がいずれかの当事者が権利を有する裁定額（もしあれば）を決定するまで、仲裁人に開示されない場合があります。",
-    "src": "trp-machine"
+    "t": "(b) 通知要件および非公式な紛争解決。いずれの当事者も、仲裁を求める前に、まず請求または紛争の性質および根拠ならびに求める救済を記載した書面による紛争通知（以下「通知」といいます）を相手方当事者に送付しなければなりません。当社への通知は、次の宛先に送付してください：Privategrity Corporation, ATTN: Legal Department, c/o Hermes Corporate Services Ltd., P.O. Box 31493, George Town, Grand Cayman KY1 1206, Cayman Islands。通知の受領後、お客様と当社は、請求または紛争の非公式な解決を試みることができます。通知の受領後30日以内にお客様と当社が請求または紛争を解決できない場合、いずれの当事者も仲裁手続きを開始することができます。いずれかの当事者による和解の申し出の金額は、仲裁人がいずれかの当事者に認められる裁定額（ある場合）を決定するまで、仲裁人に開示してはなりません。",
+    "src": "machine"
   },
   "(b) Notice Requirement and Informal Dispute Resolution. Before either party may seek arbitration, the party must first send to the other party a written Notice of Dispute (“Notice”) describing the nature and basis of the claim or dispute, and the requested relief. A Notice to the Company should be sent to: xx Foundation, ATTN: Legal Department, c/o Hermes Corporate Services Ltd., P.O. Box 31493, George Town, Grand Cayman KY1 1206, Cayman Islands. After the Notice is received, you and the Company may attempt to resolve the claim or dispute informally. If you and the Company do not resolve the claim or dispute within thirty (30) days after the Notice is received, either party may begin an arbitration proceeding. The amount of any settlement offer made by any party may not be disclosed to the arbitrator until after the arbitrator has determined the amount of the award, if any, to which either party is entitled.": {
-    "t": "(b) 通知要件と非公式の紛争解決。いずれかの当事者が仲裁を求める前に、当事者はまず、請求または紛争の性質と根拠、および要求される救済を記述した書面による紛争通知（「通知」）を相手当事者に送付しなければなりません。当社への通知は、次の宛先に送付してください： xx Foundation, ATTN: Legal Department, c/o Hermes Corporate Services Ltd., P.O. Box 31493, George Town, Grand Cayman KY1 1206, Cayman Islands.当社への通知は、次の宛先に送付してください。通知を受け取った後、あなたと当社は、クレームまたは紛争を非公式に解決するよう試みることができます。通知が届いてから30日以内にお客様と当社がクレームまたは紛争を解決しない場合、当事者のどちらかが仲裁手続を開始することができます。いずれかの当事者によって提示された和解案の金額は、仲裁人がいずれかの当事者が権利を有する裁定額（もしあれば）を決定するまで、仲裁人に開示されない場合があります。",
-    "src": "trp-machine"
+    "t": "(b) 通知要件および非公式な紛争解決。いずれの当事者も、仲裁を求める前に、まず請求または紛争の性質および根拠ならびに求める救済を記載した書面による紛争通知（以下「通知」といいます）を相手方当事者に送付しなければなりません。当社への通知は、次の宛先に送付してください：xx Foundation, ATTN: Legal Department, c/o Hermes Corporate Services Ltd., P.O. Box 31493, George Town, Grand Cayman KY1 1206, Cayman Islands。通知の受領後、お客様と当社は、請求または紛争の非公式な解決を試みることができます。通知の受領後30日以内にお客様と当社が請求または紛争を解決できない場合、いずれの当事者も仲裁手続きを開始することができます。いずれかの当事者による和解の申し出の金額は、仲裁人がいずれかの当事者に認められる裁定額（ある場合）を決定するまで、仲裁人に開示してはなりません。",
+    "src": "machine"
   },
   "(c) Arbitration Rules. Arbitration shall be initiated through the American Arbitration Association (“AAA”), an established alternative dispute resolution provider (“ADR Provider”) that offers arbitration as set forth in this section. If AAA is not available to arbitrate, the parties shall agree to select an alternative ADR Provider. The rules of the ADR Provider shall govern all aspects of the arbitration, including but not limited to the method of initiating and/or demanding arbitration, except to the extent such rules are in conflict with the Terms. The AAA Consumer Arbitration Rules (“Arbitration Rules”) governing the arbitration are available online at (<1>www.adr.org</1>) or by calling the AAA at 1-800-778-7879. The arbitration shall be conducted by a single, neutral arbitrator. Any claims or disputes where the total amount of the award sought is less than Ten Thousand U.S. Dollars (US $10,000.00) may be resolved through binding non-appearance-based arbitration, at the option of the party seeking relief. For claims or disputes where the total amount of the award sought is Ten Thousand U.S. Dollars (US $10,000.00) or more, the right to a hearing will be determined by the Arbitration Rules. Any hearing will be held in a location within 100 miles of your residence, unless you reside outside of the United States, and unless the parties agree otherwise. If you reside outside of the U.S., the arbitrator shall give the parties reasonable notice of the date, time and place of any oral hearings. Any judgment on the award rendered by the arbitrator may be entered in any court of competent jurisdiction. If the arbitrator grants you an award that is greater than the last settlement offer that the Company made to you prior to the initiation of arbitration, the Company will pay you the greater of the award or $2,500.00. Each party shall bear its own costs (including attorney’s fees) and disbursements arising out of the arbitration and shall pay an equal share of the fees and costs of the ADR Provider.": {
     "t": "(c) 仲裁規則。仲裁は、本条に定める仲裁を提供する定評ある裁判外紛争解決機関（「ADRプロバイダー」）であるAmerican Arbitration Association（米国仲裁協会、「AAA」）を通じて開始されるものとします。AAAが仲裁を行えない場合、当事者は代替のADRプロバイダーを選定することに合意するものとします。ADRプロバイダーの規則は、仲裁の開始および／または申立ての方法を含むがこれに限られない、仲裁のあらゆる側面を規律するものとします。ただし、当該規則が本規約と矛盾する範囲においてはこの限りではありません。仲裁を規律するAAA消費者仲裁規則（「仲裁規則」）は、オンライン（<1>www.adr.org</1>）で入手できるほか、AAAに電話（1-800-778-7879）することでも入手できます。仲裁は、単独の中立な仲裁人によって行われるものとします。求める裁定の総額が一万米ドル（US $10,000.00）未満の請求または紛争は、救済を求める当事者の選択により、出頭を要しない拘束力のある仲裁によって解決することができます。求める裁定の総額が一万米ドル（US $10,000.00）以上の請求または紛争については、審問を受ける権利は仲裁規則によって決定されます。審問は、お客様が米国外に居住している場合を除き、また当事者間で別段の合意がない限り、お客様の居住地から100マイル以内の場所で行われます。お客様が米国外に居住している場合、仲裁人は、口頭審問の日時および場所について当事者に合理的な通知を行うものとします。仲裁人が下した裁定に基づく判決は、管轄権を有するいかなる裁判所にも登録することができます。仲裁人がお客様に対して、仲裁開始前に当社がお客様に提示した最終和解案を上回る裁定を下した場合、当社は、当該裁定額または$2,500.00のいずれか高い方をお客様に支払います。各当事者は、仲裁から生じる自己の費用（弁護士費用を含みます）および支出を負担し、ADRプロバイダーの手数料および費用を均等に分担するものとします。",
@@ -28,36 +28,36 @@
     "src": "machine"
   },
   "(d) Additional Rules for Non-Appearance Based Arbitration. If non-appearance based arbitration is elected, the arbitration shall be conducted by telephone, online and/or based solely on written submissions; the specific manner shall be chosen by the party initiating the arbitration. The arbitration shall not involve any personal appearance by the parties or witnesses unless otherwise agreed by the parties.": {
-    "t": "(d) 非出頭型仲裁のための追加規則。非出頭型仲裁が選択された場合、仲裁は、電話、オンライン、および/または書面提出のみに基 づいて行われるものとし、特定の方法は、仲裁を開始する当事者によって選択されるものとします。仲裁は、当事者による別段の合意がない限り、当事者または証人が個人的に出頭することを伴わないものとします。",
-    "src": "trp-machine"
+    "t": "(d) 非出頭型仲裁に関する追加規則。非出頭型仲裁が選択された場合、仲裁は、電話、オンライン、および／または書面の提出のみに基づいて行われるものとし、その具体的な方法は仲裁を開始する当事者が選択するものとします。仲裁には、当事者間で別段の合意がない限り、当事者または証人の本人出頭を伴わないものとします。",
+    "src": "machine"
   },
   "(e) Time Limits. If you or the Company pursue arbitration, the arbitration action must be initiated and/or demanded within the statute of limitations (i.e., the legal deadline for filing a claim) and within any deadline imposed under the AAA Rules for the pertinent claim.": {
-    "t": "(e) 期限。お客様または当社が仲裁を求める場合、仲裁措置は、時効（すなわち、請求の法的提出期限）および該当する請求についてAAA規則の下で課される期限内に開始および／または要求されなければなりません。",
-    "src": "trp-machine"
+    "t": "(e) 期限。お客様または当社が仲裁を求める場合、仲裁は、時効期間（すなわち、請求を提起するための法定期限）内、かつ当該請求についてAAA規則に基づき課される期限内に開始および／または申し立てられなければなりません。",
+    "src": "machine"
   },
   "(f) Authority of Arbitrator. If arbitration is initiated, the arbitrator will decide the rights and liabilities, if any, of you and the Company, and the dispute will not be consolidated with any other matters or joined with any other cases or parties. The arbitrator shall have the authority to grant motions dispositive of all or part of any claim. The arbitrator shall have the authority to award monetary damages, and to grant any non-monetary remedy or relief available to an individual under applicable law, the AAA Rules, and the Terms. The arbitrator shall issue a written award and statement of decision describing the essential findings and conclusions on which the award is based, including the calculation of any damages awarded. The arbitrator has the same authority to award relief on an individual basis that a judge in a court of law would have. The award of the arbitrator is final and binding upon you and the Company.": {
-    "t": "(f) 仲裁人の権限。仲裁が開始された場合、仲裁人は、お客様と当社の権利および責任（もしあれば）を決定し、紛争は他の事項と統合されず、他の事例または当事者と一緒にならないものとします。仲裁人は、請求の全部または一部を決定する申し立てを認める権限を有するものとします。仲裁人は、金銭的損害賠償を裁定する権限、および適用法、AAA規則、および本規約の下で個人が利用できる非金銭的救済または救済を認める権限を有するものとします。仲裁人は、裁定を下す根拠となる重要な所見および結論（裁定された損害賠償額の算定を含む）を記載した裁定書および決定書を発行するものとします。仲裁人は、裁判所の裁判官が有するのと同じ、個別的な救済を与える権限を有します。仲裁人の裁定は、最終的なものであり、お客様および当社を拘束します。",
-    "src": "trp-machine"
+    "t": "(f) 仲裁人の権限。仲裁が開始された場合、仲裁人はお客様および当社の権利および責任（ある場合）を決定するものとし、当該紛争は他のいかなる事項とも併合されず、他のいかなる事件または当事者とも併合されないものとします。仲裁人は、請求の全部または一部を処理する申立てを認める権限を有するものとします。仲裁人は、金銭的損害賠償を裁定する権限、ならびに適用法、AAA規則および本規約に基づき個人が利用できる非金銭的な救済を認める権限を有するものとします。仲裁人は、裁定の根拠となる重要な事実認定および結論（裁定された損害賠償額の算定を含みます）を記載した書面による裁定書および判断理由書を発行するものとします。仲裁人は、裁判所の裁判官と同等の、個別に救済を与える権限を有します。仲裁人の裁定は最終的なものであり、お客様および当社を拘束します。",
+    "src": "machine"
   },
   "(g) Waiver of Jury Trial. THE PARTIES HEREBY WAIVE THEIR CONSTITUTIONAL AND STATUTORY RIGHTS TO GO TO COURT AND HAVE A TRIAL IN FRONT OF A JUDGE OR A JURY, instead electing that all claims and disputes shall be resolved by arbitration under this Arbitration Agreement. Arbitration procedures are typically more limited, more efficient and less costly than rules applicable in a court and are subject to very limited review by a court. In the event any litigation should arise between you and the Company in any state or federal court in a suit to vacate or enforce an arbitration award or otherwise, YOU AND THE COMPANY WAIVE ALL RIGHTS TO A JURY TRIAL, instead electing that the dispute be resolved by a judge.": {
-    "t": "(g) 陪審員裁判の権利放棄。当事者は、裁判所へ行き、裁判官または陪審員の面前で裁判を受けるという憲法上および制定法上の権利を放棄し、代わりに、すべての請求および紛争が本仲裁契約に基づく仲裁によって解決されることを選択するものとします。仲裁手続は、通常、裁判所で適用される規則よりも限定的で、より効率的かつ低コストであり、裁判所による非常に限定的な見直しの対象となります。仲裁判断の取り消しまたは執行を求める訴訟において、州裁判所または連邦裁判所でお客様と当社の間に何らかの訴訟が生じた場合、お客様および当社は陪審裁判を受ける権利をすべて放棄し、代わりに裁判官による紛争解決を選択するものとします。",
-    "src": "trp-machine"
+    "t": "(g) 陪審裁判の放棄。両当事者は、裁判所に訴えを提起し、裁判官または陪審の面前で審理を受ける憲法上および法律上の権利をここに放棄し、代わりに、すべての請求および紛争を本仲裁合意に基づく仲裁により解決することを選択します。仲裁手続きは、通常、裁判所で適用される規則よりも限定的で、効率的かつ低コストであり、裁判所による審査も非常に限定されています。仲裁判断の取消しもしくは執行を求める訴訟その他において、州裁判所または連邦裁判所でお客様と当社との間に訴訟が生じた場合、お客様および当社は陪審裁判を受けるすべての権利を放棄し、代わりに裁判官により紛争を解決することを選択します。",
+    "src": "machine"
   },
   "(h) Waiver of Class or Consolidated Actions. ALL CLAIMS AND DISPUTES WITHIN THE SCOPE OF THIS ARBITRATION AGREEMENT MUST BE ARBITRATED OR LITIGATED ON AN INDIVIDUAL BASIS AND NOT ON A CLASS BASIS, AND CLAIMS OF MORE THAN ONE CUSTOMER OR USER CANNOT BE ARBITRATED OR LITIGATED JOINTLY OR CONSOLIDATED WITH THOSE OF ANY OTHER CUSTOMER OR USER.": {
-    "t": "(h) 集団訴訟または連結訴訟の放棄。この仲裁合意の範囲内のすべての請求および紛争は、集団ベースではなく、個人ベースで仲裁または訴訟されなければならず、複数の顧客またはユーザーの請求は、他の顧客またはユーザーの請求と共同で仲裁または訴訟されることはできません。",
-    "src": "trp-machine"
+    "t": "(h) 集団訴訟または併合訴訟の放棄。本仲裁合意の範囲内のすべての請求および紛争は、集団ではなく個別に仲裁または訴訟されなければならず、複数の顧客またはユーザーの請求を、他の顧客またはユーザーの請求と共同で仲裁もしくは訴訟し、または併合することはできません。",
+    "src": "machine"
   },
   "(i) Confidentiality. All aspects of the arbitration proceeding, including but not limited to the award of the arbitrator and compliance therewith, shall be strictly confidential. The parties agree to maintain confidentiality unless otherwise required by law. This paragraph shall not prevent a party from submitting to a court of law any information necessary to enforce this Agreement, to enforce an arbitration award, or to seek injunctive or equitable relief.": {
-    "t": "(i) 機密保持。仲裁人の裁定およびその遵守を含むがこれに限定されない、仲裁手続のすべての側面は、極秘とされる。当事者は、法律で義務づけられている場合を除き、機密を保持することに同意します。本項は、当事者が、本契約の執行、仲裁判断の執行、または差止救済もしくは衡平法上の救済を求めるために必要な情報を法廷に提出することを妨げるものではありません。",
-    "src": "trp-machine"
+    "t": "(i) 秘密保持。仲裁人の裁定およびその履行を含みますがこれに限られない、仲裁手続きのあらゆる側面は、厳に秘密として扱われるものとします。両当事者は、法律により別段の定めがある場合を除き、秘密を保持することに同意します。本項は、当事者が、本契約の執行、仲裁判断の執行、または差止命令もしくは衡平法上の救済を求めるために必要な情報を裁判所に提出することを妨げるものではありません。",
+    "src": "machine"
   },
   "(j) Severability. If any part or parts of this Arbitration Agreement are found under the law to be invalid or unenforceable by a court of competent jurisdiction, then such specific part or parts shall be of no force and effect and shall be severed and the remainder of the Agreement shall continue in full force and effect.": {
-    "t": "(j) 分離可能性。本仲裁規約の一部または全部が、法律に基づいて、管轄権を有する裁判所により無効または執行不能であることが判明した場合、かかる特定の一部または全部は効力を失い、分離されるものとし、本契約の残りの部分は完全に効力を有し続けるものとします。",
-    "src": "trp-machine"
+    "t": "(j) 分離可能性。本仲裁合意のいずれかの部分が、管轄権を有する裁判所により、法律上無効または執行不能と判断された場合、当該特定の部分は効力を有さず、分離されるものとし、本合意の残りの部分は引き続き完全な効力を有するものとします。",
+    "src": "machine"
   },
   "(k) Right to Waive. Any or all of the rights and limitations set forth in this Arbitration Agreement may be waived by the party against whom the claim is asserted. Such waiver shall not waive or affect any other portion of this Arbitration Agreement.": {
-    "t": "(k) 放棄する権利。本仲裁契約に定める権利および制限の一部または全部は、請求を受けた当事者により放棄することができます。かかる放棄は、本仲裁合意の他の部分を放棄したり、影響を与えたりしないものとします。",
-    "src": "trp-machine"
+    "t": "(k) 放棄する権利。本仲裁合意に定める権利および制限の一部または全部は、請求を受けた当事者がこれを放棄することができます。かかる放棄は、本仲裁合意の他のいかなる部分も放棄するものではなく、またこれに影響を与えないものとします。",
+    "src": "machine"
   },
   "(l) Survival of Agreement. This Arbitration Agreement will survive the termination of your relationship with Company.": {
     "t": "(l) 契約の存続。本仲裁合意は、お客様と当社との関係が終了した後も存続します。",
@@ -68,16 +68,16 @@
     "src": "trp-machine"
   },
   "(n) Emergency Equitable Relief. Notwithstanding the foregoing, either party may seek emergency equitable relief before a state or federal court in order to maintain the status quo pending arbitration. A request for interim measures shall not be deemed a waiver of any other rights or obligations under this Arbitration Agreement.": {
-    "t": "(n) 緊急衡平法上の救済。上記にかかわらず、いずれの当事者も、仲裁待ちの現状を維持するために、州裁判所または連邦裁判所に対して緊急衡平法上の救済を求めることができます。暫定措置の要求は、本仲裁契約に基づくその他の権利または義務の放棄とみなされないものとします。",
-    "src": "trp-machine"
+    "t": "(n) 緊急の衡平法上の救済。上記にかかわらず、いずれの当事者も、仲裁の係属中に現状を維持するため、州裁判所または連邦裁判所に緊急の衡平法上の救済を求めることができます。暫定措置の申立ては、本仲裁合意に基づくその他の権利または義務の放棄とはみなされないものとします。",
+    "src": "machine"
   },
   "(o) Claims Not Subject to Arbitration. Notwithstanding the foregoing, claims of defamation, violation of the Computer Fraud and Abuse Act, and infringement or misappropriation of the other party’s patent, copyright, trademark or trade secrets shall not be subject to this Arbitration Agreement.": {
-    "t": "(o) 仲裁の対象とならない請求。上記にかかわらず、名誉毀損、コンピュータ不正利用防止法違反、および相手方の特許、著作権、商標または企業秘密の侵害または不正利用の請求は、本仲裁合意の対象とはならないものとします。",
-    "src": "trp-machine"
+    "t": "(o) 仲裁の対象とならない請求。上記にかかわらず、名誉毀損、コンピューター詐欺・不正利用防止法（Computer Fraud and Abuse Act）違反、および相手方当事者の特許、著作権、商標または営業秘密の侵害または不正利用に関する請求は、本仲裁合意の対象とはならないものとします。",
+    "src": "machine"
   },
   "(p) Courts. In any circumstances where the foregoing Arbitration Agreement permits the parties to litigate in court, the parties hereby agree to submit to the personal jurisdiction of the courts located within CA County, California, for such purpose": {
-    "t": "(p) 裁判所上記の仲裁合意により、当事者が法廷で訴訟を行うことができる場合、当事者はここに、その目的のためにカリフォルニア州CA郡内に所在する裁判所の対人管轄権に服することに同意するものとします。",
-    "src": "trp-machine"
+    "t": "(p) 裁判所。上記の仲裁合意により当事者が裁判所で訴訟を行うことが認められる場合、両当事者は、その目的のために、カリフォルニア州CA郡内に所在する裁判所の対人管轄権に服することにここに同意します。",
+    "src": "machine"
   },
   "+ Read More": {
     "t": "+ 続きを読む",
@@ -92,48 +92,48 @@
     "src": "trp-machine"
   },
   "1.1 Account Creation. In order to use certain features of the Services, you must register for an account (“Account”) and provide certain information about yourself as prompted by the account registration form. You represent and warrant that: (a) all required registration information you submit is truthful and accurate; and that (b) you will maintain the accuracy of such information. You may delete your Account at any time, for any reason, by following the instructions on the Site or App. We may suspend or terminate your Account in accordance with Section 8.": {
-    "t": "1.1 アカウントの作成本サービスの特定の機能を使用するためには、お客様はアカウント（以下「アカウント」といいます）を登録し、アカウント登録フォームの指示に従い、お客様に関する特定の情報を提供する必要があります。お客様は、以下の事項を表明し、保証するものとします。(a) お客様が提出するすべての必要な登録情報は真実かつ正確であること、および (b) お客様がそのような情報の正確性を維持すること。お客様は、本サイトまたは本アプリの指示に従って、いつでも、いかなる理由であれ、お客様のアカウントを削除することができます。当社は、第8条に従い、お客様のアカウントを停止または終了させることができます。",
-    "src": "trp-machine"
+    "t": "1.1 アカウントの作成。本サービスの特定の機能を利用するためには、お客様はアカウント（以下「アカウント」といいます）を登録し、アカウント登録フォームの指示に従ってお客様に関する一定の情報を提供する必要があります。お客様は、(a) お客様が提出する必要な登録情報がすべて真実かつ正確であること、および (b) お客様が当該情報の正確性を維持することを表明し、保証するものとします。お客様は、本サイトまたは本アプリの指示に従うことにより、理由のいかんを問わず、いつでもお客様のアカウントを削除することができます。当社は、第8条に従い、お客様のアカウントを停止または終了することができます。",
+    "src": "machine"
   },
   "1.2 Account Responsibilities. You are responsible for maintaining the confidentiality of your Account login information and are fully responsible for all activities that occur under your Account. You agree to immediately notify Company of any unauthorized use, or suspected unauthorized use of your Account or any other breach of security. Company cannot and will not be liable for any loss or damage arising from your failure to comply with the above requirements.": {
-    "t": "1.2 アカウントの責任お客様は、ご自分のアカウントのログイン情報の機密性を保持する責任があり、ご自分のアカウントの下で発生するすべての活動に対して全責任を負うものとします。あなたは、あなたのアカウントが不正に使用された場合、または不正使用の疑いがある場合、あるいはその他のセキュリティ違反があった場合、直ちに当社に通知することに同意するものとします。当社は、お客様が上記の要件を遵守しないことによって生じるいかなる損失または損害に対しても責任を負いません。",
-    "src": "trp-machine"
+    "t": "1.2 アカウントに関する責任。お客様は、お客様のアカウントのログイン情報の機密性を保持する責任を負い、お客様のアカウントで行われるすべての活動について全責任を負うものとします。お客様は、お客様のアカウントの不正使用もしくはその疑い、またはその他のセキュリティ侵害があった場合、直ちに当社に通知することに同意するものとします。当社は、お客様が上記の要件を遵守しなかったことにより生じたいかなる損失または損害についても、責任を負うことはできず、また責任を負いません。",
+    "src": "machine"
   },
   "10. General": {
     "t": "10.一般条項",
     "src": "machine"
   },
   "10.1 Changes. These Terms are subject to occasional revision, and if we make any substantial changes, we may notify you by sending you an e-mail to the last e-mail address you provided to us (if any), and/or by prominently posting notice of the changes on our Site or in the App. You are responsible for providing us with your most current e-mail address. In the event that the last e-mail address that you have provided us is not valid, or for any reason is not capable of delivering to you the notice described above, our dispatch of the e-mail containing such notice will nonetheless constitute effective notice of the changes described in the notice. Any changes to these Terms will be effective upon the earlier of (i) your acceptance of such Terms by providing your consent or continuing to use the Services, (ii) thirty (30) calendar days following our dispatch of an e-mail notice to you (if applicable) or (iii) thirty (30) calendar days following our posting of notice of the changes on our Site or the App. These changes will be effective immediately for new users of our Services. Continued use of our Services following notice of such changes shall indicate your acknowledgement of such changes and agreement to be bound by the terms and conditions of such changes.": {
-    "t": "10.1 変更。本規約は不定期に改訂されることがあります。当社が実質的な変更を行う場合、当社は、お客様が当社に提供した最後の電子メールアドレス（もしあれば）に電子メールを送信することにより、および/または当社のサイトまたはAppに変更に関する通知を目立つように掲載することにより、お客様に通知することができます。お客様は、ご自身の最新の電子メールアドレスを当社に提供する責任を負うものとします。お客様が当社に提供した最後の電子メールアドレスが有効でない場合、または何らかの理由で上記の通知をお客様に配信することができない場合であっても、当社が当該通知を含む電子メールを送信したことにより、当該通知に記載された変更の有効な通知となります。本規約のいかなる変更も、(i)お客様が本サービスに同意し、または本サービスの使用を継続することにより当該規約を承諾した時点、(ii)当社がお客様に対する通知を電子メールで送信してから30暦日後（該当する場合）、または(iii) 当社が変更の通知を当サイトまたはAppに掲載してから30暦日後のいずれか早い時点から有効となるものとします。これらの変更は、当社サービスの新規ユーザーには直ちに有効となります。このような変更の通知後に当社サービスの使用を継続することは、お客様が当該変更を認め、当該変更の諸条件に拘束されることに同意したことを意味します。",
-    "src": "trp-machine"
+    "t": "10.1 変更。本規約は随時改訂されることがあり、当社が実質的な変更を行う場合、当社は、お客様が当社に最後に提供した電子メールアドレス（ある場合）に電子メールを送信すること、および／または本サイトもしくは本アプリ上に変更の通知を目立つように掲載することにより、お客様に通知することがあります。お客様は、最新の電子メールアドレスを当社に提供する責任を負います。お客様が当社に最後に提供した電子メールアドレスが有効でない場合、または何らかの理由により上記の通知をお客様に配信できない場合であっても、当社が当該通知を含む電子メールを送信したことをもって、当該通知に記載された変更について有効な通知がなされたものとします。本規約の変更は、(i) お客様が同意を表明し、または本サービスの利用を継続することにより当該規約を受諾した時点、(ii) 当社がお客様に電子メールによる通知を送信してから30暦日が経過した時点（該当する場合）、または (iii) 当社が本サイトまたは本アプリ上に変更の通知を掲載してから30暦日が経過した時点のうち、いずれか早い時点で効力を生じます。これらの変更は、本サービスの新規ユーザーについては直ちに効力を生じます。かかる変更の通知後も本サービスの利用を継続することは、お客様が当該変更を承認し、当該変更の条件に拘束されることに同意したことを示すものとします。",
+    "src": "machine"
   },
   "10.2 Dispute Resolution. PLEASE READ THIS ARBITRATION AGREEMENT (“ARBITRATION AGREEMENT”) CAREFULLY. IT IS PART OF YOUR CONTRACT WITH COMPANY AND AFFECTS YOUR RIGHTS. IT CONTAINS PROCEDURES FOR MANDATORY BINDING ARBITRATION AND A CLASS ACTION WAIVER.": {
-    "t": "10.2 紛争解決。この仲裁合意（以下、「仲裁合意」）を注意深くお読みください。この契約は、お客様と会社の契約の一部であり、お客様の権利に影響します。この契約には、強制拘束力のある仲裁と集団訴訟の放棄のための手順が含まれています。",
-    "src": "trp-machine"
+    "t": "10.2 紛争解決。この仲裁合意（以下「仲裁合意」といいます）を注意してお読みください。本仲裁合意は、お客様と当社との契約の一部であり、お客様の権利に影響を及ぼします。本仲裁合意には、強制的かつ拘束力のある仲裁の手続き、および集団訴訟の放棄が含まれています。",
+    "src": "machine"
   },
   "10.3 Export. The Services may be subject to U.S. export control laws and may be subject to export or import regulations in other countries. You agree not to export, reexport, or transfer, directly or indirectly, any U.S. technical data acquired from Company, or any products utilizing such data, in violation of the United States export laws or regulations.": {
     "t": "10.3 輸出。本サービスは、米国輸出管理法の適用を受ける場合があり、また、他の国の輸出入規制の適用を受ける場合があります。お客様は、当社から取得した米国の技術データ、または当該データを利用した製品を、直接または間接を問わず、米国の輸出法令に違反して輸出、再輸出、または移転しないことに同意するものとします。",
     "src": "trp-machine"
   },
   "10.4 Disclosures. Company is located at the address in Section 10.8. If you are a California resident, you may report complaints to the Complaint Assistance Unit of the Division of Consumer Product of the California Department of Consumer Affairs by contacting them in writing at 400 R Street, Sacramento, CA 95814, or by telephone at (800) 952-5210.": {
-    "t": "10.4 開示会社は、第 10.8 項に記載された住所に所在します。お客様がカリフォルニア州在住の場合、カリフォルニア州消費者庁の消費者製品部門の苦情支援部門に、400 R Street, Sacramento, CA 95814に書面で、または(800) 952-5210に電話で連絡して、苦情を報告することができます。",
-    "src": "trp-machine"
+    "t": "10.4 開示。当社の所在地は、第10.8条に記載の住所です。お客様がカリフォルニア州の居住者である場合、カリフォルニア州消費者局消費者製品部の苦情支援課に対し、400 R Street, Sacramento, CA 95814宛ての書面、または電話（(800) 952-5210）で連絡することにより、苦情を申し立てることができます。",
+    "src": "machine"
   },
   "10.5 Electronic Communications. The communications between you and Company use electronic means, whether you use the Services or send us emails, or whether Company posts notices on the Site or App or communicates with you via email. For contractual purposes, you (a) consent to receive communications from Company in an electronic form; and (b) agree that all terms and conditions, agreements, notices, disclosures, and other communications that Company provides to you electronically satisfy any legal requirement that such communications would satisfy if it were be in a hardcopy writing. The foregoing does not affect your non-waivable rights.": {
-    "t": "10.5 電子的通信。お客様と当社の間の通信は、お客様がサービスを利用するか、当社に電子メールを送信するか、当社がサイトまたはAppに通知を掲載するか、または電子メールでお客様と通信するかどうかにかかわらず、電子的手段を用います。契約上、お客様は、(a)当社からの連絡を電子形式で受け取ることに同意し、(b)当社がお客様に電子的に提供するすべての条件、合意、通知、開示、その他の連絡が、当該連絡がハードコピー文書である場合に満たすであろう法的要件を満たすことに同意するものとします。上記は、お客様の放棄できない権利に影響を与えるものではありません。",
-    "src": "trp-machine"
+    "t": "10.5 電子的通信。お客様が本サービスを利用する場合や当社に電子メールを送信する場合、また当社が本サイトもしくは本アプリに通知を掲載する場合や電子メールでお客様と連絡する場合を問わず、お客様と当社との間の通信には電子的手段が用いられます。契約上の目的において、お客様は、(a) 当社からの通信を電子的形式で受け取ることに同意し、(b) 当社がお客様に電子的に提供するすべての条件、合意、通知、開示その他の通信が、書面（紙媒体）で行われた場合に満たすであろう法的要件を満たすことに同意するものとします。上記は、お客様の放棄できない権利に影響を与えるものではありません。",
+    "src": "machine"
   },
   "10.6 Entire Terms. These Terms constitute the entire agreement between you and us regarding the use of the Services. Our failure to exercise or enforce any right or provision of these Terms shall not operate as a waiver of such right or provision. The section titles in these Terms are for convenience only and have no legal or contractual effect. The word “including” means “including without limitation”. If any provision of these Terms is, for any reason, held to be invalid or unenforceable, the other provisions of these Terms will be unimpaired and the invalid or unenforceable provision will be deemed modified so that it is valid and enforceable to the maximum extent permitted by law. Your relationship to Company is that of an independent contractor, and neither party is an agent or partner of the other. These Terms, and your rights and obligations herein, may not be assigned, subcontracted, delegated, or otherwise transferred by you without Company’s prior written consent, and any attempted assignment, subcontract, delegation, or transfer in violation of the foregoing will be null and void. Company may freely assign these Terms. The terms and conditions set forth in these Terms shall be binding upon assignees.": {
-    "t": "10.6 完全なる条件。本規約は、本サービスの使用に関するお客様と当社との間の完全な合意を構成します。当社が本規約の権利または規定を行使または執行しなかったとしても、かかる権利または規定の放棄として機能しないものとします。本規約の条項名は便宜上のものであり、法的または契約上の効力を有しません。を含む」という言葉は、「制限なく含む」という意味です。本規約のいずれかの条項が何らかの理由で無効または執行不能とされた場合、本規約の他の条項は損なわれず、無効または執行不能な条項は、法律で認められる最大限の範囲で有効かつ執行可能となるよう修正されたものとみなされます。当社とお客様の関係は、独立した契約者であり、いずれの当事者も相手方の代理人またはパートナーではありません。これらの条件、およびここに記載されたお客様の権利と義務は、当社の事前の書面による同意なしに、お客様によって譲渡、下請け、委任、またはその他の方法で移転することはできません。上記に違反して試みられた譲渡、下請け、委任、または移転は、無効となります。当社は、本規約を自由に譲渡することができます。本規約に規定された条件は、譲受人に対して拘束力を持つものとします。",
-    "src": "trp-machine"
+    "t": "10.6 完全合意。本規約は、本サービスの利用に関するお客様と当社との間の完全な合意を構成します。当社が本規約に定める権利または規定を行使または執行しなかった場合でも、当該権利または規定を放棄したものとはみなされません。本規約の条項見出しは便宜上のものにすぎず、法的または契約上の効力を有しません。「含む」という語は、「含むが、これに限られない」ことを意味します。本規約のいずれかの規定が理由のいかんを問わず無効または執行不能と判断された場合でも、本規約の他の規定は影響を受けず、当該無効または執行不能な規定は、法律で認められる最大限の範囲で有効かつ執行可能となるよう修正されたものとみなされます。お客様と当社との関係は独立した契約者の関係であり、いずれの当事者も相手方の代理人またはパートナーではありません。本規約ならびに本規約に基づくお客様の権利および義務は、当社の事前の書面による同意なく、お客様が譲渡、下請け、委任その他の方法により移転することはできず、上記に違反してなされた譲渡、下請け、委任または移転の試みは無効とします。当社は本規約を自由に譲渡することができます。本規約に定める条件は、譲受人を拘束するものとします。",
+    "src": "machine"
   },
   "10.7 Copyright/Trademark Information. Copyright ©2022 Privategrity Corporation all rights reserved. All trademarks, logos and service marks (“Marks”) displayed on the Site are our property or the property of other third parties. You are not permitted to use these Marks without our prior written consent or the consent of such third party which may own the Marks.": {
-    "t": "10.7 著作権/商標情報。Copyright ©2022 Privategrity Corporation all rights reserved.本サイトに表示されるすべての商標、ロゴ、およびサービスマーク（以下、「マーク」）は、当社の財産または他の第三者の財産です。お客様は、当社の書面による事前の同意またはマークを所有する当該第三者の同意なしに、これらのマークを使用することは許可されません。",
-    "src": "trp-machine"
+    "t": "10.7 著作権／商標情報。Copyright ©2022 Privategrity Corporation all rights reserved. 本サイトに表示されるすべての商標、ロゴおよびサービスマーク（以下「マーク」といいます）は、当社または第三者の財産です。お客様は、当社の事前の書面による同意、または当該マークを所有する第三者の同意なく、これらのマークを使用することはできません。",
+    "src": "machine"
   },
   "10.7 Copyright/Trademark Information. Copyright ©2022 xx Foundation all rights reserved. All trademarks, logos and service marks (“Marks”) displayed on the Site are our property or the property of other third parties. You are not permitted to use these Marks without our prior written consent or the consent of such third party which may own the Marks.": {
-    "t": "10.7 著作権/商標情報。Copyright ©2022 xx Foundation all rights reserved.本サイトに表示されるすべての商標、ロゴ、サービスマーク（以下、「マーク」）は、当社の財産であるか、または他の第三者の財産であります。お客様は、当社の書面による事前の同意またはマークを所有する第三者の同意なしに、これらのマークを使用することを許可されません。",
-    "src": "trp-machine"
+    "t": "10.7 著作権／商標情報。Copyright ©2022 xx Foundation all rights reserved. 本サイトに表示されるすべての商標、ロゴおよびサービスマーク（以下「マーク」といいます）は、当社または第三者の財産です。お客様は、当社の事前の書面による同意、または当該マークを所有する第三者の同意なく、これらのマークを使用することはできません。",
+    "src": "machine"
   },
   "10.8 Contact Information:": {
     "t": "10.8 連絡先情報",
@@ -152,24 +152,24 @@
     "src": "trp-machine"
   },
   "2.2 Certain Restrictions. The rights granted to you in these Terms are subject to the following restrictions: (a) you shall not license, sell, rent, lease, transfer, assign, distribute, host, or otherwise commercially exploit the Services, whether in whole or in part, or any content displayed on the Services; (b) you shall not modify, make derivative works of, disassemble, reverse compile or reverse engineer any part of the Services; (c) you shall not access the Services in order to build a similar or competitive website, product, or service; and (d) except as expressly stated herein, no part of the Services may be copied, reproduced, distributed, republished, downloaded, displayed, posted or transmitted in any form or by any means without our prior written consent. Unless otherwise indicated, any future release, update, or other addition to functionality of the Services shall be subject to these Terms. All copyright and other proprietary notices on the Site or App (or on any content displayed on the Site or App) must be retained on all copies thereof.": {
-    "t": "2.2 特定の制限事項。本規約でお客様に付与された権利は、以下の制限の対象となります。(a) お客様は、本サービスの全部または一部、あるいは本サービスに表示されるコンテンツについて、ライセンス、販売、レンタル、リース、譲渡、割り当て、配布、ホスト、またはその他の商業的利用を行ってはならないものとします。(c) 類似または競合するウェブサイト、製品、またはサービスを構築するために本サービスにアクセスしないこと。 (d) ここに明示的に記載されている場合を除き、いかなる形式または手段によっても、当社の事前の書面による同意なしに本サービスの一部をコピー、複製、配布、再発行、ダウンロード、表示、掲示または転送してはならないものとします。別段の定めがない限り、本サービスの将来のリリース、アップデート、またはその他の機能追加は、本規約に従うものとします。本サイトまたは本アプリ（または本サイトまたは本アプリに表示されるコンテンツ）上のすべての著作権表示およびその他の所有権表示は、そのすべてのコピーに保持されなければなりません。",
-    "src": "trp-machine"
+    "t": "2.2 一定の制限。本規約によりお客様に付与される権利には、以下の制限が適用されます。(a) お客様は、本サービスの全部もしくは一部、または本サービス上に表示されるコンテンツについて、ライセンス供与、販売、賃貸、リース、移転、譲渡、配布、ホスティングその他の商業的利用を行わないものとします。(b) お客様は、本サービスのいかなる部分についても、改変、二次的著作物の作成、逆アセンブル、逆コンパイルまたはリバースエンジニアリングを行わないものとします。(c) お客様は、類似または競合するウェブサイト、製品またはサービスを構築する目的で本サービスにアクセスしないものとします。(d) 本規約に明示的に定める場合を除き、当社の事前の書面による同意なく、本サービスのいかなる部分も、いかなる形式または手段によっても、コピー、複製、配布、再公開、ダウンロード、表示、掲示または送信してはならないものとします。別段の表示がない限り、本サービスの将来のリリース、アップデートその他の機能追加には、本規約が適用されるものとします。本サイトまたは本アプリ（または本サイトもしくは本アプリ上に表示されるコンテンツ）上のすべての著作権表示その他の権利表示は、そのすべての複製物において保持されなければなりません。",
+    "src": "machine"
   },
   "2.3 Modification. Company reserves the right, at any time, to modify, suspend, or discontinue the Services (in whole or in part) with or without notice to you. You agree that Company will not be liable to you or to any third party for any modification, suspension, or discontinuation of the Services or any part thereof.": {
-    "t": "2.3 変更。当社は、いつでも、ユーザーへの通知の有無にかかわらず、本サービスを（全部または一部を）変更、停止または中止する権利を留保します。お客様は、本サービスまたはその一部の変更、停止、中止について、当社がお客様または第三者に対して責任を負わないことに同意するものとします。",
-    "src": "trp-machine"
+    "t": "2.3 変更。当社は、お客様への通知の有無にかかわらず、いつでも本サービスの全部または一部を変更、停止または終了する権利を留保します。お客様は、本サービスまたはその一部の変更、停止または終了について、当社がお客様または第三者に対して責任を負わないことに同意するものとします。",
+    "src": "machine"
   },
   "2.4 No Support or Maintenance. You acknowledge and agree that Company will have no obligation to provide you with any support or maintenance in connection with the Services.": {
     "t": "2.4 サポートまたはメンテナンスの不存在。お客様は、当社がお客様に対して本サービスに関連するいかなるサポートまたはメンテナンスを提供する義務もないことを認め、これに同意するものとします。",
     "src": "trp-machine"
   },
   "2.5 Ownership. Excluding any User Content that you may provide (as defined below), you acknowledge that all the intellectual property rights, including copyrights, patents, trade marks, and trade secrets, in the Services and their content are owned by Company or Company’s suppliers. Neither these Terms (nor your access to the Services) transfers to you or any third party any rights, title or interest in or to such intellectual property rights, except for the limited access rights expressly set forth in Section 2.1. Company and its suppliers reserve all rights not granted in these Terms. There are no implied licenses granted under these Terms.": {
-    "t": "2.5 所有権。ユーザーが提供するユーザーコンテンツ（以下に定義）を除き、本サービスおよびそのコンテンツの著作権、特許、商標、企業秘密などのすべての知的財産権は、当社または当社のサプライヤーが所有していることをユーザーは認めます。本規約（および本サービスへのアクセス）は、第2条1項に明示的に規定された限定的なアクセス権を除き、かかる知的財産権に対するいかなる権利、権原または利益も、ユーザーまたはいかなる第三者にも譲渡されるものではありません。当社およびそのサプライヤーは、本規約で付与されていないすべての権利を留保します。本規約に基づき許諾される黙示的なライセンスはありません。",
-    "src": "trp-machine"
+    "t": "2.5 所有権。お客様が提供するユーザーコンテンツ（以下に定義します）を除き、お客様は、本サービスおよびそのコンテンツに関する著作権、特許、商標、営業秘密を含むすべての知的財産権が、当社または当社のサプライヤーに帰属することを認めます。本規約（およびお客様による本サービスへのアクセス）は、第2.1条に明示的に定める限定的なアクセス権を除き、かかる知的財産権に関するいかなる権利、権原または利益も、お客様または第三者に移転するものではありません。当社およびそのサプライヤーは、本規約で許諾されていないすべての権利を留保します。本規約に基づいて黙示的に許諾されるライセンスはありません。",
+    "src": "machine"
   },
   "2.5 Ownership. Excluding any User Content that you may provide (as defined below), you acknowledge that all the intellectual property rights, including copyrights, patents, trademarks, and trade secrets, in the Services and their content are owned by Company or Company’s suppliers. Neither these Terms (nor your access to the Services) transfers to you or any third party any rights, title or interest in or to such intellectual property rights, except for the limited access rights expressly set forth in Section 2.1. Company and its suppliers reserve all rights not granted in these Terms. There are no implied licenses granted under these Terms.": {
-    "t": "2.5 所有権。ユーザーが提供するユーザーコンテンツ（以下に定義）を除き、本サービスおよびそのコンテンツの著作権、特許、商標、企業秘密などのすべての知的財産権は、当社または当社のサプライヤーが所有していることをユーザーは認めます。本規約（および本サービスへのアクセス）は、第2条1項に明示的に規定された限定的なアクセス権を除き、かかる知的財産権に対するいかなる権利、権原または利益も、お客様またはいかなる第三者にも譲渡されるものではありません。当社およびそのサプライヤーは、本規約で付与されていないすべての権利を留保します。本規約に基づき許諾される黙示的なライセンスはありません。",
-    "src": "trp-machine"
+    "t": "2.5 所有権。お客様が提供するユーザーコンテンツ（以下に定義します）を除き、お客様は、本サービスおよびそのコンテンツに関する著作権、特許、商標、営業秘密を含むすべての知的財産権が、当社または当社のサプライヤーに帰属することを認めます。本規約（およびお客様による本サービスへのアクセス）は、第2.1条に明示的に定める限定的なアクセス権を除き、かかる知的財産権に関するいかなる権利、権原または利益も、お客様または第三者に移転するものではありません。当社およびそのサプライヤーは、本規約で許諾されていないすべての権利を留保します。本規約に基づいて黙示的に許諾されるライセンスはありません。",
+    "src": "machine"
   },
   "2024 xx Grants Applications are Live!": {
     "t": "2024年xx助成金の申請受付を開始！",
@@ -188,56 +188,56 @@
     "src": "trp-machine"
   },
   "3.1 User Content. “User Content” means any and all information and content that a user submits to, or uses with, the Services (e.g., content in the user’s profile or postings). You are solely responsible for your User Content. You assume all risks associated with use of your User Content, including any reliance on its accuracy, completeness or usefulness by others, or any disclosure of your User Content that personally identifies you or any third party. You hereby represent and warrant that your User Content does not violate our Acceptable Use Policy (defined in Section 3.3). You may not represent or imply to others that your User Content is in any way provided, sponsored or endorsed by Company. Because you alone are responsible for your User Content, you may expose yourself to liability if, for example, your User Content violates the Acceptable Use Policy. Company is not obligated to backup any User Content, and your User Content may be deleted at any time without prior notice. You are solely responsible for creating and maintaining your own backup copies of your User Content if you desire.": {
-    "t": "3.1 ユーザーコンテンツ。「ユーザーコンテンツ」とは、ユーザーが本サービスに提出する、または本サービスとともに使用するあらゆる情報およびコンテンツ（ユーザーのプロフィールや投稿に含まれるコンテンツなど）を意味します。ユーザーは、ユーザーコンテンツについて単独で責任を負うものとします。お客様は、ユーザーコンテンツの正確性、完全性、有用性に対する他者からの信頼、またはお客様もしくは第三者を個人的に特定するユーザーコンテンツの開示を含め、ユーザーコンテンツの使用に関連するすべてのリスクを負うものとします。お客様は、ここに、お客様のユーザーコンテンツが当社の利用規定（第3.3条に定義）に違反しないことを表明し、保証するものとします。お客様は、お客様のユーザーコンテンツが、いかなる形であれ、当社が提供、後援、または推奨するものであることを他者に表明したり、示唆したりしてはなりません。あなたのユーザーコンテンツはあなた自身が責任を負うため、例えば、あなたのユーザーコンテンツが利用規定に違反した場合、あなたは責任を問われる可能性があります。当社はユーザーコンテンツをバックアップする義務はなく、ユーザーコンテンツは事前の通知なしにいつでも削除される可能性があります。お客様は、ご自分のユーザーコンテンツのバックアップコピーを作成し、維持する責任を負うものとします。",
-    "src": "trp-machine"
+    "t": "3.1 ユーザーコンテンツ。「ユーザーコンテンツ」とは、ユーザーが本サービスに提出し、または本サービスとともに使用するあらゆる情報およびコンテンツ（例：ユーザーのプロフィールや投稿のコンテンツ）を意味します。お客様は、お客様のユーザーコンテンツについて単独で責任を負います。お客様は、他者がその正確性、完全性もしくは有用性に依拠すること、またはお客様もしくは第三者を個人として特定し得るお客様のユーザーコンテンツが開示されることを含め、お客様のユーザーコンテンツの利用に伴うすべてのリスクを負うものとします。お客様は、お客様のユーザーコンテンツが当社の利用規定（第3.3条に定義します）に違反しないことを、ここに表明し、保証します。お客様は、お客様のユーザーコンテンツが何らかの形で当社によって提供、後援または推奨されたものであると、他者に表明し、または示唆してはなりません。お客様のユーザーコンテンツについてはお客様のみが責任を負うため、例えばお客様のユーザーコンテンツが利用規定に違反した場合、お客様が責任を問われる可能性があります。当社はユーザーコンテンツをバックアップする義務を負わず、お客様のユーザーコンテンツは事前の通知なくいつでも削除される可能性があります。お客様が希望される場合、お客様のユーザーコンテンツのバックアップコピーの作成および維持については、お客様のみが責任を負います。",
+    "src": "machine"
   },
   "3.1 User Content. “User Content” means any and all information and content that a user submits to, or uses with, the Services (e.g., content in the user’s profile or postings). You are solely responsible for your User Content. You assume all risks associated with use of your User Content, including any reliance on its accuracy, completeness, originality, ownership or usefulness by others, or any disclosure of your User Content that personally identifies you or any third party. You hereby represent and warrant that your User Content does not violate our Acceptable Use Policy (defined in Section 3.3). You may not represent or imply to others that your User Content is in any way provided, sponsored or endorsed by Company. Because you alone are responsible for your User Content, you may expose yourself to liability if, for example, your User Content violates the Acceptable Use Policy or a third party’s intellectual property rights. Company is not obligated to backup any User Content, and your User Content may be deleted at any time without prior notice. You are solely responsible for creating and maintaining your own backup copies of your User Content if you desire.": {
-    "t": "3.1 ユーザーコンテンツ。「ユーザーコンテンツ」とは、ユーザーが本サービスに提出する、または本サービスとともに使用するあらゆる情報およびコンテンツ（ユーザーのプロフィールや投稿に含まれるコンテンツなど）を意味します。ユーザーは、ユーザーコンテンツについて単独で責任を負うものとします。お客様は、ユーザーコンテンツの正確性、完全性、独創性、所有権、または他者による有用性への信頼、あるいはお客様または第三者を個人的に特定するユーザーコンテンツの開示を含め、ユーザーコンテンツの使用に関連するすべてのリスクを引き受けるものとします。お客様は、ここに、お客様のユーザーコンテンツが当社の利用規定（第3.3条に定義）に違反しないことを表明し、保証するものとします。お客様は、お客様のユーザーコンテンツが、いかなる形であれ、当社が提供、後援または保証していることを他者に表明または示唆することはできません。あなたのユーザーコンテンツはあなた自身が責任を負うため、例えば、あなたのユーザーコンテンツが利用規定または第三者の知的財産権に違反した場合、あなたは責任を負う可能性があります。当社はユーザーコンテンツをバックアップする義務はなく、ユーザーコンテンツは事前の通知なしにいつでも削除される可能性があります。お客様が希望される場合、お客様はご自身の責任において、ユーザーコンテンツのバックアップコピーを作成し、維持するものとします。",
-    "src": "trp-machine"
+    "t": "3.1 ユーザーコンテンツ。「ユーザーコンテンツ」とは、ユーザーが本サービスに提出し、または本サービスとともに使用するあらゆる情報およびコンテンツ（例：ユーザーのプロフィールや投稿のコンテンツ）を意味します。お客様は、お客様のユーザーコンテンツについて単独で責任を負います。お客様は、他者がその正確性、完全性、独自性、所有権もしくは有用性に依拠すること、またはお客様もしくは第三者を個人として特定し得るお客様のユーザーコンテンツが開示されることを含め、お客様のユーザーコンテンツの利用に伴うすべてのリスクを負うものとします。お客様は、お客様のユーザーコンテンツが当社の利用規定（第3.3条に定義します）に違反しないことを、ここに表明し、保証します。お客様は、お客様のユーザーコンテンツが何らかの形で当社によって提供、後援または推奨されたものであると、他者に表明し、または示唆してはなりません。お客様のユーザーコンテンツについてはお客様のみが責任を負うため、例えばお客様のユーザーコンテンツが利用規定または第三者の知的財産権を侵害した場合、お客様が責任を問われる可能性があります。当社はユーザーコンテンツをバックアップする義務を負わず、お客様のユーザーコンテンツは事前の通知なくいつでも削除される可能性があります。お客様が希望される場合、お客様のユーザーコンテンツのバックアップコピーの作成および維持については、お客様のみが責任を負います。",
+    "src": "machine"
   },
   "3.2 License. You hereby grant (and you represent and warrant that you have the right to grant) to Company an irrevocable, nonexclusive, royalty-free and fully paid, worldwide license to reproduce, distribute, publicly display and perform, prepare derivative works of, incorporate into other works, and otherwise use and exploit your User Content, and to grant sublicenses of the foregoing rights, solely for the purposes of including your User Content in the Services. You hereby irrevocably waive (and agree to cause to be waived) any claims and assertions of moral rights or attribution with respect to your User Content.": {
     "t": "3.2 ライセンス。お客様は、本サービスにお客様のユーザーコンテンツを含める目的に限り、当社に対し、お客様のユーザーコンテンツの複製、配布、公開、上演、派生物の作成、他の作品への組込み、その他の使用および利用、ならびに前述の権利のサブライセンスを許諾する取消不能、非独占、ロイヤリティフリー、全額支払済みの世界的ライセンスを、ここに許諾（およびお客様が権利を有することを表明し保証）するものとします。お客様は、本契約により、お客様のユーザーコンテンツに関する著作者人格権または帰属請求権を取消不能で放棄する（また、放棄させることに同意する）ものとします。",
     "src": "trp-machine"
   },
   "3.3 Acceptable Use Policy. The following terms constitute our “Acceptable Use Policy”:": {
-    "t": "3.3 受諾可能な使用に関する方針以下の条項は、当社の「利用規定」を構成します。",
-    "src": "trp-machine"
+    "t": "3.3 利用規定。以下の条項は、当社の「利用規定」を構成します：",
+    "src": "machine"
   },
   "3.4 Enforcement. We reserve the right (but have no obligation) to review any User Content, and to investigate and/or take appropriate action against you in our sole discretion if you violate the Acceptable Use Policy or any other provision of these Terms or otherwise create liability for us or any other person. Such action may include removing or modifying your User Content, terminating your Account in accordance with Section 8, and/or reporting you to law enforcement authorities.": {
-    "t": "3.4 強制執行。当社は、お客様が利用規定または本規約のその他の規定に違反した場合、あるいは当社またはその他の人物に責任を生じさせた場合、当社の単独の裁量により、あらゆるユーザーコンテンツを確認し、お客様に対して調査および／または適切な措置を取る権利（ただし義務は負わない）を留保します。このような措置には、あなたのユーザーコンテンツを削除または修正すること、第8条に従ってあなたのアカウントを終了させること、および/またはあなたを法執行当局に報告することが含まれます。",
-    "src": "trp-machine"
+    "t": "3.4 執行。当社は、ユーザーコンテンツを審査する権利（ただし義務ではありません）を留保します。また、お客様が利用規定もしくは本規約のその他の規定に違反した場合、またはその他当社もしくは第三者に責任を生じさせた場合には、当社の単独の裁量により、お客様について調査し、および／またはお客様に対して適切な措置を講じる権利（ただし義務ではありません）を留保します。かかる措置には、お客様のユーザーコンテンツの削除もしくは修正、第8条に従ったお客様のアカウントの終了、および／またはお客様の法執行機関への通報が含まれることがあります。",
+    "src": "machine"
   },
   "3.5 Feedback. If you provide Company with any feedback or suggestions regarding the Services (“Feedback”), you hereby assign to Company all rights in such Feedback and agree that Company shall have the right to use and fully exploit such Feedback and related information in any manner it deems appropriate. Company will treat any Feedback you provide to Company as non-confidential and non-proprietary. You agree that you will not submit to Company any information or ideas that you consider to be confidential or proprietary.": {
-    "t": "3.5 フィードバック。お客様が当社にサービスに関するフィードバックまたは提案（以下「フィードバック」）を提供した場合、お客様は本契約により、当該フィードバックに関するすべての権利を当社に譲渡し、当社が適切と考える方法で当該フィードバックおよび関連情報を使用し、完全に利用する権利を有することに同意するものとします。当社は、お客様が当社に提供するすべてのフィードバックを非機密情報および非専売情報として取り扱います。お客様は、秘密情報または専有情報であるとみなされる情報またはアイデアを当社に提出しないことに同意するものとします。",
-    "src": "trp-machine"
+    "t": "3.5 フィードバック。お客様が本サービスに関するフィードバックまたは提案（以下「フィードバック」といいます）を当社に提供した場合、お客様は、当該フィードバックに関するすべての権利をここに当社に譲渡し、当社が適切と考えるあらゆる方法で当該フィードバックおよび関連情報を使用し、全面的に利用する権利を有することに同意するものとします。当社は、お客様が当社に提供するフィードバックを、機密情報ではなく、専有情報でもないものとして取り扱います。お客様は、お客様が機密または専有であると考える情報やアイデアを当社に提出しないことに同意するものとします。",
+    "src": "machine"
   },
   "4. Indemnification. You agree to indemnify and hold Company (and its officers, employees, and agents) harmless, including costs and attorneys’ fees, from any claim or demand made by any third party due to or arising out of (a) your use of the Services, (b) your violation of these Terms, (c) your violation of applicable laws or regulations or (d) your User Content. Company reserves the right, at your expense, to assume the exclusive defense and control of any matter for which you are required to indemnify us, and you agree to cooperate with our defense of these claims. You agree not to settle any matter pertaining to your use of the Services without the prior written consent of Company. Company will use reasonable efforts to notify you of any such claim, action or proceeding upon becoming aware of it.": {
-    "t": "4.補償お客様は、(a) お客様による本サービスの利用、(b) お客様による本規約の違反、(c) お客様による適用法令の違反、または (d) お客様のユーザーコンテンツに起因する第三者からの請求または要求について、費用および弁護士費用を含めて当社（およびその役員、社員、エージェント）に補償し免責させることに合意するものとします。当社は、お客様が当社に補償する必要がある事項について、お客様の費用負担で、排他的に防御および管理する権利を留保し、お客様は、これらの請求に対する当社の防御に協力することに同意します。お客様は、当社の書面による事前の同意なしに、お客様の本サービスの使用に関連するいかなる事柄も解決しないことに同意するものとします。当社は、そのような請求、訴訟、または訴訟手続を知った場合、お客様に通知するよう合理的な努力を払います。",
-    "src": "trp-machine"
+    "t": "4.補償。お客様は、(a) お客様による本サービスの利用、(b) お客様による本規約の違反、(c) お客様による適用法令の違反、または (d) お客様のユーザーコンテンツに起因または関連して第三者が行ういかなる請求または要求についても、費用および弁護士費用を含め、当社（ならびにその役員、従業員および代理人）を補償し、免責することに同意するものとします。当社は、お客様が当社を補償すべき事項について、お客様の費用負担により、独占的に防御および管理を行う権利を留保し、お客様は、これらの請求に対する当社の防御に協力することに同意するものとします。お客様は、当社の事前の書面による同意なく、お客様による本サービスの利用に関するいかなる事項についても和解しないことに同意するものとします。当社は、かかる請求、訴訟または手続きを知った場合、合理的な努力を払ってお客様に通知します。",
+    "src": "machine"
   },
   "4. sufficient information to permit us to locate such material;": {
     "t": "4. 当社が当該素材を特定することを可能にする十分な情報。",
     "src": "trp-machine"
   },
   "5. Third-Party Links & Ads; Other Users": {
-    "t": "5.第三者のリンクと広告、他のユーザー",
-    "src": "trp-machine"
+    "t": "5.第三者リンク・広告、他のユーザー",
+    "src": "machine"
   },
   "5. your address, telephone number, and e-mail address;": {
-    "t": "5.お客様の住所、電話番号、電子メールアドレス。",
-    "src": "trp-machine"
+    "t": "5. お客様の住所、電話番号および電子メールアドレス。",
+    "src": "machine"
   },
   "5.1 Third-Party Links & Ads. The Services may contain links to third-party websites and services, and/or display advertisements for third parties (collectively, “Third-Party Links & Ads”). Such Third-Party Links & Ads are not under the control of Company, and Company is not responsible for any Third-Party Links & Ads. Company provides access to these Third-Party Links & Ads only as a convenience to you, and does not review, approve, monitor, endorse, warrant, or make any representations with respect to Third-Party Links & Ads. You use all Third-Party Links & Ads at your own risk, and should apply a suitable level of caution and discretion in doing so. When you click on any of the Third-Party Links & Ads, the applicable third party’s terms and policies apply, including the third party’s privacy and data gathering practices. You should make whatever investigation you feel necessary or appropriate before proceeding with any transaction in connection with such Third-Party Links & Ads.": {
-    "t": "5.1 第三者のリンクと広告。本サービスには、第三者のウェブサイトやサービスへのリンク、および/または第三者の広告（以下、総称して「第三者リンク＆広告」）が含まれる場合があります。このような第三者のリンクと広告は、当社の管理下にはなく、当社はいかなる第三者のリンクと広告に対しても責任を負いません。当社は、お客様の便宜のためにこれらの第三者リンク及び広告へのアクセスを提供するものであり、第三者リンク及び広告について検討、承認、監視、支持、保証、または表明を行うものではありません。お客様は、ご自身の責任において、すべての第三者リンク及び広告を利用するものとし、その際には適切なレベルの注意と裁量を適用する必要があります。お客様が第三者のリンク及び広告をクリックした場合、第三者のプライバシー及びデータ収集方法を含む、該当する第三者の条件及び方針が適用されます。お客様は、当該第三者リンク及び広告に関連して何らかの取引を行う前に、必要または適切と思われるあらゆる調査を行う必要があります。",
-    "src": "trp-machine"
+    "t": "5.1 第三者リンク・広告。本サービスには、第三者のウェブサイトおよびサービスへのリンクが含まれ、および／または第三者の広告が表示される場合があります（以下、総称して「第三者リンク・広告」といいます）。第三者リンク・広告は当社の管理下にはなく、当社はいかなる第三者リンク・広告についても責任を負いません。当社は、お客様の便宜のためにのみ第三者リンク・広告へのアクセスを提供するものであり、第三者リンク・広告について、審査、承認、監視、推奨、保証または表明を一切行いません。お客様は、すべての第三者リンク・広告をご自身の責任において利用するものとし、その際には適切な注意と判断をもって行う必要があります。お客様が第三者リンク・広告をクリックした場合、当該第三者のプライバシーおよびデータ収集に関する慣行を含め、当該第三者の規約およびポリシーが適用されます。お客様は、第三者リンク・広告に関連する取引を進める前に、必要または適切と考える調査を行ってください。",
+    "src": "machine"
   },
   "5.2 Other Users. Each user of the Services is solely responsible for any and all of its own User Content. Because we do not control User Content, you acknowledge and agree that we are not responsible for any User Content, whether provided by you or by others. We make no guarantees regarding the accuracy, currency, suitability, or quality of any User Content. Your interactions with other users of the Services are solely between you and such users. You agree that Company will not be responsible for any loss or damage incurred as the result of any such interactions. If there is a dispute between you and any other user of the Services, we are under no obligation to become involved.": {
-    "t": "5.2 他のユーザー本サービスの各ユーザーは、自身のユーザーコンテンツについて単独で責任を負うものとします。当社はユーザーコンテンツを管理しないため、お客様は、お客様が提供したものであれ、他者が提供したものであれ、当社がユーザーコンテンツに対して責任を負わないことを認め、これに同意するものとします。当社は、ユーザーコンテンツの正確性、最新性、適合性、または品質について、いかなる保証も行いません。本サービスの他のユーザーとのやりとりは、お客様と当該ユーザーとの間でのみ行われるものとします。お客様は、かかる交流の結果生じたいかなる損失または損害についても、当社が責任を負わないことに同意するものとします。本サービスの他のユーザーとの間で紛争が発生した場合、当社はこれに関与する義務を負わないものとします。",
-    "src": "trp-machine"
+    "t": "5.2 他のユーザー。本サービスの各ユーザーは、自らのユーザーコンテンツのすべてについて単独で責任を負います。当社はユーザーコンテンツを管理していないため、お客様は、お客様が提供したものか他者が提供したものかを問わず、当社がいかなるユーザーコンテンツについても責任を負わないことを認め、これに同意するものとします。当社は、ユーザーコンテンツの正確性、最新性、適合性または品質について、いかなる保証も行いません。お客様と本サービスの他のユーザーとのやり取りは、お客様と当該ユーザーとの間でのみ行われるものです。お客様は、かかるやり取りの結果として生じたいかなる損失または損害についても、当社が責任を負わないことに同意するものとします。お客様と本サービスの他のユーザーとの間に紛争が生じた場合でも、当社はこれに関与する義務を負いません。",
+    "src": "machine"
   },
   "5.3 Release. You hereby release and forever discharge the Company (and our officers, employees, agents, successors, and assigns) from, and hereby waive and relinquish, each and every past, present and future dispute, claim, controversy, demand, right, obligation, liability, action and cause of action of every kind and nature (including personal injuries, death, and property damage), that has arisen or arises directly or indirectly out of, or that relates directly or indirectly to, the Services (including any interactions with, or act or omission of, other Services users or any Third-Party Links & Ads). IF YOU ARE A CALIFORNIA RESIDENT, YOU HEREBY WAIVE CALIFORNIA CIVIL CODE SECTION 1542 IN CONNECTION WITH THE FOREGOING, WHICH STATES: “A GENERAL RELEASE DOES NOT EXTEND TO CLAIMS THAT THE CREDITOR OR RELEASING PARTY DOES NOT KNOW OR SUSPECT TO EXIST IN HIS OR HER FAVOR AT THE TIME OF EXECUTING THE RELEASE, AND THAT IF KNOWN BY HIM OR HER WOULD HAVE MATERIALLY AFFECTED HIS OR HER SETTLEMENT WITH THE DEBTOR OR RELEASED PARTY.”": {
-    "t": "5.3 解放。お客様は、過去、現在、未来のあらゆる紛争、請求、論争、要求、権利、義務、責任を、当社（および当社の役員、従業員、代理人、後継者、譲受人）から解放し、永遠に放棄するものとします。本サービス（他のサービス利用者または第三者のリンクおよび広告との相互作用、作為または不作為を含む）に直接または間接的に関連して発生した、あらゆる種類および性質の訴訟（人身傷害、死亡、物的損害を含む）を、過去、現在および将来にわたって放棄するものとします。お客様がカリフォルニア州居住者である場合、お客様は上記に関し、カリフォルニア州民法1542条を放棄するものとします（同条は次のように規定しています）。「一般的な権利放棄は、債権者または解放当事者が権利放棄の実行時に自己に有利に働くことを知らず、または疑わず、もし知っていれば債務者または解放当事者との和解に重大な影響を及ぼしたであろう請求には適用されない。",
-    "src": "trp-machine"
+    "t": "5.3 権利放棄。お客様は、本サービス（本サービスの他のユーザーもしくは第三者リンク・広告とのやり取り、またはそれらの作為もしくは不作為を含みます）に直接もしくは間接的に起因し、または直接もしくは間接的に関連して、既に生じたか今後生じるかを問わず、過去、現在および将来のあらゆる種類および性質の紛争、請求、論争、要求、権利、義務、責任、訴訟および訴因（人身傷害、死亡および財産的損害を含みます）について、当社（ならびに当社の役員、従業員、代理人、承継人および譲受人）を免責し、永久に解放するとともに、これらをここに放棄します。お客様がカリフォルニア州の居住者である場合、お客様は、上記に関連して、カリフォルニア州民法第1542条の適用を放棄します。同条は次のように規定しています：「一般的権利放棄は、債権者または権利を放棄する当事者が、権利放棄の実行時に自己に有利に存在することを知らず、または疑っていない請求であって、それを知っていれば債務者または権利放棄を受ける当事者との和解に重大な影響を与えたであろうものには及ばない。」",
+    "src": "machine"
   },
   "50% will be awarded at completion with each milestone awarding an equal share of the remaining 50%": {
     "t": "完成時に50%が授与され、各マイルストーンで残りの50%が等しく授与されます。",
@@ -248,16 +248,16 @@
     "src": "trp-machine"
   },
   "6. a statement that you have a good faith belief that use of the objectionable material is not authorized by the copyright owner, its agent, or under the law; and": {
-    "t": "6. 不快な素材の使用は、著作権者、その代理人、または法律の下で許可されていないことを誠実に信じる旨の声明。",
-    "src": "trp-machine"
+    "t": "6. 問題となっている素材の使用が、著作権者、その代理人または法律によって許可されていないと誠実に信じている旨の陳述。および",
+    "src": "machine"
   },
   "7. Limitation on Liability": {
     "t": "7.責任の制限",
     "src": "trp-machine"
   },
   "7. a statement that the information in the notification is accurate, and under penalty of perjury, that you are either the owner of the copyright that has allegedly been infringed or that you are authorized to act on behalf of the copyright owner.": {
-    "t": "7. 通知に記載された情報が正確であり、偽証罪に問われることを前提に、あなたが侵害されたとされる著作権の所有者であるか、または著作権所有者の代理として行動することを承認されているという陳述書。",
-    "src": "trp-machine"
+    "t": "7. 通知に記載された情報が正確であること、および偽証罪の制裁の下で、お客様が侵害されたとされる著作権の所有者であるか、または著作権者に代わって行動する権限を有することの陳述。",
+    "src": "machine"
   },
   "8. Term and Termination. Subject to this Section, these Terms will remain in full force and effect while you use the Services. We may suspend or terminate your rights to use the Services (including your Account) at any time for any reason at our sole discretion, including for any use of the Services in violation of these Terms. Upon termination of your rights under these Terms, your Account and right to access and use the Services will terminate immediately. You understand that any termination of your Account may involve deletion of your User Content associated with your Account from our live databases. Company will not have any liability whatsoever to you for any termination of your rights under these Terms, including for termination of your Account or deletion of your User Content. Even after your rights under these Terms are terminated, the following provisions of these Terms will remain in effect: Sections 2.2 through 2.5, Section 3 and Sections 4 through 10.": {
     "t": "8.期間と終了。本条に従って、本規約は、お客様が本サービスを使用している間、完全に効力を持ち続けるものとします。当社は、本規約に違反した本サービスの利用を含め、当社の単独の裁量により、理由の如何を問わず、いつでもお客様の本サービス（お客様のアカウントを含みます）を利用する権利を停止または終了させることができるものとします。本規約に基づくお客様の権利が終了した場合、お客様のアカウントおよび本サービスにアクセスし使用する権利は直ちに終了します。お客様は、お客様のアカウントの終了に伴い、お客様のアカウントに関連するユーザーコンテンツが当社のライブデータベースから削除される場合があることを理解するものとします。当社は、お客様のアカウントの終了またはお客様のユーザーコンテンツの削除を含む、本規約に基づくお客様の権利の終了について、お客様に対していかなる責任も負わないものとします。本規約に基づくお客様の権利が終了した後でも、本規約の以下の条項は有効に存続します。第2.2条から第2.5条、第3条および第4条から第10条。",
@@ -316,8 +316,8 @@
     "src": "trp-machine"
   },
   "A new user discovery protocol that minimizes information disclosed to the system in anonymous communication systems.": {
-    "t": "匿名通信システムにおいて、システムに開示される情報を最小化する新しいユーザ発見プロトコル。",
-    "src": "trp-machine"
+    "t": "匿名通信システムにおいて、システムに開示される情報を最小限に抑える新しいユーザー探索プロトコル。",
+    "src": "machine"
   },
   "A quantum leap in connection": {
     "t": "つながりの飛躍的な進化",
@@ -360,28 +360,28 @@
     "src": "machine"
   },
   "All interested developers are welcome to apply for one of these grants.": {
-    "t": "ご興味のある開発者の方は、ぜひこの補助金にご応募ください。",
-    "src": "trp-machine"
+    "t": "関心のある開発者の皆さまは、どなたでもこれらの助成金にご応募いただけます。",
+    "src": "machine"
   },
   "All interested developers are welcome to apply for one of these grants. To assist with the application process, the Elixxir Team has prepared the <1>xxDK</1>, a <2>sample iOS app</2> (showing off shielded help) which talks to two types of sample servers (<3>Standard Connection</3> and <4>Restlike</4>)well as <5>documentation on iOS implementations</5>, and <6>documentation on server implementations</6> - with more coming.": {
     "t": "関心のある開発者の皆様は、どなたでもこれらの助成金に応募できます。申請プロセスを支援するため、Elixxirチームは<1>xxDK</1>、二種類のサンプルサーバー（<3>Standard Connection</3>と<4>Restlike</4>）と通信する<2>サンプルiOSアプリ</2>（シールドされたヘルプ機能を紹介するもの）、さらに<5>iOS実装に関するドキュメント</5>と<6>サーバー実装に関するドキュメント</6>を用意しました。今後さらに追加される予定です。",
     "src": "machine"
   },
   "Applicants may suggest alternate schedules but should be prepared to provide reasoning for their schedules. All coins will be awarded with a 1 year lockup.": {
-    "t": "応募者は、別のスケジュールを提案することができますが、その理由を説明できるように準備しておく必要があります。 すべてのコインは1年間有効です。",
-    "src": "trp-machine"
+    "t": "申請者は別のスケジュールを提案することもできますが、その理由を説明できるよう準備しておく必要があります。すべてのコインは1年間のロックアップ付きで支給されます。",
+    "src": "machine"
   },
   "Applicants may suggest alternate schedules but should be prepared to provide reasoning for their schedules. All coins will be awarded with lockups (details to be determined by the foundation based on context of the project.).": {
-    "t": "応募者は、代替スケジュールを提案することができるが、そのスケジュールの理由を説明できるように準備しておくこと。 すべてのコインはロックアップ付きで授与される（詳細はプロジェクトの状況に応じて財団が決定する）。",
-    "src": "trp-machine"
+    "t": "申請者は別のスケジュールを提案することもできますが、その理由を説明できるよう準備しておく必要があります。すべてのコインはロックアップ付きで支給されます（詳細は、プロジェクトの状況に基づいて当財団が決定します）。",
+    "src": "machine"
   },
   "Applicants should, in general, follow the provided google form application format, but may attempt to go off script in order to best convey their proposal - including diagrams, graphs, survey data, and potentially code examples or pseudocode.": {
     "t": "申請者は原則として、所定のGoogleフォームの申請形式に従ってください。ただし、提案内容を最もよく伝えるために、図表、グラフ、調査データ、場合によってはコード例や疑似コードを含めるなど、形式にとらわれない申請を行うこともできます。",
     "src": "machine"
   },
   "Applicants should, in general, follow the provided templates, but feel free to go off script in order to best convey the proposal - including diagrams, graphs, survey data, and potentially code examples or pseudocode": {
-    "t": "図、グラフ、調査データ、コード例や擬似コードなど、提案内容を伝えるために自由な発想で作成してください。",
-    "src": "trp-machine"
+    "t": "申請者は原則として所定のテンプレートに従ってください。ただし、提案内容を最もよく伝えるためであれば、図、グラフ、調査データ、場合によってはコード例や擬似コードを含めるなど、テンプレートにとらわれずに作成していただいて構いません",
+    "src": "machine"
   },
   "Application Details": {
     "t": "申請の詳細",
@@ -424,12 +424,12 @@
     "src": "machine"
   },
   "Be part of a community dedicated to private and secure communication for all. The xx movement is a diverse group of people from around the globe that care about protecting personal data from bad actors. Together, we can support a world where privacy is an inalienable right for everyone.": {
-    "t": "すべての人のためのプライベートで安全なコミュニケーションに特化したコミュニティの一員になりませんか。xx運動は、個人情報を悪意ある者から保護することに関心を持つ、世界中の多様な人々の集まりです。私たちは、プライバシーがすべての人にとって不可侵の権利である世界を一緒にサポートすることができます。",
-    "src": "trp-machine"
+    "t": "すべての人のためのプライベートで安全なコミュニケーションに取り組むコミュニティの一員になりませんか。xxムーブメントは、個人データを悪意ある者から守ることを大切に考える、世界中の多様な人々の集まりです。力を合わせれば、プライバシーがすべての人にとって不可侵の権利である世界を支えることができます。",
+    "src": "machine"
   },
   "Be part of the digital sovereignty revolution,": {
-    "t": "デジタル主権革命の一翼を担おう、",
-    "src": "trp-machine"
+    "t": "デジタル主権革命の一翼を担いましょう、",
+    "src": "machine"
   },
   "Blog": {
     "t": "ブログ",
@@ -460,8 +460,8 @@
     "src": "trp-machine"
   },
   "Company respects the intellectual property of others and asks that users of our Services do the same. In connection with our Services, we have adopted and implemented a policy respecting copyright law that provides for the removal of any infringing materials and for the termination, in appropriate circumstances, of users of our online Services who are repeat infringers of intellectual property rights, including copyrights. If you believe that one of our users is, through the use of our Services, unlawfully infringing the copyright(s) in a work, and wish to have the allegedly infringing material removed, the following information in the form of a written notification (pursuant to 17 U.S.C. § 512(c)) must be provided to our designated Copyright Agent:": {
-    "t": "当社は、他者の知的財産を尊重し、当社のサービスのユーザーにも同様のことを求めます。当社のサービスに関連して、当社は、著作権を含む知的財産権の侵害を繰り返す当社のオンラインサービスのユーザーに対して、適切な状況において、侵害するあらゆる素材の削除および解雇を規定する著作権法を尊重する方針を採用し、実施しています。あなたが、当社のユーザーの一人が、当社のサービスの使用を通じて、ある作品の著作権を違法に侵害していると確信し、侵害とされる素材を削除することを希望する場合、書面による通知（17 U.S.C. § 512（c）に準拠）の形で次の情報を当社の指定著作権エージェントに提供しなければなりません。",
-    "src": "trp-machine"
+    "t": "当社は他者の知的財産を尊重し、本サービスのユーザーにも同様に尊重することを求めます。当社は、本サービスに関して、著作権法を尊重する方針を採用・実施しています。この方針は、侵害する素材の削除、および適切な状況においては、著作権を含む知的財産権を繰り返し侵害する当社オンラインサービスのユーザーのアカウントの終了について定めています。当社のユーザーのいずれかが、本サービスの利用を通じて著作物の著作権を違法に侵害しているとお客様が考え、侵害しているとされる素材の削除を希望される場合は、（17 U.S.C. § 512(c)に基づき）書面による通知の形で、以下の情報を当社の指定著作権代理人に提供する必要があります：",
+    "src": "machine"
   },
   "Compliance": {
     "t": "コンプライアンス",
@@ -472,8 +472,8 @@
     "src": "trp-machine"
   },
   "Connect with others in the community on Telegram": {
-    "t": "Telegramでコミュニティのみんなとつながる",
-    "src": "trp-machine"
+    "t": "Telegramでコミュニティの仲間とつながる",
+    "src": "machine"
   },
   "Connect with the xx community": {
     "t": "xxコミュニティとつながる",
@@ -524,8 +524,8 @@
     "src": "trp-machine"
   },
   "Developers are encouraged to put forth their own ideas for dApps that leverage the xx network’s unique technology. We’ve also outlined a number of initial concepts that fit well into the platform and are available for developers to apply for. Examples include a decentralized town square with twitter like functionality, a pirate radio app which allows users to privately broadcast to a subscribed audience, and a tunneling feature which allows any blockchain wallet and user to add metadata protection to their transactions by routing through the xx cMix layer, the most private and decentralized communications network in the world.": {
-    "t": "開発者の皆様には、xx networkの独自技術を活用したdAppsのアイデアを出していただくことを期待しています。 また、このプラットフォームに適した初期コンセプトもいくつか紹介しており、開発者が申請できるようになっています。 例えば、twitterのような機能を持つ分散型タウンスクエア、ユーザーが登録した視聴者に個人的に放送できる海賊ラジオアプリ、世界で最もプライベートで分散型の通信ネットワークであるxx cMix層を経由して、あらゆるブロックチェーン財布とユーザーが取引にメタデータの保護を追加できるトンネリング機能などが挙げられます。",
-    "src": "trp-machine"
+    "t": "開発者の皆さまには、xx network独自の技術を活用したdAppのアイデアを積極的に提案していただきたいと考えています。また、このプラットフォームに適した初期コンセプトもいくつか示しており、開発者はこれらに応募することができます。例えば、twitterのような機能を持つ分散型のタウンスクエア、登録した聴衆に向けてユーザーがプライベートに放送できる海賊ラジオアプリ、そして世界で最もプライベートで分散化された通信ネットワークであるxx cMixレイヤーを経由させることで、あらゆるブロックチェーンウォレットとユーザーが自身のトランザクションにメタデータ保護を追加できるトンネリング機能などがあります。",
+    "src": "machine"
   },
   "Development for the XX EVM Bridge is set to begin immediately, with an ambitious target for completion in April Q2 of this year. This project, representing innovation and technical prowess, aims to create a seamless bridge from the xx network blockchain to EVM-enabled blockchains, starting with the Ethereum blockchain. We purposefully launched with the native xxcoin at MainNet in November 2021 to assure the security of the network through staking of the native coin. That said, since MainNet, an EVM Bridge had been hoped for by the Foundation.": {
     "t": "XX EVMブリッジの開発は直ちに開始される予定で、今年の第2四半期にあたる4月の完了という意欲的な目標が掲げられています。イノベーションと技術力を体現するこのプロジェクトは、Ethereumブロックチェーンを皮切りに、xx networkブロックチェーンからEVM対応ブロックチェーンへのシームレスなブリッジを構築することを目指しています。私たちは、ネイティブコインのステーキングを通じてネットワークのセキュリティを確保するため、2021年11月のMainNetにおいて、意図的にネイティブのxxcoinでローンチしました。とはいえ、MainNet以来、財団はEVMブリッジの実現を望んできました。",
@@ -544,8 +544,8 @@
     "src": "trp-machine"
   },
   "Easy to use tools to access the xx network": {
-    "t": "xx networkにアクセスするための簡単なツール",
-    "src": "trp-machine"
+    "t": "xx networkにアクセスするための使いやすいツール",
+    "src": "machine"
   },
   "Effective December 2026. This policy covers xx.network and xxfoundation.org, which the xx Foundation operates.": {
     "t": "2026年12月施行。本ポリシーは、xx Foundationが運営するxx.networkおよびxxfoundation.orgに適用されます。",
@@ -556,8 +556,8 @@
     "src": "machine"
   },
   "Efficiency shouldn’t come at the cost of security. Using quantum cryptography and scalable consensus to provide an efficient decentralized network for developers.": {
-    "t": "効率化はセキュリティを犠牲にしてまで行うべきものではありません。量子暗号とスケーラブルなコンセンサスを用いて、開発者向けに効率的な分散型ネットワークを提供します。",
-    "src": "trp-machine"
+    "t": "効率のためにセキュリティを犠牲にすべきではありません。量子暗号とスケーラブルなコンセンサスを用いて、開発者のための効率的な分散型ネットワークを提供します。",
+    "src": "machine"
   },
   "Efficient, Continuous Queryable Re-encrypted Codes": {
     "t": "効率的で連続的なクエリ可能な再暗号化コード",
@@ -668,8 +668,8 @@
     "src": "machine"
   },
   "Get funding for your world-changing idea. The Foundation is proud to offer grant funding for community members to develop their own dApps using xx network technology, especially related to promoting social good principles such as transparency, sustainability, access to information, open communication, and individual privacy. Be a part of our world-changing mission": {
-    "t": "世界を変えるアイデアのために資金を調達しましょう。当財団は、特に透明性、持続可能性、情報へのアクセス、オープンコミュニケーション、個人のプライバシーといったソーシャルグッド原則の促進に関連する、xx network技術を用いた独自のdAppsを開発するコミュニティメンバーに助成金を提供することを誇りにしています。世界を変えるミッションに参加しよう",
-    "src": "trp-machine"
+    "t": "世界を変えるアイデアのための資金を獲得しましょう。当財団は、xx networkの技術を用いて独自のdAppを開発するコミュニティメンバーに、助成金を提供できることを誇りに思っています。特に、透明性、持続可能性、情報へのアクセス、オープンなコミュニケーション、個人のプライバシーといった社会的利益の原則の推進に関わるものを支援します。世界を変える私たちのミッションに参加しませんか",
+    "src": "machine"
   },
   "Get in Touch": {
     "t": "お問い合わせ",
@@ -684,8 +684,8 @@
     "src": "trp-machine"
   },
   "If the Foundation rejects an application, it may provide feedback as to how it can be resubmitted at a later date with a higher chance of success.": {
-    "t": "財団が申請を却下した場合、後日、より高い成功確率で再申請するための方法をフィードバックする場合があります。",
-    "src": "trp-machine"
+    "t": "当財団が申請を却下した場合、後日、採択の可能性を高めて再申請するための方法について、フィードバックを提供することがあります。",
+    "src": "machine"
   },
   "If this policy changes, we will update this page and its date. Questions go to <1>support@xx.network</1>.": {
     "t": "本ポリシーを変更する場合は、このページとその日付を更新します。ご質問は<1>support@xx.network</1>までお寄せください。",
@@ -708,28 +708,28 @@
     "src": "machine"
   },
   "In certain situations, for example when the information we hold about you is no longer relevant or is incorrect, you can request that we erase your data.": {
-    "t": "特定の状況、例えば、当社が保持するお客様に関する情報がもはや適切でない場合、または不正確な場合、お客様は当社にお客様のデータの消去を要求することができます。",
-    "src": "trp-machine"
+    "t": "特定の状況において、例えば当社が保有するお客様に関する情報がもはや関連性を失っている場合や不正確な場合には、お客様は当社にお客様のデータの消去を求めることができます。",
+    "src": "machine"
   },
   "In the decision, the Foundation will publicly announce the total award, the grant milestones, and the award schedule. It may differ from the requested amount, but the Foundation is expected to inform the applicant if they significantly diverge during the screening process.": {
-    "t": "決定にあたり、財団は授与総額、助成マイルストーン、授与スケジュールを公表します。申請額と異なる場合もありますが、審査の過程で大きく乖離する場合は、財団から申請者に通知することが期待されます。",
-    "src": "trp-machine"
+    "t": "決定にあたり、当財団は助成総額、助成金のマイルストーン、支給スケジュールを公表します。これらは申請額と異なる場合がありますが、大きく異なる場合は、選考の過程で当財団から申請者にお知らせすることになっています。",
+    "src": "machine"
   },
   "In the decision, the Foundation will publicly announce the total award, the grant milestones, and the award schedule. It may differ from the requested amount, but the Foundation is expected to inform the applicant if they significantly diverge during the screening/review process.": {
-    "t": "決定の際、財団は、授与総額、補助金のマイルストーン、授与スケジュールを公表する。申請額と異なる場合もありますが、審査・検討の過程で大きく乖離した場合は、財団から申請者に通知することが期待されます。",
-    "src": "trp-machine"
+    "t": "決定にあたり、当財団は助成総額、助成金のマイルストーン、支給スケジュールを公表します。これらは申請額と異なる場合がありますが、大きく異なる場合は、選考・審査の過程で当財団から申請者にお知らせすることになっています。",
+    "src": "machine"
   },
   "Indemnification. You agree to indemnify and hold Company (and its officers, employees, and agents) harmless, including costs and attorneys’ fees, from any claim or demand made by any third party due to or arising out of (a) your use of the Services, (b) your violation of these Terms, (c) your violation of applicable laws or regulations or (d) your User Content. Company reserves the right, at your expense, to assume the exclusive defense and control of any matter for which you are required to indemnify us, and you agree to cooperate with our defense of these claims. You agree not to settle any matter pertaining to your use of the Services without the prior written consent of Company. Company will use reasonable efforts to notify you of any such claim, action or proceeding upon becoming aware of it.": {
-    "t": "補償お客様は、(a) お客様による本サービスの利用、(b) お客様による本規約の違反、(c) お客様による適用法令の違反、または (d) お客様のユーザーコンテンツに起因する第三者からの請求または要求について、費用および弁護士費用を含めて当社（およびその役員、社員、エージェント）に補償し免責させることに合意するものとします。当社は、お客様が当社に補償する必要がある事項について、お客様の費用負担で、排他的に防御および管理する権利を留保し、お客様は、これらの請求に対する当社の防御に協力することに同意します。お客様は、当社の書面による事前の同意なしに、お客様の本サービスの使用に関連するいかなる事柄も解決しないことに同意するものとします。当社は、そのような請求、訴訟、または訴訟手続を知った場合、お客様に通知するよう合理的な努力を払います。",
-    "src": "trp-machine"
+    "t": "補償。お客様は、(a) お客様による本サービスの利用、(b) お客様による本規約の違反、(c) お客様による適用法令の違反、または (d) お客様のユーザーコンテンツに起因または関連して第三者が行ういかなる請求または要求についても、費用および弁護士費用を含め、当社（ならびにその役員、従業員および代理人）を補償し、免責することに同意するものとします。当社は、お客様が当社を補償すべき事項について、お客様の費用負担により、独占的に防御および管理を行う権利を留保し、お客様は、これらの請求に対する当社の防御に協力することに同意するものとします。お客様は、当社の事前の書面による同意なく、お客様による本サービスの利用に関するいかなる事項についても和解しないことに同意するものとします。当社は、かかる請求、訴訟または手続きを知った場合、合理的な努力を払ってお客様に通知します。",
+    "src": "machine"
   },
   "Information Security.": {
     "t": "情報セキュリティ",
     "src": "trp-machine"
   },
   "Information You Give Us. We collect your‎ email address, phone, username and password, as well as other information you directly give us on our App. The information we collect is validated and then stored as salted hashes with the plain text discarded. In most cases, we will need to know your plain text information to verify that it is stored in our records.": {
-    "t": "お客様が当社に提供する情報。 当社は、お客様の電子メールアドレス、電話番号、ユーザー名およびパスワード、ならびにお客様が当社のアプリケーション上で当社に直接提供されたその他の情報を収集します。当社が収集する情報は、検証された後、プレーンテキストを破棄し、塩漬けハッシュとして保存されます。ほとんどの場合、当社は、お客様のプレーンテキストの情報が当社の記録に保存されていることを確認するために、お客様のプレーンテキストの情報を知る必要があります。",
-    "src": "trp-machine"
+    "t": "お客様が当社に提供する情報。当社は、お客様の電子メールアドレス、電話番号、ユーザー名およびパスワード、ならびにお客様が本アプリ上で当社に直接提供するその他の情報を収集します。当社が収集する情報は、検証された後、平文を破棄したうえでソルト付きハッシュとして保存されます。ほとんどの場合、当社の記録に保存されていることを確認するためには、当社はお客様の平文の情報を知る必要があります。",
+    "src": "machine"
   },
   "Initial Screening": {
     "t": "一次審査",
@@ -740,8 +740,8 @@
     "src": "machine"
   },
   "Integration of quantum-resistant signatures into existing cryptocurrency wallets which creates a fallback mechanism in the event of an attack on legacy signatures.": {
-    "t": "既存の暗号通貨ウォレットに量子抵抗性署名を統合し、レガシー署名への攻撃があった場合のフォールバック機構を構築します。",
-    "src": "trp-machine"
+    "t": "既存の暗号資産ウォレットに耐量子署名を統合し、レガシー署名が攻撃を受けた場合のフォールバック機構を構築します。",
+    "src": "machine"
   },
   "Interested developers should review the published guidelines <1>here</1> and submit a proposal for implementation. To assist with the application process, the cMix Team has prepared xxDK documentation as well as a technical definition for each concept. Members of the original xx network development team will be involved as advisors for these grants, providing support and advice as the projects progress as well as advising the Foundation on milestones. We can’t wait to see what new ideas you come up with and we look forward to joining you all in this exciting new phase of the xx network.": {
     "t": "関心のある開発者の皆様は、公開されているガイドラインを<1>こちら</1>でご確認のうえ、実装の提案書をご提出ください。申請プロセスを支援するため、cMixチームはxxDKのドキュメントと、各コンセプトの技術的な定義を用意しました。当初のxx network開発チームのメンバーがこれらの助成金のアドバイザーとして参加し、プロジェクトの進行に合わせてサポートや助言を提供するとともに、マイルストーンについて財団に助言します。皆様がどのような新しいアイデアを生み出すのかを楽しみにしており、xx networkのこのエキサイティングな新しいフェーズを皆様とともに迎えられることを心待ちにしています。",
@@ -824,8 +824,8 @@
     "src": "machine"
   },
   "Navigate through the block explorer to learn more about xx network blockchain and to inspect on-chain data, such as transfers, votes and staking activity.": {
-    "t": "ブロックエクスプローラーでxx networkブロックチェーンの詳細を確認し、送金、投票、ステーキング活動などのオンチェーンデータを検査することができます。",
-    "src": "trp-machine"
+    "t": "ブロックエクスプローラーを使って、xx networkのブロックチェーンについて詳しく知り、送金、投票、ステーキング活動などのオンチェーンデータを確認できます。",
+    "src": "machine"
   },
   "New xx explorer": {
     "t": "新しいxx explorer",
@@ -844,8 +844,8 @@
     "src": "machine"
   },
   "Novel voting scheme that meets the security and privacy challenges of remote and online voting including addressing the threat of manipulation through vote selling.": {
-    "t": "遠隔地やオンライン投票におけるセキュリティやプライバシーの課題に対応した新しい投票方式。",
-    "src": "trp-machine"
+    "t": "票の売買による操作の脅威への対処を含め、遠隔投票やオンライン投票におけるセキュリティとプライバシーの課題に対応する新しい投票方式。",
+    "src": "machine"
   },
   "Once an application is initially screened and an applicant is notified that their application has been accepted into the review process, xx Foundation will closely review the applications, potentially reaching out to the applicants for further information. The Foundation reviewers will independently provide their own assessment of the applications, typically within 2 weeks (14 business days).": {
     "t": "申請書が一次審査を通過し、申請者に審査プロセスへの受理が通知されると、xx Foundationは申請書を詳細に審査し、必要に応じて申請者に追加情報を求めることがあります。財団の審査担当者は、通常2週間（14営業日）以内に、それぞれ独立して申請書の評価を行います。",
@@ -860,8 +860,8 @@
     "src": "machine"
   },
   "Opt-out. You may contact us anytime to opt-out of: (i) direct marketing communications; and (ii) any new processing of your personal information that we may carry out beyond the original purpose. Please note that your use of some, or all, of the App and our services may be ineffective upon opt-out.": {
-    "t": "オプトアウト お客様は、いつでも当社に連絡し、オプトアウトすることができます。(i) ダイレクトマーケティング通信、および (ii) 当初の目的を超えて当社が行う可能性のある、お客様の個人情報の新たな処理。なお、本アプリおよび当社サービスの一部または全部の利用は、オプトアウトにより無効となる場合があります。",
-    "src": "trp-machine"
+    "t": "オプトアウト。お客様は、いつでも当社に連絡することにより、(i) ダイレクトマーケティングに関する連絡、および (ii) 当初の目的を超えて当社が行う可能性のある、お客様の個人情報の新たな処理をオプトアウトすることができます。なお、オプトアウトした場合、本アプリおよび当社サービスの一部または全部をご利用いただけなくなる場合がありますのでご注意ください。",
+    "src": "machine"
   },
   "Our Commitment to Transparency": {
     "t": "透明性へのコミットメント",
@@ -900,8 +900,8 @@
     "src": "machine"
   },
   "Please note that, in general, we are unable to retrieve your personal information unless you can provide us with the plaintext record that would be recorded in the salted hash database.": {
-    "t": "一般に、塩漬けハッシュデータベースに記録されるであろう平文の記録をお客様が提供できない限り、当社はお客様の個人情報を取り出すことができないことにご注意ください。",
-    "src": "trp-machine"
+    "t": "なお、一般に、ソルト付きハッシュのデータベースに記録されているはずの平文の記録をお客様にご提供いただけない限り、当社はお客様の個人情報を取り出すことができません。",
+    "src": "machine"
   },
   "Please note that, pursuant to 17 U.S.C. § 512(f), any misrepresentation of material fact (falsities) in a written notification automatically subjects the complaining party to liability for any damages, costs and attorney’s fees incurred by us in connection with the written notification and allegation of copyright infringement.": {
     "t": "17 U.S.C. § 512(f)に従い、書面による通知における重要な事実の不実表示（falsities）は、書面による通知および著作権侵害の申し立てに関連して当社が被った損害、費用および弁護士費用を、申し立てる側に自動的に負わせることに留意してください。",
@@ -984,12 +984,12 @@
     "src": "trp-machine"
   },
   "SOME JURISDICTIONS DO NOT ALLOW THE EXCLUSION OF IMPLIED WARRANTIES, SO THE ABOVE EXCLUSION MAY NOT APPLY TO YOU. SOME JURISDICTIONS DO NOT ALLOW LIMITATIONS ON HOW LONG AN IMPLIED WARRANTY LASTS, SO THE ABOVE LIMITATION MAY NOT APPLY TO YOU.": {
-    "t": "本書の内容は、予告なく変更されることがあります。また、一部の地域では、黙示的保証の存続期間に関する制限を認めていないため、上記の制限はお客様に適用されない場合があります。",
-    "src": "trp-machine"
+    "t": "一部の法域では黙示の保証の除外が認められていないため、上記の除外がお客様に適用されない場合があります。また、一部の法域では黙示の保証の存続期間に関する制限が認められていないため、上記の制限がお客様に適用されない場合があります。",
+    "src": "machine"
   },
   "SOME JURISDICTIONS DO NOT ALLOW THE LIMITATION OR EXCLUSION OF LIABILITY FOR INCIDENTAL OR CONSEQUENTIAL DAMAGES, SO THE ABOVE LIMITATION OR EXCLUSION MAY NOT APPLY TO YOU.": {
-    "t": "法域によっては、偶発的または結果的損害に対する責任の制限または排除を認めていないため、上記の制限または排除がお客様に適用されない場合があります。",
-    "src": "trp-machine"
+    "t": "一部の法域では、付随的損害または結果的損害に対する責任の制限または除外が認められていないため、上記の制限または除外がお客様に適用されない場合があります。",
+    "src": "machine"
   },
   "Search": {
     "t": "検索",
@@ -1012,36 +1012,36 @@
     "src": "trp-machine"
   },
   "Stay in touch with other xx network enthusiasts on our platforms across the web. Connect with the xx community to ensure you never miss exciting announcements, network updates, bug fixes and more.": {
-    "t": "他のxx network愛好家とウェブ上のプラットフォームで連絡を取り合うことができます。xxコミュニティーに参加すれば、エキサイティングなお知らせやネットワークのアップデート、バグフィックスなどを見逃すことはないでしょう。",
-    "src": "trp-machine"
+    "t": "ウェブ上の各プラットフォームで、ほかのxx networkファンとつながりましょう。xxコミュニティとつながれば、注目のお知らせやネットワークのアップデート、バグ修正などを見逃すことはありません。",
+    "src": "machine"
   },
   "Supporting Web3 apps built on the xx network": {
-    "t": "xx networkで構築されたWeb3アプリに対応",
-    "src": "trp-machine"
+    "t": "xx network上に構築されたWeb3アプリを支援",
+    "src": "machine"
   },
   "THE SERVICES ARE PROVIDED ON AN “AS-IS” AND “AS AVAILABLE” BASIS, AND COMPANY (AND OUR SUPPLIERS) EXPRESSLY DISCLAIMS ANY AND ALL WARRANTIES AND CONDITIONS OF ANY KIND, WHETHER EXPRESS, IMPLIED, OR STATUTORY, INCLUDING ALL WARRANTIES OR CONDITIONS OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, TITLE, QUIET ENJOYMENT, ACCURACY, OR NON-INFRINGEMENT. WE (AND OUR SUPPLIERS) MAKE NO WARRANTY THAT THE SERVICES WILL MEET YOUR REQUIREMENTS, WILL BE AVAILABLE ON AN UNINTERRUPTED, TIMELY, SECURE, OR ERROR-FREE BASIS, OR WILL BE ACCURATE, RELIABLE, FREE OF VIRUSES OR OTHER HARMFUL CODE, COMPLETE, LEGAL, OR SAFE. IF APPLICABLE LAW REQUIRES ANY WARRANTIES WITH RESPECT TO THE SERVICES, ALL SUCH WARRANTIES ARE LIMITED IN DURATION TO NINETY (90) DAYS FROM THE DATE OF FIRST USE.": {
     "t": "本サービスは、「現状有姿」かつ「利用可能」な状態で提供されます。当社（および当社のサプライヤー）は、明示、黙示、法定を問わず、商品性、特定目的への適合性、権原、平穏享受、正確性、非侵害の保証または条件を含む、あらゆる種類の保証および条件を明示的に放棄するものとします。当社（および当社のサプライヤー）は、本サービスがお客様の要件を満たすこと、中断なく、適時に、安全に、またはエラーなく利用できること、あるいは正確であること、信頼できること、ウイルスやその他の有害なコードがないこと、完全であること、合法であること、または安全であることを保証しないものとします。適用法がサービスに関して何らかの保証を要求する場合、そのような保証はすべて、最初に使用した日から90日間に限定されます。",
     "src": "trp-machine"
   },
   "THESE TERMS REQUIRE THE USE OF ARBITRATION (SECTION 10.2) ON AN INDIVIDUAL BASIS TO RESOLVE DISPUTES, RATHER THAN JURY TRIALS OR CLASS ACTIONS, AND ALSO LIMIT THE REMEDIES AVAILABLE TO YOU IN THE EVENT OF A DISPUTE.": {
-    "t": "これらの条件は、陪審裁判や集団訴訟ではなく、紛争を解決するために、個別に仲裁（第10.2項）の使用を要求し、また、紛争が発生した場合にお客様が利用できる救済策を制限しています。",
-    "src": "trp-machine"
+    "t": "本規約は、紛争の解決にあたり、陪審裁判や集団訴訟ではなく、個別の仲裁（第10.2条）によることを求めており、また、紛争が生じた場合にお客様が利用できる救済手段を制限しています。",
+    "src": "machine"
   },
   "TO THE MAXIMUM EXTENT PERMITTED BY LAW, IN NO EVENT SHALL COMPANY (OR OUR SUPPLIERS) BE LIABLE TO YOU OR ANY THIRD PARTY FOR ANY LOST PROFITS, LOST DATA, COSTS OF PROCUREMENT OF SUBSTITUTE PRODUCTS, OR ANY INDIRECT, CONSEQUENTIAL, EXEMPLARY, INCIDENTAL, SPECIAL OR PUNITIVE DAMAGES ARISING FROM OR RELATING TO THESE TERMS OR YOUR USE OF, OR INABILITY TO USE, THE SERVICES, EVEN IF COMPANY HAS BEEN ADVISED OF THE POSSIBILITY OF SUCH DAMAGES. ACCESS TO, AND USE OF, THE SERVICES IS AT YOUR OWN DISCRETION AND RISK, AND YOU WILL BE SOLELY RESPONSIBLE FOR ANY DAMAGE TO YOUR DEVICE OR COMPUTER SYSTEM, OR LOSS OF DATA RESULTING THEREFROM.": {
-    "t": "法律で認められている最大限の範囲において、当社（または当社のサプライヤー）は、いかなる場合も、お客様または第三者に対して、これらの条件またはお客様による本サービスの使用または使用不能に起因または関連する、利益の損失、データの損失、代替品の調達費用、または間接的、結果的、例示的、付随的、特別または懲罰的損害について、当社がかかる損害発生の可能性を通知されていたとしても、責任を負わないものとします。本サービスへのアクセスおよび使用は、お客様自身の判断と責任で行うものとし、その結果生じたお客様のデバイスまたはコンピュータ・システムの損害、あるいはデータの損失については、お客様が単独で責任を負うものとします。",
-    "src": "trp-machine"
+    "t": "法律で認められる最大限の範囲において、当社（または当社のサプライヤー）は、いかなる場合においても、本規約またはお客様による本サービスの利用もしくは利用不能に起因または関連する、逸失利益、データの喪失、代替品の調達費用、または間接的、結果的、懲戒的、付随的、特別もしくは懲罰的損害について、たとえ当社がかかる損害の可能性について知らされていた場合であっても、お客様または第三者に対して責任を負わないものとします。本サービスへのアクセスおよび本サービスの利用は、お客様自身の判断と責任において行うものとし、その結果生じたお客様のデバイスもしくはコンピューターシステムの損害、またはデータの喪失については、お客様のみが責任を負います。",
+    "src": "machine"
   },
   "TO THE MAXIMUM EXTENT PERMITTED BY LAW, NOTWITHSTANDING ANYTHING TO THE CONTRARY CONTAINED HEREIN, OUR LIABILITY TO YOU FOR ANY DAMAGES ARISING FROM OR RELATED TO THIS AGREEMENT (FOR ANY CAUSE WHATSOEVER AND REGARDLESS OF THE FORM OF THE ACTION), WILL AT ALL TIMES BE LIMITED TO A MAXIMUM OF FIFTY US DOLLARS (U.S. $50). THE EXISTENCE OF MORE THAN ONE CLAIM WILL NOT ENLARGE THIS LIMIT. YOU AGREE THAT OUR SUPPLIERS WILL HAVE NO LIABILITY OF ANY KIND ARISING FROM OR RELATING TO THIS AGREEMENT.": {
     "t": "法律で認められる最大限の範囲において、本書に反する定めがある場合でも、本契約に起因または関連する損害（その原因の如何および訴訟の形式を問いません）に対する当社のお客様への責任は、常に最大五十米ドル（U.S. $50）に制限されるものとします。複数の請求が存在しても、この上限は拡大されません。お客様は、当社の供給業者が本契約に起因または関連するいかなる種類の責任も負わないことに同意するものとします。",
     "src": "machine"
   },
   "Taking into consideration both community and advisor feedback, the Foundation will have 1 week (7 days) from the end of the comment period to make a decision about the application.": {
-    "t": "コミュニティとアドバイザーの両方の意見を考慮し、財団はコメント期間終了後1週間（7日間）で申請を決定します。",
-    "src": "trp-machine"
+    "t": "当財団は、コミュニティとアドバイザー双方のフィードバックを考慮したうえで、コメント期間の終了から1週間（7日）以内に申請について決定します。",
+    "src": "machine"
   },
   "Taking into consideration reviewer feedback, the Foundation will have 1 week (7 business days) from the end of the review stage to make a decision about the application.": {
-    "t": "審査員からのフィードバックを考慮し、財団は審査終了から1週間（7営業日）以内に申請を決定する。",
-    "src": "trp-machine"
+    "t": "当財団は、審査担当者のフィードバックを考慮したうえで、審査段階の終了から1週間（7営業日）以内に申請について決定します。",
+    "src": "machine"
   },
   "Technical Forum": {
     "t": "技術フォーラム",
@@ -1068,36 +1068,36 @@
     "src": "machine"
   },
   "The Foundation generally uses the following disbursement schedule:": {
-    "t": "財団は通常、以下の支出予定表を使用しています。",
-    "src": "trp-machine"
+    "t": "当財団は通常、以下の支給スケジュールに従います：",
+    "src": "machine"
   },
   "The Foundation is looking for both experienced and new developers to build out the unique platform offered by the xx network.": {
-    "t": "財団は、xx networkが提供するユニークなプラットフォームを構築するために、経験豊富な開発者と新しい開発者の両方を求めている。",
-    "src": "trp-machine"
+    "t": "当財団は、xx networkが提供する独自のプラットフォームを発展させるため、経験豊富な開発者と新しい開発者の両方を求めています。",
+    "src": "machine"
   },
   "The Foundation is looking for partner organizations to build out a suite of services for a variety of causes. If you are interested in partnering, please email <1>support@xx.network</1>.": {
     "t": "財団は、さまざまな目的のための一連のサービスを構築するパートナー組織を募集しています。パートナーシップにご関心のある方は、<1>support@xx.network</1>までメールでご連絡ください。",
     "src": "machine"
   },
   "The Foundation may accept, reject, or ask more questions about the application. If the Foundation asks more questions, the 7 days decision clock will restart once the applicant answers the questions.": {
-    "t": "財団は、申請書を受理するか、拒否するか、あるいはさらに質問をすることができます。財団がさらに質問をする場合、申請者がその質問に答えた時点で、7日間の審査期間が再開されます。",
-    "src": "trp-machine"
+    "t": "当財団は、申請を受理または却下するか、申請について追加の質問を行うことがあります。追加の質問を行った場合、申請者が回答した時点から、7日間の決定期間があらためて開始されます。",
+    "src": "machine"
   },
   "The Foundation may accept, reject, or publish more questions about the application. If the Foundation publishes questions, the 7 days decision clock will restart once the applicant answers the questions.": {
-    "t": "財団は、申請書に関する質問を受理、拒否、またはさらに公表することができます。財団が質問を公表した場合、申請者がその質問に答えた時点で7日間の決定時計が再開されます。",
-    "src": "trp-machine"
+    "t": "当財団は、申請を受理または却下するか、申請について追加の質問を公開することがあります。質問を公開した場合、申請者が回答した時点から、7日間の決定期間があらためて開始されます。",
+    "src": "machine"
   },
   "The Foundation reserves the right to change this process at any time.": {
     "t": "当財団は、このプロセスをいつでも変更できる権利を留保します。",
     "src": "trp-machine"
   },
   "The Foundation reserves the right to disburse rewards at its discretion but it generally uses the following disbursement schedule:": {
-    "t": "財団は、その裁量で報奨金を支給する権利を留保しますが、通常、以下のような支給スケジュールを採用しています：",
-    "src": "trp-machine"
+    "t": "当財団は、その裁量により助成金を支給する権利を留保しますが、通常は以下の支給スケジュールに従います：",
+    "src": "machine"
   },
   "The Foundation supports fundamental cryptographic research in areas critical to driving progress in the performance and useability of decentralized networks, blockchain technology and privacy platforms including supporting discoveries in digital signatures, consensus protocols, mix networks and MPC and smart contract computing.": {
-    "t": "当財団は、分散型ネットワーク、ブロックチェーン技術、プライバシープラットフォームの性能と利用性の向上を推進する上で重要な分野における基礎暗号研究を支援しており、デジタル署名、合意プロトコル、ミックスネットワーク、MPCおよびスマートコントラクトコンピューティングにおける発見を支援しています。",
-    "src": "trp-machine"
+    "t": "当財団は、分散型ネットワーク、ブロックチェーン技術、プライバシープラットフォームの性能と使いやすさの向上を推進するうえで重要な分野における基礎的な暗号研究を支援しており、デジタル署名、コンセンサスプロトコル、ミックスネットワーク、MPC、スマートコントラクト計算における新たな発見を後押ししています。",
+    "src": "machine"
   },
   "The Foundation supports fundamental cryptographic research in areas critical to driving progress in the performance and useability of decentralized…": {
     "t": "財団は、分散型…の性能と使いやすさの向上を推進するうえで重要な分野における、基礎的な暗号研究を支援しています…",
@@ -1116,12 +1116,12 @@
     "src": "machine"
   },
   "The XX EVM Bridge is more than just a technical endeavor; it’s a step towards enhancing the overall xx network ecosystem. By enabling a bridge to Ethereum and other EVM-compatible blockchains, the project aims to significantly increase the utility and reach of the xx network. The Bridge paves the way for a myriad of privacy-focused applications and services, while also making it easier to hold and trade the xx coin.": {
-    "t": "XX EVMブリッジは単なる技術的な試みではなく、xx networkエコシステム全体の強化に向けた一歩である。イーサリアムや他のEVM互換ブロックチェーンへのブリッジを可能にすることで、このプロジェクトはxx networkの実用性と到達範囲を大幅に拡大することを目指している。 ブリッジは、プライバシーに焦点を当てた無数のアプリケーションとサービスへの道を開くと同時に、xx coinの保有と取引を容易にする。",
-    "src": "trp-machine"
+    "t": "XX EVMブリッジは、単なる技術的な取り組みにとどまらず、xx networkのエコシステム全体を強化するための一歩です。Ethereumやその他のEVM互換ブロックチェーンへのブリッジを実現することで、このプロジェクトはxx networkの実用性と到達範囲を大幅に拡大することを目指しています。このブリッジは、プライバシーを重視する数多くのアプリケーションやサービスへの道を開くと同時に、xx coinの保有と取引を容易にします。",
+    "src": "machine"
   },
   "The explorer is backed by a database of all transactions on the xx network. This allows users to easily view their own transaction history as well as detailed information about all on-chain transactions.": {
-    "t": "エクスプローラーは、xx network上の全取引のデータベースに支えられている。これにより、ユーザーは自分の取引履歴だけでなく、すべてのオンチェーン取引に関する詳細情報を簡単に見ることができます。",
-    "src": "trp-machine"
+    "t": "エクスプローラーは、xx network上のすべてのトランザクションを記録したデータベースに支えられています。これにより、ユーザーは自分の取引履歴だけでなく、すべてのオンチェーントランザクションの詳細情報も簡単に確認できます。",
+    "src": "machine"
   },
   "The foregoing notice should be sent to our designated Copyright Agent, Richard Carback at <1>support@xx.network</1>.": {
     "t": "前述の通知は、当社が指定する著作権代理人であるRichard Carback宛てに、<1>support@xx.network</1>までお送りください。",
@@ -1132,20 +1132,20 @@
     "src": "machine"
   },
   "The goal of this explorer was to provide users with an easy-to-use interface to explore blockchain data and transaction information. We hope this explorer will grow based upon user feedback to better accommodate needs and give greater access to everything users want to be part of the xx network.": {
-    "t": "このエクスプローラーの目的は、ブロックチェーンのデータや取引情報を探索するための使いやすいインターフェイスをユーザーに提供することでした。私たちは、このエクスプローラがユーザーのフィードバックに基づいて成長し、よりニーズに対応し、ユーザーがxx networkの一部であることを望むものすべてに、よりアクセスできるようになることを期待しています。",
-    "src": "trp-machine"
+    "t": "このエクスプローラーの目的は、ブロックチェーンのデータやトランザクション情報を探索するための使いやすいインターフェースをユーザーに提供することでした。このエクスプローラーがユーザーのフィードバックをもとに成長し、ニーズによりよく応え、ユーザーがxx networkに参加するうえで求めるあらゆるものに、より簡単にアクセスできるようになることを願っています。",
+    "src": "machine"
   },
   "The mobile app, xx messenger (the “Services”) are copyrighted works belonging to Privategrity Corporation (“Company”, “us”, “our”, and “we”). Certain features of the Services may be subject to additional guidelines, terms, or rules, which will be posted on our website or App (together, the “Sites”) in connection with such features. All such additional terms, guidelines, and rules are incorporated by reference into these Terms.": {
-    "t": "モバイルアプリ、xx messenger（以下「本サービス」）は、Privategrity Corporation（以下「当社」、「当社」、「当社」）に属する著作権で保護された作品です。本サービスの一部の機能には、追加のガイドライン、条件、または規則が適用される場合があり、これらの規則は、当該機能に関連して当社のウェブサイトまたはアプリ（以下、あわせて「サイト」といいます）に掲載される予定です。かかる追加の条件、ガイドライン、および規則はすべて、参照することにより本規約に組み込まれるものとします。",
-    "src": "trp-machine"
+    "t": "モバイルアプリであるxx messenger（以下「本サービス」といいます）は、Privategrity Corporation（以下「当社」といいます）に帰属する著作物です。本サービスの特定の機能には、追加のガイドライン、条件または規則が適用される場合があり、それらは当該機能に関連して当社のウェブサイトまたはアプリ（以下、総称して「本サイト」といいます）に掲載されます。かかる追加の条件、ガイドラインおよび規則はすべて、参照により本規約に組み込まれるものとします。",
+    "src": "machine"
   },
   "The mobile app, xx messenger (the “Services”) are copyrighted works belonging to Privategrity Corporation (“Company”, “us”, “our”, and “we”). Certain…": {
     "t": "モバイルアプリxx messenger（以下「本サービス」）は、Privategrity Corporation（以下「当社」）に帰属する著作物です。一部の…",
     "src": "machine"
   },
   "The old explorer is sticking around to become the xx network wallet, and is still the tool for xx coin transfers and governance, staking, nominating, and validating transactions.": {
-    "t": "旧エクスプローラーはxx networkウォレットとして定着し、xx coinの送金やガバナンス、ステーキング、ノミネーション、取引の検証のためのツールであることに変わりはない。",
-    "src": "trp-machine"
+    "t": "旧エクスプローラーは今後xx networkウォレットとして存続し、引き続きxx coinの送金、ガバナンス、ステーキング、ノミネート、トランザクションの検証のためのツールとなります。",
+    "src": "machine"
   },
   "The partnership among the xx Foundation, Bulldog as the project lead and BitFashioned as the 3rd party developer, underscores the collaborative spirit that defines the xx network. This synergy is not just about technological development but also a testament to the Foundation’s commitment to nurturing and supporting talent within the blockchain community.": {
     "t": "xx Foundation、プロジェクトリーダーのBulldog、そして第3者の開発者であるBitFashionedによるパートナーシップは、xx networkを特徴づける協力の精神を浮き彫りにしています。この相乗効果は技術開発にとどまらず、ブロックチェーンコミュニティ内の人材の育成と支援に対する財団の取り組みを示すものでもあります。",
@@ -1184,8 +1184,8 @@
     "src": "machine"
   },
   "The xx Foundation is dedicated to building a Web3 ecosystem that prioritizes privacy, security and transparency.": {
-    "t": "xx Foundationは、プライバシー、セキュリティ、透明性を優先するWeb3のエコシステムを構築することに専念しています。",
-    "src": "trp-machine"
+    "t": "xx Foundationは、プライバシー、セキュリティ、透明性を重視するWeb3エコシステムの構築に取り組んでいます。",
+    "src": "machine"
   },
   "The xx Foundation is excited to announce that it is Re launching it's grants initiative to jumpstart the construction of privacy protecting dApps using the xxDK and incentivize fundamental research on the xx network.…": {
     "t": "xx Foundationは、xxDKを用いたプライバシー保護型dAppの構築を促進し、xx networkに関する基礎研究を奨励するため、助成金イニシアチブを再始動することを発表いたします。…",
@@ -1236,40 +1236,40 @@
     "src": "machine"
   },
   "The xx network ecosystem maintains a transparent on-chain governance model where the community votes on all changes to the technology and network. The Foundation will expand and build new resources that make it easier and more accessible for xx network community members to participate in this vital process. We are building a community where everyone has a voice.": {
-    "t": "xx networkエコシステムは、テクノロジーとネットワークへのすべての変更についてコミュニティが投票する、透明性のあるオンチェーンガバナンスモデルを維持しています。財団は、xx networkコミュニティのメンバーがこの重要なプロセスに参加することをより簡単に、よりアクセスしやすくする新しいリソースを拡張、構築していく予定です。私たちは、誰もが声を上げることができるコミュニティを構築しています。",
-    "src": "trp-machine"
+    "t": "xx networkのエコシステムは、技術とネットワークに対するすべての変更をコミュニティが投票で決める、透明性の高いオンチェーンガバナンスモデルを維持しています。当財団は、xx networkコミュニティのメンバーがこの重要なプロセスにより簡単かつ気軽に参加できるよう、新しいリソースを拡充・構築していきます。私たちは、誰もが声を上げられるコミュニティを築いています。",
+    "src": "machine"
   },
   "The xx network is backed by a community of privacy-conscious, talented and passionate individuals from around the world. The xx Foundation supports the network through physical and virtual events, competitions, meetups, hackathons, and partnerships.": {
-    "t": "xx networkは、世界中のプライバシー意識の高い、才能と情熱に溢れた人々のコミュニティによって支えられています。xx Foundationは、物理的および仮想的なイベント、コンペティション、ミートアップ、ハッカソン、パートナーシップを通じてネットワークをサポートしています。",
-    "src": "trp-machine"
+    "t": "xx networkは、プライバシーを重視する、才能と情熱にあふれた世界中の人々のコミュニティによって支えられています。xx Foundationは、対面およびオンラインのイベント、コンペティション、ミートアップ、ハッカソン、パートナーシップを通じてネットワークを支援しています。",
+    "src": "machine"
   },
   "There may be KYC/AML and residence requirements for reception of grants. Requirements are subject to change without notice.": {
-    "t": "補助金の受領には、KYC/AMLおよび居住地に関する要件がある場合があります。要件は予告なく変更されることがあります。",
-    "src": "trp-machine"
+    "t": "助成金の受領には、KYC/AMLおよび居住地に関する要件が適用される場合があります。要件は予告なく変更されることがあります。",
+    "src": "machine"
   },
   "These Terms of Use (these “Terms”) set forth the legally binding terms and conditions that govern your use of the Services. By accessing or using the Services, you are accepting these Terms (on behalf of yourself or the entity that you represent), and you represent and warrant that you have the right, authority, and capacity to enter into these Terms (on behalf of yourself or the entity that you represent). You may not access or use the Services or accept the Terms if you are not at least 18 years old. If you do not agree with all of the provisions of these Terms, and are not at least 18 years old, do not access and/or use the Services.": {
-    "t": "本利用規約（以下「本規約」といいます）は、お客様による本サービスの利用を規定する法的拘束力のある条件を定めたものです。本サービスにアクセスまたは使用することにより、お客様は（お客様自身またはお客様が代表する事業体を代表して）本規約に同意したことになり、お客様は（お客様自身またはお客様が代表する事業体を代表して）本規約を締結する権利、権限および能力を有することを表明し保証するものとします。お客様は、18歳未満である場合、本サービスを利用することはできず、本規約に同意することもできません。本規約のすべての条項に同意されない場合、および18歳未満の方は、本サービスにアクセスおよび/または使用しないでください。",
-    "src": "trp-machine"
+    "t": "本利用規約（以下「本規約」といいます）は、お客様による本サービスの利用に適用される、法的拘束力のある条件を定めたものです。本サービスにアクセスし、または本サービスを利用することにより、お客様は（お客様自身として、またはお客様が代表する事業体を代表して）本規約に同意したことになり、また、（お客様自身として、またはお客様が代表する事業体を代表して）本規約を締結する権利、権限および能力を有することを表明し、保証するものとします。18歳未満の方は、本サービスにアクセスし、本サービスを利用し、または本規約に同意することはできません。本規約の条項のいずれかに同意されない場合、および18歳未満の方は、本サービスへのアクセスおよび／または本サービスの利用を行わないでください。",
+    "src": "machine"
   },
   "These Terms of Use (these “Terms”) set forth the legally binding terms and conditions that govern your use of the Services. By accessing or using the Services, you are accepting these Terms (on behalf of yourself or the entity that you represent), and you represent and warrant that you have the right, authority, and capacity to enter into these Terms (on behalf of yourself or the entity that you represent). you may not access or use the Services or accept the Terms if you are not at least 18 years old. If you do not agree with all of the provisions of these Terms, do not access and/or use the Services.": {
-    "t": "本利用規約（以下「本規約」といいます）は、お客様による本サービスの利用を規定する法的拘束力のある条件を定めたものです。本サービスにアクセスまたは使用することにより、お客様は（お客様自身またはお客様が代表する組織を代表して）本規約に同意したことになり、お客様は（お客様自身またはお客様が代表する組織を代表して）本規約を締結する権利、権限および能力を有することを表明し保証します。お客様が18歳未満の場合、本サービスへのアクセスまたは使用、あるいは本規約を承認することができません。本規約のすべての条項に同意されない場合は、本サービスにアクセスおよび/または使用しないでください。",
-    "src": "trp-machine"
+    "t": "本利用規約（以下「本規約」といいます）は、お客様による本サービスの利用に適用される、法的拘束力のある条件を定めたものです。本サービスにアクセスし、または本サービスを利用することにより、お客様は（お客様自身として、またはお客様が代表する事業体を代表して）本規約に同意したことになり、また、（お客様自身として、またはお客様が代表する事業体を代表して）本規約を締結する権利、権限および能力を有することを表明し、保証するものとします。18歳未満の方は、本サービスにアクセスし、本サービスを利用し、または本規約に同意することはできません。本規約の条項のいずれかに同意されない場合は、本サービスへのアクセスおよび／または本サービスの利用を行わないでください。",
+    "src": "machine"
   },
   "Third-Party Links & Ads; Other Users": {
     "t": "第三者のリンクと広告、他のユーザー",
     "src": "trp-machine"
   },
   "This Privacy Policy (this “Policy”) describes how Privategrity Corporation and its related companies and affiliates (collectively, the “Company”, “Privategrity”, “us”, “our” and “we”) collect, use, and share your personal information when you visit or interact with the xx messenger app or any other websites, content, APIs, or mobile applications we own or operate (collectively, the “App”). This Policy also applies to any of our other websites that post this Policy. By using the App including by submitting personal information to us through our App, you agree that you have read, understood, and accept all of the terms of this Policy.": {
-    "t": "このプライバシーポリシー（以下「本ポリシー」といいます）は、Privategrity Corporationとその関連会社および関連会社（以下、総称して「当社」、「Privategrity」、「当社」、「当社」、「当社」）がxx messengerアプリまたは当社が所有もしくは運営するその他のウェブサイト、コンテンツ、API、モバイルアプリケーション（以下、総称して「本アプリ」といいます）にアクセスまたは相互作用した際にお客様の個人情報を収集、使用、共有する方法を説明するものです。 また、本ポリシーは、本ポリシーを掲載している当社の他のウェブサイトにも適用されます。お客様は、本アプリを通じて当社に個人情報を送信することを含め、本アプリを使用することにより、本ポリシーのすべての条項を読み、理解し、承諾したことに同意したものとみなされます。",
-    "src": "trp-machine"
+    "t": "本プライバシーポリシー（以下「本ポリシー」といいます）は、お客様がxx messengerアプリ、または当社が所有もしくは運営するその他のウェブサイト、コンテンツ、APIもしくはモバイルアプリケーション（以下、総称して「本アプリ」といいます）を訪問し、または利用する際に、Privategrity Corporationならびにその関連会社およびアフィリエイト（以下、総称して「当社」または「Privategrity」といいます）がお客様の個人情報をどのように収集、利用および共有するかについて説明するものです。本ポリシーは、本ポリシーを掲載している当社のその他のウェブサイトにも適用されます。本アプリを通じて当社に個人情報を送信することを含め、本アプリを利用することにより、お客様は、本ポリシーのすべての条項を読み、理解し、受諾したことに同意するものとします。",
+    "src": "machine"
   },
   "This Privacy Policy is an integral part of the App's Terms of Use.": {
     "t": "このプライバシーポリシーは、本アプリの利用規約の不可欠な部分です。",
     "src": "trp-machine"
   },
   "This program has been released to support continued work to make blockchain technology faster, more secure, more reliable and more private.": {
-    "t": "本プログラムは、ブロックチェーン技術をより速く、より安全に、より信頼性の高い、よりプライベートなものにするための継続的な作業を支援するためにリリースされました。",
-    "src": "trp-machine"
+    "t": "本プログラムは、ブロックチェーン技術をより速く、より安全で、より信頼性が高く、よりプライベートなものにするための継続的な取り組みを支援するために開始されました。",
+    "src": "machine"
   },
   "This translation is provided for convenience only. If it differs from the <1>English version</1>, the English version governs.": {
     "t": "この翻訳は便宜上提供しているものです。<1>英語版</1>と内容が異なる場合は、英語版が優先されます。",
@@ -1312,8 +1312,8 @@
     "src": "trp-machine"
   },
   "Use the official web-based wallet app to create quantum-ready wallets, stake your xx coins, and vote on network issues.": {
-    "t": "公式ウェブベースのウォレットアプリを使って、量子ウォレットの作成、xx coinのステーク、ネットワークに関する投票ができます。",
-    "src": "trp-machine"
+    "t": "公式のウェブベースのウォレットアプリで、量子対応ウォレットの作成、xx coinのステーク、ネットワークの課題に関する投票ができます。",
+    "src": "machine"
   },
   "User Content": {
     "t": "ユーザーコンテンツ",
@@ -1344,16 +1344,16 @@
     "src": "trp-machine"
   },
   "Watch David Chaum and the team break down xx": {
-    "t": "David ChaumとそのチームがXXを分解する様子をご覧ください。",
-    "src": "trp-machine"
+    "t": "David Chaumとチームがxxについて詳しく解説する様子をご覧ください",
+    "src": "machine"
   },
   "We are on a mission to protect and strengthen digital rights in communications of all kinds.": {
     "t": "私たちは、あらゆる種類の通信におけるデジタル権利の保護と強化を使命としています。",
     "src": "machine"
   },
   "We assume that all visitors and/or users of the App have carefully read this document and, by using the App, you agree to its contents. If someone does not agree with this Privacy Policy, they should refrain from using the App.": {
-    "t": "当社は、本アプリのすべての訪問者および/またはユーザがこの文書を注意深く読み、本アプリを使用することによって、その内容に同意したものとみなします。本プライバシーポリシーに同意されない場合は、本アプリのご利用をお控えください。",
-    "src": "trp-machine"
+    "t": "当社は、本アプリのすべての訪問者および／またはユーザーがこの文書を注意深く読んでいるものとみなし、お客様は本アプリを利用することにより、その内容に同意するものとします。本プライバシーポリシーに同意されない場合は、本アプリのご利用をお控えください。",
+    "src": "machine"
   },
   "We automatically collect certain information about your device when you use the App, including information about your time zone.": {
     "t": "当社は、お客様が本アプリを使用する際に、お客様のタイムゾーンに関する情報を含む、お客様のデバイスに関する特定の情報を自動的に収集します。",
@@ -1364,12 +1364,12 @@
     "src": "trp-machine"
   },
   "We may get information about you from other sources. We may add this to information we get from this App. We also receive information about you from Twilio, and potentially other third party services we partner with, to verify and authenticate your identity as required by applicable law.": {
-    "t": "当社は、他の情報源からお客様に関する情報を取得することがあります。当社は、この情報を本アプリから取得した情報に追加する場合があります。また、当社は、適用法に従ってお客様の身元を確認および認証するために、Twilio、および当社が提携するその他の第三者サービスからお客様に関する情報を受け取る可能性があります。",
-    "src": "trp-machine"
+    "t": "当社は、他の情報源からお客様に関する情報を取得することがあります。当社は、これを本アプリから取得した情報に追加することがあります。また、当社は、適用法の定めに従ってお客様の本人確認および認証を行うため、Twilio、および場合によっては当社が提携するその他の第三者サービスから、お客様に関する情報を受け取ります。",
+    "src": "machine"
   },
   "We may share information in an emergency. This includes protecting the safety of our employees and agents, our customers, or any person.": {
-    "t": "私たちは、緊急時に情報を共有することがあります。これには、当社の従業員や代理店、お客様、またはいかなる人の安全も守ることが含まれます。",
-    "src": "trp-machine"
+    "t": "当社は、緊急時に情報を共有することがあります。これには、当社の従業員および代理人、当社の顧客、またはその他のあらゆる人の安全を守ることが含まれます。",
+    "src": "machine"
   },
   "We may share information to comply with applicable laws.": {
     "t": "当社は、適用される法律を遵守するために、情報を共有することがあります。",
@@ -1380,24 +1380,24 @@
     "src": "trp-machine"
   },
   "We may share information to respond to law enforcement, officials, regulatory agencies and other lawful requests, subpoenas and legal processes.": {
-    "t": "私たちは、法執行機関、当局、規制機関、その他の合法的な要求、召喚状、法的手続きに対応するために情報を共有することがあります。",
-    "src": "trp-machine"
+    "t": "当社は、法執行機関、当局、規制機関からの要請その他の適法な要求、召喚状および法的手続きに対応するために、情報を共有することがあります。",
+    "src": "machine"
   },
   "We may share personal information as follows:": {
-    "t": "当社は、以下のとおり、個人情報を共同利用することがあります。",
-    "src": "trp-machine"
+    "t": "当社は、以下の場合に個人情報を共有することがあります：",
+    "src": "machine"
   },
   "We may share personal information for legal, protection, compliance and safety purposes.": {
-    "t": "当社は、法律、保護、コンプライアンスおよび安全の目的のために、個人情報を共有することがあります。",
-    "src": "trp-machine"
+    "t": "当社は、法的目的、保護、コンプライアンスおよび安全のために、個人情報を共有することがあります。",
+    "src": "machine"
   },
   "We may share personal information when we do a business deal, or negotiate a business deal, involving the sale or transfer of all or a part of our business or assets. These deals can include any merger, financing, acquisition, or bankruptcy transaction or proceeding.": {
     "t": "当社は、当社の事業または資産の全部または一部の売却または譲渡を伴う商取引を行う場合、または商取引について交渉する場合に、個人情報を共有することがあります。これらの取引には、合併、資金調達、買収、または破産取引や手続が含まれます。",
     "src": "trp-machine"
   },
   "We may share personal information with your express consent.": {
-    "t": "当社は、お客様の明示的な同意のもとに、個人情報を共同利用することがあります。",
-    "src": "trp-machine"
+    "t": "当社は、お客様の明示的な同意を得て、個人情報を共有することがあります。",
+    "src": "machine"
   },
   "We may share your information with our corporate affiliates (i.e., our related companies) which assist in providing the App.": {
     "t": "当社は、お客様の情報を、本アプリの提供を支援する当社の法人関連会社（当社の関係会社）と共有することがあります。",
@@ -1416,28 +1416,28 @@
     "src": "trp-machine"
   },
   "We may use your personal information to protect, investigate, and deter against fraudulent, unauthorized, or illegal activity or money laundering.": {
-    "t": "当社は、詐欺、不正、違法行為またはマネーロンダリングを保護、調査、抑止するために、お客様の個人情報を使用する場合があります。",
-    "src": "trp-machine"
+    "t": "当社は、詐欺的、無許可もしくは違法な活動またはマネーロンダリングから保護し、これらを調査し、抑止するために、お客様の個人情報を使用することがあります。",
+    "src": "machine"
   },
   "We may use your personal information to respond to and provide customer service.": {
-    "t": "当社は、お客様の個人情報を、お客様への対応やサービスの提供のために利用することがあります。",
-    "src": "trp-machine"
+    "t": "当社は、お客様からのお問い合わせへの対応およびカスタマーサービスの提供のために、お客様の個人情報を使用することがあります。",
+    "src": "machine"
   },
   "We may use your personal information to send information including confirmations, invoices, technical notices, updates, security alerts, and support and administrative messages.": {
     "t": "当社は、確認書、請求書、技術的通知、アップデート、セキュリティ警告、およびサポートと管理上のメッセージを含む情報を送信するために、お客様の個人情報を使用することがあります。",
     "src": "trp-machine"
   },
   "We take your privacy very seriously and work hard to protect the Company and you from unauthorized access to or unauthorized alteration, disclosure, or destruction of information we collect and store. Your personal information will be stored in salted hashes on a series of servers which have implemented industry standard security measures to prevent accidental or unlawful destruction, loss, alteration, unauthorized disclosure and/or access. We encrypt App data using TLS encryption technology and/or the xx anonymous communications network. All traffic on the App is forced to use TLS and/or the xx anonymous communications network. We review all information practices on a regular basis, and we restrict access to information on a need-to-know basis for all employees and other Company service providers who are subject to confidentiality obligations and are subject to termination or disciplinary action, including legal action, should such employees or service providers breach these obligations. By submitting to us personal information, you give your express consent to the transfer and storage of your personal information as described in this Policy.": {
-    "t": "当社は、お客様のプライバシーを非常に重要視し、当社が収集し保管する情報への不正アクセス、不正な改変、開示、破壊から当社およびお客様を保護するために努力しています。お客様の個人情報は、偶発的または違法な破壊、紛失、改ざん、不正な開示および/またはアクセスを防ぐために、業界標準のセキュリティ対策を実施した一連のサーバーに塩漬けハッシュで保存されます。当社は、TLS暗号化技術および/またはxx匿名通信ネットワークを使用して、アプリのデータを暗号化します。本アプリ上のすべてのトラフィックは、TLSおよび/またはxx匿名通信ネットワークを使用するよう強制されます。当社は、すべての情報の取り扱い方法を定期的に見直し、機密保持義務を負うすべての従業員およびその他の当社のサービスプロバイダーに対して、知る必要のある情報へのアクセスを制限し、かかる従業員またはサービスプロバイダーがこれらの義務に違反した場合は、法的措置を含む解雇または懲戒処分の対象となります。お客様は、当社に個人情報を提供することにより、本ポリシーに記載された個人情報の転送および保存に明示的に同意したものとみなされます。",
-    "src": "trp-machine"
+    "t": "当社は、お客様のプライバシーを非常に重視しており、当社が収集・保管する情報への不正アクセス、または当該情報の不正な改変、開示もしくは破壊から、当社およびお客様を保護するよう努めています。お客様の個人情報は、偶発的または違法な破壊、紛失、改変、不正な開示および／またはアクセスを防ぐための業界標準のセキュリティ対策を講じた一連のサーバー上に、ソルト付きハッシュとして保存されます。当社は、TLS暗号化技術および／またはxx匿名通信ネットワークを使用して、本アプリのデータを暗号化します。本アプリ上のすべてのトラフィックには、TLSおよび／またはxx匿名通信ネットワークの使用が強制されます。当社は、すべての情報取扱い慣行を定期的に見直すとともに、情報へのアクセスを、業務上知る必要のある従業員およびその他の当社のサービス提供者に限定しています。これらの従業員およびサービス提供者は守秘義務を負っており、当該義務に違反した場合には、法的措置を含む契約解除または懲戒処分の対象となります。お客様は、当社に個人情報を提出することにより、本ポリシーに記載されたとおりにお客様の個人情報が移転および保存されることに明示的に同意するものとします。",
+    "src": "machine"
   },
   "We think this explorer will be a valuable asset to both new and old xxers and will help bring the xx network into the next phase!": {
-    "t": "このエクスプローラーは、新旧のxxerにとって貴重な財産となり、xx networkを次の段階へと導いてくれるものと考えています",
-    "src": "trp-machine"
+    "t": "このエクスプローラーは、新旧のxxerにとって貴重なツールとなり、xx networkを次のフェーズへと導く助けになると考えています！",
+    "src": "machine"
   },
   "We use the personal information that we collect generally to fulfill the purpose for which it was provided. We have set out below a description of the ways we plan to use your personal information. We note that unless otherwise stated, we rely on the legal basis of legitimate interest to process your personal information:": {
-    "t": "当社は、収集した個人情報を、提供された目的を遂行するために一般的に使用します。私たちは、お客様の個人情報を使用する方法について、以下に説明します。私たちは、特に断りのない限り、お客様の個人情報を処理するために、正当な利益という法的根拠に依存していることに留意します。",
-    "src": "trp-machine"
+    "t": "当社は、収集した個人情報を、原則として、それが提供された目的を果たすために使用します。当社がお客様の個人情報を使用する予定の方法は、以下のとおりです。なお、別段の記載がない限り、当社は、正当な利益という法的根拠に基づいてお客様の個人情報を処理します：",
+    "src": "machine"
   },
   "We use your personal information as described in the “Sharing Your Personal Information” section below.": {
     "t": "当社は、以下の「個人情報の共有」の項に記載されたとおりに、お客様の個人情報を利用します。",
@@ -1488,8 +1488,8 @@
     "src": "machine"
   },
   "When applying, an applicant will fill out a google form application which we will link to below.": {
-    "t": "応募の際、応募者は以下にリンクするグーグルフォームの応募用紙に記入する。",
-    "src": "trp-machine"
+    "t": "応募の際は、以下にリンクを掲載するGoogleフォームの応募用紙にご記入いただきます。",
+    "src": "machine"
   },
   "When applying, an applicant will fill out a two part application. The two sections are:": {
     "t": "応募の際、申請者は二部構成の申請書に記入します。二つのセクションは次のとおりです：",
@@ -1504,8 +1504,8 @@
     "src": "machine"
   },
   "Working with you to build a more secure future": {
-    "t": "より確かな未来を築くために、お客様とともに",
-    "src": "trp-machine"
+    "t": "皆さまとともに、より安全な未来を築く",
+    "src": "machine"
   },
   "XX Foundation Approves the Grant and Commencement of XX EVM Bridge Development": {
     "t": "XX Foundation、XX EVMブリッジ開発への助成金と開発開始を承認",
@@ -1528,12 +1528,12 @@
     "src": "trp-machine"
   },
   "You can help build the xxnetwork while doing what you love.": {
-    "t": "好きなことをしながら、xxnetworkの構築に貢献できる。",
-    "src": "trp-machine"
+    "t": "好きなことをしながら、xxnetworkの構築に貢献できます。",
+    "src": "machine"
   },
   "You have the right to access personal information we hold about you and to ask that your personal information be corrected, updated, or deleted. In accordance with applicable laws, you may send requests about personal information to our Contact Information below regarding the following:": {
-    "t": "お客様は、当社が保有するお客様の個人情報にアクセスし、個人情報の修正、更新、削除を求める権利を有します。お客様は、適用される法律に従い、以下のお問い合わせ先まで、個人情報に関するお問い合わせを行っていただくことができます。",
-    "src": "trp-machine"
+    "t": "お客様は、当社が保有するお客様の個人情報にアクセスし、個人情報の訂正、更新または削除を求める権利を有します。お客様は、適用法に従い、以下の事項に関する個人情報についての請求を、下記の当社連絡先に送ることができます：",
+    "src": "machine"
   },
   "You may access the information we hold about you at any time by contacting us directly.": {
     "t": "お客様は、当社が保有するお客様に関する情報に、当社に直接連絡することにより、いつでもアクセスすることができます。",
@@ -1552,20 +1552,20 @@
     "src": "machine"
   },
   "a statement that the information in the notification is accurate, and under penalty of perjury, that you are either the owner of the copyright that has allegedly been infringed or that you are authorized to act on behalf of the copyright owner.": {
-    "t": "通知の情報が正確であること、および偽証罪に問われることを承知の上で、お客様が侵害されたとされる著作権の所有者であるか、または著作権所有者の代理として行動することを承認されている旨の陳述書。",
-    "src": "trp-machine"
+    "t": "通知に記載された情報が正確であること、および偽証罪の制裁の下で、お客様が侵害されたとされる著作権の所有者であるか、または著作権者に代わって行動する権限を有することの陳述。",
+    "src": "machine"
   },
   "a statement that you have a good faith belief that use of the objectionable material is not authorized by the copyright owner, its agent, or under the law; and": {
-    "t": "異議申し立てのある素材の使用が、著作権者、その代理人、または法律の下で承認されていないことを誠実に信じる旨の声明。",
-    "src": "trp-machine"
+    "t": "問題となっている素材の使用が、著作権者、その代理人または法律によって許可されていないと誠実に信じている旨の陳述。および",
+    "src": "machine"
   },
   "cMixx Plus Efficient, Continuous Queryable Re-encrypted codes": {
-    "t": "cMixx Plus 効率的、連続クエリ可能な再暗号化コード",
-    "src": "trp-machine"
+    "t": "cMixx Plus 効率的かつ継続的にクエリ可能な再暗号化コード",
+    "src": "machine"
   },
   "cMixx+ is an advanced digital privacy tool that uses a unique re-encryption method to continuously & anonymously \"mix\" and query distinctive codes, enhancing security in applications such as digital currency transactions and identity authentication in a fast and efficient way.": {
-    "t": "cMixx+は高度なデジタル・プライバシー・ツールで、独自の再暗号化方式を使用し、連続的かつ匿名で特徴的なコードを「ミックス」して照会することで、デジタル通貨取引やID認証などのアプリケーションのセキュリティを高速かつ効率的に強化します。",
-    "src": "trp-machine"
+    "t": "cMixx+は、独自の再暗号化方式を用いて固有のコードを継続的かつ匿名で「ミックス」し、照会する高度なデジタルプライバシーツールです。デジタル通貨の取引や本人認証などのアプリケーションにおけるセキュリティを、高速かつ効率的に強化します。",
+    "src": "machine"
   },
   "dApp Grants": {
     "t": "dApp助成金",
@@ -1584,8 +1584,8 @@
     "src": "machine"
   },
   "sufficient information to permit us to locate such material;": {
-    "t": "弊社が当該資料を特定できるような十分な情報を提供すること。",
-    "src": "trp-machine"
+    "t": "当社が当該素材を特定できるだけの十分な情報。",
+    "src": "machine"
   },
   "xx Foundation Advisors will also review the private component of the applications, potentially reaching out to the applicants for further information. The advisors will independently provide their own assessment of the application as a public comment by the end of the 2 week period.": {
     "t": "xx Foundationのアドバイザーは申請書の非公開部分も審査し、必要に応じて申請者に追加情報を求めることがあります。アドバイザーは、2週間の期間の終了までに、それぞれ独立して申請書の評価を公開コメントとして提出します。",

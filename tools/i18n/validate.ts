@@ -28,6 +28,8 @@ export function translationProblems(key: string, t: string, code: string, keep: 
   const script = SCRIPTS[code];
   if (script && words >= 2 && !script.test(text)) problems.push(`no ${code} script`);
   if (text === english && words >= 4) problems.push('still English');
+  // A look-alike letter from another script inside a word (Cyrillic х in "xx") breaks names and search.
+  for (const w of text.match(/[\p{L}]+/gu) ?? []) if (/[A-Za-z]/.test(w) && /\p{Script=Cyrillic}/u.test(w)) problems.push(`mixed scripts in "${w}"`);
   return problems;
 }
 

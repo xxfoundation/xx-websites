@@ -1,19 +1,19 @@
 {
   "(a) Applicability of Arbitration Agreement. All claims and disputes (excluding claims for injunctive or other equitable relief as set forth below) in connection with the Terms or the use of the Services provided by the Company that cannot be resolved informally or in small claims court shall be resolved by binding arbitration on an individual basis under the terms of this Arbitration Agreement. Unless otherwise agreed to, all arbitration proceedings shall be held in English. This Arbitration Agreement applies to you and the Company, and to any subsidiaries, affiliates, agents, employees, predecessors in interest, successors, and assigns, as well as all authorized or unauthorized users or beneficiaries of services or goods provided under the Terms.": {
-    "t": "(a) 仲裁协议的适用性。与本条款或使用公司提供的服务有关的所有索赔和争议（不包括下文规定的禁令或其他公平救济的索赔），如果不能以非正式方式或在小额索赔法院解决，则应根据本仲裁协议的条款，以具有约束力的仲裁方式单独解决。除非另有约定，所有仲裁程序均应以英语进行。本仲裁协议适用于您和本公司，以及任何子公司、关联公司、代理人、雇员、利益前任、继承人和受让人，以及所有授权或未经授权的用户或根据本条款提供的服务或货物的受益人。",
-    "src": "trp-machine"
+    "t": "(a) 仲裁协议的适用性。与本条款或使用公司提供的服务有关、且无法以非正式方式或在小额索赔法院解决的所有索赔和争议（不包括下文所述的禁令救济或其他衡平法救济请求），均应根据本仲裁协议的条款，以个人名义通过有约束力的仲裁解决。除非另有约定，所有仲裁程序均应以英语进行。本仲裁协议适用于您和公司，以及任何子公司、关联公司、代理人、雇员、权益前手、继承人和受让人，以及根据本条款提供的服务或商品的所有经授权或未经授权的用户或受益人。",
+    "src": "machine"
   },
   "(a) You agree not to use the Services to collect, upload, transmit, display, or distribute any User Content (i) that violates any third-party right, including any copyright, trademark, patent, trade secret, moral right, privacy right, right of publicity, or any other intellectual property or proprietary right; (ii) that is unlawful, harassing, abusive, tortious, threatening, harmful, invasive of another’s privacy, vulgar, defamatory, false, intentionally misleading, trade libelous, pornographic, obscene, patently offensive, promotes racism, bigotry, hatred, or physical harm of any kind against any group or individual or is otherwise objectionable; (iii) that is harmful to minors in any way; or (iv) that is in violation of any law, regulation, or obligations or restrictions imposed by any third party.": {
-    "t": "(a) 您同意不使用服务来收集、上传、传输、显示或分发任何用户内容 (i) 违反任何第三方权利，包括任何版权、商标、专利、商业秘密、道德权利、隐私权、宣传权或任何其他知识产权或所有权。(ii) 非法的、骚扰性的、辱骂性的、侵权性的、威胁性的、有害的、侵犯他人隐私的、粗俗的、诽谤性的、虚假的、故意误导的、商业诽谤的、色情的、淫秽的、明显具有攻击性的、宣扬种族主义的、偏执的、仇恨的、对任何团体或个人的身体伤害的或其他令人讨厌的；(iii) 在任何方面对未成年人有害的；或(iv) 违反任何法律、法规或任何第三方规定的义务或限制的。",
-    "src": "trp-machine"
+    "t": "(a) 您同意不使用服务收集、上传、传输、展示或分发符合以下任一情形的任何用户内容：(i) 侵犯任何第三方权利，包括任何版权、商标、专利、商业秘密、精神权利、隐私权、公开权或任何其他知识产权或所有权；(ii) 违法、骚扰、辱骂、侵权、威胁、有害、侵犯他人隐私、粗俗、诽谤、虚假、故意误导、构成商业诋毁、色情、淫秽、明显冒犯他人、宣扬针对任何群体或个人的种族主义、偏执、仇恨或任何形式的人身伤害，或以其他方式令人反感；(iii) 以任何方式对未成年人有害；或 (iv) 违反任何法律、法规或任何第三方施加的义务或限制。",
+    "src": "machine"
   },
   "(b) In addition, you agree not to: (i) upload, transmit, or distribute to or through the Services any computer viruses, worms, or any software intended to damage or alter a computer system or data; (ii) send through the Services unsolicited or unauthorized advertising, promotional materials, junk mail, spam, chain letters, pyramid schemes, or any other form of duplicative or unsolicited messages, whether commercial or otherwise; (iii) use the Services to harvest, collect, gather or assemble information or data regarding other users, including e-mail addresses, without their consent; (iv) interfere with, disrupt, or create an undue burden on servers or networks connected to the Services, or violate the regulations, policies or procedures of such networks; (v) attempt to gain unauthorized access to the Services (or to other computer systems or networks connected to or used together with the Services), whether through password mining or any other means; (vi) harass or interfere with any other user’s use and enjoyment of the Services; or (vi) use software or automated agents or scripts to produce multiple accounts on the Services, or to generate automated searches, requests, or queries to (or to strip, scrape, or mine data from) the Services (provided, however, that we conditionally grant to the operators of public search engines revocable permission to use spiders to copy materials from the Site for the sole purpose of and solely to the extent necessary for creating publicly available searchable indices of the materials, but not caches or archives of such materials, subject to the parameters set forth in our robots.txt file).": {
-    "t": "(b) 此外，您同意不进行以下活动(i) 向或通过服务上传、传输或分发任何计算机病毒、蠕虫或任何旨在破坏或改变计算机系统或数据的软件；(ii) 通过服务发送未经请求或授权的广告、促销材料、垃圾邮件、连锁信、金字塔计划或任何其他形式的重复或未经请求的信息，无论是商业信息还是其他信息。(iii) 未经其他用户同意，使用服务来收获、搜集、收集或汇总有关其他用户的信息或数据，包括电子邮件地址；(iv) 干扰、破坏或对连接到服务的服务器或网络造成不必要的负担，或违反此类网络的规定、政策或程序。(v) 试图通过密码挖掘或任何其他方式获得对服务（或与服务相连或一起使用的其他计算机系统或网络）的未经授权的访问； (vi) 骚扰或干扰任何其他用户对服务的使用和享受。(vi) 使用软件或自动代理或脚本在服务上产生多个账户，或对服务产生自动搜索、请求或查询（或从服务中剥离、刮取或挖掘数据）（但是，我们有条件地授予公共搜索引擎的运营商可撤销的许可，以使用蜘蛛从网站复制材料，其唯一目的和唯一程度是为了创建可公开搜索的材料索引，但不是这些材料的缓存或档案，但必须符合我们robots.txt文件中规定的参数。txt文件）。",
-    "src": "trp-machine"
+    "t": "(b) 此外，您同意不得：(i) 向服务上传、传输或分发，或通过服务上传、传输或分发任何计算机病毒、蠕虫或任何意在损坏或篡改计算机系统或数据的软件；(ii) 通过服务发送未经请求或未经授权的广告、促销材料、垃圾邮件、垃圾信息、连锁信、传销计划或任何其他形式的重复性或未经请求的消息，无论是否具有商业性质；(iii) 未经其他用户同意，使用服务获取、收集、搜集或汇编有关其他用户的信息或数据，包括电子邮件地址；(iv) 干扰、破坏与服务相连的服务器或网络，或对其造成不当负担，或违反此类网络的规定、政策或程序；(v) 试图通过密码挖掘或任何其他方式，未经授权访问服务（或与服务相连或与服务一同使用的其他计算机系统或网络）；(vi) 骚扰或干扰任何其他用户对服务的使用和享受；或 (vi) 使用软件或自动代理或脚本在服务上创建多个账户，或对服务生成自动搜索、请求或查询（或从服务中剥离、抓取或挖掘数据）（但前提是，我们有条件地授予公共搜索引擎运营者可撤销的许可，允许其使用网络爬虫从网站复制材料，但仅以创建可公开访问的材料搜索索引为唯一目的，并仅在此必要范围内进行，不得创建此类材料的缓存或存档，且须遵守我们的 robots.txt 文件中规定的参数）。",
+    "src": "machine"
   },
   "(b) Notice Requirement and Informal Dispute Resolution. Before either party may seek arbitration, the party must first send to the other party a written Notice of Dispute (“Notice”) describing the nature and basis of the claim or dispute, and the requested relief. A Notice to the Company should be sent to: Privategrity Corporation, ATTN: Legal Department, c/o Hermes Corporate Services Ltd., P.O. Box 31493, George Town, Grand Cayman KY1 1206, Cayman Islands. After the Notice is received, you and the Company may attempt to resolve the claim or dispute informally. If you and the Company do not resolve the claim or dispute within thirty (30) days after the Notice is received, either party may begin an arbitration proceeding. The amount of any settlement offer made by any party may not be disclosed to the arbitrator until after the arbitrator has determined the amount of the award, if any, to which either party is entitled.": {
-    "t": "(b) 通知要求和非正式争端解决。在任何一方寻求仲裁之前，该方必须首先向另一方发出书面的争端通知（\"通知\"），说明索赔或争端的性质和依据，以及要求的救济。给本公司的通知应寄到以下地址Privategrity Corporation, ATTN: Legal Department, c/o Hermes Corporate Services Ltd., P.O. Box 31493, George Town, Grand Cayman KY1 1206, Cayman Islands。在收到通知后，你和公司可尝试以非正式方式解决索赔或争议。如果您和公司在收到通知后三十（30）天内未解决索赔或争议，任何一方均可启动仲裁程序。任何一方提出的任何和解提议的金额不得向仲裁员披露，直到仲裁员确定任何一方有权获得的裁决金额（如有）。",
-    "src": "trp-machine"
+    "t": "(b) 通知要求与非正式争议解决。任何一方在寻求仲裁之前，必须先向另一方发送书面争议通知（以下简称“通知”），说明索赔或争议的性质和依据以及所请求的救济。致公司的通知应寄送至：Privategrity Corporation, ATTN: Legal Department, c/o Hermes Corporate Services Ltd., P.O. Box 31493, George Town, Grand Cayman KY1 1206, Cayman Islands（收件部门：法务部）。收到通知后，您与公司可尝试以非正式方式解决该索赔或争议。如果您与公司在通知收到后三十（30）天内未能解决该索赔或争议，任何一方均可启动仲裁程序。在仲裁员确定任何一方有权获得的裁决金额（如有）之前，任何一方提出的和解要约金额均不得向仲裁员披露。",
+    "src": "machine"
   },
   "(b) Notice Requirement and Informal Dispute Resolution. Before either party may seek arbitration, the party must first send to the other party a written Notice of Dispute (“Notice”) describing the nature and basis of the claim or dispute, and the requested relief. A Notice to the Company should be sent to: xx Foundation, ATTN: Legal Department, c/o Hermes Corporate Services Ltd., P.O. Box 31493, George Town, Grand Cayman KY1 1206, Cayman Islands. After the Notice is received, you and the Company may attempt to resolve the claim or dispute informally. If you and the Company do not resolve the claim or dispute within thirty (30) days after the Notice is received, either party may begin an arbitration proceeding. The amount of any settlement offer made by any party may not be disclosed to the arbitrator until after the arbitrator has determined the amount of the award, if any, to which either party is entitled.": {
     "t": "(b) 通知要求与非正式争议解决。任何一方在寻求仲裁之前，必须先向另一方发送书面争议通知（以下简称“通知”），说明索赔或争议的性质和依据以及所请求的救济。致公司的通知应寄送至：xx Foundation, ATTN: Legal Department, c/o Hermes Corporate Services Ltd., P.O. Box 31493, George Town, Grand Cayman KY1 1206, Cayman Islands（收件部门：法务部）。收到通知后，您与公司可尝试以非正式方式解决该索赔或争议。如果您与公司在通知收到后三十（30）天内未能解决该索赔或争议，任何一方均可启动仲裁程序。在仲裁员确定任何一方有权获得的裁决金额（如有）之前，任何一方提出的和解要约金额均不得向仲裁员披露。",
@@ -24,32 +24,32 @@
     "src": "machine"
   },
   "(c) Arbitration Rules. Arbitration shall be initiated through the American Arbitration Association (“AAA”), an established alternative dispute resolution provider (“ADR Provider”) that offers arbitration as set forth in this section. If AAA is not available to arbitrate, the parties shall agree to select an alternative ADR Provider. The rules of the ADR Provider shall govern all aspects of the arbitration, including but not limited to the method of initiating and/or demanding arbitration, except to the extent such rules are in conflict with the Terms. The AAA Consumer Arbitration Rules (“Arbitration Rules”) governing the arbitration are available online at AAA’s website. The arbitration shall be conducted by a single, neutral arbitrator. Any claims or disputes where the total amount of the award sought is less than Ten Thousand U.S. Dollars (US $10,000.00) may be resolved through binding non-appearance-based arbitration, at the option of the party seeking relief. For claims or disputes where the total amount of the award sought is Ten Thousand U.S. Dollars (US $10,000.00) or more, the right to a hearing will be determined by the Arbitration Rules. Any hearing will be held in a location within 100 miles of your residence, unless you reside outside of the United States, and unless the parties agree otherwise. If you reside outside of the U.S., the arbitrator shall give the parties reasonable notice of the date, time and place of any oral hearings. Any judgment on the award rendered by the arbitrator may be entered in any court of competent jurisdiction. If the arbitrator grants you an award that is greater than the last settlement offer that the Company made to you prior to the initiation of arbitration, the Company will pay you the greater of the award or $2,500.00. Each party shall bear its own costs (including attorney’s fees) and disbursements arising out of the arbitration and shall pay an equal share of the fees and costs of the ADR Provider.": {
-    "t": "(c) 仲裁规则。仲裁应通过美国仲裁协会（\"AAA\"）启动，该协会是一个既定的替代性争端解决机构（\"ADR提供商\"），提供本节规定的仲裁。如果AAA不能提供仲裁，双方应同意选择一个替代性的ADR提供者。ADR提供者的规则应管辖仲裁的所有方面，包括但不限于启动和/或要求仲裁的方法，除非这些规则与本条款有冲突。AAA消费者仲裁规则（\"仲裁规则\"）管辖仲裁，可在AAA的网站上在线获取。仲裁应当由一名中立的仲裁员进行。任何寻求裁决的总金额低于一万美元（US $10,000.00）的索赔或争议，可由寻求救济的一方选择通过具有约束力的非出庭仲裁解决。对于寻求裁决的总金额为一万美元（US $10,000.00）或以上的索赔或争议，听证的权利将由仲裁规则决定。任何听证会都将在离您的住所100英里范围内举行，除非您居住在美国境外，且双方另有约定。如果您居住在美国境外，仲裁员应将任何口头听证的日期、时间和地点合理地通知双方。对仲裁员作出的裁决的任何判决可在任何有管辖权的法院进行。如果仲裁员授予您的裁决高于公司在启动仲裁之前向您提出的最后一次和解提议，则公司将向您支付该裁决或$2,500.00的较大数额。每一方应承担自己的费用（包括律师费）和仲裁产生的支出，并应支付同等份额的ADR提供者的费用和成本。",
-    "src": "trp-machine"
+    "t": "(c) 仲裁规则。仲裁应通过美国仲裁协会（以下简称“AAA”）启动。AAA 是一家知名的替代性争议解决服务提供者（以下简称“ADR 提供者”），按本节规定提供仲裁服务。如果 AAA 无法进行仲裁，双方应协商选择另一家 ADR 提供者。ADR 提供者的规则适用于仲裁的所有方面，包括但不限于启动和/或要求仲裁的方式，但该等规则与本条款相冲突的除外。适用于本仲裁的《AAA 消费者仲裁规则》（以下简称“仲裁规则”）可在 AAA 网站上在线查阅。仲裁应由一名中立的独任仲裁员进行。对于所寻求的裁决总金额低于一万美元（US $10,000.00）的任何索赔或争议，寻求救济的一方可选择通过具有约束力的非出庭仲裁解决。对于所寻求的裁决总金额为一万美元（US $10,000.00）或以上的索赔或争议，是否举行听证由仲裁规则确定。任何听证均应在距您住所 100 英里范围内的地点举行，除非您居住在美国境外，或双方另有约定。如果您居住在美国境外，仲裁员应就任何口头听证的日期、时间和地点向双方发出合理通知。对仲裁员作出的裁决所作的任何判决，均可在任何有管辖权的法院登记。如果仲裁员裁定给予您的金额高于公司在仲裁启动前向您提出的最后一次和解要约，公司将向您支付裁决金额与 $2,500.00 两者中的较高者。各方应自行承担因仲裁产生的费用（包括律师费）和支出，并平均分摊 ADR 提供者的费用和成本。",
+    "src": "machine"
   },
   "(d) Additional Rules for Non-Appearance Based Arbitration. If non-appearance based arbitration is elected, the arbitration shall be conducted by telephone, online and/or based solely on written submissions; the specific manner shall be chosen by the party initiating the arbitration. The arbitration shall not involve any personal appearance by the parties or witnesses unless otherwise agreed by the parties.": {
     "t": "(d) 不出庭仲裁的附加规则。如果选择不出庭仲裁，仲裁应通过电话、在线和/或仅基于书面材料进行；具体方式应由提起仲裁的一方选择。除非双方当事人另有约定，否则仲裁不应涉及任何当事人或证人的亲自出庭。",
     "src": "trp-machine"
   },
   "(e) Time Limits. If you or the Company pursue arbitration, the arbitration action must be initiated and/or demanded within the statute of limitations (i.e., the legal deadline for filing a claim) and within any deadline imposed under the AAA Rules for the pertinent claim.": {
-    "t": "(e) 时间限制。如果您或公司寻求仲裁，仲裁行动必须在诉讼时效（即提出索赔的法定期限）内和美国仲裁协会规则对相关索赔规定的任何期限内启动和/或要求进行。",
-    "src": "trp-machine"
+    "t": "(e) 时限。如果您或公司寻求仲裁，则必须在诉讼时效（即提出索赔的法定期限）内，以及在 AAA 规则就相关索赔规定的任何期限内启动和/或要求仲裁。",
+    "src": "machine"
   },
   "(f) Authority of Arbitrator. If arbitration is initiated, the arbitrator will decide the rights and liabilities, if any, of you and the Company, and the dispute will not be consolidated with any other matters or joined with any other cases or parties. The arbitrator shall have the authority to grant motions dispositive of all or part of any claim. The arbitrator shall have the authority to award monetary damages, and to grant any non-monetary remedy or relief available to an individual under applicable law, the AAA Rules, and the Terms. The arbitrator shall issue a written award and statement of decision describing the essential findings and conclusions on which the award is based, including the calculation of any damages awarded. The arbitrator has the same authority to award relief on an individual basis that a judge in a court of law would have. The award of the arbitrator is final and binding upon you and the Company.": {
-    "t": "(f) 仲裁员的权力。如果启动仲裁，仲裁员将决定贵方和公司的权利和责任（如有），而且该争议不会与任何其他事项合并，也不会与任何其他案件或当事人合并。仲裁员应有权批准对任何索赔的全部或部分进行处理的动议。仲裁员应有权裁决金钱损失，并批准适用法律、AAA规则和本条款规定的个人可获得的任何非金钱补救或救济。仲裁员应发布书面裁决和决定声明，说明裁决所依据的基本调查结果和结论，包括对任何裁决的损害赔偿的计算。仲裁员拥有与法院法官同样的权力，可以在个人基础上裁决救济。仲裁员的裁决是最终的，对您和公司有约束力。",
-    "src": "trp-machine"
+    "t": "(f) 仲裁员的权力。如果启动仲裁，仲裁员将裁定您和公司的权利和责任（如有），且该争议不会与任何其他事项合并，也不会与任何其他案件或当事方合并审理。仲裁员有权批准对任何索赔的全部或部分具有处分效力的动议。仲裁员有权裁定金钱损害赔偿，并有权给予个人根据适用法律、AAA 规则和本条款可获得的任何非金钱补救或救济。仲裁员应出具书面裁决书和决定说明，阐明裁决所依据的主要认定和结论，包括所裁定的任何损害赔偿的计算方法。仲裁员以个人名义裁定救济的权力，与法院法官所拥有的权力相同。仲裁员的裁决为终局裁决，对您和公司均具有约束力。",
+    "src": "machine"
   },
   "(g) Waiver of Jury Trial. THE PARTIES HEREBY WAIVE THEIR CONSTITUTIONAL AND STATUTORY RIGHTS TO GO TO COURT AND HAVE A TRIAL IN FRONT OF A JUDGE OR A JURY, instead electing that all claims and disputes shall be resolved by arbitration under this Arbitration Agreement. Arbitration procedures are typically more limited, more efficient and less costly than rules applicable in a court and are subject to very limited review by a court. In the event any litigation should arise between you and the Company in any state or federal court in a suit to vacate or enforce an arbitration award or otherwise, YOU AND THE COMPANY WAIVE ALL RIGHTS TO A JURY TRIAL, instead electing that the dispute be resolved by a judge.": {
-    "t": "(g) 放弃陪审团审判。双方特此放弃宪法和法律规定的向法院起诉并在法官或陪审团面前进行审判的权利，而选择根据本仲裁协议通过仲裁解决所有索赔和争议。与法院适用的规则相比，仲裁程序通常更有限、更有效、成本更低，而且受到法院的审查也非常有限。如果您和公司之间在任何州或联邦法院发生任何诉讼，要求撤销或执行仲裁裁决或其他，您和公司放弃所有陪审团审判的权利，而选择由法官解决争端。",
-    "src": "trp-machine"
+    "t": "(g) 放弃陪审团审判。双方特此放弃宪法和法律赋予的向法院起诉并由法官或陪审团进行审判的权利，而选择根据本仲裁协议通过仲裁解决所有索赔和争议。与法院适用的规则相比，仲裁程序通常更为有限、更加高效且成本更低，并且只受到法院非常有限的审查。如果您与公司之间在任何州或联邦法院发生任何旨在撤销或执行仲裁裁决或出于其他目的的诉讼，您和公司均放弃获得陪审团审判的一切权利，而选择由法官解决争议。",
+    "src": "machine"
   },
   "(h) Waiver of Class or Consolidated Actions. ALL CLAIMS AND DISPUTES WITHIN THE SCOPE OF THIS ARBITRATION AGREEMENT MUST BE ARBITRATED OR LITIGATED ON AN INDIVIDUAL BASIS AND NOT ON A CLASS BASIS, AND CLAIMS OF MORE THAN ONE CUSTOMER OR USER CANNOT BE ARBITRATED OR LITIGATED JOINTLY OR CONSOLIDATED WITH THOSE OF ANY OTHER CUSTOMER OR USER.": {
     "t": "(h) 放弃集体诉讼或合并诉讼。本仲裁协议范围内的所有索赔和争议必须在个人基础上进行仲裁或诉讼，而不是在集体基础上进行，一个以上的客户或用户的索赔不能与任何其他客户或用户的索赔进行联合或合并仲裁或诉讼。",
     "src": "trp-machine"
   },
   "(i) Confidentiality. All aspects of the arbitration proceeding, including but not limited to the award of the arbitrator and compliance therewith, shall be strictly confidential. The parties agree to maintain confidentiality unless otherwise required by law. This paragraph shall not prevent a party from submitting to a court of law any information necessary to enforce this Agreement, to enforce an arbitration award, or to seek injunctive or equitable relief.": {
-    "t": "(i) 保密性。仲裁程序的所有方面，包括但不限于仲裁员的裁决和对其的遵守，应严格保密。双方同意保密，除非法律另有规定。本款不应妨碍一方向法院提交执行本协议、执行仲裁裁决、或寻求禁令或公平救济所需的任何信息。",
-    "src": "trp-machine"
+    "t": "(i) 保密。仲裁程序的所有方面，包括但不限于仲裁员的裁决及其履行，均应严格保密。除法律另有规定外，双方同意保守秘密。本款不妨碍一方为执行本协议、执行仲裁裁决或寻求禁令救济或衡平法救济而向法院提交任何必要的信息。",
+    "src": "machine"
   },
   "(j) Severability. If any part or parts of this Arbitration Agreement are found under the law to be invalid or unenforceable by a court of competent jurisdiction, then such specific part or parts shall be of no force and effect and shall be severed and the remainder of the Agreement shall continue in full force and effect.": {
     "t": "(j) 可分割性。如果本仲裁协议的任何部分被有管辖权的法院依法认定为无效或不可执行，则该特定部分应无效力，应被分割，协议的其余部分应继续完全有效。",
@@ -76,8 +76,8 @@
     "src": "trp-machine"
   },
   "(p) Courts. In any circumstances where the foregoing Arbitration Agreement permits the parties to litigate in court, the parties hereby agree to submit to the personal jurisdiction of the courts located within CA County, California, for such purpose": {
-    "t": "(p) 法院。在上述仲裁协议允许各方在法庭上进行诉讼的任何情况下，各方在此同意接受位于加利福尼亚州CA县内的法院的个人管辖权，以实现这一目的。",
-    "src": "trp-machine"
+    "t": "(p) 法院。在上述仲裁协议允许双方在法院提起诉讼的任何情况下，双方特此同意为此目的接受位于加利福尼亚州 CA 县内法院的属人管辖权",
+    "src": "machine"
   },
   "+ Read More": {
     "t": "+ 阅读更多",
@@ -92,44 +92,44 @@
     "src": "machine"
   },
   "1.1 Account Creation. In order to use certain features of the Services, you must register for an account (“Account”) and provide certain information about yourself as prompted by the account registration form. You represent and warrant that: (a) all required registration information you submit is truthful and accurate; and that (b) you will maintain the accuracy of such information. You may delete your Account at any time, for any reason, by following the instructions on the Site or App. We may suspend or terminate your Account in accordance with Section 8.": {
-    "t": "1.1 账户创建。为了使用服务的某些功能，你必须注册一个账户（\"账户\"），并按照账户注册表的提示提供关于你的某些信息。你声明并保证(a) 您提交的所有必要的注册信息是真实和准确的；并且 (b) 您将保持这些信息的准确性。您可以在任何时候以任何理由按照网站或应用程序上的指示删除您的账户。我们可根据第8条暂停或终止您的账户。",
-    "src": "trp-machine"
+    "t": "1.1 创建账户。为使用服务的某些功能，您必须注册一个账户（以下简称“账户”），并按照账户注册表的提示提供您的某些信息。您声明并保证：(a) 您提交的所有必需注册信息均真实、准确；并且 (b) 您将保持此类信息的准确性。您可以随时以任何理由按照网站或应用上的说明删除您的账户。我们可根据第 8 节暂停或终止您的账户。",
+    "src": "machine"
   },
   "1.2 Account Responsibilities. You are responsible for maintaining the confidentiality of your Account login information and are fully responsible for all activities that occur under your Account. You agree to immediately notify Company of any unauthorized use, or suspected unauthorized use of your Account or any other breach of security. Company cannot and will not be liable for any loss or damage arising from your failure to comply with the above requirements.": {
-    "t": "1.2 帐户的责任。你负责维护你的账户登录信息的保密性，并对你的账户下发生的所有活动负全责。你同意立即通知公司任何未经授权的使用，或怀疑未经授权使用你的帐户或任何其他违反安全的行为。公司不能也不会对因您未能遵守上述要求而造成的任何损失或损害承担责任。",
-    "src": "trp-machine"
+    "t": "1.2 账户责任。您有责任对您的账户登录信息保密，并对在您的账户下发生的所有活动承担全部责任。如发现任何未经授权使用或涉嫌未经授权使用您账户的情况，或任何其他违反安全的行为，您同意立即通知公司。对于因您未遵守上述要求而产生的任何损失或损害，公司不能也不会承担责任。",
+    "src": "machine"
   },
   "10. General": {
     "t": "10. 一般条款",
     "src": "machine"
   },
   "10.1 Changes. These Terms are subject to occasional revision, and if we make any substantial changes, we may notify you by sending you an e-mail to the last e-mail address you provided to us (if any), and/or by prominently posting notice of the changes on our Site or in the App. You are responsible for providing us with your most current e-mail address. In the event that the last e-mail address that you have provided us is not valid, or for any reason is not capable of delivering to you the notice described above, our dispatch of the e-mail containing such notice will nonetheless constitute effective notice of the changes described in the notice. Any changes to these Terms will be effective upon the earlier of (i) your acceptance of such Terms by providing your consent or continuing to use the Services, (ii) thirty (30) calendar days following our dispatch of an e-mail notice to you (if applicable) or (iii) thirty (30) calendar days following our posting of notice of the changes on our Site or the App. These changes will be effective immediately for new users of our Services. Continued use of our Services following notice of such changes shall indicate your acknowledgement of such changes and agreement to be bound by the terms and conditions of such changes.": {
-    "t": "10.1 更改。本条款会不定期修订，如果我们做出任何实质性的变更，我们可能会通过向您提供给我们的最后一个电子邮件地址（如有）发送电子邮件，和/或在我们的网站或应用程序的显著位置张贴变更通知的方式通知您。您有责任向我们提供您最新的电子邮件地址。如果您向我们提供的最后一个电子邮件地址无效，或因任何原因无法向您发送上述通知，我们发送的包含该等通知的电子邮件仍将构成该通知中所述变更的有效通知。本条款的任何变更将在以下较早的时间生效：(i) 您通过提供您的同意或继续使用服务而接受该条款；(ii) 我们向您发送电子邮件通知（如适用）后三十(30)个日历日；或(iii) 我们在我们的网站或应用程序上发布变更通知后三十(30)个日历日。这些变更将对我们服务的新用户立即生效。在收到此类变更通知后继续使用我们的服务，应表明您承认此类变更并同意受此类变更的条款和条件的约束。",
-    "src": "trp-machine"
+    "t": "10.1 变更。本条款会不时修订。如果我们作出任何实质性变更，我们可能会向您最后提供给我们的电子邮件地址（如有）发送电子邮件，和/或在我们的网站或应用上的显著位置发布变更通知，以此通知您。您有责任向我们提供您最新的电子邮件地址。如果您最后提供给我们的电子邮件地址无效，或因任何原因无法向您送达上述通知，我们发出包含该通知的电子邮件仍将构成对通知中所述变更的有效通知。本条款的任何变更将于以下时间中最早者生效：(i) 您通过表示同意或继续使用服务而接受该等条款之时；(ii) 我们向您发出电子邮件通知（如适用）后三十（30）个日历日；或 (iii) 我们在网站或应用上发布变更通知后三十（30）个日历日。对于我们服务的新用户，这些变更将立即生效。在收到此类变更通知后继续使用我们的服务，即表示您确认此类变更并同意受此类变更的条款和条件约束。",
+    "src": "machine"
   },
   "10.2 Dispute Resolution. PLEASE READ THIS ARBITRATION AGREEMENT (“ARBITRATION AGREEMENT”) CAREFULLY. IT IS PART OF YOUR CONTRACT WITH COMPANY AND AFFECTS YOUR RIGHTS. IT CONTAINS PROCEDURES FOR MANDATORY BINDING ARBITRATION AND A CLASS ACTION WAIVER.": {
-    "t": "10.2 争议解决。请仔细阅读本仲裁协议（\"仲裁协议\"）。它是您与公司合同的一部分，影响您的权利。它包含了强制约束性仲裁的程序和集体诉讼的豁免权。",
-    "src": "trp-machine"
+    "t": "10.2 争议解决。请仔细阅读本仲裁协议（以下简称“仲裁协议”）。它是您与公司所订合同的一部分，并影响您的权利。它包含强制性、有约束力的仲裁程序以及放弃集体诉讼的条款。",
+    "src": "machine"
   },
   "10.3 Export. The Services may be subject to U.S. export control laws and may be subject to export or import regulations in other countries. You agree not to export, reexport, or transfer, directly or indirectly, any U.S. technical data acquired from Company, or any products utilizing such data, in violation of the United States export laws or regulations.": {
     "t": "10.3 出口。服务可能受到美国出口管制法的约束，也可能受到其他国家的出口或进口法规的约束。您同意不违反美国出口法律或法规，直接或间接出口、再出口或转让从本公司获得的任何美国技术数据，或利用这些数据的任何产品。",
     "src": "trp-machine"
   },
   "10.4 Disclosures. Company is located at the address in Section 10.8. If you are a California resident, you may report complaints to the Complaint Assistance Unit of the Division of Consumer Product of the California Department of Consumer Affairs by contacting them in writing at 400 R Street, Sacramento, CA 95814, or by telephone at (800) 952-5210.": {
-    "t": "10.4 披露。公司位于第10.8节的地址。如果你是加州居民，你可以向加州消费者事务部消费产品司的投诉援助部门报告投诉，书面联系地址为400 R Street, Sacramento, CA 95814，或通过电话（800）952-5210。",
-    "src": "trp-machine"
+    "t": "10.4 披露。公司地址见第 10.8 节。如果您是加利福尼亚州居民，可以书面形式致函加利福尼亚州消费者事务部消费品司投诉协助组（地址：400 R Street, Sacramento, CA 95814），或致电 (800) 952-5210 进行投诉。",
+    "src": "machine"
   },
   "10.5 Electronic Communications. The communications between you and Company use electronic means, whether you use the Services or send us emails, or whether Company posts notices on the Site or App or communicates with you via email. For contractual purposes, you (a) consent to receive communications from Company in an electronic form; and (b) agree that all terms and conditions, agreements, notices, disclosures, and other communications that Company provides to you electronically satisfy any legal requirement that such communications would satisfy if it were be in a hardcopy writing. The foregoing does not affect your non-waivable rights.": {
-    "t": "10.5 电子通讯。您和公司之间的通信使用电子方式，无论您是否使用服务或向我们发送电子邮件，或公司是否在网站或应用程序上发布通知或通过电子邮件与您沟通。出于合同目的，您（a）同意以电子形式接收公司的通信；并且（b）同意公司以电子方式向您提供的所有条款和条件、协议、通知、披露和其他通信，满足此类通信在硬拷贝书面形式下应满足的任何法律要求。上述规定并不影响您的不可撤销的权利。",
-    "src": "trp-machine"
+    "t": "10.5 电子通信。无论您是使用服务还是向我们发送电子邮件，抑或公司在网站或应用上发布通知或通过电子邮件与您沟通，您与公司之间的通信均采用电子方式。就合同目的而言，您 (a) 同意以电子形式接收公司的通信；并且 (b) 同意公司以电子方式向您提供的所有条款和条件、协议、通知、披露及其他通信，均满足此类通信以纸质书面形式提供时所应满足的任何法律要求。上述规定不影响您不可放弃的权利。",
+    "src": "machine"
   },
   "10.6 Entire Terms. These Terms constitute the entire agreement between you and us regarding the use of the Services. Our failure to exercise or enforce any right or provision of these Terms shall not operate as a waiver of such right or provision. The section titles in these Terms are for convenience only and have no legal or contractual effect. The word “including” means “including without limitation”. If any provision of these Terms is, for any reason, held to be invalid or unenforceable, the other provisions of these Terms will be unimpaired and the invalid or unenforceable provision will be deemed modified so that it is valid and enforceable to the maximum extent permitted by law. Your relationship to Company is that of an independent contractor, and neither party is an agent or partner of the other. These Terms, and your rights and obligations herein, may not be assigned, subcontracted, delegated, or otherwise transferred by you without Company’s prior written consent, and any attempted assignment, subcontract, delegation, or transfer in violation of the foregoing will be null and void. Company may freely assign these Terms. The terms and conditions set forth in these Terms shall be binding upon assignees.": {
-    "t": "10.6 完整的条款。这些条款构成您和我们之间关于使用服务的完整协议。我们未能行使或执行这些条款的任何权利或规定，不应视为放弃该权利或规定。本条款中的章节标题只是为了方便，没有法律或合同效力。包括 \"一词意味着 \"包括但不限于\"。如果这些条款的任何规定由于任何原因被认定为无效或不可执行，这些条款的其他规定将不受影响，无效或不可执行的规定将被视为修改，使其在法律允许的最大范围内有效和可执行。您与公司的关系是独立承包商的关系，任何一方都不是对方的代理人或合作伙伴。未经公司事先书面同意，您不得转让、分包、委托或以其他方式转让这些条款以及您在这些条款中的权利和义务，任何违反上述规定的转让、分包、委托或转移的企图都将是无效的。公司可以自由转让这些条款。这些条款中规定的条款和条件对受让人具有约束力。",
-    "src": "trp-machine"
+    "t": "10.6 完整条款。本条款构成您与我们之间关于使用服务的完整协议。我们未行使或执行本条款的任何权利或规定，不构成对该权利或规定的放弃。本条款中的章节标题仅为方便阅读而设，不具有任何法律或合同效力。“包括”一词是指“包括但不限于”。如果本条款的任何规定因任何原因被认定为无效或不可执行，本条款的其他规定将不受影响，且该无效或不可执行的规定将被视为已作修改，以使其在法律允许的最大范围内有效且可执行。您与公司之间是独立承包商关系，任何一方均不是另一方的代理人或合伙人。未经公司事先书面同意，您不得转让、分包、委托或以其他方式转移本条款以及您在本条款项下的权利和义务，任何违反上述规定的转让、分包、委托或转移企图均属无效。公司可自由转让本条款。本条款规定的条款和条件对受让人具有约束力。",
+    "src": "machine"
   },
   "10.7 Copyright/Trademark Information. Copyright ©2022 Privategrity Corporation all rights reserved. All trademarks, logos and service marks (“Marks”) displayed on the Site are our property or the property of other third parties. You are not permitted to use these Marks without our prior written consent or the consent of such third party which may own the Marks.": {
-    "t": "10.7 版权/商标信息。Copyright ©2022 Privategrity Corporation 保留所有权利。本网站上显示的所有商标、标识和服务标记（\"标记\"）都是我们的财产或其他第三方的财产。未经我们事先书面同意或可能拥有这些标记的第三方同意，您不得使用这些标记。",
-    "src": "trp-machine"
+    "t": "10.7 版权/商标信息。版权所有 ©2022 Privategrity Corporation，保留所有权利。本网站上展示的所有商标、标识和服务标记（以下简称“标记”）均为我们或其他第三方的财产。未经我们事先书面同意或可能拥有该等标记的第三方同意，您不得使用这些标记。",
+    "src": "machine"
   },
   "10.7 Copyright/Trademark Information. Copyright ©2022 xx Foundation all rights reserved. All trademarks, logos and service marks (“Marks”) displayed on the Site are our property or the property of other third parties. You are not permitted to use these Marks without our prior written consent or the consent of such third party which may own the Marks.": {
     "t": "10.7 版权/商标信息。版权所有 ©2022 xx Foundation，保留所有权利。本网站上展示的所有商标、标识和服务标记（以下简称“标记”）均为我们或其他第三方的财产。未经我们事先书面同意或可能拥有该等标记的第三方同意，您不得使用这些标记。",
@@ -144,32 +144,32 @@
     "src": "machine"
   },
   "2. identification of the copyrighted work(s) that you claim to have been infringed;": {
-    "t": "2. 确定你声称被侵权的版权作品。",
-    "src": "trp-machine"
+    "t": "2. 您声称遭到侵权的受版权保护作品的说明；",
+    "src": "machine"
   },
   "2.1 License. Subject to these Terms, Company grants you a non-transferable, non-exclusive, revocable, limited license to use and access the Services solely for your own personal, noncommercial use.": {
-    "t": "2.1 许可证。根据这些条款，公司授予您不可转让、非独家、可撤销、有限的许可，以使用和访问服务，仅用于您个人的非商业用途。",
-    "src": "trp-machine"
+    "t": "2.1 许可。在遵守本条款的前提下，公司授予您一项不可转让、非排他、可撤销的有限许可，允许您仅为个人非商业用途使用和访问服务。",
+    "src": "machine"
   },
   "2.2 Certain Restrictions. The rights granted to you in these Terms are subject to the following restrictions: (a) you shall not license, sell, rent, lease, transfer, assign, distribute, host, or otherwise commercially exploit the Services, whether in whole or in part, or any content displayed on the Services; (b) you shall not modify, make derivative works of, disassemble, reverse compile or reverse engineer any part of the Services; (c) you shall not access the Services in order to build a similar or competitive website, product, or service; and (d) except as expressly stated herein, no part of the Services may be copied, reproduced, distributed, republished, downloaded, displayed, posted or transmitted in any form or by any means without our prior written consent. Unless otherwise indicated, any future release, update, or other addition to functionality of the Services shall be subject to these Terms. All copyright and other proprietary notices on the Site or App (or on any content displayed on the Site or App) must be retained on all copies thereof.": {
-    "t": "2.2 某些限制。本条款中授予您的权利受到以下限制。(a) 您不得许可、出售、租赁、转让、分发、托管或以其他商业方式利用服务（无论是全部还是部分）或服务上显示的任何内容；(b) 您不得修改、制作衍生作品、反汇编、反向编译或对服务的任何部分进行反向工程。(c) 您不得为了建立一个类似的或竞争性的网站、产品或服务而访问服务；以及 (d) 除非在此明确说明，未经我们事先书面同意，不得以任何形式或通过任何手段对服务的任何部分进行复印、复制、分发、再版、下载、展示、张贴或传送。除非另有说明，服务的任何未来版本、更新或其他功能的增加都应遵守这些条款。本网站或应用程序（或本网站或应用程序上显示的任何内容）上的所有版权和其他所有权声明必须在其所有副本上保留。",
-    "src": "trp-machine"
+    "t": "2.2 若干限制。本条款授予您的权利受以下限制：(a) 您不得对服务（无论全部还是部分）或服务上显示的任何内容进行许可、出售、出租、租赁、转让、让与、分发、托管或以其他方式进行商业利用；(b) 您不得修改服务的任何部分、制作其衍生作品，或对其进行反汇编、反编译或逆向工程；(c) 您不得为构建类似或具有竞争性的网站、产品或服务而访问服务；以及 (d) 除本条款明确规定外，未经我们事先书面同意，不得以任何形式或任何方式复制、翻印、分发、再版、下载、展示、张贴或传输服务的任何部分。除非另有说明，服务未来的任何版本、更新或其他功能新增均受本条款约束。网站或应用上（或网站或应用上显示的任何内容中）的所有版权声明及其他所有权声明，必须在其所有副本中予以保留。",
+    "src": "machine"
   },
   "2.3 Modification. Company reserves the right, at any time, to modify, suspend, or discontinue the Services (in whole or in part) with or without notice to you. You agree that Company will not be liable to you or to any third party for any modification, suspension, or discontinuation of the Services or any part thereof.": {
-    "t": "2.3 修改。公司保留在任何时候修改、暂停或中止服务（全部或部分）的权利，无论是否通知您。您同意，公司将不对您或任何第三方承担任何修改、暂停或中止服务或其任何部分的责任。",
-    "src": "trp-machine"
+    "t": "2.3 修改。公司保留随时修改、暂停或终止服务（全部或部分）的权利，无论是否通知您。您同意，对于服务或其任何部分的任何修改、暂停或终止，公司不对您或任何第三方承担责任。",
+    "src": "machine"
   },
   "2.4 No Support or Maintenance. You acknowledge and agree that Company will have no obligation to provide you with any support or maintenance in connection with the Services.": {
-    "t": "2.4 没有支持或维护。你承认并同意，公司没有义务向你提供与服务有关的任何支持或维护。",
-    "src": "trp-machine"
+    "t": "2.4 不提供支持或维护。您承认并同意，公司没有义务向您提供与服务相关的任何支持或维护。",
+    "src": "machine"
   },
   "2.5 Ownership. Excluding any User Content that you may provide (as defined below), you acknowledge that all the intellectual property rights, including copyrights, patents, trade marks, and trade secrets, in the Services and their content are owned by Company or Company’s suppliers. Neither these Terms (nor your access to the Services) transfers to you or any third party any rights, title or interest in or to such intellectual property rights, except for the limited access rights expressly set forth in Section 2.1. Company and its suppliers reserve all rights not granted in these Terms. There are no implied licenses granted under these Terms.": {
-    "t": "2.5 所有权。除您可能提供的任何用户内容（定义见下文）外，您承认，服务及其内容的所有知识产权，包括版权、专利、商标和商业秘密，均由公司或公司的供应商拥有。这些条款（或您对服务的访问）都没有向您或任何第三方转让这些知识产权的任何权利、所有权或利益，但第2.1条中明确规定的有限访问权除外。公司及其供应商保留本条款中未授予的所有权利。这些条款中没有授予任何隐含的许可。",
-    "src": "trp-machine"
+    "t": "2.5 所有权。除您可能提供的任何用户内容（定义见下文）外，您承认，服务及其内容中的所有知识产权，包括版权、专利、商标和商业秘密，均归公司或公司的供应商所有。除第 2.1 节明确规定的有限访问权外，本条款（以及您对服务的访问）均不会向您或任何第三方转让上述知识产权中的任何权利、所有权或权益。公司及其供应商保留本条款未授予的一切权利。本条款不授予任何默示许可。",
+    "src": "machine"
   },
   "2.5 Ownership. Excluding any User Content that you may provide (as defined below), you acknowledge that all the intellectual property rights, including copyrights, patents, trademarks, and trade secrets, in the Services and their content are owned by Company or Company’s suppliers. Neither these Terms (nor your access to the Services) transfers to you or any third party any rights, title or interest in or to such intellectual property rights, except for the limited access rights expressly set forth in Section 2.1. Company and its suppliers reserve all rights not granted in these Terms. There are no implied licenses granted under these Terms.": {
-    "t": "2.5 所有权。除您可能提供的任何用户内容（定义见下文）外，您承认，服务及其内容的所有知识产权，包括版权、专利、商标和商业秘密，均由公司或公司的供应商拥有。这些条款（或您对服务的访问）都没有向您或任何第三方转让这些知识产权的任何权利、所有权或利益，但第2.1条中明确规定的有限访问权除外。公司及其供应商保留本条款中未授予的所有权利。这些条款中没有授予任何隐含的许可。",
-    "src": "trp-machine"
+    "t": "2.5 所有权。除您可能提供的任何用户内容（定义见下文）外，您承认，服务及其内容中的所有知识产权，包括版权、专利、商标和商业秘密，均归公司或公司的供应商所有。除第 2.1 节明确规定的有限访问权外，本条款（以及您对服务的访问）均不会向您或任何第三方转让上述知识产权中的任何权利、所有权或权益。公司及其供应商保留本条款未授予的一切权利。本条款不授予任何默示许可。",
+    "src": "machine"
   },
   "2024 xx Grants Applications are Live!": {
     "t": "2024 年 xx 资助申请现已开放！",
@@ -184,84 +184,84 @@
     "src": "machine"
   },
   "3. identification of the material on our services that you claim is infringing and that you request us to remove;": {
-    "t": "3. 识别我们服务中您声称侵权并要求我们删除的材料。",
-    "src": "trp-machine"
+    "t": "3. 您声称构成侵权并要求我们删除的、我们服务上的材料的说明；",
+    "src": "machine"
   },
   "3.1 User Content. “User Content” means any and all information and content that a user submits to, or uses with, the Services (e.g., content in the user’s profile or postings). You are solely responsible for your User Content. You assume all risks associated with use of your User Content, including any reliance on its accuracy, completeness or usefulness by others, or any disclosure of your User Content that personally identifies you or any third party. You hereby represent and warrant that your User Content does not violate our Acceptable Use Policy (defined in Section 3.3). You may not represent or imply to others that your User Content is in any way provided, sponsored or endorsed by Company. Because you alone are responsible for your User Content, you may expose yourself to liability if, for example, your User Content violates the Acceptable Use Policy. Company is not obligated to backup any User Content, and your User Content may be deleted at any time without prior notice. You are solely responsible for creating and maintaining your own backup copies of your User Content if you desire.": {
-    "t": "3.1 用户内容。\"用户内容 \"是指用户提交给服务或与服务一起使用的任何及所有信息和内容（例如，用户的个人资料或张贴的内容）。您对您的用户内容负全责。您承担与使用您的用户内容有关的所有风险，包括他人对其准确性、完整性或有用性的任何依赖，或对您的用户内容的任何披露，以识别您或任何第三方。您在此声明并保证，您的用户内容不违反我们的可接受使用政策（定义见第3.3条）。您不得向他人表示或暗示您的用户内容是由公司以任何方式提供、赞助或支持的。因为你要对你的用户内容负责，如果你的用户内容违反了可接受的使用政策，你可能要承担责任。公司没有义务备份任何用户内容，而且你的用户内容可能在任何时候被删除，而不需要事先通知。如果你愿意，你将全权负责创建和维护你自己的用户内容的备份。",
-    "src": "trp-machine"
+    "t": "3.1 用户内容。“用户内容”是指用户向服务提交的或与服务一同使用的任何及所有信息和内容（例如用户个人资料中的内容或用户发布的内容）。您对您的用户内容承担全部责任。您承担与使用您的用户内容相关的一切风险，包括他人对其准确性、完整性或有用性的任何依赖，或可识别您本人或任何第三方身份的用户内容的任何披露。您在此声明并保证，您的用户内容不违反我们的可接受使用政策（定义见第 3.3 节）。您不得向他人表示或暗示您的用户内容在任何方面由公司提供、赞助或认可。由于您独自对您的用户内容负责，因此如果您的用户内容违反可接受使用政策等，您可能须承担责任。公司没有义务备份任何用户内容，您的用户内容可能随时被删除，恕不另行通知。如有需要，您须自行负责创建和维护您的用户内容的备份。",
+    "src": "machine"
   },
   "3.1 User Content. “User Content” means any and all information and content that a user submits to, or uses with, the Services (e.g., content in the user’s profile or postings). You are solely responsible for your User Content. You assume all risks associated with use of your User Content, including any reliance on its accuracy, completeness, originality, ownership or usefulness by others, or any disclosure of your User Content that personally identifies you or any third party. You hereby represent and warrant that your User Content does not violate our Acceptable Use Policy (defined in Section 3.3). You may not represent or imply to others that your User Content is in any way provided, sponsored or endorsed by Company. Because you alone are responsible for your User Content, you may expose yourself to liability if, for example, your User Content violates the Acceptable Use Policy or a third party’s intellectual property rights. Company is not obligated to backup any User Content, and your User Content may be deleted at any time without prior notice. You are solely responsible for creating and maintaining your own backup copies of your User Content if you desire.": {
-    "t": "3.1 用户内容。\"用户内容 \"是指用户提交给服务或与服务一起使用的任何及所有信息和内容（例如，用户的个人资料或张贴的内容）。您对您的用户内容负全责。您承担与使用您的用户内容有关的所有风险，包括对其准确性、完整性、原创性、所有权或其他人的有用性的任何依赖，或对您的用户内容的任何个人身份的披露，您或任何第三方。您在此声明并保证，您的用户内容不违反我们的可接受使用政策（定义见第3.3条）。您不得向他人表示或暗示您的用户内容是由公司以任何方式提供、赞助或支持的。由于你独自对你的用户内容负责，如果你的用户内容违反了可接受的使用政策或第三方的知识产权，你可能会使你自己承担责任。公司没有义务备份任何用户内容，而且你的用户内容可能在任何时候被删除，而不需要事先通知。如果你愿意，你要自行负责创建和维护你的用户内容的备份。",
-    "src": "trp-machine"
+    "t": "3.1 用户内容。“用户内容”是指用户向服务提交的或与服务一同使用的任何及所有信息和内容（例如用户个人资料中的内容或用户发布的内容）。您对您的用户内容承担全部责任。您承担与使用您的用户内容相关的一切风险，包括他人对其准确性、完整性、原创性、所有权或有用性的任何依赖，或可识别您本人或任何第三方身份的用户内容的任何披露。您在此声明并保证，您的用户内容不违反我们的可接受使用政策（定义见第 3.3 节）。您不得向他人表示或暗示您的用户内容在任何方面由公司提供、赞助或认可。由于您独自对您的用户内容负责，因此如果您的用户内容违反可接受使用政策或第三方的知识产权等，您可能须承担责任。公司没有义务备份任何用户内容，您的用户内容可能随时被删除，恕不另行通知。如有需要，您须自行负责创建和维护您的用户内容的备份。",
+    "src": "machine"
   },
   "3.2 License. You hereby grant (and you represent and warrant that you have the right to grant) to Company an irrevocable, nonexclusive, royalty-free and fully paid, worldwide license to reproduce, distribute, publicly display and perform, prepare derivative works of, incorporate into other works, and otherwise use and exploit your User Content, and to grant sublicenses of the foregoing rights, solely for the purposes of including your User Content in the Services. You hereby irrevocably waive (and agree to cause to be waived) any claims and assertions of moral rights or attribution with respect to your User Content.": {
-    "t": "3.2 许可证。您在此授予（并且您声明和保证您有权授予）公司不可撤销的、非独家的、免版税的和完全付费的全球许可，以复制、分发、公开展示和表演、编制衍生作品、纳入其他作品，以及以其他方式使用和利用您的用户内容，并授予上述权利的分许可，其目的仅在于将您的用户内容纳入服务。您在此不可撤销地放弃（并同意使之放弃）与您的用户内容有关的任何道德权利或归属的要求和主张。",
-    "src": "trp-machine"
+    "t": "3.2 许可。您在此授予（并声明和保证您有权授予）公司一项不可撤销、非排他、免版税且已全额付费的全球性许可，允许公司复制、分发、公开展示和表演您的用户内容，制作其衍生作品，将其纳入其他作品，以及以其他方式使用和利用您的用户内容，并有权就上述权利授予再许可，但仅限于将您的用户内容纳入服务之目的。您在此不可撤销地放弃（并同意促使他人放弃）就您的用户内容提出的任何精神权利或署名权主张及声明。",
+    "src": "machine"
   },
   "3.3 Acceptable Use Policy. The following terms constitute our “Acceptable Use Policy”:": {
-    "t": "3.3 可接受的使用政策。以下条款构成我们的 \"可接受使用政策\"。",
-    "src": "trp-machine"
+    "t": "3.3 可接受使用政策。以下条款构成我们的“可接受使用政策”：",
+    "src": "machine"
   },
   "3.4 Enforcement. We reserve the right (but have no obligation) to review any User Content, and to investigate and/or take appropriate action against you in our sole discretion if you violate the Acceptable Use Policy or any other provision of these Terms or otherwise create liability for us or any other person. Such action may include removing or modifying your User Content, terminating your Account in accordance with Section 8, and/or reporting you to law enforcement authorities.": {
-    "t": "3.4 强制执行。我们保留权利（但没有义务）审查任何用户内容，并在您违反可接受使用政策或这些条款的任何其他规定或以其他方式给我们或任何其他人造成责任时，自行决定对您进行调查和/或采取适当的行动。这种行动可能包括删除或修改您的用户内容，根据第8条终止您的账户，和/或向执法机关报告您。",
-    "src": "trp-machine"
+    "t": "3.4 执行。我们保留审查任何用户内容的权利（但无此义务）；如果您违反可接受使用政策或本条款的任何其他规定，或以其他方式使我们或任何其他人承担责任，我们有权自行决定对您进行调查和/或采取适当行动。此类行动可能包括删除或修改您的用户内容、根据第 8 节终止您的账户，和/或向执法机关举报您。",
+    "src": "machine"
   },
   "3.5 Feedback. If you provide Company with any feedback or suggestions regarding the Services (“Feedback”), you hereby assign to Company all rights in such Feedback and agree that Company shall have the right to use and fully exploit such Feedback and related information in any manner it deems appropriate. Company will treat any Feedback you provide to Company as non-confidential and non-proprietary. You agree that you will not submit to Company any information or ideas that you consider to be confidential or proprietary.": {
-    "t": "3.5 反馈。如果您向公司提供有关服务的任何反馈或建议（\"反馈\"），您特此向公司转让该等反馈的所有权利，并同意公司有权以其认为适当的方式使用和充分开发该等反馈及相关信息。公司将把您提供给公司的任何反馈视为非机密和非专有的。你同意，你不会向公司提交你认为是机密或专有的任何信息或想法。",
-    "src": "trp-machine"
+    "t": "3.5 反馈。如果您向公司提供有关服务的任何反馈或建议（以下简称“反馈”），您特此将此类反馈的全部权利转让给公司，并同意公司有权以其认为适当的任何方式使用和充分利用此类反馈及相关信息。公司将把您向公司提供的任何反馈视为非机密和非专有信息。您同意不向公司提交您认为属于机密或专有的任何信息或想法。",
+    "src": "machine"
   },
   "4. Indemnification. You agree to indemnify and hold Company (and its officers, employees, and agents) harmless, including costs and attorneys’ fees, from any claim or demand made by any third party due to or arising out of (a) your use of the Services, (b) your violation of these Terms, (c) your violation of applicable laws or regulations or (d) your User Content. Company reserves the right, at your expense, to assume the exclusive defense and control of any matter for which you are required to indemnify us, and you agree to cooperate with our defense of these claims. You agree not to settle any matter pertaining to your use of the Services without the prior written consent of Company. Company will use reasonable efforts to notify you of any such claim, action or proceeding upon becoming aware of it.": {
-    "t": "4.赔偿。如果任何第三方因（a）您使用服务，（b）您违反这些条款，（c）您违反适用法律或法规或（d）您的用户内容而提出任何索赔或要求，您同意赔偿并使公司（及其官员、雇员和代理人）免受损害，包括费用和律师费。公司保留权利，由你承担费用，承担你需要赔偿我们的任何事项的独家辩护和控制，并且你同意配合我们对这些索赔的辩护。你同意在未经公司事先书面同意的情况下，不解决与你使用服务有关的任何问题。公司将尽合理的努力，在得知任何此类索赔、诉讼或程序后通知你。",
-    "src": "trp-machine"
+    "t": "4. 赔偿。对于任何第三方因以下原因或由以下原因引起而提出的任何索赔或要求：(a) 您使用服务，(b) 您违反本条款，(c) 您违反适用的法律或法规，或 (d) 您的用户内容，您同意向公司（及其高级职员、雇员和代理人）作出赔偿并使其免受损害，包括承担相关费用和律师费。公司保留由您承担费用、对您须向我们作出赔偿的任何事项进行排他性抗辩和控制的权利，并且您同意配合我们对此类索赔进行抗辩。未经公司事先书面同意，您同意不就与您使用服务有关的任何事项达成和解。公司在知悉任何此类索赔、诉讼或程序后，将尽合理努力通知您。",
+    "src": "machine"
   },
   "4. sufficient information to permit us to locate such material;": {
-    "t": "4.足够的信息使我们能够找到这些材料。",
-    "src": "trp-machine"
+    "t": "4. 足以让我们找到该等材料的信息；",
+    "src": "machine"
   },
   "5. Third-Party Links & Ads; Other Users": {
-    "t": "5.第三方链接和广告；其他用户",
-    "src": "trp-machine"
+    "t": "5. 第三方链接和广告；其他用户",
+    "src": "machine"
   },
   "5. your address, telephone number, and e-mail address;": {
-    "t": "5. 你的地址、电话号码和电子邮件地址。",
-    "src": "trp-machine"
+    "t": "5. 您的地址、电话号码和电子邮件地址；",
+    "src": "machine"
   },
   "5.1 Third-Party Links & Ads. The Services may contain links to third-party websites and services, and/or display advertisements for third parties (collectively, “Third-Party Links & Ads”). Such Third-Party Links & Ads are not under the control of Company, and Company is not responsible for any Third-Party Links & Ads. Company provides access to these Third-Party Links & Ads only as a convenience to you, and does not review, approve, monitor, endorse, warrant, or make any representations with respect to Third-Party Links & Ads. You use all Third-Party Links & Ads at your own risk, and should apply a suitable level of caution and discretion in doing so. When you click on any of the Third-Party Links & Ads, the applicable third party’s terms and policies apply, including the third party’s privacy and data gathering practices. You should make whatever investigation you feel necessary or appropriate before proceeding with any transaction in connection with such Third-Party Links & Ads.": {
-    "t": "5.1 第三方链接和广告。服务可能包含第三方网站和服务的链接，和/或显示第三方的广告（统称为 \"第三方链接和广告\"）。这些第三方链接和广告不受公司控制，公司不对任何第三方链接和广告负责。公司提供对这些第三方链接和广告的访问只是为了方便你，并不审查、批准、监督、认可、保证或对第三方链接和广告作出任何陈述。您使用所有第三方链接和广告的风险由您自己承担，并应在使用时采取适当程度的谨慎态度。当您点击任何第三方链接和广告时，适用第三方的条款和政策，包括第三方的隐私和数据收集做法。在进行与此类第三方链接和广告有关的任何交易之前，您应进行您认为必要或适当的调查。",
-    "src": "trp-machine"
+    "t": "5.1 第三方链接和广告。服务可能包含指向第三方网站和服务的链接，和/或展示第三方的广告（统称“第三方链接和广告”）。此类第三方链接和广告不受公司控制，公司不对任何第三方链接和广告负责。公司提供对这些第三方链接和广告的访问仅为方便您使用，并不对第三方链接和广告进行审查、批准、监控、认可、担保或作出任何陈述。您使用所有第三方链接和广告的风险由您自行承担，并应在使用时保持适当程度的谨慎和判断。当您点击任何第三方链接和广告时，将适用相关第三方的条款和政策，包括该第三方的隐私和数据收集做法。在进行与此类第三方链接和广告有关的任何交易之前，您应进行您认为必要或适当的调查。",
+    "src": "machine"
   },
   "5.2 Other Users. Each user of the Services is solely responsible for any and all of its own User Content. Because we do not control User Content, you acknowledge and agree that we are not responsible for any User Content, whether provided by you or by others. We make no guarantees regarding the accuracy, currency, suitability, or quality of any User Content. Your interactions with other users of the Services are solely between you and such users. You agree that Company will not be responsible for any loss or damage incurred as the result of any such interactions. If there is a dispute between you and any other user of the Services, we are under no obligation to become involved.": {
-    "t": "5.2 其他用户。服务的每个用户对自己的任何和所有的用户内容负全责。由于我们不控制用户内容，您承认并同意，我们不对任何用户内容负责，无论是由您还是由其他人提供的。我们对任何用户内容的准确性、时效性、适用性或质量不作任何保证。你与服务的其他用户之间的互动仅是你与这些用户之间的互动。您同意，公司不对任何此类互动所产生的任何损失或损害负责。如果你和服务的任何其他用户之间有争议，我们没有义务介入。",
-    "src": "trp-machine"
+    "t": "5.2 其他用户。服务的每个用户对其自身的任何及所有用户内容承担全部责任。由于我们不控制用户内容，您承认并同意，我们不对任何用户内容负责，无论该内容由您还是他人提供。我们对任何用户内容的准确性、时效性、适用性或质量不作任何保证。您与服务其他用户之间的互动仅发生在您与该等用户之间。您同意，公司不对因任何此类互动而产生的任何损失或损害负责。如果您与服务的任何其他用户之间发生争议，我们没有义务介入。",
+    "src": "machine"
   },
   "5.3 Release. You hereby release and forever discharge the Company (and our officers, employees, agents, successors, and assigns) from, and hereby waive and relinquish, each and every past, present and future dispute, claim, controversy, demand, right, obligation, liability, action and cause of action of every kind and nature (including personal injuries, death, and property damage), that has arisen or arises directly or indirectly out of, or that relates directly or indirectly to, the Services (including any interactions with, or act or omission of, other Services users or any Third-Party Links & Ads). IF YOU ARE A CALIFORNIA RESIDENT, YOU HEREBY WAIVE CALIFORNIA CIVIL CODE SECTION 1542 IN CONNECTION WITH THE FOREGOING, WHICH STATES: “A GENERAL RELEASE DOES NOT EXTEND TO CLAIMS THAT THE CREDITOR OR RELEASING PARTY DOES NOT KNOW OR SUSPECT TO EXIST IN HIS OR HER FAVOR AT THE TIME OF EXECUTING THE RELEASE, AND THAT IF KNOWN BY HIM OR HER WOULD HAVE MATERIALLY AFFECTED HIS OR HER SETTLEMENT WITH THE DEBTOR OR RELEASED PARTY.”": {
-    "t": "5.3 解除。您在此免除并永远解除本公司（以及本公司的高级职员、雇员、代理人、继承人和受让人）的责任，并在此放弃和解除过去、现在和将来的每一项纠纷、索赔、争议、要求、权利、义务、责任。诉讼和各种性质的诉讼理由（包括人身伤害、死亡和财产损失），这些都是直接或间接由服务引起的，或者直接或间接与服务有关（包括与其他服务用户或任何第三方链接和广告的任何互动、行为或不行为）。如果您是加州居民，您特此放弃与上述内容有关的加州民法第1542条，该条规定\"一般免责声明不延伸至债权人或免责方在执行免责声明时不知道或怀疑存在对其有利的索赔，如果他或她知道，将对他或她与债务人或被免责方的和解产生重大影响。\"",
-    "src": "trp-machine"
+    "t": "5.3 免责。您在此免除并永久解除公司（以及我们的高级职员、雇员、代理人、继承人和受让人）的责任，并在此放弃和舍弃过去、现在和将来直接或间接因服务引起或与服务直接或间接相关的（包括与其他服务用户或任何第三方链接和广告的任何互动，或其任何作为或不作为）各种类型和性质的每一项争议、索赔、纠纷、要求、权利、义务、责任、诉讼和诉因（包括人身伤害、死亡和财产损失）。如果您是加利福尼亚州居民，您特此放弃与上述内容相关的《加利福尼亚州民法典》第 1542 条，该条规定：“一般性免责不适用于债权人或免责方在签署免责声明时不知道或未怀疑存在的对其有利的索赔，而如果其知道这些索赔，将会对其与债务人或被免责方达成的和解产生重大影响。”",
+    "src": "machine"
   },
   "50% will be awarded at completion with each milestone awarding an equal share of the remaining 50%": {
-    "t": "50%将在完成时授予，每个里程碑将授予剩余的50%的同等份额。",
-    "src": "trp-machine"
+    "t": "50% 将在项目完成时发放，其余 50% 按各里程碑等额发放",
+    "src": "machine"
   },
   "6. Disclaimers": {
     "t": "6. 免责声明",
     "src": "machine"
   },
   "6. a statement that you have a good faith belief that use of the objectionable material is not authorized by the copyright owner, its agent, or under the law; and": {
-    "t": "6. 一份声明，表明你有充分的理由相信，对可反对材料的使用没有得到版权所有者、其代理人或法律的授权；以及",
-    "src": "trp-machine"
+    "t": "6. 一份声明，表明您善意地相信，对有争议材料的使用未经版权所有者、其代理人或法律授权；以及",
+    "src": "machine"
   },
   "7. Limitation on Liability": {
     "t": "7. 责任限制",
     "src": "machine"
   },
   "7. a statement that the information in the notification is accurate, and under penalty of perjury, that you are either the owner of the copyright that has allegedly been infringed or that you are authorized to act on behalf of the copyright owner.": {
-    "t": "7. 一份声明，说明通知中的信息是准确的，并且在作伪证的惩罚下，你是涉嫌被侵犯的版权的所有者，或者你被授权代表版权所有者行事。",
-    "src": "trp-machine"
+    "t": "7. 一份声明，表明通知中的信息准确无误，并且您在作伪证将受处罚的前提下声明，您是涉嫌被侵权的版权的所有者，或您已获授权代表版权所有者行事。",
+    "src": "machine"
   },
   "8. Term and Termination. Subject to this Section, these Terms will remain in full force and effect while you use the Services. We may suspend or terminate your rights to use the Services (including your Account) at any time for any reason at our sole discretion, including for any use of the Services in violation of these Terms. Upon termination of your rights under these Terms, your Account and right to access and use the Services will terminate immediately. You understand that any termination of your Account may involve deletion of your User Content associated with your Account from our live databases. Company will not have any liability whatsoever to you for any termination of your rights under these Terms, including for termination of your Account or deletion of your User Content. Even after your rights under these Terms are terminated, the following provisions of these Terms will remain in effect: Sections 2.2 through 2.5, Section 3 and Sections 4 through 10.": {
-    "t": "8.期限和终止。根据本节规定，在您使用服务期间，这些条款将保持完全有效。我们可以在任何时候以任何理由自行决定暂停或终止您使用服务的权利（包括您的账户），包括对服务的任何使用违反了这些条款。一旦终止您在这些条款下的权利，您的账户以及访问和使用服务的权利将立即终止。您理解，任何终止您的账户的行为可能涉及从我们的实时数据库中删除与您的账户相关的用户内容。公司不会因终止您在这些条款下的权利而对您承担任何责任，包括终止您的账户或删除您的用户内容。即使您在本条款下的权利被终止，本条款的以下规定仍将有效。第2.2至2.5节、第3节和第4至10节。",
-    "src": "trp-machine"
+    "t": "8. 期限和终止。在遵守本节规定的前提下，在您使用服务期间，本条款将保持完全有效。我们可随时以任何理由自行决定暂停或终止您使用服务（包括您的账户）的权利，包括因您以违反本条款的方式使用服务。您在本条款项下的权利终止后，您的账户以及访问和使用服务的权利将立即终止。您理解，终止您的账户可能涉及从我们的实时数据库中删除与您账户相关联的用户内容。对于您在本条款项下权利的任何终止，包括终止您的账户或删除您的用户内容，公司对您不承担任何责任。即使您在本条款项下的权利已终止，本条款的以下规定仍将有效：第 2.2 至 2.5 节、第 3 节以及第 4 至 10 节。",
+    "src": "machine"
   },
   "9. Copyright Policy.": {
     "t": "9. 版权政策。",
@@ -324,8 +324,8 @@
     "src": "machine"
   },
   "A reference CBDC implementation that features support for macroeconomic policy-making based on transaction trends combined with unprecedented privacy.": {
-    "t": "一个参考的CBDC实施，其特点是支持基于交易趋势的宏观经济决策，并结合前所未有的隐私。",
-    "src": "trp-machine"
+    "t": "一个参考 CBDC 实现，支持基于交易趋势的宏观经济政策制定，同时提供前所未有的隐私保护。",
+    "src": "machine"
   },
   "Acceptance of the Privacy Policy.": {
     "t": "接受隐私政策。",
@@ -360,28 +360,28 @@
     "src": "machine"
   },
   "All interested developers are welcome to apply for one of these grants.": {
-    "t": "欢迎所有感兴趣的开发商申请这些资助。",
-    "src": "trp-machine"
+    "t": "欢迎所有感兴趣的开发者申请这些资助。",
+    "src": "machine"
   },
   "All interested developers are welcome to apply for one of these grants. To assist with the application process, the Elixxir Team has prepared the <1>xxDK</1>, a <2>sample iOS app</2> (showing off shielded help) which talks to two types of sample servers (<3>Standard Connection</3> and <4>Restlike</4>)well as <5>documentation on iOS implementations</5>, and <6>documentation on server implementations</6> - with more coming.": {
     "t": "欢迎所有感兴趣的开发者申请这些资助。为协助申请流程，Elixxir 团队已准备了 <1>xxDK</1>、一个<2>示例 iOS 应用</2>（用于展示受保护的求助服务），该应用可与两类示例服务器（<3>Standard Connection</3> 和 <4>Restlike</4>）通信；此外还有<5>iOS 实现文档</5>和<6>服务器实现文档</6>，更多内容即将推出。",
     "src": "machine"
   },
   "Applicants may suggest alternate schedules but should be prepared to provide reasoning for their schedules. All coins will be awarded with a 1 year lockup.": {
-    "t": "申请人可以提出替代的时间表，但应准备提供其时间表的理由。 所有硬币都将被授予1年的锁定期。",
-    "src": "trp-machine"
+    "t": "申请人可提出其他时间安排，但应准备好说明理由。所有代币在发放时都将设有 1 年的锁定期。",
+    "src": "machine"
   },
   "Applicants may suggest alternate schedules but should be prepared to provide reasoning for their schedules. All coins will be awarded with lockups (details to be determined by the foundation based on context of the project.).": {
-    "t": "申请者可提出其他时间安排，但应准备好时间安排的理由。 所有硬币都将被锁定（具体细节由基金会根据项目背景决定）。",
-    "src": "trp-machine"
+    "t": "申请人可提出其他时间安排，但应准备好说明理由。所有代币在发放时都将设有锁定期（具体细节由基金会根据项目情况确定）。",
+    "src": "machine"
   },
   "Applicants should, in general, follow the provided google form application format, but may attempt to go off script in order to best convey their proposal - including diagrams, graphs, survey data, and potentially code examples or pseudocode.": {
     "t": "申请人一般应遵循所提供的 Google 表单申请格式，但为了更好地阐述提案，也可以不拘泥于该格式——例如加入示意图、图表、调查数据，甚至代码示例或伪代码。",
     "src": "machine"
   },
   "Applicants should, in general, follow the provided templates, but feel free to go off script in order to best convey the proposal - including diagrams, graphs, survey data, and potentially code examples or pseudocode": {
-    "t": "一般来说，申请人应遵循所提供的模板，但为了更好地表达建议，可以自由发挥，包括图表、图形、调查数据，以及可能的代码示例或伪代码。",
-    "src": "trp-machine"
+    "t": "申请人一般应遵循所提供的模板，但为了更好地阐述提案，也可以不拘泥于模板——例如加入示意图、图表、调查数据，甚至代码示例或伪代码。",
+    "src": "machine"
   },
   "Application Details": {
     "t": "申请详情",
@@ -420,16 +420,16 @@
     "src": "machine"
   },
   "Be a part of building the xx network:": {
-    "t": "成为建设xx network的一部分。",
-    "src": "trp-machine"
+    "t": "参与建设 xx network：",
+    "src": "machine"
   },
   "Be part of a community dedicated to private and secure communication for all. The xx movement is a diverse group of people from around the globe that care about protecting personal data from bad actors. Together, we can support a world where privacy is an inalienable right for everyone.": {
-    "t": "成为一个致力于为所有人提供私人和安全通信的社区的一部分。xx运动是一个由来自全球各地的不同人群组成的团体，他们关心保护个人数据不被坏人利用。我们可以一起支持一个隐私是每个人不可剥夺的权利的世界。",
-    "src": "trp-machine"
+    "t": "加入一个致力于为所有人提供私密、安全通信的社区。xx 运动由来自全球各地、关心保护个人数据免遭不法分子侵害的多元人群组成。携手努力，我们就能支持一个隐私成为每个人不可剥夺之权利的世界。",
+    "src": "machine"
   },
   "Be part of the digital sovereignty revolution,": {
-    "t": "参与数字主权革命、",
-    "src": "trp-machine"
+    "t": "成为数字主权革命的一份子，",
+    "src": "machine"
   },
   "Blog": {
     "t": "博客",
@@ -460,8 +460,8 @@
     "src": "trp-machine"
   },
   "Company respects the intellectual property of others and asks that users of our Services do the same. In connection with our Services, we have adopted and implemented a policy respecting copyright law that provides for the removal of any infringing materials and for the termination, in appropriate circumstances, of users of our online Services who are repeat infringers of intellectual property rights, including copyrights. If you believe that one of our users is, through the use of our Services, unlawfully infringing the copyright(s) in a work, and wish to have the allegedly infringing material removed, the following information in the form of a written notification (pursuant to 17 U.S.C. § 512(c)) must be provided to our designated Copyright Agent:": {
-    "t": "公司尊重他人的知识产权，并要求我们服务的用户也这样做。关于我们的服务，我们已经采取并实施了一项尊重版权法的政策，规定删除任何侵权材料，并在适当的情况下终止重复侵犯知识产权（包括版权）的我们在线服务的用户。如果您认为我们的某个用户通过使用我们的服务非法侵犯了某项作品的版权，并希望删除被指控的侵权材料，必须以书面通知的形式（根据17 U.S.C. § 512(c)）向我们指定的版权代理人提供以下信息。",
-    "src": "trp-machine"
+    "t": "公司尊重他人的知识产权，并要求我们服务的用户同样尊重他人的知识产权。就我们的服务而言，我们已采纳并实施一项遵守版权法的政策，规定删除任何侵权材料，并在适当情况下终止反复侵犯知识产权（包括版权）的在线服务用户的使用资格。如果您认为我们的某个用户正在通过使用我们的服务非法侵犯某一作品的版权，并希望删除涉嫌侵权的材料，则必须以书面通知的形式（根据 17 U.S.C. § 512(c)）向我们指定的版权代理人提供以下信息：",
+    "src": "machine"
   },
   "Compliance": {
     "t": "合规",
@@ -472,8 +472,8 @@
     "src": "trp-machine"
   },
   "Connect with others in the community on Telegram": {
-    "t": "在Telegram上与社区中的其他人联系",
-    "src": "trp-machine"
+    "t": "在 Telegram 上与社区中的其他成员交流",
+    "src": "machine"
   },
   "Connect with the xx community": {
     "t": "与 xx 社区交流",
@@ -524,8 +524,8 @@
     "src": "machine"
   },
   "Developers are encouraged to put forth their own ideas for dApps that leverage the xx network’s unique technology. We’ve also outlined a number of initial concepts that fit well into the platform and are available for developers to apply for. Examples include a decentralized town square with twitter like functionality, a pirate radio app which allows users to privately broadcast to a subscribed audience, and a tunneling feature which allows any blockchain wallet and user to add metadata protection to their transactions by routing through the xx cMix layer, the most private and decentralized communications network in the world.": {
-    "t": "我们鼓励开发者提出他们自己对dApps的想法，利用xx network的独特技术。 我们还概述了一些初步的概念，这些概念很适合该平台，可供开发者申请。 例如，具有类似twitter功能的去中心化城市广场，允许用户向订阅的听众进行私人广播的海盗电台应用，以及允许任何区块链钱包和用户通过路由XX cMix层为其交易添加元数据保护的隧道功能，这是世界上最私密和去中心化的通信网络。",
-    "src": "trp-machine"
+    "t": "我们鼓励开发者提出自己的 dApp 构想，充分利用 xx network 的独特技术。我们还列出了一些非常适合该平台的初步概念，供开发者申请。例如：具有类似 twitter 功能的去中心化“城镇广场”；允许用户向订阅听众进行私密广播的海盗电台应用；以及一种隧道功能，它让任何区块链钱包和用户都能通过 xx cMix 层（全球最私密、最去中心化的通信网络）路由交易，从而为交易添加元数据保护。",
+    "src": "machine"
   },
   "Development for the XX EVM Bridge is set to begin immediately, with an ambitious target for completion in April Q2 of this year. This project, representing innovation and technical prowess, aims to create a seamless bridge from the xx network blockchain to EVM-enabled blockchains, starting with the Ethereum blockchain. We purposefully launched with the native xxcoin at MainNet in November 2021 to assure the security of the network through staking of the native coin. That said, since MainNet, an EVM Bridge had been hoped for by the Foundation.": {
     "t": "XX EVM 跨链桥的开发将立即启动，目标是力争在今年 Q2（4月）完成。该项目体现了创新精神和技术实力，旨在打造一座从 xx network 区块链通往支持 EVM 的区块链的无缝桥梁，首先对接以太坊区块链。2021年11月 MainNet 上线时，我们有意只采用原生 xxcoin，以通过原生代币质押保障网络安全。尽管如此，自 MainNet 上线以来，基金会一直期望能建立一座 EVM 跨链桥。",
@@ -536,16 +536,16 @@
     "src": "trp-machine"
   },
   "Discord: The best place for all things technical": {
-    "t": "Discord。处理所有技术问题的最佳场所",
-    "src": "trp-machine"
+    "t": "Discord：讨论一切技术问题的最佳场所",
+    "src": "machine"
   },
   "Doubling Down on our Grant Program": {
     "t": "加倍投入我们的资助计划",
     "src": "machine"
   },
   "Easy to use tools to access the xx network": {
-    "t": "易于使用的工具来访问xx network",
-    "src": "trp-machine"
+    "t": "访问 xx network 的易用工具",
+    "src": "machine"
   },
   "Effective December 2026. This policy covers xx.network and xxfoundation.org, which the xx Foundation operates.": {
     "t": "自2026年12月起生效。本政策适用于 xx Foundation 运营的 xx.network 和 xxfoundation.org。",
@@ -556,8 +556,8 @@
     "src": "machine"
   },
   "Efficiency shouldn’t come at the cost of security. Using quantum cryptography and scalable consensus to provide an efficient decentralized network for developers.": {
-    "t": "效率不应该以安全为代价。使用量子密码学和可扩展的共识，为开发者提供一个高效的去中心化网络。",
-    "src": "trp-machine"
+    "t": "效率不应以牺牲安全为代价。我们借助量子密码学和可扩展的共识机制，为开发者提供高效的去中心化网络。",
+    "src": "machine"
   },
   "Efficient, Continuous Queryable Re-encrypted Codes": {
     "t": "高效、可连续查询的再加密代码",
@@ -616,8 +616,8 @@
     "src": "machine"
   },
   "Follow @xx_network on Twitter for the latest news": {
-    "t": "在Twitter上关注@xx_network，了解最新信息",
-    "src": "trp-machine"
+    "t": "在 Twitter 上关注 @xx_network，获取最新消息",
+    "src": "machine"
   },
   "Follow this link to download the xxTweet\\ Relay PDF: xxRFP 2024 007\\ xx\\ Tweet\\ Relay": {
     "t": "点击此链接下载 xxTweet\\ Relay PDF：xxRFP 2024 007\\ xx\\ Tweet\\ Relay",
@@ -648,8 +648,8 @@
     "src": "trp-machine"
   },
   "Funding breakthroughs in web3, security, privacy, and decentralization paradigms": {
-    "t": "资助网络3、安全、隐私和去中心化范例方面的突破",
-    "src": "trp-machine"
+    "t": "资助 Web3、安全、隐私和去中心化范式领域的突破",
+    "src": "machine"
   },
   "GDPR and International Transfers.": {
     "t": "GDPR 与国际数据传输。",
@@ -668,8 +668,8 @@
     "src": "trp-machine"
   },
   "Get funding for your world-changing idea. The Foundation is proud to offer grant funding for community members to develop their own dApps using xx network technology, especially related to promoting social good principles such as transparency, sustainability, access to information, open communication, and individual privacy. Be a part of our world-changing mission": {
-    "t": "为你改变世界的想法获得资金。基金会很荣幸为社区成员提供资助，让他们利用xx network技术开发自己的dApps，特别是与促进社会公益原则有关的，如透明度、可持续性、信息获取、开放交流和个人隐私。成为我们改变世界的使命的一部分",
-    "src": "trp-machine"
+    "t": "为您改变世界的想法获得资助。基金会很荣幸为社区成员提供资助，支持他们利用 xx network 技术开发自己的 dApp，尤其是与推广透明、可持续、信息获取、开放交流和个人隐私等社会公益原则相关的 dApp。成为我们改变世界之使命的一份子",
+    "src": "machine"
   },
   "Get in Touch": {
     "t": "联系我们",
@@ -684,8 +684,8 @@
     "src": "trp-machine"
   },
   "If the Foundation rejects an application, it may provide feedback as to how it can be resubmitted at a later date with a higher chance of success.": {
-    "t": "如果基金会拒绝了一项申请，它可能会提供反馈意见，说明如何在以后的日子里重新提交申请，以提高成功的机会。",
-    "src": "trp-machine"
+    "t": "如果基金会拒绝某项申请，可能会提供反馈意见，说明如何在日后重新提交申请，以提高成功的几率。",
+    "src": "machine"
   },
   "If this policy changes, we will update this page and its date. Questions go to <1>support@xx.network</1>.": {
     "t": "如本政策有所变更，我们将更新本页面及其日期。如有疑问，请联系 <1>support@xx.network</1>。",
@@ -704,32 +704,32 @@
     "src": "machine"
   },
   "Improved version of original Sleeve (a mechanism to integrate a quantum-secure fallback into existing cryptocurrency wallets). This work provides a cleaner and more modular construction.": {
-    "t": "原始Sleeve的改进版（将量子安全的回退机制整合到现有的加密货币钱包中）。这项工作提供了一个更清洁、更模块化的结构。",
-    "src": "trp-machine"
+    "t": "原始 Sleeve（一种将量子安全后备机制集成到现有加密货币钱包中的机制）的改进版本。这项工作提供了一种更简洁、更模块化的构造。",
+    "src": "machine"
   },
   "In certain situations, for example when the information we hold about you is no longer relevant or is incorrect, you can request that we erase your data.": {
     "t": "在某些情况下，例如，当我们持有的关于您的信息不再相关或不正确时，您可以要求我们删除您的数据。",
     "src": "trp-machine"
   },
   "In the decision, the Foundation will publicly announce the total award, the grant milestones, and the award schedule. It may differ from the requested amount, but the Foundation is expected to inform the applicant if they significantly diverge during the screening process.": {
-    "t": "在决定中，基金会将公开宣布授予的总额、资助的阶段性目标和授予时间表。它可能与要求的金额不同，但如果它们在筛选过程中出现重大分歧，基金会应通知申请人。",
-    "src": "trp-machine"
+    "t": "在作出决定时，基金会将公开宣布资助总额、资助里程碑和发放时间表。资助总额可能与申请金额不同，但如果在筛选过程中出现重大差异，基金会应会通知申请人。",
+    "src": "machine"
   },
   "In the decision, the Foundation will publicly announce the total award, the grant milestones, and the award schedule. It may differ from the requested amount, but the Foundation is expected to inform the applicant if they significantly diverge during the screening/review process.": {
-    "t": "基金会将在决定中公开宣布奖励总额、资助里程碑和奖励时间表。总额可能与申请金额不同，但如果在筛选/审查过程中出现重大偏差，基金会应通知申请人。",
-    "src": "trp-machine"
+    "t": "在作出决定时，基金会将公开宣布资助总额、资助里程碑和发放时间表。资助总额可能与申请金额不同，但如果在筛选/评审过程中出现重大差异，基金会应会通知申请人。",
+    "src": "machine"
   },
   "Indemnification. You agree to indemnify and hold Company (and its officers, employees, and agents) harmless, including costs and attorneys’ fees, from any claim or demand made by any third party due to or arising out of (a) your use of the Services, (b) your violation of these Terms, (c) your violation of applicable laws or regulations or (d) your User Content. Company reserves the right, at your expense, to assume the exclusive defense and control of any matter for which you are required to indemnify us, and you agree to cooperate with our defense of these claims. You agree not to settle any matter pertaining to your use of the Services without the prior written consent of Company. Company will use reasonable efforts to notify you of any such claim, action or proceeding upon becoming aware of it.": {
-    "t": "赔偿。对于任何第三方因（a）您对服务的使用、（b）您对这些条款的违反、（c）您对适用法律或法规的违反或（d）您的用户内容而提出的任何索赔或要求，您同意赔偿并使公司（及其官员、雇员和代理人）免受损害，包括费用和律师费。公司保留权利，由你承担费用，承担你需要赔偿我们的任何事项的独家辩护和控制，并且你同意配合我们对这些索赔的辩护。你同意在未经公司事先书面同意的情况下，不解决与你使用服务有关的任何问题。公司将尽合理努力，在得知任何此类索赔、诉讼或程序后通知您。",
-    "src": "trp-machine"
+    "t": "赔偿。对于任何第三方因以下原因或由以下原因引起而提出的任何索赔或要求：(a) 您使用服务，(b) 您违反本条款，(c) 您违反适用的法律或法规，或 (d) 您的用户内容，您同意向公司（及其高级职员、雇员和代理人）作出赔偿并使其免受损害，包括承担相关费用和律师费。公司保留由您承担费用、对您须向我们作出赔偿的任何事项进行排他性抗辩和控制的权利，并且您同意配合我们对此类索赔进行抗辩。未经公司事先书面同意，您同意不就与您使用服务有关的任何事项达成和解。公司在知悉任何此类索赔、诉讼或程序后，将尽合理努力通知您。",
+    "src": "machine"
   },
   "Information Security.": {
     "t": "信息安全。",
     "src": "trp-machine"
   },
   "Information You Give Us. We collect your‎ email address, phone, username and password, as well as other information you directly give us on our App. The information we collect is validated and then stored as salted hashes with the plain text discarded. In most cases, we will need to know your plain text information to verify that it is stored in our records.": {
-    "t": "你给我们的信息。 我们收集您的电子邮件地址、电话、用户名和密码，以及您在我们的应用程序上直接提供给我们的其他信息。我们收集的信息经过验证，然后以加盐哈希值的形式存储，纯文本则被丢弃。在大多数情况下，我们将需要知道你的纯文本信息，以验证它是否存储在我们的记录中。",
-    "src": "trp-machine"
+    "t": "您提供给我们的信息。我们收集您的电子邮件地址、电话号码、用户名和密码，以及您在我们的应用上直接提供给我们的其他信息。我们收集的信息经过验证后，以加盐哈希值的形式存储，明文则会被丢弃。在大多数情况下，我们需要知道您的明文信息，才能核实其是否存储在我们的记录中。",
+    "src": "machine"
   },
   "Initial Screening": {
     "t": "初步筛选",
@@ -768,8 +768,8 @@
     "src": "machine"
   },
   "Join the xx network today to help support our work.": {
-    "t": "今天就加入xx network，帮助支持我们的工作。",
-    "src": "trp-machine"
+    "t": "立即加入 xx network，支持我们的工作。",
+    "src": "machine"
   },
   "Language": {
     "t": "语言",
@@ -780,8 +780,8 @@
     "src": "trp-machine"
   },
   "Learn more about the technology of the xx network and how it supports a more private and protected world.": {
-    "t": "了解更多关于xx network的技术以及它如何支持一个更私密和受保护的世界。",
-    "src": "trp-machine"
+    "t": "进一步了解 xx network 的技术，以及它如何助力打造一个更加私密、更受保护的世界。",
+    "src": "machine"
   },
   "Let's put that into perspective. Given the XX coin's current price, this enhanced allocation represents more than mere monetary support. It’s a testament to our belief in the transformative potential of the projects we select and their ability to bring sustainable growth to the xx ecosystem.": {
     "t": "换个角度来看：以 XX coin 的当前价格计算，这笔增加的拨款意味着的不仅仅是资金支持。它体现了我们对所选项目的变革潜力及其为 xx 生态系统带来可持续增长的能力的信心。",
@@ -844,8 +844,8 @@
     "src": "machine"
   },
   "Novel voting scheme that meets the security and privacy challenges of remote and online voting including addressing the threat of manipulation through vote selling.": {
-    "t": "新颖的投票方案，满足远程和在线投票的安全和隐私挑战，包括解决通过卖票进行操纵的威胁。",
-    "src": "trp-machine"
+    "t": "一种新颖的投票方案，可应对远程和在线投票在安全和隐私方面的挑战，包括应对通过出售选票进行操纵的威胁。",
+    "src": "machine"
   },
   "Once an application is initially screened and an applicant is notified that their application has been accepted into the review process, xx Foundation will closely review the applications, potentially reaching out to the applicants for further information. The Foundation reviewers will independently provide their own assessment of the applications, typically within 2 weeks (14 business days).": {
     "t": "申请通过初步筛选、且申请人收到其申请已进入评审流程的通知后，xx Foundation 将对申请进行细致评审，并可能联系申请人以获取更多信息。基金会评审人员将各自独立地对申请作出评估，通常在 2 周（14 个工作日）内完成。",
@@ -860,8 +860,8 @@
     "src": "trp-machine"
   },
   "Opt-out. You may contact us anytime to opt-out of: (i) direct marketing communications; and (ii) any new processing of your personal information that we may carry out beyond the original purpose. Please note that your use of some, or all, of the App and our services may be ineffective upon opt-out.": {
-    "t": "选择退出。 您可以随时联系我们，选择退出。(i) 直銷通訊；及 (ii) 我們對您的個人資料進行超出原來目的的任何新處理。请注意，您对部分或全部App和我们服务的使用在选择退出后可能无效。",
-    "src": "trp-machine"
+    "t": "选择退出。您可以随时联系我们，选择退出：(i) 直接营销通信；以及 (ii) 我们可能在原始目的之外对您的个人信息进行的任何新处理。请注意，选择退出后，您可能无法有效使用应用和我们服务的部分或全部功能。",
+    "src": "machine"
   },
   "Our Commitment to Transparency": {
     "t": "我们对透明度的承诺",
@@ -904,8 +904,8 @@
     "src": "trp-machine"
   },
   "Please note that, pursuant to 17 U.S.C. § 512(f), any misrepresentation of material fact (falsities) in a written notification automatically subjects the complaining party to liability for any damages, costs and attorney’s fees incurred by us in connection with the written notification and allegation of copyright infringement.": {
-    "t": "请注意，根据《美国法典》第17卷第512(f)条，书面通知中任何重大事实的失实陈述（虚假）都会使投诉方自动承担我们因书面通知和版权侵权指控而产生的任何损失、费用和律师费。",
-    "src": "trp-machine"
+    "t": "请注意，根据 17 U.S.C. § 512(f)，书面通知中对重要事实的任何失实陈述（虚假内容）将自动使投诉方承担我们因该书面通知及版权侵权指控而产生的任何损害赔偿、费用和律师费。",
+    "src": "machine"
   },
   "Privacy Policy": {
     "t": "隐私政策",
@@ -928,8 +928,8 @@
     "src": "machine"
   },
   "Privategrity Corporation Privacy Policy for xx messenger": {
-    "t": "Privategrity公司xx messenger的隐私政策",
-    "src": "trp-machine"
+    "t": "Privategrity Corporation 关于 xx messenger 的隐私政策",
+    "src": "machine"
   },
   "Privategrity Corporation Privacy Policy for xx messenger This Privacy Policy (this “Policy”) describes how Privategrity Corporation and its related…": {
     "t": "Privategrity Corporation 关于 xx messenger 的隐私政策 本隐私政策（以下简称“本政策”）说明了 Privategrity Corporation 及其关联……",
@@ -976,8 +976,8 @@
     "src": "machine"
   },
   "Research paper accepted, to be published in coordination with conference announcement.": {
-    "t": "研究论文被接受，将与会议公告协调出版。",
-    "src": "trp-machine"
+    "t": "研究论文已被录用，将配合会议公告发表。",
+    "src": "machine"
   },
   "Review guidelines HERE": {
     "t": "点击此处查看指南",
@@ -1012,24 +1012,24 @@
     "src": "machine"
   },
   "Stay in touch with other xx network enthusiasts on our platforms across the web. Connect with the xx community to ensure you never miss exciting announcements, network updates, bug fixes and more.": {
-    "t": "在我们的网络平台上与其他xx network爱好者保持联系。与xx社区联系，确保你不会错过令人兴奋的公告、网络更新、错误修复和更多。",
-    "src": "trp-machine"
+    "t": "在我们遍布网络的各个平台上与其他 xx network 爱好者保持联系。加入 xx 社区，确保您不会错过令人振奋的公告、网络更新、错误修复等更多内容。",
+    "src": "machine"
   },
   "Supporting Web3 apps built on the xx network": {
-    "t": "支持建立在xx network上的Web3应用程序",
-    "src": "trp-machine"
+    "t": "支持基于 xx network 构建的 Web3 应用",
+    "src": "machine"
   },
   "THE SERVICES ARE PROVIDED ON AN “AS-IS” AND “AS AVAILABLE” BASIS, AND COMPANY (AND OUR SUPPLIERS) EXPRESSLY DISCLAIMS ANY AND ALL WARRANTIES AND CONDITIONS OF ANY KIND, WHETHER EXPRESS, IMPLIED, OR STATUTORY, INCLUDING ALL WARRANTIES OR CONDITIONS OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, TITLE, QUIET ENJOYMENT, ACCURACY, OR NON-INFRINGEMENT. WE (AND OUR SUPPLIERS) MAKE NO WARRANTY THAT THE SERVICES WILL MEET YOUR REQUIREMENTS, WILL BE AVAILABLE ON AN UNINTERRUPTED, TIMELY, SECURE, OR ERROR-FREE BASIS, OR WILL BE ACCURATE, RELIABLE, FREE OF VIRUSES OR OTHER HARMFUL CODE, COMPLETE, LEGAL, OR SAFE. IF APPLICABLE LAW REQUIRES ANY WARRANTIES WITH RESPECT TO THE SERVICES, ALL SUCH WARRANTIES ARE LIMITED IN DURATION TO NINETY (90) DAYS FROM THE DATE OF FIRST USE.": {
-    "t": "本服务是以 \"现状 \"和 \"现有 \"为基础提供的。和 \"现有 \"的基础上提供，公司（和我们的供应商）明确否认任何形式的任何和所有的保证和条件，无论是明示的，暗示的，或法定的，包括所有的保证或条件的适销性，适用于特定的目的，所有权，安静享受，准确性，或非侵权性。我们（和我们的供应商）不保证服务将满足您的要求，将在不间断、及时、安全或无错误的基础上提供，或将是准确、可靠、无病毒或其他有害代码、完整、合法或安全。如果适用法律要求对服务作出任何保证，所有此类保证的期限为自首次使用之日起九十（90）天。",
-    "src": "trp-machine"
+    "t": "服务按“现状”和“现有”基础提供，公司（及我们的供应商）明确否认任何种类的任何及所有保证和条件，无论是明示、默示还是法定的，包括有关适销性、特定用途适用性、所有权、安宁享有、准确性或不侵权的所有保证或条件。我们（及我们的供应商）不保证服务将满足您的要求，不保证服务将不间断、及时、安全或无错误地提供，也不保证服务准确、可靠、不含病毒或其他有害代码、完整、合法或安全。如果适用法律要求对服务作出任何保证，所有此类保证的期限均限于自首次使用之日起九十（90）天。",
+    "src": "machine"
   },
   "THESE TERMS REQUIRE THE USE OF ARBITRATION (SECTION 10.2) ON AN INDIVIDUAL BASIS TO RESOLVE DISPUTES, RATHER THAN JURY TRIALS OR CLASS ACTIONS, AND ALSO LIMIT THE REMEDIES AVAILABLE TO YOU IN THE EVENT OF A DISPUTE.": {
-    "t": "这些条款要求在个人基础上使用仲裁（第10.2节）来解决争端，而不是陪审团审判或集体诉讼，并且还限制了您在发生争端时的补救措施。",
-    "src": "trp-machine"
+    "t": "本条款要求以个人名义通过仲裁（第 10.2 节）解决争议，而非通过陪审团审判或集体诉讼，并且还限制了您在发生争议时可获得的救济。",
+    "src": "machine"
   },
   "TO THE MAXIMUM EXTENT PERMITTED BY LAW, IN NO EVENT SHALL COMPANY (OR OUR SUPPLIERS) BE LIABLE TO YOU OR ANY THIRD PARTY FOR ANY LOST PROFITS, LOST DATA, COSTS OF PROCUREMENT OF SUBSTITUTE PRODUCTS, OR ANY INDIRECT, CONSEQUENTIAL, EXEMPLARY, INCIDENTAL, SPECIAL OR PUNITIVE DAMAGES ARISING FROM OR RELATING TO THESE TERMS OR YOUR USE OF, OR INABILITY TO USE, THE SERVICES, EVEN IF COMPANY HAS BEEN ADVISED OF THE POSSIBILITY OF SUCH DAMAGES. ACCESS TO, AND USE OF, THE SERVICES IS AT YOUR OWN DISCRETION AND RISK, AND YOU WILL BE SOLELY RESPONSIBLE FOR ANY DAMAGE TO YOUR DEVICE OR COMPUTER SYSTEM, OR LOSS OF DATA RESULTING THEREFROM.": {
-    "t": "在法律允许的最大范围内，在任何情况下，公司（或我们的供应商）都不对您或任何第三方的任何利润损失、数据丢失、采购替代产品的费用，或任何间接的、后果性的、惩戒性的、偶然的、特殊的或惩罚性的损害负责，或与这些条款或您使用或无法使用服务有关，即使公司已被告知此类损害的可能性。访问和使用服务的风险由您自己决定，您将对您的设备或计算机系统的任何损坏或由此造成的数据丢失负全责。",
-    "src": "trp-machine"
+    "t": "在法律允许的最大范围内，对于因本条款或您使用或无法使用服务而引起或与之相关的任何利润损失、数据丢失、采购替代产品的费用，或任何间接性、后果性、惩戒性、附带性、特殊性或惩罚性损害，公司（或我们的供应商）在任何情况下均不对您或任何第三方承担责任，即使公司已被告知发生此类损害的可能性。访问和使用服务由您自行决定并自担风险，对于由此导致的您的设备或计算机系统的任何损坏或数据丢失，您将承担全部责任。",
+    "src": "machine"
   },
   "TO THE MAXIMUM EXTENT PERMITTED BY LAW, NOTWITHSTANDING ANYTHING TO THE CONTRARY CONTAINED HEREIN, OUR LIABILITY TO YOU FOR ANY DAMAGES ARISING FROM OR RELATED TO THIS AGREEMENT (FOR ANY CAUSE WHATSOEVER AND REGARDLESS OF THE FORM OF THE ACTION), WILL AT ALL TIMES BE LIMITED TO A MAXIMUM OF FIFTY US DOLLARS (U.S. $50). THE EXISTENCE OF MORE THAN ONE CLAIM WILL NOT ENLARGE THIS LIMIT. YOU AGREE THAT OUR SUPPLIERS WILL HAVE NO LIABILITY OF ANY KIND ARISING FROM OR RELATING TO THIS AGREEMENT.": {
     "t": "在法律允许的最大范围内，尽管本协议中有任何相反规定，对于因本协议引起或与本协议相关的任何损害（无论出于何种原因，也无论诉讼形式如何），我们对您承担的责任在任何情况下均以五十美元（U.S. $50）为上限。存在多项索赔亦不会提高此上限。您同意，我们的供应商不对因本协议引起或与本协议相关的任何事项承担任何形式的责任。",
@@ -1052,8 +1052,8 @@
     "src": "trp-machine"
   },
   "Term and Termination. Subject to this Section, these Terms will remain in full force and effect while you use the Services. We may suspend or terminate your rights to use the Services (including your Account) at any time for any reason at our sole discretion, including for any use of the Services in violation of these Terms. Upon termination of your rights under these Terms, your Account and right to access and use the Services will terminate immediately. You understand that any termination of your Account may involve deletion of your User Content associated with your Account from our live databases. Company will not have any liability whatsoever to you for any termination of your rights under these Terms, including for termination of your Account or deletion of your User Content. Even after your rights under these Terms are terminated, the following provisions of these Terms will remain in effect: Sections 2.2 through 2.5, Section 3 and Sections 4 through 10.": {
-    "t": "期限和终止。根据本节规定，在您使用服务期间，这些条款将保持完全有效。我们可以在任何时候以任何理由自行决定暂停或终止您使用服务的权利（包括您的账户），包括对服务的任何使用违反了这些条款。一旦终止您在这些条款下的权利，您的账户以及访问和使用服务的权利将立即终止。您理解，任何终止您的账户的行为可能涉及从我们的实时数据库中删除与您的账户相关的用户内容。公司不会因终止您在这些条款下的权利而对您承担任何责任，包括终止您的账户或删除您的用户内容。即使您在本条款下的权利被终止，本条款的以下规定仍将有效。第2.2至2.5节、第3节和第4至10节。",
-    "src": "trp-machine"
+    "t": "期限和终止。在遵守本节规定的前提下，在您使用服务期间，本条款将保持完全有效。我们可随时以任何理由自行决定暂停或终止您使用服务（包括您的账户）的权利，包括因您以违反本条款的方式使用服务。您在本条款项下的权利终止后，您的账户以及访问和使用服务的权利将立即终止。您理解，终止您的账户可能涉及从我们的实时数据库中删除与您账户相关联的用户内容。对于您在本条款项下权利的任何终止，包括终止您的账户或删除您的用户内容，公司对您不承担任何责任。即使您在本条款项下的权利已终止，本条款的以下规定仍将有效：第 2.2 至 2.5 节、第 3 节以及第 4 至 10 节。",
+    "src": "machine"
   },
   "Terms of Use": {
     "t": "使用条款",
@@ -1064,64 +1064,64 @@
     "src": "machine"
   },
   "The Elixxir team has put together the following RFPs which the Foundation is publishing as targets for this application program.": {
-    "t": "Elixxir团队已将以下征求意见稿整理出来，基金会将其作为本申请项目的目标公布。",
-    "src": "trp-machine"
+    "t": "Elixxir 团队整理了以下需求征集书（RFP），基金会将其作为本次申请计划的目标予以发布。",
+    "src": "machine"
   },
   "The Foundation generally uses the following disbursement schedule:": {
-    "t": "基金会一般采用以下付款时间表。",
-    "src": "trp-machine"
+    "t": "基金会通常采用以下发放时间表：",
+    "src": "machine"
   },
   "The Foundation is looking for both experienced and new developers to build out the unique platform offered by the xx network.": {
-    "t": "基金会正在寻找经验丰富的开发人员和新开发人员来构建 xx network 提供的独特平台。",
-    "src": "trp-machine"
+    "t": "基金会正在寻找经验丰富的开发者和新晋开发者，共同建设 xx network 提供的独特平台。",
+    "src": "machine"
   },
   "The Foundation is looking for partner organizations to build out a suite of services for a variety of causes. If you are interested in partnering, please email <1>support@xx.network</1>.": {
     "t": "基金会正在寻找合作组织，为各类公益事业打造一整套服务。如有合作意向，请发送电子邮件至 <1>support@xx.network</1>。",
     "src": "machine"
   },
   "The Foundation may accept, reject, or ask more questions about the application. If the Foundation asks more questions, the 7 days decision clock will restart once the applicant answers the questions.": {
-    "t": "基金会可能会接受、拒绝或就申请提出更多问题。如果基金会提出更多问题，申请人回答问题后，7 天的决定时间将重新开始。",
-    "src": "trp-machine"
+    "t": "基金会可能会接受或拒绝申请，或就申请提出更多问题。如果基金会提出更多问题，则在申请人回答问题后，7 天的决定期限将重新计算。",
+    "src": "machine"
   },
   "The Foundation may accept, reject, or publish more questions about the application. If the Foundation publishes questions, the 7 days decision clock will restart once the applicant answers the questions.": {
-    "t": "基金会可以接受、拒绝或公布更多关于申请的问题。如果基金会公布了问题，一旦申请人回答了这些问题，7天的决定时间将重新开始。",
-    "src": "trp-machine"
+    "t": "基金会可能会接受或拒绝申请，或就申请公布更多问题。如果基金会公布了问题，则在申请人回答问题后，7 天的决定期限将重新计算。",
+    "src": "machine"
   },
   "The Foundation reserves the right to change this process at any time.": {
     "t": "基金会保留在任何时候改变这一程序的权利。",
     "src": "trp-machine"
   },
   "The Foundation reserves the right to disburse rewards at its discretion but it generally uses the following disbursement schedule:": {
-    "t": "基金会保留自行决定发放奖励的权利，但通常采用以下发放时间表：",
-    "src": "trp-machine"
+    "t": "基金会保留自行决定发放资助款项的权利，但通常采用以下发放时间表：",
+    "src": "machine"
   },
   "The Foundation supports fundamental cryptographic research in areas critical to driving progress in the performance and useability of decentralized networks, blockchain technology and privacy platforms including supporting discoveries in digital signatures, consensus protocols, mix networks and MPC and smart contract computing.": {
-    "t": "基金会支持对推动去中心化网络、区块链技术和隐私平台的性能和可用性进展至关重要的领域的基础密码研究，包括支持数字签名、共识协议、混合网络和MPC及智能合约计算方面的发现。",
-    "src": "trp-machine"
+    "t": "基金会支持在对推动去中心化网络、区块链技术和隐私平台的性能与可用性进步至关重要的领域开展基础密码学研究，包括支持在数字签名、共识协议、混合网络、MPC 以及智能合约计算方面取得新发现。",
+    "src": "machine"
   },
   "The Foundation supports fundamental cryptographic research in areas critical to driving progress in the performance and useability of decentralized…": {
     "t": "基金会支持基础密码学研究，重点关注对推动去中心化……的性能和易用性进步至关重要的领域",
     "src": "machine"
   },
   "The Foundation will make an effort to either post or respond to all applicants within 1 week (7 days) of application submission. The Foundation may inform the applicant of improvements before publishing, giving the applicant the option to improve it. If the applicant wants it published as is, the Foundation will do so with a warning that the posting was against advice. If the applicant revises the application, that will create a new 7 day screening period.": {
-    "t": "基金会将努力在申请提交后1周（7天）内公布或回复所有申请人。基金会可能会在发布前通知申请人改进，让申请人选择改进。如果申请人希望按原样公布，基金会将在公布时警告说，该公布是违背建议的。如果申请人修改申请，将产生一个新的7天筛选期。",
-    "src": "trp-machine"
+    "t": "基金会将尽力在申请提交后 1 周（7 天）内公布申请或回复所有申请人。基金会可能会在公布前告知申请人可改进之处，让申请人选择是否加以改进。如果申请人希望按原样公布，基金会将予以公布，并附上该公布违背基金会建议的提示。如果申请人修改了申请，将重新开始一个新的 7 天筛选期。",
+    "src": "machine"
   },
   "The Grant Program is live and are ready to be awarded now.": {
-    "t": "资助计划已经启动，现在就可以颁发。",
-    "src": "trp-machine"
+    "t": "资助计划已正式启动，现已开始发放资助。",
+    "src": "machine"
   },
   "The Grants Program is live as of Jan 1, 2024 and grants are ready to be awarded upon.": {
-    "t": "资助计划已于2024年一月1日正式启动，现已开始发放资助。",
+    "t": "资助计划已于2024年1月1日正式启动，现已开始发放资助。",
     "src": "machine"
   },
   "The XX EVM Bridge is more than just a technical endeavor; it’s a step towards enhancing the overall xx network ecosystem. By enabling a bridge to Ethereum and other EVM-compatible blockchains, the project aims to significantly increase the utility and reach of the xx network. The Bridge paves the way for a myriad of privacy-focused applications and services, while also making it easier to hold and trade the xx coin.": {
-    "t": "XX EVM Bridge 不仅仅是一项技术工作，它还是朝着增强整个 xx network 生态系统迈出的一步。通过实现与以太坊和其他 EVM 兼容区块链的桥接，该项目旨在显著提高 xx network 的实用性和覆盖范围。 该桥梁为无数注重隐私的应用和服务铺平了道路，同时也使 xx coin 的持有和交易变得更加容易。",
-    "src": "trp-machine"
+    "t": "XX EVM Bridge 不仅仅是一项技术工作，更是朝着完善整个 xx network 生态系统迈出的一步。通过搭建通往以太坊及其他 EVM 兼容区块链的跨链桥，该项目旨在显著提升 xx network 的实用性和覆盖范围。该跨链桥为众多注重隐私的应用和服务铺平了道路，同时也让持有和交易 xx coin 变得更加容易。",
+    "src": "machine"
   },
   "The explorer is backed by a database of all transactions on the xx network. This allows users to easily view their own transaction history as well as detailed information about all on-chain transactions.": {
-    "t": "资源管理器由 xx network 上所有交易的数据库提供支持。这样，用户就可以轻松查看自己的交易历史以及所有链上交易的详细信息。",
-    "src": "trp-machine"
+    "t": "该区块浏览器以一个涵盖 xx network 上所有交易的数据库为支撑。用户因此可以轻松查看自己的交易历史，以及所有链上交易的详细信息。",
+    "src": "machine"
   },
   "The foregoing notice should be sent to our designated Copyright Agent, Richard Carback at <1>support@xx.network</1>.": {
     "t": "上述通知应发送给我们指定的版权代理人 Richard Carback，邮箱为 <1>support@xx.network</1>。",
@@ -1132,12 +1132,12 @@
     "src": "machine"
   },
   "The goal of this explorer was to provide users with an easy-to-use interface to explore blockchain data and transaction information. We hope this explorer will grow based upon user feedback to better accommodate needs and give greater access to everything users want to be part of the xx network.": {
-    "t": "这个探索器的目标是为用户提供一个易于使用的界面来探索区块链数据和交易信息。我们希望这个探索器能根据用户的反馈而成长，以更好地适应需求，并让用户能更多地接触到xx network的一切。",
-    "src": "trp-machine"
+    "t": "这款区块浏览器的目标是为用户提供一个易于使用的界面，用于浏览区块链数据和交易信息。我们希望这款区块浏览器能够根据用户的反馈不断完善，更好地满足用户需求，让用户更全面地接触到他们希望参与的 xx network 的方方面面。",
+    "src": "machine"
   },
   "The mobile app, xx messenger (the “Services”) are copyrighted works belonging to Privategrity Corporation (“Company”, “us”, “our”, and “we”). Certain features of the Services may be subject to additional guidelines, terms, or rules, which will be posted on our website or App (together, the “Sites”) in connection with such features. All such additional terms, guidelines, and rules are incorporated by reference into these Terms.": {
-    "t": "移动应用程序xx messenger（\"服务\"）是属于Privategrity公司（\"公司\"、\"我们 \"和 \"我们\"）的版权作品。服务的某些功能可能受制于额外的准则、条款或规则，这些准则、条款或规则将在我们的网站或应用程序（合称 \"网站\"）上公布，与这些功能有关。所有此类附加条款、准则和规则均通过提及方式纳入本条款中。",
-    "src": "trp-machine"
+    "t": "移动应用 xx messenger（以下简称“服务”）是 Privategrity Corporation（以下简称“公司”“我们”或“我们的”）所拥有的受版权保护的作品。服务的某些功能可能受其他准则、条款或规则的约束，这些准则、条款或规则将就相关功能在我们的网站或应用（合称“网站”）上发布。所有此类附加条款、准则和规则均通过引用纳入本条款。",
+    "src": "machine"
   },
   "The mobile app, xx messenger (the “Services”) are copyrighted works belonging to Privategrity Corporation (“Company”, “us”, “our”, and “we”). Certain…": {
     "t": "移动应用 xx messenger（以下简称“服务”）是 Privategrity Corporation（以下简称“公司”“我们”或“我们的”）所拥有的受版权保护的作品。某些……",
@@ -1236,36 +1236,36 @@
     "src": "machine"
   },
   "The xx network ecosystem maintains a transparent on-chain governance model where the community votes on all changes to the technology and network. The Foundation will expand and build new resources that make it easier and more accessible for xx network community members to participate in this vital process. We are building a community where everyone has a voice.": {
-    "t": "xx network生态系统维持一个透明的链上治理模式，社区对技术和网络的所有变化进行投票。基金会将扩大和建立新的资源，使xx network社区成员更容易和更容易参与这一重要过程。我们正在建立一个人人都有发言权的社区。",
-    "src": "trp-machine"
+    "t": "xx network 生态系统采用透明的链上治理模式，由社区对技术和网络的所有变更进行投票。基金会将扩充并打造新的资源，让 xx network 社区成员能够更轻松、更便捷地参与这一重要进程。我们正在建设一个人人都有发言权的社区。",
+    "src": "machine"
   },
   "The xx network is backed by a community of privacy-conscious, talented and passionate individuals from around the world. The xx Foundation supports the network through physical and virtual events, competitions, meetups, hackathons, and partnerships.": {
     "t": "xx network 的背后，是一个由来自世界各地、重视隐私、才华横溢且充满热情的人士组成的社区。xx Foundation 通过线下与线上活动、竞赛、聚会、黑客松和合作伙伴关系为网络提供支持。",
     "src": "machine"
   },
   "There may be KYC/AML and residence requirements for reception of grants. Requirements are subject to change without notice.": {
-    "t": "接受赠款可能有KYC/AML和居住要求。要求如有变化，恕不另行通知。",
-    "src": "trp-machine"
+    "t": "领取资助可能需满足 KYC/AML 及居住地要求。相关要求如有变更，恕不另行通知。",
+    "src": "machine"
   },
   "These Terms of Use (these “Terms”) set forth the legally binding terms and conditions that govern your use of the Services. By accessing or using the Services, you are accepting these Terms (on behalf of yourself or the entity that you represent), and you represent and warrant that you have the right, authority, and capacity to enter into these Terms (on behalf of yourself or the entity that you represent). You may not access or use the Services or accept the Terms if you are not at least 18 years old. If you do not agree with all of the provisions of these Terms, and are not at least 18 years old, do not access and/or use the Services.": {
-    "t": "这些使用条款（以下简称 \"条款\"）规定了对您使用服务的具有法律约束力的条款和条件。通过访问或使用服务，您（代表您自己或您所代表的实体）接受这些条款，并且您声明和保证，您（代表您自己或您所代表的实体）有权利、权力和能力签订这些条款。如果您未满18岁，您不能访问或使用服务或接受本条款。如果您不同意这些条款的所有规定，并且没有年满18岁，请不要访问和/或使用服务。",
-    "src": "trp-machine"
+    "t": "本使用条款（以下简称“本条款”）规定了约束您使用服务的、具有法律约束力的条款和条件。访问或使用服务，即表示您（代表您本人或您所代表的实体）接受本条款，并声明和保证您（代表您本人或您所代表的实体）有权利、权限和能力订立本条款。如果您未满 18 周岁，则不得访问或使用服务，也不得接受本条款。如果您不同意本条款的全部规定，且未满 18 周岁，请勿访问和/或使用服务。",
+    "src": "machine"
   },
   "These Terms of Use (these “Terms”) set forth the legally binding terms and conditions that govern your use of the Services. By accessing or using the Services, you are accepting these Terms (on behalf of yourself or the entity that you represent), and you represent and warrant that you have the right, authority, and capacity to enter into these Terms (on behalf of yourself or the entity that you represent). you may not access or use the Services or accept the Terms if you are not at least 18 years old. If you do not agree with all of the provisions of these Terms, do not access and/or use the Services.": {
-    "t": "这些使用条款（以下简称 \"条款\"）规定了对您使用服务的具有法律约束力的条款和条件。通过访问或使用服务，您（代表您自己或您所代表的实体）接受这些条款，并且您声明和保证您有权利、权力和能力（代表您自己或您所代表的实体）签订这些条款。如果您未满18岁，您不得访问或使用服务或接受这些条款。如果您不同意这些条款的所有规定，请不要访问和/或使用服务。",
-    "src": "trp-machine"
+    "t": "本使用条款（以下简称“本条款”）规定了约束您使用服务的、具有法律约束力的条款和条件。访问或使用服务，即表示您（代表您本人或您所代表的实体）接受本条款，并声明和保证您（代表您本人或您所代表的实体）有权利、权限和能力订立本条款。如果您未满 18 周岁，则不得访问或使用服务，也不得接受本条款。如果您不同意本条款的全部规定，请勿访问和/或使用服务。",
+    "src": "machine"
   },
   "Third-Party Links & Ads; Other Users": {
     "t": "第三方链接和广告；其他用户",
     "src": "trp-machine"
   },
   "This Privacy Policy (this “Policy”) describes how Privategrity Corporation and its related companies and affiliates (collectively, the “Company”, “Privategrity”, “us”, “our” and “we”) collect, use, and share your personal information when you visit or interact with the xx messenger app or any other websites, content, APIs, or mobile applications we own or operate (collectively, the “App”). This Policy also applies to any of our other websites that post this Policy. By using the App including by submitting personal information to us through our App, you agree that you have read, understood, and accept all of the terms of this Policy.": {
-    "t": "本隐私政策（本 \"政策\"）描述了Privategrity公司及其相关公司和附属机构（统称为 \"公司\"、\"Privategrity\"、\"我们\"、\"我们的 \"和 \"我们\"）如何在您访问xx messenger应用程序或与我们拥有或运营的任何其他网站、内容、API或移动应用程序（统称为 \"应用程序\"）进行互动时收集、使用和分享您的个人信息。 本政策也适用于我们发布本政策的任何其他网站。通过使用App，包括通过我们的App向我们提交个人信息，您同意您已经阅读、理解并接受本政策的所有条款。",
-    "src": "trp-machine"
+    "t": "本隐私政策（以下简称“本政策”）说明了 Privategrity Corporation 及其相关公司和关联公司（统称“公司”“Privategrity”“我们”或“我们的”）在您访问或使用 xx messenger 应用或我们拥有或运营的任何其他网站、内容、API 或移动应用（统称“应用”）时，如何收集、使用和共享您的个人信息。本政策也适用于我们发布本政策的任何其他网站。使用应用（包括通过我们的应用向我们提交个人信息），即表示您同意您已阅读、理解并接受本政策的全部条款。",
+    "src": "machine"
   },
   "This Privacy Policy is an integral part of the App's Terms of Use.": {
-    "t": "本隐私政策是App使用条款的一个组成部分。",
-    "src": "trp-machine"
+    "t": "本隐私政策是应用《使用条款》的组成部分。",
+    "src": "machine"
   },
   "This program has been released to support continued work to make blockchain technology faster, more secure, more reliable and more private.": {
     "t": "该计划的发布是为了支持继续开展工作，使区块链技术更快、更安全、更可靠、更私密。",
@@ -1284,8 +1284,8 @@
     "src": "machine"
   },
   "To support the development of a privacy-oriented Web3 community": {
-    "t": "支持面向隐私的Web3社区的发展",
-    "src": "trp-machine"
+    "t": "支持注重隐私的 Web3 社区发展",
+    "src": "machine"
   },
   "Today, the Foundation is excited to release the new xx network explorer that was announced last month. This is your one stop shop for all things mainnet. It provides a comprehensive view of the xx network, including…": {
     "t": "今天，基金会欣然发布上月宣布的全新 xx network 浏览器。这是您一站式获取 MainNet 相关信息的平台。它全面展示 xx network 的各项信息，包括……",
@@ -1308,12 +1308,12 @@
     "src": "machine"
   },
   "Unless otherwise noted, all terms not specifically defined in this Policy have the meaning assigned to them in our Terms of Use. This Policy forms part of the Terms of Use.": {
-    "t": "除非另有说明，本政策中未具体定义的所有术语均具有我们的使用条款中赋予它们的含义。本政策是《使用条款》的一部分。",
-    "src": "trp-machine"
+    "t": "除非另有说明，本政策中未具体定义的所有术语均具有我们《使用条款》中赋予的含义。本政策构成《使用条款》的一部分。",
+    "src": "machine"
   },
   "Use the official web-based wallet app to create quantum-ready wallets, stake your xx coins, and vote on network issues.": {
-    "t": "使用基于网络的官方钱包应用程序来创建量子就绪的钱包，抵押你的xx coin，并对网络问题进行投票。",
-    "src": "trp-machine"
+    "t": "使用官方网页版钱包应用创建量子就绪的钱包、质押您的 xx coin，并就网络事务进行投票。",
+    "src": "machine"
   },
   "User Content": {
     "t": "用户内容",
@@ -1324,12 +1324,12 @@
     "src": "machine"
   },
   "Visit the cMix dashboard to see nodes processing messages in real time while checking statistics on their performance, uptime, and network throughput.": {
-    "t": "访问cMix仪表板，看到节点实时处理信息，同时检查其性能、正常运行时间和网络吞吐量的统计数据。",
-    "src": "trp-machine"
+    "t": "访问 cMix 仪表板，实时查看节点处理消息的情况，同时查看节点性能、正常运行时间和网络吞吐量等统计数据。",
+    "src": "machine"
   },
   "Votexx (Submitted, waiting for potential acceptance) [w/ many academic powerhouse names]": {
-    "t": "Votexx (已提交，等待可能的录取) [包括许多学术强国的名字]",
-    "src": "trp-machine"
+    "t": "Votexx（已提交，等待录用结果）[合作者包括多位学术界重量级人物]",
+    "src": "machine"
   },
   "W-OTS(+) Up my Sleeve [w/ IOHK/Cardano]": {
     "t": "W-OTS(+) Up my Sleeve（与 IOHK/Cardano 合作）",
@@ -1344,116 +1344,116 @@
     "src": "machine"
   },
   "Watch David Chaum and the team break down xx": {
-    "t": "观看大卫-乔姆和团队对XX的分解",
-    "src": "trp-machine"
+    "t": "观看 David Chaum 和团队深入解析 xx",
+    "src": "machine"
   },
   "We are on a mission to protect and strengthen digital rights in communications of all kinds.": {
     "t": "我们的使命是保护和加强各类通信的数字权利。",
     "src": "trp-machine"
   },
   "We assume that all visitors and/or users of the App have carefully read this document and, by using the App, you agree to its contents. If someone does not agree with this Privacy Policy, they should refrain from using the App.": {
-    "t": "我们假定App的所有访问者和/或用户已仔细阅读本文件，并且通过使用App，您同意其内容。如果有人不同意本隐私政策，他们应避免使用App。",
-    "src": "trp-machine"
+    "t": "我们假定应用的所有访问者和/或用户均已仔细阅读本文件，并且使用应用即表示您同意其内容。如果任何人不同意本隐私政策，应避免使用应用。",
+    "src": "machine"
   },
   "We automatically collect certain information about your device when you use the App, including information about your time zone.": {
-    "t": "当您使用App时，我们自动收集有关您设备的某些信息，包括您的时区信息。",
-    "src": "trp-machine"
+    "t": "当您使用应用时，我们会自动收集有关您设备的某些信息，包括您所在时区的信息。",
+    "src": "machine"
   },
   "We get information about you in a range of ways and this includes personal information:": {
-    "t": "我们通过一系列方式获得关于你的信息，这包括个人信息。",
-    "src": "trp-machine"
+    "t": "我们通过多种方式获取有关您的信息，其中包括个人信息：",
+    "src": "machine"
   },
   "We may get information about you from other sources. We may add this to information we get from this App. We also receive information about you from Twilio, and potentially other third party services we partner with, to verify and authenticate your identity as required by applicable law.": {
-    "t": "我们可能从其他来源获得关于您的信息。我们可能将这些信息添加到我们从本应用程序获得的信息中。我们还从Twilio以及可能与我们合作的其他第三方服务机构收到关于您的信息，以根据适用法律的要求核实和验证您的身份。",
-    "src": "trp-machine"
+    "t": "我们可能从其他来源获取有关您的信息，并可能将其添加到我们从本应用获取的信息中。我们还会从 Twilio 以及可能与我们合作的其他第三方服务获取有关您的信息，以便按照适用法律的要求核实和验证您的身份。",
+    "src": "machine"
   },
   "We may share information in an emergency. This includes protecting the safety of our employees and agents, our customers, or any person.": {
-    "t": "我们可能在紧急情况下分享信息。这包括保护我们的雇员和代理人、我们的客户或任何人的安全。",
-    "src": "trp-machine"
+    "t": "我们可能在紧急情况下共享信息。这包括保护我们的雇员和代理人、我们的客户或任何人的安全。",
+    "src": "machine"
   },
   "We may share information to comply with applicable laws.": {
-    "t": "我们可能会分享信息以遵守适用法律。",
-    "src": "trp-machine"
+    "t": "我们可能会为遵守适用法律而共享信息。",
+    "src": "machine"
   },
   "We may share information to protect the rights and property of the Company, our agents, customers, and others. This includes enforcing our agreements, policies, this Policy and Terms of Use.": {
-    "t": "我们可能会分享信息以保护本公司、我们的代理人、客户和其他人的权利和财产。这包括执行我们的协议、政策、本政策和使用条款。",
-    "src": "trp-machine"
+    "t": "我们可能会为保护公司、我们的代理人、客户及其他人的权利和财产而共享信息。这包括执行我们的协议、政策、本政策和《使用条款》。",
+    "src": "machine"
   },
   "We may share information to respond to law enforcement, officials, regulatory agencies and other lawful requests, subpoenas and legal processes.": {
-    "t": "我们可能会分享信息以回应执法部门、官员、监管机构和其他合法要求、传票和法律程序。",
-    "src": "trp-machine"
+    "t": "我们可能会为回应执法部门、官员、监管机构的要求及其他合法要求、传票和法律程序而共享信息。",
+    "src": "machine"
   },
   "We may share personal information as follows:": {
-    "t": "我们可能以下列方式分享个人信息。",
-    "src": "trp-machine"
+    "t": "我们可能通过以下方式共享个人信息：",
+    "src": "machine"
   },
   "We may share personal information for legal, protection, compliance and safety purposes.": {
-    "t": "我们可能出于法律、保护、合规和安全的目的分享个人信息。",
-    "src": "trp-machine"
+    "t": "我们可能出于法律、保护、合规和安全目的共享个人信息。",
+    "src": "machine"
   },
   "We may share personal information when we do a business deal, or negotiate a business deal, involving the sale or transfer of all or a part of our business or assets. These deals can include any merger, financing, acquisition, or bankruptcy transaction or proceeding.": {
-    "t": "当我们进行一项商业交易，或谈判一项商业交易，涉及出售或转让我们的全部或部分业务或资产时，我们可能分享个人信息。这些交易可以包括任何合并、融资、收购、或破产交易或程序。",
-    "src": "trp-machine"
+    "t": "在我们进行或洽谈涉及出售或转让我们全部或部分业务或资产的商业交易时，我们可能会共享个人信息。此类交易可能包括任何合并、融资、收购或破产交易或程序。",
+    "src": "machine"
   },
   "We may share personal information with your express consent.": {
-    "t": "我们可能会在你明确同意的情况下分享个人信息。",
-    "src": "trp-machine"
+    "t": "我们可能会在您明确同意的情况下共享个人信息。",
+    "src": "machine"
   },
   "We may share your information with our corporate affiliates (i.e., our related companies) which assist in providing the App.": {
-    "t": "我们可能与协助提供App的我们的公司附属机构（即我们的相关公司）分享您的信息。",
-    "src": "trp-machine"
+    "t": "我们可能与协助提供应用的公司关联方（即我们的相关公司）共享您的信息。",
+    "src": "machine"
   },
   "We may update this Policy from time to time at our sole discretion. We may update the Policy for a variety of reasons. For instance, we may update the Policy in order to reflect changes to our practices or for other operational, legal or regulatory reasons. If we make any substantial changes, we may notify you by sending you an e-mail to the last e-mail address you provided to us (if any), and/or by prominently posting notice of the changes on our App. You are responsible for providing us with your most current e-mail address or other contact information. In the event that the last e-mail address that you have provided us is not valid, or for any reason is not capable of delivering to you the notice described above, our dispatch of the e-mail containing such notice will nonetheless constitute effective notice of the changes described in the notice. Continued use of our App and any related services following notice of such changes shall indicate your acknowledgement of such changes and agreement to be bound by the terms and conditions of such changes.": {
-    "t": "我们可以自行决定不时地更新本政策。我们可能出于各种原因更新本政策。例如，我们可能会更新本政策，以反映我们的做法的变化，或出于其他运营、法律或监管方面的原因。如果我们做出任何实质性的改变，我们可能会通过向您提供给我们的最后一个电子邮件地址（如果有的话）发送电子邮件来通知您，和/或在我们的应用程序上醒目地张贴改变通知。您有责任向我们提供您最新的电子邮件地址或其他联系信息。 如果您提供给我们的最后一个电子邮件地址无效，或由于任何原因无法向您发送上述通知，我们发送的包含该等通知的电子邮件仍将构成该通知中所述变更的有效通知。在該等變更通知後繼續使用我們的App和任何相關服務，應表示您承認該等變更並同意受該等變更的條款和條件約束。",
-    "src": "trp-machine"
+    "t": "我们可自行决定不时更新本政策。我们可能出于多种原因更新本政策，例如为反映我们做法的变化，或出于其他运营、法律或监管方面的原因。如果我们作出任何实质性变更，我们可能会向您最后提供给我们的电子邮件地址（如有）发送电子邮件，和/或在我们的应用上的显著位置发布变更通知，以此通知您。您有责任向我们提供您最新的电子邮件地址或其他联系信息。如果您最后提供给我们的电子邮件地址无效，或因任何原因无法向您送达上述通知，我们发出包含该通知的电子邮件仍将构成对通知中所述变更的有效通知。在收到此类变更通知后继续使用我们的应用及任何相关服务，即表示您确认此类变更并同意受此类变更的条款和条件约束。",
+    "src": "machine"
   },
   "We may use your personal information to conduct security investigations and risk assessments.": {
     "t": "我们可能使用您的个人信息来进行安全调查和风险评估。",
     "src": "trp-machine"
   },
   "We may use your personal information to operate, maintain, and improve the App, products, and our services.": {
-    "t": "我们可能使用您的个人信息来运营、维护和改进App、产品和我们的服务。",
-    "src": "trp-machine"
+    "t": "我们可能使用您的个人信息来运营、维护和改进应用、产品及我们的服务。",
+    "src": "machine"
   },
   "We may use your personal information to protect, investigate, and deter against fraudulent, unauthorized, or illegal activity or money laundering.": {
     "t": "我们可能使用您的个人信息来保护、调查和阻止欺诈、未经授权或非法活动或洗钱。",
     "src": "trp-machine"
   },
   "We may use your personal information to respond to and provide customer service.": {
-    "t": "我们可能使用您的个人信息来回应和提供客户服务。",
-    "src": "trp-machine"
+    "t": "我们可能使用您的个人信息来回应您的请求并提供客户服务。",
+    "src": "machine"
   },
   "We may use your personal information to send information including confirmations, invoices, technical notices, updates, security alerts, and support and administrative messages.": {
     "t": "我们可能使用您的个人信息来发送信息，包括确认书、发票、技术通知、更新、安全警报以及支持和管理信息。",
     "src": "trp-machine"
   },
   "We take your privacy very seriously and work hard to protect the Company and you from unauthorized access to or unauthorized alteration, disclosure, or destruction of information we collect and store. Your personal information will be stored in salted hashes on a series of servers which have implemented industry standard security measures to prevent accidental or unlawful destruction, loss, alteration, unauthorized disclosure and/or access. We encrypt App data using TLS encryption technology and/or the xx anonymous communications network. All traffic on the App is forced to use TLS and/or the xx anonymous communications network. We review all information practices on a regular basis, and we restrict access to information on a need-to-know basis for all employees and other Company service providers who are subject to confidentiality obligations and are subject to termination or disciplinary action, including legal action, should such employees or service providers breach these obligations. By submitting to us personal information, you give your express consent to the transfer and storage of your personal information as described in this Policy.": {
-    "t": "我们非常重视您的隐私，并努力保护本公司和您不被未经授权的访问或未经授权的改变、披露或破坏我们收集和储存的信息。您的个人信息将以加盐散列形式存储在一系列服务器上，这些服务器实施了行业标准的安全措施，以防止意外或非法的破坏、丢失、更改、未经授权的披露和/或访问。我们使用TLS加密技术和/或XX匿名通信网络对App数据进行加密。App上的所有流量都被强制使用TLS和/或xx匿名通信网络。我们定期审查所有信息的做法，我们在需要了解的基础上限制所有雇员和其他公司服务供应商对信息的访问，他们有保密义务，如果这些雇员或服务供应商违反这些义务，将受到解雇或纪律处分，包括法律行动。通过向我们提交个人信息，您明确同意我们按照本政策所述转移和储存您的个人信息。",
-    "src": "trp-machine"
+    "t": "我们非常重视您的隐私，并努力保护公司和您，防止我们收集和存储的信息遭到未经授权的访问或未经授权的更改、披露或销毁。您的个人信息将以加盐哈希值的形式存储在一系列服务器上，这些服务器已采取行业标准的安全措施，以防止意外或非法的销毁、丢失、更改、未经授权的披露和/或访问。我们使用 TLS 加密技术和/或 xx 匿名通信网络对应用数据进行加密。应用上的所有流量均被强制使用 TLS 和/或 xx 匿名通信网络。我们定期审查所有信息处理做法，并按照“需要知情”原则限制所有雇员及其他公司服务提供商对信息的访问；这些人员均负有保密义务，一旦违反这些义务，将被解雇或受到纪律处分，包括法律追究。向我们提交个人信息，即表示您明确同意我们按照本政策所述转移和存储您的个人信息。",
+    "src": "machine"
   },
   "We think this explorer will be a valuable asset to both new and old xxers and will help bring the xx network into the next phase!": {
-    "t": "我们认为这个探索者对新老xx人来说都是一笔宝贵的财富，将有助于把xx network带入下一个阶段!",
-    "src": "trp-machine"
+    "t": "我们相信，这款区块浏览器将成为新老 xx 用户的宝贵工具，并将助力 xx network 迈入下一个阶段！",
+    "src": "machine"
   },
   "We use the personal information that we collect generally to fulfill the purpose for which it was provided. We have set out below a description of the ways we plan to use your personal information. We note that unless otherwise stated, we rely on the legal basis of legitimate interest to process your personal information:": {
-    "t": "我们一般将收集到的个人信息用于实现提供信息的目的。我们在下面列出了我们计划使用您的个人信息的方式。我们注意到，除非另有说明，我们依靠合法利益的法律依据来处理您的个人信息。",
-    "src": "trp-machine"
+    "t": "我们通常将收集到的个人信息用于实现提供该信息的目的。下文列出了我们计划使用您个人信息的方式。请注意，除非另有说明，我们处理您的个人信息所依据的法律基础是正当利益：",
+    "src": "machine"
   },
   "We use your personal information as described in the “Sharing Your Personal Information” section below.": {
-    "t": "我们按照下文 \"分享您的个人信息 \"一节所述，使用您的个人信息。",
-    "src": "trp-machine"
+    "t": "我们按照下文“共享您的个人信息”一节所述使用您的个人信息。",
+    "src": "machine"
   },
   "We welcome you to use your creativity to explore new ideas that utilize the xx network. Find out more details about how to apply for xx-Grants <1>here</1>.": {
     "t": "欢迎您发挥创造力，探索利用 xx network 的新构想。有关如何申请 xx-Grants 的更多详情，请见<1>此处</1>。",
     "src": "machine"
   },
   "We will accept .doc, .docx, .rtf, and .pdf files.": {
-    "t": "我们将接受.doc、.docx、.rtf和.pdf文件。",
-    "src": "trp-machine"
+    "t": "我们接受 .doc、.docx、.rtf 和 .pdf 格式的文件。",
+    "src": "machine"
   },
   "We will only retain your personal information for as long as is reasonably required for you to use the App and our services (and in the event you have created an account with us, until you close such account), unless a longer retention period is required by law.": {
-    "t": "我们仅在您使用App和我们的服务所需的合理时间内保留您的个人信息（如果您已经在我们这里创建了一个账户，则直至您关闭该账户），除非法律要求更长的保留期。",
-    "src": "trp-machine"
+    "t": "我们仅在您使用应用和我们的服务所合理需要的期限内保留您的个人信息（如果您已在我们这里创建账户，则保留至您关闭该账户为止），除非法律要求更长的保留期。",
+    "src": "machine"
   },
   "We're thrilled to announce that the xx Foundation is now offering a total of 20,000,000xx for the grants program cap with up to 2,000,000xx potential for a single grant project!": {
     "t": "我们很高兴地宣布，xx Foundation 现为资助计划提供总额上限为 20,000,000xx 的资金，单个资助项目最高可获 2,000,000xx！",
@@ -1488,12 +1488,12 @@
     "src": "machine"
   },
   "When applying, an applicant will fill out a google form application which we will link to below.": {
-    "t": "申请时，申请人将填写一份谷歌申请表，我们将在下面提供链接。",
-    "src": "trp-machine"
+    "t": "申请时，申请人需填写一份 Google 表单申请，我们将在下方提供链接。",
+    "src": "machine"
   },
   "When applying, an applicant will fill out a two part application. The two sections are:": {
-    "t": "在申请时，申请人将填写两部分申请。这两部分是：。",
-    "src": "trp-machine"
+    "t": "申请时，申请人需填写一份由两部分组成的申请。这两部分分别是：",
+    "src": "machine"
   },
   "WhistleBlower": {
     "t": "吹哨人",
@@ -1504,8 +1504,8 @@
     "src": "machine"
   },
   "Working with you to build a more secure future": {
-    "t": "与你合作，建立一个更安全的未来",
-    "src": "trp-machine"
+    "t": "与您携手，共建更安全的未来",
+    "src": "machine"
   },
   "XX Foundation Approves the Grant and Commencement of XX EVM Bridge Development": {
     "t": "XX Foundation 批准资助并启动 XX EVM 跨链桥开发",
@@ -1524,68 +1524,68 @@
     "src": "machine"
   },
   "You can also contact us to update or correct any inaccuracies in your personal information.": {
-    "t": "你也可以联系我们，更新或纠正你的个人信息中的任何不准确之处。",
-    "src": "trp-machine"
+    "t": "您也可以联系我们，更新或更正您个人信息中的任何不准确之处。",
+    "src": "machine"
   },
   "You can help build the xxnetwork while doing what you love.": {
-    "t": "您可以在做自己喜欢的事情的同时，帮助建立 xx 网络。",
-    "src": "trp-machine"
+    "t": "您可以在做自己喜欢的事情的同时，帮助建设 xx network。",
+    "src": "machine"
   },
   "You have the right to access personal information we hold about you and to ask that your personal information be corrected, updated, or deleted. In accordance with applicable laws, you may send requests about personal information to our Contact Information below regarding the following:": {
-    "t": "您有权查阅我们持有的关于您的个人信息，并要求更正、更新或删除您的个人信息。根据适用的法律，您可以向我们下面的联系信息发送有关个人信息的请求，内容涉及以下方面。",
-    "src": "trp-machine"
+    "t": "您有权查阅我们持有的有关您的个人信息，并要求更正、更新或删除您的个人信息。根据适用法律，您可以通过下方的联系信息向我们发送有关个人信息的以下请求：",
+    "src": "machine"
   },
   "You may access the information we hold about you at any time by contacting us directly.": {
-    "t": "你可以在任何时候通过直接联系我们来获取我们所持有的关于你的信息。",
-    "src": "trp-machine"
+    "t": "您可以随时直接联系我们，查阅我们所持有的有关您的信息。",
+    "src": "machine"
   },
   "Your Rights.": {
     "t": "您的权利。",
     "src": "machine"
   },
   "Your information, including personal information that we collect from you, may be transferred to, stored at and processed by us and our affiliates and other third parties outside the country in which you reside, including, but not limited to the United States, where data protection and privacy regulations may not offer the same level of protection as in other parts of the world. By using our App, you agree to this transfer, storing or processing. We will take all steps reasonably necessary to ensure that your information is treated securely and in accordance with this Policy. One such step we will take to ensure the security of your personal information is to enter into “standard” contract clauses approved by the European Commission with Data Processors (as defined by GDPR) which ensure your personal information is given the same protection it has in Europe.": {
-    "t": "您的信息，包括我们从您那里收集的个人信息，可能会被我们和我们的关联公司以及您居住国以外的其他第三方转移、存储和处理，包括但不限于美国，那里的数据保护和隐私法规可能无法提供与世界其他地区相同的保护水平。通过使用我们的应用程序，您同意这种转移、存储或处理。我们将采取一切合理的必要步骤，确保您的信息得到安全处理并符合本政策的规定。 为确保您的个人信息安全，我们将采取的一个步骤是与数据处理者（根据GDPR的定义）签订经欧盟委员会批准的 \"标准 \"合同条款，确保您的个人信息在欧洲得到同样的保护。",
-    "src": "trp-machine"
+    "t": "您的信息（包括我们从您处收集的个人信息）可能会被转移至您居住国以外的地方，并由我们、我们的关联公司及其他第三方在该等地方存储和处理，包括但不限于美国，而当地的数据保护和隐私法规可能无法提供与世界其他地区同等水平的保护。使用我们的应用，即表示您同意此类转移、存储或处理。我们将采取一切合理必要的措施，确保您的信息得到安全处理并符合本政策的规定。为确保您个人信息的安全，我们将采取的措施之一是与数据处理者（定义见 GDPR）签订经欧盟委员会批准的“标准”合同条款，确保您的个人信息获得与其在欧洲同等的保护。",
+    "src": "machine"
   },
   "Zero Knowledge Calendar": {
     "t": "零知识日历",
     "src": "trp-machine"
   },
   "a statement that the information in the notification is accurate, and under penalty of perjury, that you are either the owner of the copyright that has allegedly been infringed or that you are authorized to act on behalf of the copyright owner.": {
-    "t": "声明通知中的信息是准确的，并且在作伪证的惩罚下，你是涉嫌被侵犯的版权的所有者，或者你被授权代表版权所有者行事。",
-    "src": "trp-machine"
+    "t": "一份声明，表明通知中的信息准确无误，并且您在作伪证将受处罚的前提下声明，您是涉嫌被侵权的版权的所有者，或您已获授权代表版权所有者行事。",
+    "src": "machine"
   },
   "a statement that you have a good faith belief that use of the objectionable material is not authorized by the copyright owner, its agent, or under the law; and": {
-    "t": "一份声明，表明你有充分的理由相信，使用这些令人反感的材料没有得到版权所有者、其代理人或法律的授权；以及",
-    "src": "trp-machine"
+    "t": "一份声明，表明您善意地相信，对有争议材料的使用未经版权所有者、其代理人或法律授权；以及",
+    "src": "machine"
   },
   "cMixx Plus Efficient, Continuous Queryable Re-encrypted codes": {
     "t": "cMixx Plus 高效、可连续查询的重加密代码",
     "src": "trp-machine"
   },
   "cMixx+ is an advanced digital privacy tool that uses a unique re-encryption method to continuously & anonymously \"mix\" and query distinctive codes, enhancing security in applications such as digital currency transactions and identity authentication in a fast and efficient way.": {
-    "t": "cMixx+ 是一种先进的数字隐私工具，它采用独特的重加密方法，持续、匿名地 \"混合 \"和查询不同的代码，以快速、高效的方式提高数字货币交易和身份验证等应用的安全性。",
-    "src": "trp-machine"
+    "t": "cMixx+ 是一种先进的数字隐私工具，它采用独特的重加密方法，持续、匿名地“混合”和查询独特代码，以快速、高效的方式增强数字货币交易和身份认证等应用的安全性。",
+    "src": "machine"
   },
   "dApp Grants": {
     "t": "dApp 资助",
     "src": "machine"
   },
   "identification of the copyrighted work(s) that you claim to have been infringed;": {
-    "t": "确定你声称被侵权的版权作品。",
-    "src": "trp-machine"
+    "t": "您声称遭到侵权的受版权保护作品的说明；",
+    "src": "machine"
   },
   "identification of the material on our services that you claim is infringing and that you request us to remove;": {
-    "t": "识别我们服务中您声称侵权并要求我们删除的材料。",
-    "src": "trp-machine"
+    "t": "您声称构成侵权并要求我们删除的、我们服务上的材料的说明；",
+    "src": "machine"
   },
   "is a registered Cayman foundation company formed in April 2022.": {
     "t": "是一家于2022年4月成立、在开曼群岛注册的基金会公司。",
     "src": "machine"
   },
   "sufficient information to permit us to locate such material;": {
-    "t": "足够的信息使我们能够找到这些材料。",
-    "src": "trp-machine"
+    "t": "足以让我们找到该等材料的信息；",
+    "src": "machine"
   },
   "xx Foundation Advisors will also review the private component of the applications, potentially reaching out to the applicants for further information. The advisors will independently provide their own assessment of the application as a public comment by the end of the 2 week period.": {
     "t": "xx Foundation 顾问还将评审申请的私密部分，并可能联系申请人以获取更多信息。顾问将在 2 周期限结束前，以公开评论的形式各自独立地提交对申请的评估。",
@@ -1624,8 +1624,8 @@
     "src": "machine"
   },
   "your address, telephone number, and e-mail address;": {
-    "t": "你的地址、电话号码和电子邮件地址。",
-    "src": "trp-machine"
+    "t": "您的地址、电话号码和电子邮件地址；",
+    "src": "machine"
   },
   "your physical or electronic signature;": {
     "t": "您的实体签名或电子签名；",

@@ -1,23 +1,23 @@
 {
   "(a) Applicability of Arbitration Agreement. All claims and disputes (excluding claims for injunctive or other equitable relief as set forth below) in connection with the Terms or the use of the Services provided by the Company that cannot be resolved informally or in small claims court shall be resolved by binding arbitration on an individual basis under the terms of this Arbitration Agreement. Unless otherwise agreed to, all arbitration proceedings shall be held in English. This Arbitration Agreement applies to you and the Company, and to any subsidiaries, affiliates, agents, employees, predecessors in interest, successors, and assigns, as well as all authorized or unauthorized users or beneficiaries of services or goods provided under the Terms.": {
-    "t": "(a) 중재 합의의 적용. 비공식적으로 또는 소액 청구 법원에서 해결할 수 없는 본 약관 또는 회사가 제공하는 서비스의 사용과 관련된 모든 청구 및 분쟁(아래에 명시된 금지 명령 또는 기타 형평법적 구제에 대한 청구 제외)은 구속력 있는 중재에 의해 해결됩니다. 이 중재 계약 조건에 따른 개별 기준. 달리 합의하지 않는 한 모든 중재 절차는 영어로 진행됩니다. 이 중재 계약은 귀하와 회사, 모든 자회사, 계열사, 대리인, 직원, 이해 관계의 전임자, 승계인 및 양수인뿐만 아니라 본 약관에 따라 제공되는 서비스 또는 상품의 승인되거나 승인되지 않은 모든 사용자 또는 수혜자에게 적용됩니다.",
-    "src": "trp-machine"
+    "t": "(a) 중재 합의의 적용. 본 약관 또는 회사가 제공하는 서비스의 사용과 관련된 모든 청구 및 분쟁(아래에 명시된 금지명령 또는 기타 형평법상 구제에 대한 청구는 제외) 중 비공식적으로 또는 소액 청구 법원에서 해결할 수 없는 것은 본 중재 합의의 조건에 따라 개별적으로 구속력 있는 중재를 통해 해결됩니다. 달리 합의하지 않는 한 모든 중재 절차는 영어로 진행됩니다. 본 중재 합의는 귀하와 회사, 그리고 모든 자회사, 계열사, 대리인, 직원, 권리 전임자, 승계인 및 양수인뿐만 아니라 본 약관에 따라 제공되는 서비스 또는 상품의 승인되었거나 승인되지 않은 모든 사용자 또는 수혜자에게 적용됩니다.",
+    "src": "machine"
   },
   "(a) You agree not to use the Services to collect, upload, transmit, display, or distribute any User Content (i) that violates any third-party right, including any copyright, trademark, patent, trade secret, moral right, privacy right, right of publicity, or any other intellectual property or proprietary right; (ii) that is unlawful, harassing, abusive, tortious, threatening, harmful, invasive of another’s privacy, vulgar, defamatory, false, intentionally misleading, trade libelous, pornographic, obscene, patently offensive, promotes racism, bigotry, hatred, or physical harm of any kind against any group or individual or is otherwise objectionable; (iii) that is harmful to minors in any way; or (iv) that is in violation of any law, regulation, or obligations or restrictions imposed by any third party.": {
     "t": "(a) 귀하는 다음과 같은 사용자 콘텐츠를 수집, 업로드, 전송, 표시 또는 배포하기 위해 서비스를 사용하지 않는 데 동의합니다. (i) 저작권, 상표, 특허, 영업 비밀, 저작인격권, 프라이버시권, 퍼블리시티권 또는 기타 지적 재산권이나 소유권을 포함한 제삼자의 권리를 침해하는 콘텐츠, (ii) 불법적이거나, 괴롭히거나, 모욕적이거나, 불법 행위에 해당하거나, 위협적이거나, 유해하거나, 타인의 프라이버시를 침해하거나, 저속하거나, 명예를 훼손하거나, 허위이거나, 의도적으로 오해를 불러일으키거나, 영업상 비방에 해당하거나, 포르노그래피적이거나, 음란하거나, 명백히 불쾌감을 주거나, 집단 또는 개인에 대한 인종차별, 편견, 증오 또는 모든 종류의 신체적 위해를 조장하거나, 그 밖에 이의를 제기할 만한 콘텐츠, (iii) 어떤 방식으로든 미성년자에게 유해한 콘텐츠, 또는 (iv) 법률, 규정 또는 제삼자가 부과한 의무나 제한을 위반하는 콘텐츠.",
     "src": "machine"
   },
   "(b) In addition, you agree not to: (i) upload, transmit, or distribute to or through the Services any computer viruses, worms, or any software intended to damage or alter a computer system or data; (ii) send through the Services unsolicited or unauthorized advertising, promotional materials, junk mail, spam, chain letters, pyramid schemes, or any other form of duplicative or unsolicited messages, whether commercial or otherwise; (iii) use the Services to harvest, collect, gather or assemble information or data regarding other users, including e-mail addresses, without their consent; (iv) interfere with, disrupt, or create an undue burden on servers or networks connected to the Services, or violate the regulations, policies or procedures of such networks; (v) attempt to gain unauthorized access to the Services (or to other computer systems or networks connected to or used together with the Services), whether through password mining or any other means; (vi) harass or interfere with any other user’s use and enjoyment of the Services; or (vi) use software or automated agents or scripts to produce multiple accounts on the Services, or to generate automated searches, requests, or queries to (or to strip, scrape, or mine data from) the Services (provided, however, that we conditionally grant to the operators of public search engines revocable permission to use spiders to copy materials from the Site for the sole purpose of and solely to the extent necessary for creating publicly available searchable indices of the materials, but not caches or archives of such materials, subject to the parameters set forth in our robots.txt file).": {
-    "t": "(b) 추가로 귀하는 (i) 컴퓨터 시스템이나 데이터를 손상시키거나 변경하기 위한 컴퓨터 바이러스, 웜 또는 소프트웨어를 서비스에 업로드, 전송 또는 배포하지 않는다는 데 동의합니다. (ii) 서비스를 통해 원치 않거나 승인되지 않은 광고, 판촉 자료, 정크 메일, 스팸, 행운의 편지, 피라미드 방식 또는 기타 형태의 복제 또는 원치 않는 메시지를 상업적이든 기타 방식이든 전송합니다. (iii) 이메일 주소를 포함하여 다른 사용자에 관한 정보나 데이터를 동의 없이 수집, 수집, 수집 또는 수집하기 위해 서비스를 사용하는 행위 (iv) 서비스에 연결된 서버 또는 네트워크를 방해하거나 방해하거나 과도한 부담을 주거나 해당 네트워크의 규정, 정책 또는 절차를 위반하는 행위 (v) 암호 마이닝 또는 기타 수단을 통해 서비스(또는 서비스와 연결되거나 서비스와 함께 사용되는 다른 컴퓨터 시스템 또는 네트워크)에 대한 무단 액세스를 시도합니다. (vi) 다른 사용자의 서비스 사용 및 향유를 괴롭히거나 방해하는 행위 또는 (vi) 소프트웨어 또는 자동화된 에이전트 또는 스크립트를 사용하여 서비스에서 여러 계정을 생성하거나 서비스에 대한 자동화된 검색, 요청 또는 쿼리를 생성(또는 데이터를 제거, 스크랩 또는 마이닝하기 위해)(단, 우리는 조건부로 공개 검색 엔진 운영자에게 스파이더를 사용하여 사이트에서 자료를 복사할 수 있는 취소 가능한 권한을 조건부로 허용합니다. 해당 자료의 공개적으로 사용 가능한 검색 가능한 색인을 생성하는 데 필요한 범위 내에서만 해당 자료의 캐시나 아카이브가 아닙니다. , robots.txt 파일에 명시된 매개변수에 따름).",
-    "src": "trp-machine"
+    "t": "(b) 또한 귀하는 다음 행위를 하지 않는 데 동의합니다. (i) 컴퓨터 시스템이나 데이터를 손상시키거나 변경하기 위한 컴퓨터 바이러스, 웜 또는 기타 소프트웨어를 서비스에 또는 서비스를 통해 업로드, 전송 또는 배포하는 행위, (ii) 상업적 목적이든 아니든 원치 않거나 승인되지 않은 광고, 판촉 자료, 정크 메일, 스팸, 행운의 편지, 피라미드 방식 또는 기타 형태의 중복되거나 원치 않는 메시지를 서비스를 통해 발송하는 행위, (iii) 서비스를 이용하여 이메일 주소를 포함한 다른 사용자에 관한 정보나 데이터를 그들의 동의 없이 수확, 수집, 취합 또는 축적하는 행위, (iv) 서비스에 연결된 서버나 네트워크를 방해하거나 교란하거나 이에 과도한 부담을 주는 행위 또는 그러한 네트워크의 규정, 정책 또는 절차를 위반하는 행위, (v) 비밀번호 마이닝이나 기타 수단을 통해 서비스(또는 서비스에 연결되거나 서비스와 함께 사용되는 다른 컴퓨터 시스템이나 네트워크)에 대한 무단 접근을 시도하는 행위, (vi) 다른 사용자의 서비스 사용 및 향유를 괴롭히거나 방해하는 행위, 또는 (vi) 소프트웨어나 자동화된 에이전트 또는 스크립트를 사용하여 서비스에서 여러 계정을 생성하거나, 서비스에 대한 자동화된 검색, 요청 또는 쿼리를 생성하는(또는 서비스에서 데이터를 추출, 스크랩 또는 마이닝하는) 행위(단, 당사는 공개 검색 엔진 운영자에게 당사의 robots.txt 파일에 규정된 매개변수에 따라, 오로지 자료에 대한 공개적으로 이용 가능한 검색 색인을 생성하기 위한 목적으로 그에 필요한 범위 내에서만 스파이더를 사용하여 사이트의 자료를 복사할 수 있는 취소 가능한 권한을 조건부로 부여하며, 해당 자료의 캐시나 아카이브를 생성하는 것은 허용하지 않습니다).",
+    "src": "machine"
   },
   "(b) Notice Requirement and Informal Dispute Resolution. Before either party may seek arbitration, the party must first send to the other party a written Notice of Dispute (“Notice”) describing the nature and basis of the claim or dispute, and the requested relief. A Notice to the Company should be sent to: Privategrity Corporation, ATTN: Legal Department, c/o Hermes Corporate Services Ltd., P.O. Box 31493, George Town, Grand Cayman KY1 1206, Cayman Islands. After the Notice is received, you and the Company may attempt to resolve the claim or dispute informally. If you and the Company do not resolve the claim or dispute within thirty (30) days after the Notice is received, either party may begin an arbitration proceeding. The amount of any settlement offer made by any party may not be disclosed to the arbitrator until after the arbitrator has determined the amount of the award, if any, to which either party is entitled.": {
-    "t": "(b) 통지 요건 및 비공식 분쟁 해결. 일방 당사자가 중재를 요청하기 전에 당사자는 먼저 청구 또는 분쟁의 성격과 근거, 요청한 구제를 설명하는 서면 분쟁 통지서(\"통지서\")를 상대방에게 보내야 합니다. 회사에 대한 통지는 Privategrity Corporation, ATTN: Legal Department, c/o Hermes Corporate Services Ltd., PO Box 31493, George Town, Grand Cayman KY1 1206, Cayman Islands로 보내야 합니다. 통지를 받은 후 귀하와 회사는 청구 또는 분쟁을 비공식적으로 해결하려고 시도할 수 있습니다. 귀하와 회사가 통지를 받은 후 삼십(30)일 이내에 청구 또는 분쟁을 해결하지 않으면 어느 당사자든 중재 절차를 시작할 수 있습니다. 어느 당사자가 제시한 화해 제안 금액은 중재인이 어느 한 당사자가 받을 수 있는 판정 금액(있는 경우)을 결정할 때까지 중재자에게 공개되지 않을 수 있습니다.",
-    "src": "trp-machine"
+    "t": "(b) 통지 요건 및 비공식 분쟁 해결. 어느 당사자든 중재를 청구하기 전에, 해당 당사자는 먼저 청구 또는 분쟁의 성격과 근거 및 요청하는 구제를 기술한 서면 분쟁 통지서(“통지서”)를 상대방 당사자에게 보내야 합니다. 회사에 대한 통지서는 다음 주소로 보내야 합니다: Privategrity Corporation, ATTN: Legal Department, c/o Hermes Corporate Services Ltd., P.O. Box 31493, George Town, Grand Cayman KY1 1206, Cayman Islands. 통지서가 접수된 후 귀하와 회사는 청구 또는 분쟁을 비공식적으로 해결하기 위해 노력할 수 있습니다. 통지서가 접수된 후 삼십(30)일 이내에 귀하와 회사가 청구 또는 분쟁을 해결하지 못하는 경우, 어느 당사자든 중재 절차를 개시할 수 있습니다. 어느 당사자가 제시한 화해 제안의 금액도 중재인이 어느 당사자가 받을 권리가 있는 판정 금액(있는 경우)을 결정하기 전까지는 중재인에게 공개될 수 없습니다.",
+    "src": "machine"
   },
   "(b) Notice Requirement and Informal Dispute Resolution. Before either party may seek arbitration, the party must first send to the other party a written Notice of Dispute (“Notice”) describing the nature and basis of the claim or dispute, and the requested relief. A Notice to the Company should be sent to: xx Foundation, ATTN: Legal Department, c/o Hermes Corporate Services Ltd., P.O. Box 31493, George Town, Grand Cayman KY1 1206, Cayman Islands. After the Notice is received, you and the Company may attempt to resolve the claim or dispute informally. If you and the Company do not resolve the claim or dispute within thirty (30) days after the Notice is received, either party may begin an arbitration proceeding. The amount of any settlement offer made by any party may not be disclosed to the arbitrator until after the arbitrator has determined the amount of the award, if any, to which either party is entitled.": {
-    "t": "(b) 통지 요건 및 비공식 분쟁 해결. 일방 당사자가 중재를 요청하기 전에 당사자는 먼저 청구 또는 분쟁의 성격과 근거, 요청한 구제를 설명하는 서면 분쟁 통지서(\"통지서\")를 상대방에게 보내야 합니다. 회사에 대한 통지는 xx Foundation, ATTN: Legal Department, c/o Hermes Corporate Services Ltd., PO Box 31493, George Town, Grand Cayman KY1 1206, Cayman Islands로 보내야 합니다. 통지를 받은 후 귀하와 회사는 청구 또는 분쟁을 비공식적으로 해결하려고 시도할 수 있습니다. 귀하와 회사가 통지를 받은 후 삼십(30)일 이내에 청구 또는 분쟁을 해결하지 않으면 어느 당사자든 중재 절차를 시작할 수 있습니다. 어느 당사자가 제시한 화해 제안 금액은 중재자가 어느 당사자에게나 자격이 있는 판정 금액(있는 경우)을 결정할 때까지 중재자에게 공개되지 않을 수 있습니다.",
-    "src": "trp-machine"
+    "t": "(b) 통지 요건 및 비공식 분쟁 해결. 어느 당사자든 중재를 청구하기 전에, 해당 당사자는 먼저 청구 또는 분쟁의 성격과 근거 및 요청하는 구제를 기술한 서면 분쟁 통지서(“통지서”)를 상대방 당사자에게 보내야 합니다. 회사에 대한 통지서는 다음 주소로 보내야 합니다: xx Foundation, ATTN: Legal Department, c/o Hermes Corporate Services Ltd., P.O. Box 31493, George Town, Grand Cayman KY1 1206, Cayman Islands. 통지서가 접수된 후 귀하와 회사는 청구 또는 분쟁을 비공식적으로 해결하기 위해 노력할 수 있습니다. 통지서가 접수된 후 삼십(30)일 이내에 귀하와 회사가 청구 또는 분쟁을 해결하지 못하는 경우, 어느 당사자든 중재 절차를 개시할 수 있습니다. 어느 당사자가 제시한 화해 제안의 금액도 중재인이 어느 당사자가 받을 권리가 있는 판정 금액(있는 경우)을 결정하기 전까지는 중재인에게 공개될 수 없습니다.",
+    "src": "machine"
   },
   "(c) Arbitration Rules. Arbitration shall be initiated through the American Arbitration Association (“AAA”), an established alternative dispute resolution provider (“ADR Provider”) that offers arbitration as set forth in this section. If AAA is not available to arbitrate, the parties shall agree to select an alternative ADR Provider. The rules of the ADR Provider shall govern all aspects of the arbitration, including but not limited to the method of initiating and/or demanding arbitration, except to the extent such rules are in conflict with the Terms. The AAA Consumer Arbitration Rules (“Arbitration Rules”) governing the arbitration are available online at (<1>www.adr.org</1>) or by calling the AAA at 1-800-778-7879. The arbitration shall be conducted by a single, neutral arbitrator. Any claims or disputes where the total amount of the award sought is less than Ten Thousand U.S. Dollars (US $10,000.00) may be resolved through binding non-appearance-based arbitration, at the option of the party seeking relief. For claims or disputes where the total amount of the award sought is Ten Thousand U.S. Dollars (US $10,000.00) or more, the right to a hearing will be determined by the Arbitration Rules. Any hearing will be held in a location within 100 miles of your residence, unless you reside outside of the United States, and unless the parties agree otherwise. If you reside outside of the U.S., the arbitrator shall give the parties reasonable notice of the date, time and place of any oral hearings. Any judgment on the award rendered by the arbitrator may be entered in any court of competent jurisdiction. If the arbitrator grants you an award that is greater than the last settlement offer that the Company made to you prior to the initiation of arbitration, the Company will pay you the greater of the award or $2,500.00. Each party shall bear its own costs (including attorney’s fees) and disbursements arising out of the arbitration and shall pay an equal share of the fees and costs of the ADR Provider.": {
     "t": "(c) 중재 규칙. 중재는 본 조항에 규정된 대로 중재를 제공하는 공인된 대체 분쟁 해결 제공기관(“ADR 제공기관”)인 미국중재협회(“AAA”)를 통해 개시됩니다. AAA가 중재를 할 수 없는 경우, 당사자들은 대체 ADR 제공기관을 선정하는 데 합의해야 합니다. ADR 제공기관의 규칙은 중재를 개시 및/또는 요구하는 방법을 포함하되 이에 국한되지 않는 중재의 모든 측면에 적용되며, 다만 그러한 규칙이 본 약관과 상충하는 범위는 예외로 합니다. 중재에 적용되는 AAA 소비자 중재 규칙(“중재 규칙”)은 온라인(<1>www.adr.org</1>)에서 확인하거나 AAA에 1-800-778-7879로 전화하여 받을 수 있습니다. 중재는 단일의 중립적인 중재인이 진행합니다. 청구하는 판정 총액이 미화 일만 달러(US $10,000.00) 미만인 청구 또는 분쟁은 구제를 구하는 당사자의 선택에 따라 구속력 있는 불출석 기반 중재를 통해 해결될 수 있습니다. 청구하는 판정 총액이 미화 일만 달러(US $10,000.00) 이상인 청구 또는 분쟁의 경우, 심리를 받을 권리는 중재 규칙에 따라 결정됩니다. 귀하가 미국 외 지역에 거주하지 않고 당사자들이 달리 합의하지 않는 한, 모든 심리는 귀하의 거주지로부터 100마일 이내의 장소에서 열립니다. 귀하가 미국 외 지역에 거주하는 경우, 중재인은 구두 심리의 날짜, 시간 및 장소를 당사자들에게 합리적으로 통지해야 합니다. 중재인이 내린 판정에 대한 판결은 관할권을 가진 모든 법원에 등록될 수 있습니다. 중재인이 중재 개시 전에 회사가 귀하에게 마지막으로 제시한 화해 제안보다 큰 금액을 귀하에게 판정하는 경우, 회사는 판정 금액 또는 $2,500.00 중 더 큰 금액을 귀하에게 지급합니다. 각 당사자는 중재로 인해 발생하는 자체 비용(변호사 수수료 포함)과 지출을 부담하며, ADR 제공기관의 수수료 및 비용을 균등하게 분담합니다.",
@@ -32,52 +32,52 @@
     "src": "trp-machine"
   },
   "(e) Time Limits. If you or the Company pursue arbitration, the arbitration action must be initiated and/or demanded within the statute of limitations (i.e., the legal deadline for filing a claim) and within any deadline imposed under the AAA Rules for the pertinent claim.": {
-    "t": "(e) 시간 제한. 귀하 또는 회사가 중재를 추구하는 경우, 중재 조치는 소멸시효(즉, 클레임 제출에 대한 법적 기한) 및 관련 클레임에 대해 AAA 규칙에 따라 부과된 기한 내에 개시 및/또는 요구되어야 합니다.",
-    "src": "trp-machine"
+    "t": "(e) 기한. 귀하 또는 회사가 중재를 진행하는 경우, 중재 절차는 소멸시효(즉, 청구를 제기할 수 있는 법적 기한) 및 해당 청구에 대해 AAA 규칙에 따라 부과되는 모든 기한 내에 개시 및/또는 요구되어야 합니다.",
+    "src": "machine"
   },
   "(f) Authority of Arbitrator. If arbitration is initiated, the arbitrator will decide the rights and liabilities, if any, of you and the Company, and the dispute will not be consolidated with any other matters or joined with any other cases or parties. The arbitrator shall have the authority to grant motions dispositive of all or part of any claim. The arbitrator shall have the authority to award monetary damages, and to grant any non-monetary remedy or relief available to an individual under applicable law, the AAA Rules, and the Terms. The arbitrator shall issue a written award and statement of decision describing the essential findings and conclusions on which the award is based, including the calculation of any damages awarded. The arbitrator has the same authority to award relief on an individual basis that a judge in a court of law would have. The award of the arbitrator is final and binding upon you and the Company.": {
-    "t": "(f) 중재인의 권한. 중재가 시작되면 중재인이 귀하와 회사의 권리와 책임(있는 경우)을 결정하며 분쟁은 다른 문제와 통합되거나 다른 사건 또는 당사자와 결합되지 않습니다. 중재인은 청구의 전부 또는 일부에 대한 동의를 승인할 권한이 있습니다. 중재인은 금전적 손해 배상을 결정하고 관련 법률, AAA 규칙 및 약관에 따라 개인이 이용할 수 있는 모든 비금전적 구제 또는 구제를 승인할 권한이 있습니다. 중재인은 판정된 손해액의 계산을 포함하여 판정의 근거가 되는 핵심적인 조사 결과와 결론을 설명하는 판정문과 서면 판정서를 발행해야 합니다. 중재인은 법원의 판사가 가질 수 있는 것과 동일한 개별 기준으로 구제를 판정할 권한이 있습니다. 중재자의 판정은 최종적이며 귀하와 회사를 구속합니다.",
-    "src": "trp-machine"
+    "t": "(f) 중재인의 권한. 중재가 개시되면 중재인은 귀하와 회사의 권리와 책임(있는 경우)을 결정하며, 분쟁은 다른 사안과 병합되거나 다른 사건 또는 당사자와 결합되지 않습니다. 중재인은 청구의 전부 또는 일부를 종결하는 신청을 인용할 권한을 가집니다. 중재인은 금전적 손해배상을 판정하고, 관련 법률, AAA 규칙 및 본 약관에 따라 개인이 받을 수 있는 모든 비금전적 구제 또는 구제 조치를 부여할 권한을 가집니다. 중재인은 판정된 손해배상액의 산정을 포함하여 판정의 근거가 되는 핵심적인 사실 인정과 결론을 기술한 서면 판정 및 결정 이유서를 발행해야 합니다. 중재인은 법원의 판사가 가지는 것과 동일하게 개별적으로 구제를 판정할 권한을 가집니다. 중재인의 판정은 최종적이며 귀하와 회사를 구속합니다.",
+    "src": "machine"
   },
   "(g) Waiver of Jury Trial. THE PARTIES HEREBY WAIVE THEIR CONSTITUTIONAL AND STATUTORY RIGHTS TO GO TO COURT AND HAVE A TRIAL IN FRONT OF A JUDGE OR A JURY, instead electing that all claims and disputes shall be resolved by arbitration under this Arbitration Agreement. Arbitration procedures are typically more limited, more efficient and less costly than rules applicable in a court and are subject to very limited review by a court. In the event any litigation should arise between you and the Company in any state or federal court in a suit to vacate or enforce an arbitration award or otherwise, YOU AND THE COMPANY WAIVE ALL RIGHTS TO A JURY TRIAL, instead electing that the dispute be resolved by a judge.": {
-    "t": "(g) 배심 재판의 포기. 이로써 당사자는 법원에 출두하고 판사 또는 배심원단 앞에서 재판을 받을 수 있는 헌법적 및 법적 권리를 포기하고 대신 모든 청구 및 분쟁이 이 중재 계약에 따른 중재를 통해 해결되도록 선택합니다. 중재 절차는 일반적으로 법원에서 적용되는 규칙보다 더 제한적이고 효율적이며 비용이 적게 들고 법원의 검토를 매우 제한적으로 받습니다. 중재 판정을 무효화하거나 집행하기 위한 소송에서 주 또는 연방 법원에서 귀하와 회사 사이에 소송이 발생하는 경우 귀하와 회사는 분쟁 해결을 선택하는 대신 배심원 재판에 대한 모든 권리를 포기합니다. 판사에 의해.",
-    "src": "trp-machine"
+    "t": "(g) 배심 재판의 포기. 당사자들은 이로써 법원에 소를 제기하여 판사 또는 배심원단 앞에서 재판을 받을 헌법상 및 법률상 권리를 포기하며, 대신 모든 청구 및 분쟁을 본 중재 합의에 따른 중재로 해결하기로 선택합니다. 중재 절차는 일반적으로 법원에 적용되는 규칙보다 더 제한적이고 효율적이며 비용이 적게 들고, 법원의 검토를 받는 범위도 매우 제한적입니다. 중재 판정의 취소 또는 집행을 구하는 소송 등에서 주 법원 또는 연방 법원에 귀하와 회사 간의 소송이 제기되는 경우, 귀하와 회사는 배심 재판을 받을 모든 권리를 포기하며, 대신 판사가 분쟁을 해결하도록 하기로 선택합니다.",
+    "src": "machine"
   },
   "(h) Waiver of Class or Consolidated Actions. ALL CLAIMS AND DISPUTES WITHIN THE SCOPE OF THIS ARBITRATION AGREEMENT MUST BE ARBITRATED OR LITIGATED ON AN INDIVIDUAL BASIS AND NOT ON A CLASS BASIS, AND CLAIMS OF MORE THAN ONE CUSTOMER OR USER CANNOT BE ARBITRATED OR LITIGATED JOINTLY OR CONSOLIDATED WITH THOSE OF ANY OTHER CUSTOMER OR USER.": {
-    "t": "(h) 집단 소송 또는 통합 조치의 포기. C 본 중재 계약의 범위 내에서 발생하는 모든 청구 및 분쟁은 집단이 아닌 개별적으로 중재 또는 소송을 제기해야 하며, 한 명 이상의 고객 또는 사용자가 공동으로 중재하거나 소송을 제기할 수 없습니다. 또는 사용자.",
-    "src": "trp-machine"
+    "t": "(h) 집단 소송 또는 병합 소송의 포기. 본 중재 합의의 범위에 속하는 모든 청구 및 분쟁은 집단이 아닌 개별적으로 중재 또는 소송으로 진행되어야 하며, 둘 이상의 고객 또는 사용자의 청구는 다른 고객 또는 사용자의 청구와 공동으로 중재 또는 소송으로 진행되거나 병합될 수 없습니다.",
+    "src": "machine"
   },
   "(i) Confidentiality. All aspects of the arbitration proceeding, including but not limited to the award of the arbitrator and compliance therewith, shall be strictly confidential. The parties agree to maintain confidentiality unless otherwise required by law. This paragraph shall not prevent a party from submitting to a court of law any information necessary to enforce this Agreement, to enforce an arbitration award, or to seek injunctive or equitable relief.": {
-    "t": "(i) 기밀성. 중재인의 판정 및 준수를 포함하되 이에 국한되지 않는 중재 절차의 모든 측면은 엄격하게 기밀로 유지됩니다. 당사자는 법에서 달리 요구하지 않는 한 기밀을 유지하는 데 동의합니다. 이 단락은 당사자가 본 계약을 시행하거나 중재 판정을 시행하거나 금지 명령 또는 형평법상의 구제를 구하는 데 필요한 정보를 법원에 제출하는 것을 방해하지 않습니다.",
-    "src": "trp-machine"
+    "t": "(i) 기밀 유지. 중재인의 판정 및 그 이행을 포함하되 이에 국한되지 않는 중재 절차의 모든 측면은 엄격히 기밀로 유지됩니다. 당사자들은 법률상 달리 요구되지 않는 한 기밀을 유지하는 데 동의합니다. 본 항은 당사자가 본 합의를 집행하거나, 중재 판정을 집행하거나, 금지명령 또는 형평법상 구제를 구하는 데 필요한 정보를 법원에 제출하는 것을 막지 않습니다.",
+    "src": "machine"
   },
   "(j) Severability. If any part or parts of this Arbitration Agreement are found under the law to be invalid or unenforceable by a court of competent jurisdiction, then such specific part or parts shall be of no force and effect and shall be severed and the remainder of the Agreement shall continue in full force and effect.": {
-    "t": "(j) 분리 가능성. 이 중재 계약의 일부 또는 일부가 법률에 따라 관할 법원에서 무효이거나 집행할 수 없는 것으로 판명되면 해당 특정 부분은 효력이 없으며 분리되고 계약의 나머지 부분은 다음과 같이 적용됩니다. 완전한 효력과 효력을 계속하십시오.",
-    "src": "trp-machine"
+    "t": "(j) 가분성. 본 중재 합의의 일부 또는 여러 부분이 관할 법원에 의해 법률상 무효이거나 집행 불가능하다고 판단되는 경우, 해당 특정 부분은 효력이 없으며 분리되고, 본 합의의 나머지 부분은 완전한 효력을 계속 유지합니다.",
+    "src": "machine"
   },
   "(k) Right to Waive. Any or all of the rights and limitations set forth in this Arbitration Agreement may be waived by the party against whom the claim is asserted. Such waiver shall not waive or affect any other portion of this Arbitration Agreement.": {
-    "t": "(k) 포기할 권리. 이 중재 합의에 명시된 권리 및 제한의 일부 또는 전부는 청구 대상이 되는 당사자가 포기할 수 있습니다. 그러한 포기는 이 중재 계약의 다른 부분을 포기하거나 영향을 미치지 않습니다.",
-    "src": "trp-machine"
+    "t": "(k) 포기할 권리. 본 중재 합의에 명시된 권리 및 제한의 일부 또는 전부는 청구를 받는 당사자가 포기할 수 있습니다. 그러한 포기는 본 중재 합의의 다른 부분을 포기하거나 이에 영향을 미치지 않습니다.",
+    "src": "machine"
   },
   "(l) Survival of Agreement. This Arbitration Agreement will survive the termination of your relationship with Company.": {
-    "t": "(l) 계약의 존속. 이 중재 계약은 귀하와 회사와의 관계가 종료된 후에도 유효합니다.",
-    "src": "trp-machine"
+    "t": "(l) 합의의 존속. 본 중재 합의는 귀하와 회사 간의 관계가 종료된 후에도 존속합니다.",
+    "src": "machine"
   },
   "(m) Small Claims Court. Notwithstanding the foregoing, either you or the Company may bring an individual action in small claims court.": {
     "t": "(m) 소액 청구 법원. 전술한 내용에도 불구하고 귀하 또는 회사는 소액 청구 법원에 개별 소송을 제기할 수 있습니다.",
     "src": "trp-machine"
   },
   "(n) Emergency Equitable Relief. Notwithstanding the foregoing, either party may seek emergency equitable relief before a state or federal court in order to maintain the status quo pending arbitration. A request for interim measures shall not be deemed a waiver of any other rights or obligations under this Arbitration Agreement.": {
-    "t": "(n) 긴급 공평 구제. 전술한 내용에도 불구하고, 어느 한쪽 당사자는 중재가 진행 중인 상태를 유지하기 위해 주 또는 연방 법원에 긴급 공평한 구제를 요청할 수 있습니다. 잠정 조치에 대한 요청은 본 중재 계약에 따른 다른 권리 또는 의무의 포기로 간주되지 않습니다.",
-    "src": "trp-machine"
+    "t": "(n) 긴급 형평법상 구제. 전술한 내용에도 불구하고, 어느 당사자든 중재가 진행되는 동안 현상을 유지하기 위해 주 법원 또는 연방 법원에 긴급 형평법상 구제를 청구할 수 있습니다. 임시 조치의 요청은 본 중재 합의에 따른 다른 권리 또는 의무의 포기로 간주되지 않습니다.",
+    "src": "machine"
   },
   "(o) Claims Not Subject to Arbitration. Notwithstanding the foregoing, claims of defamation, violation of the Computer Fraud and Abuse Act, and infringement or misappropriation of the other party’s patent, copyright, trademark or trade secrets shall not be subject to this Arbitration Agreement.": {
-    "t": "(o) 중재 대상이 아닌 청구. 전술한 내용에도 불구하고 명예 훼손, 컴퓨터 사기 및 남용에 관한 법률 위반, 상대방의 특허, 저작권, 상표 또는 영업 비밀의 침해 또는 유용에 대한 주장은 이 중재 계약의 적용을 받지 않습니다.",
-    "src": "trp-machine"
+    "t": "(o) 중재 대상이 아닌 청구. 전술한 내용에도 불구하고 명예훼손, 컴퓨터 사기 및 남용 방지법(Computer Fraud and Abuse Act) 위반, 상대방의 특허, 저작권, 상표 또는 영업 비밀의 침해 또는 부정 사용에 관한 청구는 본 중재 합의의 적용을 받지 않습니다.",
+    "src": "machine"
   },
   "(p) Courts. In any circumstances where the foregoing Arbitration Agreement permits the parties to litigate in court, the parties hereby agree to submit to the personal jurisdiction of the courts located within CA County, California, for such purpose": {
-    "t": "(p) 법원. 전술한 중재 계약에서 당사자가 법원에서 소송을 제기할 수 있는 모든 상황에서 당사자는 그러한 목적을 위해 캘리포니아 주 CA 카운티 내에 위치한 법원의 대인 관할권에 복종하는 데 동의합니다.",
-    "src": "trp-machine"
+    "t": "(p) 법원. 전술한 중재 합의에 따라 당사자들이 법원에서 소송을 진행할 수 있는 모든 경우, 당사자들은 이로써 그러한 목적을 위해 캘리포니아주 CA 카운티 내에 소재한 법원의 대인 관할권에 따르는 데 동의합니다.",
+    "src": "machine"
   },
   "+ Read More": {
     "t": "+ 더 읽기",
@@ -92,12 +92,12 @@
     "src": "machine"
   },
   "1.1 Account Creation. In order to use certain features of the Services, you must register for an account (“Account”) and provide certain information about yourself as prompted by the account registration form. You represent and warrant that: (a) all required registration information you submit is truthful and accurate; and that (b) you will maintain the accuracy of such information. You may delete your Account at any time, for any reason, by following the instructions on the Site or App. We may suspend or terminate your Account in accordance with Section 8.": {
-    "t": "1.1 계정 생성. 서비스의 특정 기능을 사용하려면 계정(\"계정\")에 등록하고 계정 등록 양식에 표시된 대로 자신에 대한 특정 정보를 제공해야 합니다. 귀하는 다음을 진술하고 보증합니다. (a) 귀하가 제출하는 모든 필수 등록 정보는 진실하고 정확합니다. (b) 귀하는 그러한 정보의 정확성을 유지할 것입니다. 귀하는 사이트 또는 앱의 지침에 따라 이유를 불문하고 언제든지 귀하의 계정을 삭제할 수 있습니다. 당사는 섹션 8에 따라 귀하의 계정을 정지 또는 해지할 수 있습니다.",
-    "src": "trp-machine"
+    "t": "1.1 계정 생성. 서비스의 특정 기능을 사용하려면 계정(“계정”)을 등록하고 계정 등록 양식의 안내에 따라 귀하에 관한 특정 정보를 제공해야 합니다. 귀하는 (a) 귀하가 제출하는 모든 필수 등록 정보가 진실하고 정확하며, (b) 귀하가 그러한 정보의 정확성을 유지할 것임을 진술하고 보증합니다. 귀하는 사이트 또는 앱의 안내에 따라 언제든지 어떠한 이유로든 귀하의 계정을 삭제할 수 있습니다. 당사는 제8조에 따라 귀하의 계정을 정지하거나 해지할 수 있습니다.",
+    "src": "machine"
   },
   "1.2 Account Responsibilities. You are responsible for maintaining the confidentiality of your Account login information and are fully responsible for all activities that occur under your Account. You agree to immediately notify Company of any unauthorized use, or suspected unauthorized use of your Account or any other breach of security. Company cannot and will not be liable for any loss or damage arising from your failure to comply with the above requirements.": {
-    "t": "1.2 계정 책임. 귀하는 귀하의 계정 로그인 정보를 기밀로 유지할 책임이 있으며 귀하의 계정에서 발생하는 모든 활동에 대한 전적인 책임이 있습니다. 귀하는 귀하의 계정의 무단 사용 또는 의심되는 무단 사용 또는 기타 보안 위반을 즉시 회사에 알리는 데 동의합니다. 회사는 귀하가 위의 요구 사항을 준수하지 않음으로써 발생하는 손실이나 손해에 대해 책임을 지지 않으며 책임을 지지 않습니다.",
-    "src": "trp-machine"
+    "t": "1.2 계정 관련 책임. 귀하는 귀하의 계정 로그인 정보의 기밀을 유지할 책임이 있으며, 귀하의 계정에서 발생하는 모든 활동에 대해 전적인 책임을 집니다. 귀하는 귀하의 계정에 대한 무단 사용 또는 무단 사용이 의심되는 경우나 기타 보안 침해가 있는 경우 이를 즉시 회사에 통지하는 데 동의합니다. 회사는 귀하가 위의 요구 사항을 준수하지 않아 발생하는 어떠한 손실이나 손해에 대해서도 책임을 질 수 없으며 책임을 지지 않습니다.",
+    "src": "machine"
   },
   "10. General": {
     "t": "10. 일반 조항",
@@ -108,24 +108,24 @@
     "src": "machine"
   },
   "10.2 Dispute Resolution. PLEASE READ THIS ARBITRATION AGREEMENT (“ARBITRATION AGREEMENT”) CAREFULLY. IT IS PART OF YOUR CONTRACT WITH COMPANY AND AFFECTS YOUR RIGHTS. IT CONTAINS PROCEDURES FOR MANDATORY BINDING ARBITRATION AND A CLASS ACTION WAIVER.": {
-    "t": "10.2 분쟁 해결. 이 중재 계약(\"중재 계약\")을 주의 깊게 읽으십시오. 이는 회사와의 계약의 일부이며 귀하의 권리에 영향을 미칩니다. 여기에는 강제 구속력 있는 중재 절차와 집단 소송 포기가 포함되어 있습니다.",
-    "src": "trp-machine"
+    "t": "10.2 분쟁 해결. 본 중재 합의(“중재 합의”)를 주의 깊게 읽으십시오. 본 중재 합의는 귀하와 회사 간 계약의 일부이며 귀하의 권리에 영향을 미칩니다. 여기에는 강제적이고 구속력 있는 중재 절차와 집단 소송 포기가 포함되어 있습니다.",
+    "src": "machine"
   },
   "10.3 Export. The Services may be subject to U.S. export control laws and may be subject to export or import regulations in other countries. You agree not to export, reexport, or transfer, directly or indirectly, any U.S. technical data acquired from Company, or any products utilizing such data, in violation of the United States export laws or regulations.": {
     "t": "10.3 수출. 서비스는 미국 수출 통제법의 적용을 받을 수 있으며 다른 국가의 수출 또는 수입 규정의 적용을 받을 수 있습니다. 귀하는 미국 수출법 또는 규정을 위반하여 회사로부터 취득한 미국 기술 데이터 또는 이러한 데이터를 활용하는 제품을 직간접적으로 수출, 재수출 또는 이전하지 않을 것에 동의합니다.",
     "src": "trp-machine"
   },
   "10.4 Disclosures. Company is located at the address in Section 10.8. If you are a California resident, you may report complaints to the Complaint Assistance Unit of the Division of Consumer Product of the California Department of Consumer Affairs by contacting them in writing at 400 R Street, Sacramento, CA 95814, or by telephone at (800) 952-5210.": {
-    "t": "10.4 공개. 회사는 섹션 10.8의 주소에 있습니다. 캘리포니아 거주자인 경우, 400 R Street, Sacramento, CA 95814로 서면으로 연락하거나 (800 ) 952-5210.",
-    "src": "trp-machine"
+    "t": "10.4 고지. 회사는 제10.8조에 기재된 주소에 소재합니다. 귀하가 캘리포니아 거주자인 경우, 캘리포니아주 소비자보호국(California Department of Consumer Affairs) 소비자 제품과(Division of Consumer Product)의 민원 지원 부서(Complaint Assistance Unit)에 400 R Street, Sacramento, CA 95814로 서면 연락하거나 (800) 952-5210으로 전화하여 민원을 제기할 수 있습니다.",
+    "src": "machine"
   },
   "10.5 Electronic Communications. The communications between you and Company use electronic means, whether you use the Services or send us emails, or whether Company posts notices on the Site or App or communicates with you via email. For contractual purposes, you (a) consent to receive communications from Company in an electronic form; and (b) agree that all terms and conditions, agreements, notices, disclosures, and other communications that Company provides to you electronically satisfy any legal requirement that such communications would satisfy if it were be in a hardcopy writing. The foregoing does not affect your non-waivable rights.": {
     "t": "10.5 전자 통신. 귀하와 회사 간의 통신은 귀하가 서비스를 사용하거나 당사에 이메일을 보내거나, 회사가 사이트 또는 앱에 공지를 게시하거나 이메일을 통해 귀하와 통신하는지 여부에 관계없이 전자적 수단을 사용합니다. 계약 목적을 위해 귀하는 (a) 회사로부터 전자 형식으로 통신을 수신하는 데 동의합니다. (b) 회사가 귀하에게 전자적으로 제공하는 모든 조건, 계약, 통지, 공개 및 기타 커뮤니케이션은 그러한 커뮤니케이션이 하드카피 서면으로 된 경우 충족할 법적 요구 사항을 충족한다는 데 동의합니다. 전술한 내용은 포기할 수 없는 권리에 영향을 미치지 않습니다.",
     "src": "trp-machine"
   },
   "10.6 Entire Terms. These Terms constitute the entire agreement between you and us regarding the use of the Services. Our failure to exercise or enforce any right or provision of these Terms shall not operate as a waiver of such right or provision. The section titles in these Terms are for convenience only and have no legal or contractual effect. The word “including” means “including without limitation”. If any provision of these Terms is, for any reason, held to be invalid or unenforceable, the other provisions of these Terms will be unimpaired and the invalid or unenforceable provision will be deemed modified so that it is valid and enforceable to the maximum extent permitted by law. Your relationship to Company is that of an independent contractor, and neither party is an agent or partner of the other. These Terms, and your rights and obligations herein, may not be assigned, subcontracted, delegated, or otherwise transferred by you without Company’s prior written consent, and any attempted assignment, subcontract, delegation, or transfer in violation of the foregoing will be null and void. Company may freely assign these Terms. The terms and conditions set forth in these Terms shall be binding upon assignees.": {
-    "t": "10.6 전체 약관. 본 약관은 서비스 사용에 관한 귀하와 당사 간의 완전한 합의를 구성합니다. 당사가 본 약관의 권리 또는 조항을 행사하거나 집행하지 못한다고 해서 그러한 권리 또는 조항의 포기로 작용하지 않습니다. 본 약관의 섹션 제목은 편의를 위한 것일 뿐이며 법적 또는 계약적 효력이 없습니다. \"포함하는\"이라는 단어는 \"제한 없이 포함하는\"을 의미합니다. 본 약관의 어떤 조항이 어떤 이유로든 무효하거나 시행할 수 없는 것으로 판명되는 경우, 본 약관의 다른 조항은 손상되지 않고 유효하지 않거나 시행할 수 없는 조항이 수정된 것으로 간주되어 허용되는 최대 범위 내에서 유효하고 시행할 수 있습니다. 법으로. 회사와 귀하의 관계는 독립 계약자의 관계이며 어느 당사자도 상대방의 대리인이나 파트너가 아닙니다. 본 약관과 여기에 명시된 귀하의 권리와 의무는 회사의 사전 서면 동의 없이 귀하에 의해 양도, 하도급, 위임 또는 이전될 수 없으며 전술한 내용을 위반하는 양도, 하도급, 위임 또는 이전 시도는 무효이며 무효의. 회사는 본 약관을 자유롭게 양도할 수 있습니다. 본 약관에 명시된 조건은 양수인을 구속합니다.",
-    "src": "trp-machine"
+    "t": "10.6 전체 약관. 본 약관은 서비스 사용에 관한 귀하와 당사 간의 완전한 합의를 구성합니다. 당사가 본 약관의 권리 또는 조항을 행사하거나 집행하지 않더라도 이는 그러한 권리 또는 조항의 포기로 간주되지 않습니다. 본 약관의 조항 제목은 편의를 위한 것일 뿐이며 법적 또는 계약상 효력이 없습니다. “포함하여”라는 표현은 “제한 없이 포함하여”를 의미합니다. 본 약관의 어떤 조항이 어떤 이유로든 무효이거나 집행 불가능한 것으로 판단되는 경우, 본 약관의 다른 조항은 영향을 받지 않으며, 무효이거나 집행 불가능한 조항은 법률이 허용하는 최대 범위 내에서 유효하고 집행 가능하도록 수정된 것으로 간주됩니다. 귀하와 회사의 관계는 독립 계약자의 관계이며, 어느 당사자도 상대방의 대리인이나 파트너가 아닙니다. 본 약관 및 본 약관에 따른 귀하의 권리와 의무는 회사의 사전 서면 동의 없이 귀하가 양도, 하도급, 위임 또는 기타 방식으로 이전할 수 없으며, 이를 위반한 양도, 하도급, 위임 또는 이전 시도는 무효입니다. 회사는 본 약관을 자유롭게 양도할 수 있습니다. 본 약관에 명시된 조건은 양수인을 구속합니다.",
+    "src": "machine"
   },
   "10.7 Copyright/Trademark Information. Copyright ©2022 Privategrity Corporation all rights reserved. All trademarks, logos and service marks (“Marks”) displayed on the Site are our property or the property of other third parties. You are not permitted to use these Marks without our prior written consent or the consent of such third party which may own the Marks.": {
     "t": "10.7 저작권/상표 정보. Copyright ©2022 Privategrity Corporation. 모든 권리 보유. 사이트에 표시된 모든 상표, 로고 및 서비스 마크(“마크”)는 당사 또는 다른 제삼자의 재산입니다. 귀하는 당사의 사전 서면 동의 또는 해당 마크를 소유할 수 있는 제삼자의 동의 없이 이러한 마크를 사용할 수 없습니다.",
@@ -148,12 +148,12 @@
     "src": "trp-machine"
   },
   "2.1 License. Subject to these Terms, Company grants you a non-transferable, non-exclusive, revocable, limited license to use and access the Services solely for your own personal, noncommercial use.": {
-    "t": "2.1 라이선스. 본 약관에 따라 회사는 귀하의 개인적, 비상업적 용도로만 서비스를 사용하고 액세스할 수 있는 양도 불가능하고 비독점적이며 취소 가능하고 제한된 라이선스를 부여합니다.",
-    "src": "trp-machine"
+    "t": "2.1 라이선스. 본 약관에 따라 회사는 귀하에게 오로지 귀하의 개인적, 비상업적 용도로만 서비스를 사용하고 서비스에 접근할 수 있는 양도 불가능하고 비독점적이며 취소 가능한 제한적 라이선스를 부여합니다.",
+    "src": "machine"
   },
   "2.2 Certain Restrictions. The rights granted to you in these Terms are subject to the following restrictions: (a) you shall not license, sell, rent, lease, transfer, assign, distribute, host, or otherwise commercially exploit the Services, whether in whole or in part, or any content displayed on the Services; (b) you shall not modify, make derivative works of, disassemble, reverse compile or reverse engineer any part of the Services; (c) you shall not access the Services in order to build a similar or competitive website, product, or service; and (d) except as expressly stated herein, no part of the Services may be copied, reproduced, distributed, republished, downloaded, displayed, posted or transmitted in any form or by any means without our prior written consent. Unless otherwise indicated, any future release, update, or other addition to functionality of the Services shall be subject to these Terms. All copyright and other proprietary notices on the Site or App (or on any content displayed on the Site or App) must be retained on all copies thereof.": {
-    "t": "2.2 특정 제한. 본 약관에서 귀하에게 부여된 권리에는 다음 제한 사항이 적용됩니다. (a) 귀하는 서비스의 전체 또는 일부를 불문하고 라이선스, 판매, 임대, 임대, 양도, 할당, 배포, 호스팅 또는 기타 상업적으로 이용해서는 안 됩니다. , 또는 서비스에 표시된 모든 콘텐츠 (b) 귀하는 서비스의 어떤 부분도 수정, 파생물 제작, 분해, 역컴파일 또는 역엔지니어링해서는 안 됩니다. (c) 귀하는 유사하거나 경쟁적인 웹사이트, 제품 또는 서비스를 구축하기 위해 서비스에 액세스해서는 안 됩니다. (d) 여기에 명시적으로 명시된 경우를 제외하고 서비스의 어떤 부분도 당사의 사전 서면 동의 없이 복사, 복제, 배포, 재출판, 다운로드, 표시, 게시 또는 전송될 수 없습니다. 달리 명시되지 않는 한, 서비스의 향후 릴리스, 업데이트 또는 기타 추가 기능은 본 약관의 적용을 받습니다. 사이트 또는 앱(또는 사이트 또는 앱에 표시된 모든 콘텐츠)에 대한 모든 저작권 및 기타 소유권 고지는 모든 사본에 유지되어야 합니다.",
-    "src": "trp-machine"
+    "t": "2.2 특정 제한 사항. 본 약관에 따라 귀하에게 부여된 권리에는 다음과 같은 제한이 적용됩니다. (a) 귀하는 서비스의 전부 또는 일부, 또는 서비스에 표시된 어떠한 콘텐츠도 라이선스, 판매, 대여, 리스, 이전, 양도, 배포, 호스팅하거나 기타 방식으로 상업적으로 이용해서는 안 됩니다. (b) 귀하는 서비스의 어떠한 부분도 수정하거나, 그 2차적 저작물을 만들거나, 디스어셈블, 역컴파일 또는 리버스 엔지니어링해서는 안 됩니다. (c) 귀하는 유사하거나 경쟁하는 웹사이트, 제품 또는 서비스를 구축하기 위해 서비스에 접근해서는 안 됩니다. (d) 본 약관에 명시적으로 규정된 경우를 제외하고, 서비스의 어떠한 부분도 당사의 사전 서면 동의 없이 어떠한 형태나 수단으로도 복사, 복제, 배포, 재발행, 다운로드, 표시, 게시 또는 전송될 수 없습니다. 달리 명시되지 않는 한, 서비스의 향후 릴리스, 업데이트 또는 기타 기능 추가는 본 약관의 적용을 받습니다. 사이트 또는 앱(또는 사이트 또는 앱에 표시된 모든 콘텐츠)에 있는 모든 저작권 및 기타 소유권 고지는 그 모든 사본에 그대로 유지되어야 합니다.",
+    "src": "machine"
   },
   "2.3 Modification. Company reserves the right, at any time, to modify, suspend, or discontinue the Services (in whole or in part) with or without notice to you. You agree that Company will not be liable to you or to any third party for any modification, suspension, or discontinuation of the Services or any part thereof.": {
     "t": "2.3 변경. 회사는 귀하에게 통지하거나 통지하지 않고 언제든지 서비스(전체 또는 일부)를 변경, 중단 또는 종료할 권리를 보유합니다. 귀하는 서비스 또는 그 일부의 변경, 중단 또는 종료에 대해 회사가 귀하 또는 제삼자에게 책임을 지지 않는다는 데 동의합니다.",
@@ -184,8 +184,8 @@
     "src": "trp-machine"
   },
   "3. identification of the material on our services that you claim is infringing and that you request us to remove;": {
-    "t": "3. 귀하가 침해한다고 주장하고 제거를 요청한 당사 서비스의 자료 식별",
-    "src": "trp-machine"
+    "t": "3. 귀하가 침해물이라고 주장하며 당사에 삭제를 요청하는 당사 서비스상 자료의 식별",
+    "src": "machine"
   },
   "3.1 User Content. “User Content” means any and all information and content that a user submits to, or uses with, the Services (e.g., content in the user’s profile or postings). You are solely responsible for your User Content. You assume all risks associated with use of your User Content, including any reliance on its accuracy, completeness or usefulness by others, or any disclosure of your User Content that personally identifies you or any third party. You hereby represent and warrant that your User Content does not violate our Acceptable Use Policy (defined in Section 3.3). You may not represent or imply to others that your User Content is in any way provided, sponsored or endorsed by Company. Because you alone are responsible for your User Content, you may expose yourself to liability if, for example, your User Content violates the Acceptable Use Policy. Company is not obligated to backup any User Content, and your User Content may be deleted at any time without prior notice. You are solely responsible for creating and maintaining your own backup copies of your User Content if you desire.": {
     "t": "3.1 사용자 콘텐츠. “사용자 콘텐츠”란 사용자가 서비스에 제출하거나 서비스와 함께 사용하는 모든 정보 및 콘텐츠(예: 사용자의 프로필 또는 게시물에 있는 콘텐츠)를 의미합니다. 귀하는 귀하의 사용자 콘텐츠에 대해 전적으로 책임을 집니다. 귀하는 타인이 귀하의 사용자 콘텐츠의 정확성, 완전성 또는 유용성에 의존하는 것이나, 귀하 또는 제삼자를 개인적으로 식별할 수 있는 사용자 콘텐츠가 공개되는 것을 포함하여 귀하의 사용자 콘텐츠 사용과 관련된 모든 위험을 부담합니다. 귀하는 이로써 귀하의 사용자 콘텐츠가 당사의 허용 가능한 사용 정책(제3.3조에 정의됨)을 위반하지 않음을 진술하고 보증합니다. 귀하는 귀하의 사용자 콘텐츠가 어떤 방식으로든 회사에 의해 제공, 후원 또는 보증된 것이라고 타인에게 표명하거나 암시해서는 안 됩니다. 귀하만이 귀하의 사용자 콘텐츠에 대해 책임을 지므로, 예를 들어 귀하의 사용자 콘텐츠가 허용 가능한 사용 정책을 위반하는 경우 귀하는 책임을 질 수 있습니다. 회사는 사용자 콘텐츠를 백업할 의무가 없으며, 귀하의 사용자 콘텐츠는 사전 통지 없이 언제든지 삭제될 수 있습니다. 원하는 경우 귀하의 사용자 콘텐츠의 백업 사본을 생성하고 유지하는 것은 전적으로 귀하의 책임입니다.",
@@ -196,20 +196,20 @@
     "src": "machine"
   },
   "3.2 License. You hereby grant (and you represent and warrant that you have the right to grant) to Company an irrevocable, nonexclusive, royalty-free and fully paid, worldwide license to reproduce, distribute, publicly display and perform, prepare derivative works of, incorporate into other works, and otherwise use and exploit your User Content, and to grant sublicenses of the foregoing rights, solely for the purposes of including your User Content in the Services. You hereby irrevocably waive (and agree to cause to be waived) any claims and assertions of moral rights or attribution with respect to your User Content.": {
-    "t": "3.2 라이선스. 귀하는 재생산, 배포, 공개 전시 및 수행, 파생 작업 준비, 귀하의 사용자 콘텐츠를 서비스에 포함하기 위한 목적으로만 다른 작업을 수행하고 귀하의 사용자 콘텐츠를 사용 및 활용하고 전술한 권리의 재라이센스를 부여합니다. 이로써 귀하는 귀하의 사용자 콘텐츠와 관련된 저작인격권 또는 귀속에 대한 모든 주장 및 주장을 철회할 수 없게 포기합니다(그리고 포기하도록 하는 데 동의합니다).",
-    "src": "trp-machine"
+    "t": "3.2 라이선스. 귀하는 이로써 회사에 귀하의 사용자 콘텐츠를 서비스에 포함하기 위한 목적으로만, 귀하의 사용자 콘텐츠를 복제, 배포, 공개적으로 전시 및 실연하고, 그 2차적 저작물을 작성하고, 다른 저작물에 포함하며, 기타 방식으로 사용 및 활용할 수 있고 전술한 권리에 대한 서브라이선스를 부여할 수 있는, 취소 불가능하고 비독점적이며 로열티가 없고 대가가 완납된 전 세계적 라이선스를 부여합니다(그리고 귀하는 그러한 라이선스를 부여할 권리가 있음을 진술하고 보증합니다). 귀하는 이로써 귀하의 사용자 콘텐츠와 관련된 저작인격권 또는 저작자 표시에 관한 모든 청구 및 주장을 취소 불가능하게 포기합니다(그리고 포기되도록 하는 데 동의합니다).",
+    "src": "machine"
   },
   "3.3 Acceptable Use Policy. The following terms constitute our “Acceptable Use Policy”:": {
-    "t": "3.3 이용 제한 정책. 다음 조건은 당사의 \"사용 제한 정책\"을 구성합니다.",
-    "src": "trp-machine"
+    "t": "3.3 허용 가능한 사용 정책. 다음 조건은 당사의 “허용 가능한 사용 정책”을 구성합니다:",
+    "src": "machine"
   },
   "3.4 Enforcement. We reserve the right (but have no obligation) to review any User Content, and to investigate and/or take appropriate action against you in our sole discretion if you violate the Acceptable Use Policy or any other provision of these Terms or otherwise create liability for us or any other person. Such action may include removing or modifying your User Content, terminating your Account in accordance with Section 8, and/or reporting you to law enforcement authorities.": {
-    "t": "3.4 시행. 당사는 사용자 콘텐츠를 검토할 권리(의무는 없음)를 보유하고 귀하가 사용 제한 정책 또는 본 약관의 기타 조항을 위반하거나 이에 대한 책임이 발생하는 경우 단독 재량으로 귀하를 조사 및/또는 적절한 조치를 취할 수 있습니다. 우리 또는 다른 사람. 이러한 조치에는 사용자 콘텐츠 제거 또는 수정, 섹션 8에 따라 계정 해지 및/또는 법 집행 기관에 신고가 포함될 수 있습니다.",
-    "src": "trp-machine"
+    "t": "3.4 집행. 당사는 사용자 콘텐츠를 검토하고, 귀하가 허용 가능한 사용 정책 또는 본 약관의 기타 조항을 위반하거나 기타 방식으로 당사 또는 다른 사람에게 책임을 발생시키는 경우 당사의 단독 재량으로 귀하를 조사 및/또는 귀하에 대해 적절한 조치를 취할 권리(의무는 아님)를 보유합니다. 그러한 조치에는 귀하의 사용자 콘텐츠 삭제 또는 수정, 제8조에 따른 귀하의 계정 해지 및/또는 귀하를 법 집행 기관에 신고하는 것이 포함될 수 있습니다.",
+    "src": "machine"
   },
   "3.5 Feedback. If you provide Company with any feedback or suggestions regarding the Services (“Feedback”), you hereby assign to Company all rights in such Feedback and agree that Company shall have the right to use and fully exploit such Feedback and related information in any manner it deems appropriate. Company will treat any Feedback you provide to Company as non-confidential and non-proprietary. You agree that you will not submit to Company any information or ideas that you consider to be confidential or proprietary.": {
-    "t": "3.5 피드백. 귀하가 회사에 서비스에 관한 피드백이나 제안(\"피드백\")을 제공하는 경우, 귀하는 이로써 그러한 피드백에 대한 모든 권리를 회사에 양도하고 회사가 어떠한 방식으로든 그러한 피드백 및 관련 정보를 사용하고 완전히 활용할 권리가 있다는 데 동의합니다. 적절하다고 판단됨. 회사는 귀하가 회사에 제공한 모든 피드백을 기밀이 아니며 소유권이 없는 것으로 취급합니다. 귀하는 기밀 또는 독점으로 간주되는 정보나 아이디어를 회사에 제출하지 않을 것에 동의합니다.",
-    "src": "trp-machine"
+    "t": "3.5 피드백. 귀하가 회사에 서비스에 관한 피드백이나 제안(“피드백”)을 제공하는 경우, 귀하는 이로써 그러한 피드백에 대한 모든 권리를 회사에 양도하며, 회사가 적절하다고 판단하는 어떠한 방식으로든 그러한 피드백 및 관련 정보를 사용하고 완전히 활용할 권리를 가진다는 데 동의합니다. 회사는 귀하가 회사에 제공한 모든 피드백을 기밀이 아니며 독점적이지 않은 것으로 취급합니다. 귀하는 귀하가 기밀이거나 독점적이라고 간주하는 정보나 아이디어를 회사에 제출하지 않는 데 동의합니다.",
+    "src": "machine"
   },
   "4. Indemnification. You agree to indemnify and hold Company (and its officers, employees, and agents) harmless, including costs and attorneys’ fees, from any claim or demand made by any third party due to or arising out of (a) your use of the Services, (b) your violation of these Terms, (c) your violation of applicable laws or regulations or (d) your User Content. Company reserves the right, at your expense, to assume the exclusive defense and control of any matter for which you are required to indemnify us, and you agree to cooperate with our defense of these claims. You agree not to settle any matter pertaining to your use of the Services without the prior written consent of Company. Company will use reasonable efforts to notify you of any such claim, action or proceeding upon becoming aware of it.": {
     "t": "4. 면책. 귀하는 (a) 귀하의 서비스 사용, (b) 귀하의 본 약관 위반, (c) 귀하의 관련 법률 또는 규정 위반, 또는 (d) 귀하의 사용자 콘텐츠로 인해 또는 그로부터 제삼자가 제기하는 모든 청구 또는 요구에 대해, 비용 및 변호사 수수료를 포함하여 회사(및 그 임원, 직원 및 대리인)를 면책하고 손해를 입지 않도록 하는 데 동의합니다. 회사는 귀하가 당사를 면책해야 하는 모든 사안에 대해 귀하의 비용으로 독점적인 방어 및 통제를 맡을 권리를 보유하며, 귀하는 이러한 청구에 대한 당사의 방어에 협조하는 데 동의합니다. 귀하는 회사의 사전 서면 동의 없이 귀하의 서비스 사용과 관련된 어떠한 사안도 합의로 해결하지 않는 데 동의합니다. 회사는 그러한 청구, 소송 또는 절차를 인지하는 즉시 이를 귀하에게 알리기 위해 합리적인 노력을 기울일 것입니다.",
@@ -240,28 +240,28 @@
     "src": "machine"
   },
   "50% will be awarded at completion with each milestone awarding an equal share of the remaining 50%": {
-    "t": "50%는 완료 시 나머지 50%의 동일한 몫을 수여하는 각 이정표와 함께 수여됩니다.",
-    "src": "trp-machine"
+    "t": "50%는 완료 시 지급되며, 나머지 50%는 각 마일스톤마다 균등하게 나누어 지급됩니다",
+    "src": "machine"
   },
   "6. Disclaimers": {
     "t": "6. 면책 조항",
     "src": "trp-machine"
   },
   "6. a statement that you have a good faith belief that use of the objectionable material is not authorized by the copyright owner, its agent, or under the law; and": {
-    "t": "6. 불쾌감을 주는 자료의 사용이 저작권 소유자, 그 대리인 또는 법에 따라 승인되지 않았다고 선의로 믿는다는 진술, 그리고",
-    "src": "trp-machine"
+    "t": "6. 이의가 제기된 자료의 사용이 저작권 소유자나 그 대리인 또는 법률에 의해 허락되지 않았다고 선의로 믿는다는 진술, 그리고",
+    "src": "machine"
   },
   "7. Limitation on Liability": {
     "t": "7. 책임의 제한",
     "src": "trp-machine"
   },
   "7. a statement that the information in the notification is accurate, and under penalty of perjury, that you are either the owner of the copyright that has allegedly been infringed or that you are authorized to act on behalf of the copyright owner.": {
-    "t": "7. 통지서의 정보가 정확하고 위증 시 처벌을 받는다는 조건하에 귀하가 침해된 것으로 의심되는 저작권의 소유자이거나 귀하가 저작권 소유자를 대리할 권한이 있다는 진술.",
-    "src": "trp-machine"
+    "t": "7. 통지서의 정보가 정확하다는 진술, 그리고 위증 시 처벌을 받을 것을 전제로 귀하가 침해되었다고 주장되는 저작권의 소유자이거나 저작권 소유자를 대리할 권한이 있다는 진술.",
+    "src": "machine"
   },
   "8. Term and Termination. Subject to this Section, these Terms will remain in full force and effect while you use the Services. We may suspend or terminate your rights to use the Services (including your Account) at any time for any reason at our sole discretion, including for any use of the Services in violation of these Terms. Upon termination of your rights under these Terms, your Account and right to access and use the Services will terminate immediately. You understand that any termination of your Account may involve deletion of your User Content associated with your Account from our live databases. Company will not have any liability whatsoever to you for any termination of your rights under these Terms, including for termination of your Account or deletion of your User Content. Even after your rights under these Terms are terminated, the following provisions of these Terms will remain in effect: Sections 2.2 through 2.5, Section 3 and Sections 4 through 10.": {
-    "t": "8. 기간 및 종료. 이 섹션에 따라 본 약관은 귀하가 서비스를 사용하는 동안 완전한 효력을 유지합니다. 당사는 본 약관을 위반하는 서비스 사용을 포함하여 당사의 단독 재량에 따라 언제든지 어떤 이유로든 서비스(귀하의 계정 포함)를 사용할 수 있는 귀하의 권리를 일시 중지하거나 종료할 수 있습니다. 본 약관에 따른 귀하의 권리가 종료되면 귀하의 계정과 서비스 액세스 및 사용 권한이 즉시 종료됩니다. 귀하는 귀하의 계정이 해지되면 당사의 라이브 데이터베이스에서 귀하의 계정과 관련된 사용자 콘텐츠가 삭제될 수 있음을 이해합니다. 회사는 귀하의 계정 종료 또는 사용자 콘텐츠 삭제를 포함하여 본 약관에 따른 귀하의 권리 종료에 대해 귀하에게 어떠한 책임도 지지 않습니다. 본 약관에 따른 귀하의 권리가 종료된 후에도 본 약관의 다음 조항은 유효합니다: 섹션 2.2 ~ 2.5, 섹션 3 및 섹션 4 ~ 10.",
-    "src": "trp-machine"
+    "t": "8. 기간 및 해지. 본 조의 규정에 따라, 본 약관은 귀하가 서비스를 사용하는 동안 완전한 효력을 유지합니다. 당사는 본 약관을 위반하는 서비스 사용을 포함하여 어떠한 이유로든 당사의 단독 재량에 따라 언제든지 귀하의 서비스 사용 권리(귀하의 계정 포함)를 정지하거나 해지할 수 있습니다. 본 약관에 따른 귀하의 권리가 해지되면 귀하의 계정과 서비스에 접근하고 이를 사용할 권리는 즉시 종료됩니다. 귀하는 귀하의 계정이 해지되면 당사의 라이브 데이터베이스에서 귀하의 계정과 관련된 사용자 콘텐츠가 삭제될 수 있음을 이해합니다. 회사는 귀하의 계정 해지 또는 사용자 콘텐츠 삭제를 포함하여 본 약관에 따른 귀하의 권리 해지에 대해 귀하에게 어떠한 책임도 지지 않습니다. 본 약관에 따른 귀하의 권리가 해지된 후에도 본 약관의 다음 조항은 계속 효력을 유지합니다: 제2.2조부터 제2.5조까지, 제3조 및 제4조부터 제10조까지.",
+    "src": "machine"
   },
   "9. Copyright Policy.": {
     "t": "9. 저작권 정책.",
@@ -324,8 +324,8 @@
     "src": "machine"
   },
   "A reference CBDC implementation that features support for macroeconomic policy-making based on transaction trends combined with unprecedented privacy.": {
-    "t": "전례 없는 개인 정보 보호와 결합된 거래 추세를 기반으로 거시 경제 정책 결정을 지원하는 참조 CBDC 구현입니다.",
-    "src": "trp-machine"
+    "t": "전례 없는 프라이버시와 함께, 거래 추세에 기반한 거시경제 정책 수립을 지원하는 참조 CBDC 구현입니다.",
+    "src": "machine"
   },
   "Acceptance of the Privacy Policy.": {
     "t": "개인정보 처리방침의 수락.",
@@ -368,8 +368,8 @@
     "src": "machine"
   },
   "Applicants may suggest alternate schedules but should be prepared to provide reasoning for their schedules. All coins will be awarded with a 1 year lockup.": {
-    "t": "신청자는 대체 일정을 제안할 수 있지만 일정에 대한 이유를 제공할 준비가 되어 있어야 합니다. 모든 코인에는 1년 잠금이 부여됩니다.",
-    "src": "trp-machine"
+    "t": "신청자는 다른 일정을 제안할 수 있으나 해당 일정의 근거를 제시할 준비가 되어 있어야 합니다. 모든 코인은 1년 락업 조건과 함께 지급됩니다.",
+    "src": "machine"
   },
   "Applicants may suggest alternate schedules but should be prepared to provide reasoning for their schedules. All coins will be awarded with lockups (details to be determined by the foundation based on context of the project.).": {
     "t": "신청자는 다른 일정을 제안할 수 있으나 해당 일정의 근거를 제시할 준비가 되어 있어야 합니다. 모든 코인은 락업 조건과 함께 지급됩니다(세부 사항은 프로젝트의 맥락에 따라 재단이 결정합니다).",
@@ -424,8 +424,8 @@
     "src": "machine"
   },
   "Be part of a community dedicated to private and secure communication for all. The xx movement is a diverse group of people from around the globe that care about protecting personal data from bad actors. Together, we can support a world where privacy is an inalienable right for everyone.": {
-    "t": "모두를 위한 사적이고 안전한 통신에 전념하는 커뮤니티의 일원이 되십시오. xx 운동은 악의적인 행위자로부터 개인 데이터를 보호하는 데 관심을 갖고 있는 전 세계의 다양한 사람들 그룹입니다. 우리는 함께 사생활이 모든 사람에게 양도할 수 없는 권리인 세상을 지원할 수 있습니다.",
-    "src": "trp-machine"
+    "t": "모두를 위한 프라이빗하고 안전한 통신에 힘쓰는 커뮤니티의 일원이 되십시오. xx 운동은 악의적인 행위자로부터 개인 데이터를 보호하는 데 관심을 가진 전 세계의 다양한 사람들로 이루어져 있습니다. 우리는 함께 프라이버시가 모든 사람의 양도할 수 없는 권리인 세상을 뒷받침할 수 있습니다.",
+    "src": "machine"
   },
   "Be part of the digital sovereignty revolution,": {
     "t": "디지털 주권 혁명에 동참하십시오,",
@@ -460,8 +460,8 @@
     "src": "machine"
   },
   "Company respects the intellectual property of others and asks that users of our Services do the same. In connection with our Services, we have adopted and implemented a policy respecting copyright law that provides for the removal of any infringing materials and for the termination, in appropriate circumstances, of users of our online Services who are repeat infringers of intellectual property rights, including copyrights. If you believe that one of our users is, through the use of our Services, unlawfully infringing the copyright(s) in a work, and wish to have the allegedly infringing material removed, the following information in the form of a written notification (pursuant to 17 U.S.C. § 512(c)) must be provided to our designated Copyright Agent:": {
-    "t": "회사는 타인의 지적 재산을 존중하며 당사 서비스 사용자도 그렇게 하도록 요청합니다. 당사 서비스와 관련하여 당사는 저작권법에 관한 정책을 채택하고 시행하여 저작권 침해 자료를 제거하고 다음을 포함하여 지적 재산권을 반복적으로 침해하는 당사 온라인 서비스 사용자를 적절한 상황에서 종료하도록 규정하고 있습니다. 저작권. 당사 사용자 중 한 명이 당사 서비스를 사용하여 저작물의 저작권을 불법적으로 침해하고 있다고 생각하고 침해 혐의가 있는 자료를 제거하기를 원하는 경우 다음 정보를 서면 통지 형식으로(에 따라 to 17 USC § 512(c))는 지정된 저작권 대리인에게 제공해야 합니다.",
-    "src": "trp-machine"
+    "t": "회사는 타인의 지적 재산을 존중하며 당사 서비스의 사용자에게도 이를 존중해 줄 것을 요청합니다. 당사는 당사 서비스와 관련하여 저작권법을 존중하는 정책을 채택하여 시행하고 있으며, 이 정책은 침해 자료의 삭제와, 적절한 경우 저작권을 포함한 지적 재산권을 반복적으로 침해하는 당사 온라인 서비스 사용자의 이용 해지를 규정합니다. 당사 사용자 중 한 명이 당사 서비스를 이용하여 저작물에 대한 저작권을 불법적으로 침해하고 있다고 판단하고 침해가 주장되는 자료의 삭제를 원하는 경우, 다음 정보를 (17 U.S.C. § 512(c)에 따른) 서면 통지 형식으로 당사가 지정한 저작권 대리인에게 제공해야 합니다:",
+    "src": "machine"
   },
   "Compliance": {
     "t": "규정 준수",
@@ -472,8 +472,8 @@
     "src": "machine"
   },
   "Connect with others in the community on Telegram": {
-    "t": "Telegram에서 커뮤니티의 다른 사람들과 연결",
-    "src": "trp-machine"
+    "t": "Telegram에서 커뮤니티의 다른 사람들과 소통하십시오",
+    "src": "machine"
   },
   "Connect with the xx community": {
     "t": "xx 커뮤니티와 소통하기",
@@ -536,8 +536,8 @@
     "src": "trp-machine"
   },
   "Discord: The best place for all things technical": {
-    "t": "Discord: 기술적인 모든 것을 위한 최고의 장소",
-    "src": "trp-machine"
+    "t": "Discord: 기술에 관한 모든 것을 위한 최적의 장소",
+    "src": "machine"
   },
   "Doubling Down on our Grant Program": {
     "t": "지원금 프로그램 두 배 확대",
@@ -556,8 +556,8 @@
     "src": "machine"
   },
   "Efficiency shouldn’t come at the cost of security. Using quantum cryptography and scalable consensus to provide an efficient decentralized network for developers.": {
-    "t": "효율성을 위해 보안을 희생해서는 안 됩니다. 양자 암호화 및 확장 가능한 합의를 사용하여 개발자에게 효율적인 분산 네트워크를 제공합니다.",
-    "src": "trp-machine"
+    "t": "효율성을 위해 보안을 희생해서는 안 됩니다. 양자 암호와 확장 가능한 합의를 사용하여 개발자에게 효율적인 탈중앙화 네트워크를 제공합니다.",
+    "src": "machine"
   },
   "Efficient, Continuous Queryable Re-encrypted Codes": {
     "t": "효율적이고 지속적으로 조회 가능한 재암호화 코드",
@@ -616,8 +616,8 @@
     "src": "machine"
   },
   "Follow @xx_network on Twitter for the latest news": {
-    "t": "최신 뉴스를 보려면 Twitter에서 @xx_network를 팔로우하세요.",
-    "src": "trp-machine"
+    "t": "최신 소식을 받아 보려면 Twitter에서 @xx_network를 팔로우하십시오.",
+    "src": "machine"
   },
   "Follow this link to download the xxTweet\\ Relay PDF: xxRFP 2024 007\\ xx\\ Tweet\\ Relay": {
     "t": "이 링크를 따라 xxTweet\\ Relay PDF를 다운로드하십시오: xxRFP 2024 007\\ xx\\ Tweet\\ Relay",
@@ -668,8 +668,8 @@
     "src": "machine"
   },
   "Get funding for your world-changing idea. The Foundation is proud to offer grant funding for community members to develop their own dApps using xx network technology, especially related to promoting social good principles such as transparency, sustainability, access to information, open communication, and individual privacy. Be a part of our world-changing mission": {
-    "t": "세상을 바꾸는 아이디어를 위한 자금을 확보하세요. 재단은 특히 투명성, 지속 가능성, 정보에 대한 액세스, 열린 의사 소통 및 개인 정보 보호와 같은 사회적 선 원칙을 촉진하는 것과 관련하여 xx network 기술을 사용하여 자체 dApp을 개발할 수 있도록 커뮤니티 구성원에게 보조금을 제공하게 된 것을 자랑스럽게 생각합니다. 우리의 세계를 변화시키는 사명의 일원이 되십시오",
-    "src": "trp-machine"
+    "t": "세상을 바꿀 아이디어를 위한 자금을 지원받으십시오. 재단은 커뮤니티 구성원이 xx network 기술을 사용하여 자신만의 dApp을 개발할 수 있도록 지원금을 제공하게 된 것을 자랑스럽게 생각하며, 특히 투명성, 지속 가능성, 정보 접근성, 열린 소통, 개인 프라이버시와 같은 공익 원칙을 증진하는 프로젝트를 지원합니다. 세상을 바꾸는 우리의 사명에 함께하십시오",
+    "src": "machine"
   },
   "Get in Touch": {
     "t": "연락하기",
@@ -684,8 +684,8 @@
     "src": "machine"
   },
   "If the Foundation rejects an application, it may provide feedback as to how it can be resubmitted at a later date with a higher chance of success.": {
-    "t": "재단이 지원을 거부하는 경우 나중에 더 높은 성공 확률로 어떻게 다시 제출할 수 있는지에 대한 피드백을 제공할 수 있습니다.",
-    "src": "trp-machine"
+    "t": "재단이 신청서를 거절하는 경우, 나중에 더 높은 성공 가능성으로 다시 제출할 수 있는 방법에 대한 피드백을 제공할 수 있습니다.",
+    "src": "machine"
   },
   "If this policy changes, we will update this page and its date. Questions go to <1>support@xx.network</1>.": {
     "t": "본 방침이 변경되면 이 페이지와 시행일을 업데이트하겠습니다. 문의 사항은 <1>support@xx.network</1>로 보내 주십시오.",
@@ -712,8 +712,8 @@
     "src": "trp-machine"
   },
   "In the decision, the Foundation will publicly announce the total award, the grant milestones, and the award schedule. It may differ from the requested amount, but the Foundation is expected to inform the applicant if they significantly diverge during the screening process.": {
-    "t": "결정에서 재단은 총상, 보조금 이정표 및 수상 일정을 공개적으로 발표할 것입니다. 신청금액과 차이가 있을 수 있으나, 심사과정에서 현저히 차이가 날 경우 재단에서 신청자에게 통보할 예정입니다.",
-    "src": "trp-machine"
+    "t": "결정 시 재단은 총 지원 금액, 지원금 마일스톤, 지급 일정을 공개적으로 발표합니다. 지원 금액은 요청 금액과 다를 수 있으나, 큰 차이가 있는 경우 재단은 심사 과정에서 이를 신청자에게 알려야 합니다.",
+    "src": "machine"
   },
   "In the decision, the Foundation will publicly announce the total award, the grant milestones, and the award schedule. It may differ from the requested amount, but the Foundation is expected to inform the applicant if they significantly diverge during the screening/review process.": {
     "t": "결정 시 재단은 총 지원 금액, 지원금 마일스톤, 지급 일정을 공개적으로 발표합니다. 지원 금액은 요청 금액과 다를 수 있으나, 큰 차이가 있는 경우 재단은 심사·검토 과정에서 이를 신청자에게 알려야 합니다.",
@@ -728,8 +728,8 @@
     "src": "trp-machine"
   },
   "Information You Give Us. We collect your‎ email address, phone, username and password, as well as other information you directly give us on our App. The information we collect is validated and then stored as salted hashes with the plain text discarded. In most cases, we will need to know your plain text information to verify that it is stored in our records.": {
-    "t": "귀하가 제공하는 정보. 당사는 귀하의 이메일 주소, 전화번호, 사용자 이름 및 비밀번호뿐만 아니라 귀하가 당사 앱에서 직접 제공한 기타 정보를 수집합니다. 우리가 수집하는 정보는 검증된 다음 일반 텍스트가 삭제된 솔티드 해시로 저장됩니다. 대부분의 경우 귀하의 일반 텍스트 정보가 당사 기록에 저장되어 있는지 확인해야 합니다.",
-    "src": "trp-machine"
+    "t": "귀하가 당사에 제공하는 정보. 당사는 귀하의 이메일 주소, 전화번호, 사용자 이름 및 비밀번호와 귀하가 당사 앱에서 직접 제공하는 기타 정보를 수집합니다. 당사가 수집하는 정보는 검증된 후 솔트가 적용된 해시로 저장되며, 평문은 폐기됩니다. 대부분의 경우, 당사는 귀하의 정보가 당사 기록에 저장되어 있는지 확인하기 위해 해당 정보의 평문을 알아야 합니다.",
+    "src": "machine"
   },
   "Initial Screening": {
     "t": "초기 심사",
@@ -740,8 +740,8 @@
     "src": "machine"
   },
   "Integration of quantum-resistant signatures into existing cryptocurrency wallets which creates a fallback mechanism in the event of an attack on legacy signatures.": {
-    "t": "기존 서명에 대한 공격의 경우 대체 메커니즘을 생성하는 기존 암호화폐 지갑에 양자 내성 서명을 통합합니다.",
-    "src": "trp-machine"
+    "t": "기존 암호화폐 지갑에 양자 내성 서명을 통합하여, 레거시 서명이 공격받을 경우에 대비한 폴백 메커니즘을 만듭니다.",
+    "src": "machine"
   },
   "Interested developers should review the published guidelines <1>here</1> and submit a proposal for implementation. To assist with the application process, the cMix Team has prepared xxDK documentation as well as a technical definition for each concept. Members of the original xx network development team will be involved as advisors for these grants, providing support and advice as the projects progress as well as advising the Foundation on milestones. We can’t wait to see what new ideas you come up with and we look forward to joining you all in this exciting new phase of the xx network.": {
     "t": "관심 있는 개발자는 <1>여기</1>에 게시된 가이드라인을 검토한 후 구현 제안서를 제출하십시오. 신청 과정을 돕기 위해 cMix 팀은 xxDK 문서와 각 개념에 대한 기술적 정의를 준비했습니다. 기존 xx network 개발팀의 구성원들이 이 지원금의 자문으로 참여하여, 프로젝트 진행 과정에서 지원과 조언을 제공하고 마일스톤에 관해 재단에 자문할 것입니다. 여러분이 어떤 새로운 아이디어를 내놓을지 무척 기대되며, xx network의 이 흥미진진한 새로운 단계에 여러분과 함께하기를 고대합니다.",
@@ -824,8 +824,8 @@
     "src": "trp-machine"
   },
   "Navigate through the block explorer to learn more about xx network blockchain and to inspect on-chain data, such as transfers, votes and staking activity.": {
-    "t": "블록 탐색기를 탐색하여 xx network 블록체인에 대해 자세히 알아보고 전송, 투표 및 스테이킹 활동과 같은 온체인 데이터를 검사하십시오.",
-    "src": "trp-machine"
+    "t": "블록 탐색기에서 xx network 블록체인에 대해 자세히 알아보고 전송, 투표, 스테이킹 활동과 같은 온체인 데이터를 살펴보십시오.",
+    "src": "machine"
   },
   "New xx explorer": {
     "t": "새 xx explorer",
@@ -844,8 +844,8 @@
     "src": "machine"
   },
   "Novel voting scheme that meets the security and privacy challenges of remote and online voting including addressing the threat of manipulation through vote selling.": {
-    "t": "투표 판매를 통한 조작 위협 해결을 포함하여 원격 및 온라인 투표의 보안 및 개인 정보 보호 문제를 해결하는 새로운 투표 체계.",
-    "src": "trp-machine"
+    "t": "매표를 통한 조작 위협에 대한 대응을 포함하여 원격 및 온라인 투표의 보안 및 프라이버시 과제를 해결하는 새로운 투표 방식.",
+    "src": "machine"
   },
   "Once an application is initially screened and an applicant is notified that their application has been accepted into the review process, xx Foundation will closely review the applications, potentially reaching out to the applicants for further information. The Foundation reviewers will independently provide their own assessment of the applications, typically within 2 weeks (14 business days).": {
     "t": "신청서가 초기 심사를 통과하고 신청자에게 검토 절차에 들어갔음이 통보되면, xx Foundation은 신청서를 면밀히 검토하며 추가 정보를 요청하기 위해 신청자에게 연락할 수도 있습니다. 재단 검토자들은 일반적으로 2주(14영업일) 이내에 각자 독립적으로 신청서에 대한 평가를 제공합니다.",
@@ -860,8 +860,8 @@
     "src": "machine"
   },
   "Opt-out. You may contact us anytime to opt-out of: (i) direct marketing communications; and (ii) any new processing of your personal information that we may carry out beyond the original purpose. Please note that your use of some, or all, of the App and our services may be ineffective upon opt-out.": {
-    "t": "탈퇴. 귀하는 언제든지 당사에 연락하여 다음을 거부할 수 있습니다. (i) 직접 마케팅 커뮤니케이션; 및 (ii) 당사가 원래 목적을 넘어 수행할 수 있는 귀하의 개인 정보에 대한 모든 새로운 처리. 앱 및 당사 서비스의 일부 또는 전체 사용은 옵트아웃 시 효과가 없을 수 있습니다.",
-    "src": "trp-machine"
+    "t": "옵트아웃. 귀하는 언제든지 당사에 연락하여 다음을 거부(옵트아웃)할 수 있습니다: (i) 직접 마케팅 커뮤니케이션, 및 (ii) 당사가 원래 목적을 넘어 수행할 수 있는 귀하의 개인정보에 대한 새로운 처리. 옵트아웃 시 귀하의 앱 및 당사 서비스의 일부 또는 전부의 사용이 불가능할 수 있다는 점에 유의하십시오.",
+    "src": "machine"
   },
   "Our Commitment to Transparency": {
     "t": "투명성에 대한 우리의 약속",
@@ -880,8 +880,8 @@
     "src": "machine"
   },
   "Part of the xx Foundation initiative is the commitment of up to 10,000,000 xx coins to developers building privacy dApps on the xx network with integration into the xx messenger ecosystem. By integrating development, the over 50,000 xx users (and growing) will be able to immediately access a suite of communication tools all from their single, pseudonymous identity.": {
-    "t": "xx Foundation 이니셔티브의 일부는 xx messenger 생태계에 통합되어 xx network에서 개인 정보 dApp을 구축하는 개발자에게 최대 10,000,000개의 xx coin를 제공하는 것입니다. 통합 개발을 통해 50,000명 이상의 사용자(및 계속 증가하고 있음)가 단일 가명 ID로 커뮤니케이션 도구 제품군에 즉시 액세스할 수 있습니다.",
-    "src": "trp-machine"
+    "t": "xx Foundation 이니셔티브의 일환으로, xx messenger 생태계와 통합하여 xx network에서 프라이버시 dApp을 구축하는 개발자에게 최대 10,000,000 xx coin을 약정합니다. 개발을 통합함으로써 50,000명이 넘는(그리고 계속 늘어나는) xx 사용자가 하나의 가명 ID로 다양한 커뮤니케이션 도구를 즉시 이용할 수 있게 됩니다.",
+    "src": "machine"
   },
   "Partnership and Collaboration": {
     "t": "파트너십과 협력",
@@ -900,12 +900,12 @@
     "src": "trp-machine"
   },
   "Please note that, in general, we are unable to retrieve your personal information unless you can provide us with the plaintext record that would be recorded in the salted hash database.": {
-    "t": "일반적으로 솔티드 해시 데이터베이스에 기록될 일반 텍스트 레코드를 제공할 수 없으면 개인 정보를 검색할 수 없습니다.",
-    "src": "trp-machine"
+    "t": "일반적으로 귀하가 솔트가 적용된 해시 데이터베이스에 기록되었을 평문 기록을 당사에 제공하지 않는 한, 당사는 귀하의 개인정보를 조회할 수 없다는 점에 유의하십시오.",
+    "src": "machine"
   },
   "Please note that, pursuant to 17 U.S.C. § 512(f), any misrepresentation of material fact (falsities) in a written notification automatically subjects the complaining party to liability for any damages, costs and attorney’s fees incurred by us in connection with the written notification and allegation of copyright infringement.": {
-    "t": "17 USC § 512(f)에 따라 서면 통지에서 중대한 사실(거짓)에 대한 허위 진술은 서면 통지와 관련하여 당사에 의해 발생한 모든 손해, 비용 및 변호사 비용에 대해 불만을 제기하는 당사자에게 자동으로 책임이 있음을 유의하십시오. 및 저작권 침해 혐의.",
-    "src": "trp-machine"
+    "t": "17 U.S.C. § 512(f)에 따라, 서면 통지에 중요한 사실에 관한 허위 진술(거짓)이 있는 경우 불만을 제기한 당사자는 서면 통지 및 저작권 침해 주장과 관련하여 당사가 부담한 모든 손해, 비용 및 변호사 수수료에 대해 자동으로 책임을 지게 된다는 점에 유의하십시오.",
+    "src": "machine"
   },
   "Privacy Policy": {
     "t": "개인정보 처리방침",
@@ -928,8 +928,8 @@
     "src": "machine"
   },
   "Privategrity Corporation Privacy Policy for xx messenger": {
-    "t": "xx messenger에 대한 Privategrity Corporation 개인 정보 보호 정책",
-    "src": "trp-machine"
+    "t": "xx messenger용 Privategrity Corporation 개인정보 처리방침",
+    "src": "machine"
   },
   "Privategrity Corporation Privacy Policy for xx messenger This Privacy Policy (this “Policy”) describes how Privategrity Corporation and its related…": {
     "t": "xx messenger용 Privategrity Corporation 개인정보 처리방침 본 개인정보 처리방침(“본 방침”)은 Privategrity Corporation 및 그 관련…",
@@ -976,8 +976,8 @@
     "src": "machine"
   },
   "Research paper accepted, to be published in coordination with conference announcement.": {
-    "t": "학술대회 발표와 함께 발표할 연구 논문이 승인되었습니다.",
-    "src": "trp-machine"
+    "t": "연구 논문이 채택되었으며, 학술대회 발표에 맞춰 게재될 예정입니다.",
+    "src": "machine"
   },
   "Review guidelines HERE": {
     "t": "여기에서 가이드라인 확인하기",
@@ -988,8 +988,8 @@
     "src": "trp-machine"
   },
   "SOME JURISDICTIONS DO NOT ALLOW THE LIMITATION OR EXCLUSION OF LIABILITY FOR INCIDENTAL OR CONSEQUENTIAL DAMAGES, SO THE ABOVE LIMITATION OR EXCLUSION MAY NOT APPLY TO YOU.": {
-    "t": "일부 관할 구역에서는 우발적 또는 결과적 손해에 대한 책임의 제한 또는 배제를 허용하지 않으므로 위의 제한 또는 배제가 귀하에게 적용되지 않을 수 있습니다.",
-    "src": "trp-machine"
+    "t": "일부 관할지에서는 부수적 또는 결과적 손해에 대한 책임의 제한 또는 배제를 허용하지 않으므로 위의 제한 또는 배제가 귀하에게 적용되지 않을 수 있습니다.",
+    "src": "machine"
   },
   "Search": {
     "t": "검색",
@@ -1012,20 +1012,20 @@
     "src": "trp-machine"
   },
   "Stay in touch with other xx network enthusiasts on our platforms across the web. Connect with the xx community to ensure you never miss exciting announcements, network updates, bug fixes and more.": {
-    "t": "웹 전반에 걸쳐 당사 플랫폼에서 다른 xx network 애호가들과 연락을 유지하십시오. xx 커뮤니티와 연결하여 흥미로운 발표, 네트워크 업데이트, 버그 수정 등을 놓치지 마세요.",
-    "src": "trp-machine"
+    "t": "웹 곳곳에 있는 우리 플랫폼에서 다른 xx network 애호가들과 계속 소통하십시오. xx 커뮤니티와 연결되어 흥미로운 발표, 네트워크 업데이트, 버그 수정 등을 놓치지 마십시오.",
+    "src": "machine"
   },
   "Supporting Web3 apps built on the xx network": {
     "t": "xx network에 구축된 Web3 앱 지원",
     "src": "trp-machine"
   },
   "THE SERVICES ARE PROVIDED ON AN “AS-IS” AND “AS AVAILABLE” BASIS, AND COMPANY (AND OUR SUPPLIERS) EXPRESSLY DISCLAIMS ANY AND ALL WARRANTIES AND CONDITIONS OF ANY KIND, WHETHER EXPRESS, IMPLIED, OR STATUTORY, INCLUDING ALL WARRANTIES OR CONDITIONS OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, TITLE, QUIET ENJOYMENT, ACCURACY, OR NON-INFRINGEMENT. WE (AND OUR SUPPLIERS) MAKE NO WARRANTY THAT THE SERVICES WILL MEET YOUR REQUIREMENTS, WILL BE AVAILABLE ON AN UNINTERRUPTED, TIMELY, SECURE, OR ERROR-FREE BASIS, OR WILL BE ACCURATE, RELIABLE, FREE OF VIRUSES OR OTHER HARMFUL CODE, COMPLETE, LEGAL, OR SAFE. IF APPLICABLE LAW REQUIRES ANY WARRANTIES WITH RESPECT TO THE SERVICES, ALL SUCH WARRANTIES ARE LIMITED IN DURATION TO NINETY (90) DAYS FROM THE DATE OF FIRST USE.": {
-    "t": "서비스는 \"있는 그대로\" 및 \"이용 가능한 대로\" 제공되며 회사(및 당사의 공급업체)는 명시적, 묵시적 또는 법적 보증에 관계없이 모든 종류의 보증 및 조건을 명시적으로 부인합니다. 상품성, 특정 목적에의 적합성, 제목, 조용한 즐기기, 정확성 또는 비침해. 당사(및 당사의 공급업체)는 서비스가 귀하의 요구 사항을 충족하거나, 중단 없이, 적시에, 안전하거나, 오류가 없는 기반으로 제공되거나, 정확하고, 신뢰할 수 있으며, 바이러스 또는 기타 코드가 없을 것이라는 보증을 하지 않습니다. , 합법 또는 안전. 관련 법률이 서비스와 관련하여 보증을 요구하는 경우, 그러한 모든 보증은 최초 사용일로부터 구십(90)일 동안으로 제한됩니다.",
-    "src": "trp-machine"
+    "t": "서비스는 “있는 그대로” 및 “이용 가능한 상태로” 제공되며, 회사(및 당사의 공급업체)는 상품성, 특정 목적에의 적합성, 권원, 평온한 향유, 정확성 또는 비침해에 대한 모든 보증 또는 조건을 포함하여, 명시적이든 묵시적이든 법정이든 관계없이 모든 종류의 모든 보증 및 조건을 명시적으로 부인합니다. 당사(및 당사의 공급업체)는 서비스가 귀하의 요구 사항을 충족하거나, 중단 없이, 적시에, 안전하게 또는 오류 없이 제공되거나, 정확하고, 신뢰할 수 있고, 바이러스나 기타 유해한 코드가 없고, 완전하고, 합법적이거나, 안전할 것이라고 보증하지 않습니다. 관련 법률이 서비스와 관련하여 어떠한 보증을 요구하는 경우, 그러한 모든 보증의 기간은 최초 사용일로부터 구십(90)일로 제한됩니다.",
+    "src": "machine"
   },
   "THESE TERMS REQUIRE THE USE OF ARBITRATION (SECTION 10.2) ON AN INDIVIDUAL BASIS TO RESOLVE DISPUTES, RATHER THAN JURY TRIALS OR CLASS ACTIONS, AND ALSO LIMIT THE REMEDIES AVAILABLE TO YOU IN THE EVENT OF A DISPUTE.": {
-    "t": "이 약관은 배심원 재판이나 집단 소송이 아닌 분쟁을 해결하기 위해 개별적으로 중재(섹션 10.2)를 사용해야 하며, 또한 분쟁 발생 시 귀하에게 제공되는 구제 수단을 제한합니다.",
-    "src": "trp-machine"
+    "t": "본 약관은 분쟁을 해결하기 위해 배심원 재판이나 집단 소송이 아닌 개별적인 중재(제10.2조)를 이용하도록 요구하며, 분쟁 발생 시 귀하가 이용할 수 있는 구제 수단도 제한합니다.",
+    "src": "machine"
   },
   "TO THE MAXIMUM EXTENT PERMITTED BY LAW, IN NO EVENT SHALL COMPANY (OR OUR SUPPLIERS) BE LIABLE TO YOU OR ANY THIRD PARTY FOR ANY LOST PROFITS, LOST DATA, COSTS OF PROCUREMENT OF SUBSTITUTE PRODUCTS, OR ANY INDIRECT, CONSEQUENTIAL, EXEMPLARY, INCIDENTAL, SPECIAL OR PUNITIVE DAMAGES ARISING FROM OR RELATING TO THESE TERMS OR YOUR USE OF, OR INABILITY TO USE, THE SERVICES, EVEN IF COMPANY HAS BEEN ADVISED OF THE POSSIBILITY OF SUCH DAMAGES. ACCESS TO, AND USE OF, THE SERVICES IS AT YOUR OWN DISCRETION AND RISK, AND YOU WILL BE SOLELY RESPONSIBLE FOR ANY DAMAGE TO YOUR DEVICE OR COMPUTER SYSTEM, OR LOSS OF DATA RESULTING THEREFROM.": {
     "t": "법률이 허용하는 최대 범위 내에서, 회사(또는 당사의 공급업체)는 본 약관 또는 귀하의 서비스 사용이나 사용 불능으로 인해 발생하거나 이와 관련된 일실 이익, 데이터 손실, 대체 제품 조달 비용, 또는 간접적, 결과적, 예시적, 부수적, 특별 또는 징벌적 손해에 대해, 회사가 그러한 손해의 가능성을 고지받은 경우라도 어떠한 경우에도 귀하 또는 제삼자에게 책임을 지지 않습니다. 서비스에 대한 접근 및 사용은 귀하의 재량과 위험 부담하에 이루어지며, 귀하는 그로 인해 발생하는 귀하의 기기 또는 컴퓨터 시스템의 손상이나 데이터 손실에 대해 전적으로 책임을 집니다.",
@@ -1036,8 +1036,8 @@
     "src": "machine"
   },
   "Taking into consideration both community and advisor feedback, the Foundation will have 1 week (7 days) from the end of the comment period to make a decision about the application.": {
-    "t": "재단은 커뮤니티와 어드바이저 피드백을 모두 고려하여 코멘트 기간 종료 후 1주일(7일)의 시간을 내어 신청서에 대한 결정을 내립니다.",
-    "src": "trp-machine"
+    "t": "재단은 커뮤니티와 자문위원의 피드백을 모두 고려하여, 의견 수렴 기간이 끝난 후 1주(7일) 이내에 신청서에 대한 결정을 내립니다.",
+    "src": "machine"
   },
   "Taking into consideration reviewer feedback, the Foundation will have 1 week (7 business days) from the end of the review stage to make a decision about the application.": {
     "t": "재단은 검토자의 피드백을 고려하여, 검토 단계가 끝난 후 1주(7영업일) 이내에 신청서에 대한 결정을 내립니다.",
@@ -1052,8 +1052,8 @@
     "src": "machine"
   },
   "Term and Termination. Subject to this Section, these Terms will remain in full force and effect while you use the Services. We may suspend or terminate your rights to use the Services (including your Account) at any time for any reason at our sole discretion, including for any use of the Services in violation of these Terms. Upon termination of your rights under these Terms, your Account and right to access and use the Services will terminate immediately. You understand that any termination of your Account may involve deletion of your User Content associated with your Account from our live databases. Company will not have any liability whatsoever to you for any termination of your rights under these Terms, including for termination of your Account or deletion of your User Content. Even after your rights under these Terms are terminated, the following provisions of these Terms will remain in effect: Sections 2.2 through 2.5, Section 3 and Sections 4 through 10.": {
-    "t": "기간 및 종료. 이 섹션에 따라 본 약관은 귀하가 서비스를 사용하는 동안 완전한 효력을 유지합니다. 당사는 본 약관을 위반하는 서비스 사용을 포함하여 당사의 단독 재량에 따라 언제든지 서비스(귀하의 계정 포함)를 사용할 수 있는 귀하의 권리를 일시 중지하거나 종료할 수 있습니다. 본 약관에 따른 귀하의 권리가 종료되면 귀하의 계정과 서비스 액세스 및 사용 권한이 즉시 종료됩니다. 귀하는 귀하의 계정이 해지되면 당사의 라이브 데이터베이스에서 귀하의 계정과 관련된 사용자 콘텐츠가 삭제될 수 있음을 이해합니다. 회사는 귀하의 계정 종료 또는 사용자 콘텐츠 삭제를 포함하여 본 약관에 따른 귀하의 권리 종료에 대해 귀하에게 어떠한 책임도 지지 않습니다. 본 약관에 따른 귀하의 권리가 종료된 후에도 본 약관의 다음 조항은 유효합니다: 섹션 2.2 ~ 2.5, 섹션 3 및 섹션 4 ~ 10.",
-    "src": "trp-machine"
+    "t": "기간 및 해지. 본 조의 규정에 따라, 본 약관은 귀하가 서비스를 사용하는 동안 완전한 효력을 유지합니다. 당사는 본 약관을 위반하는 서비스 사용을 포함하여 어떠한 이유로든 당사의 단독 재량에 따라 언제든지 귀하의 서비스 사용 권리(귀하의 계정 포함)를 정지하거나 해지할 수 있습니다. 본 약관에 따른 귀하의 권리가 해지되면 귀하의 계정과 서비스에 접근하고 이를 사용할 권리는 즉시 종료됩니다. 귀하는 귀하의 계정이 해지되면 당사의 라이브 데이터베이스에서 귀하의 계정과 관련된 사용자 콘텐츠가 삭제될 수 있음을 이해합니다. 회사는 귀하의 계정 해지 또는 사용자 콘텐츠 삭제를 포함하여 본 약관에 따른 귀하의 권리 해지에 대해 귀하에게 어떠한 책임도 지지 않습니다. 본 약관에 따른 귀하의 권리가 해지된 후에도 본 약관의 다음 조항은 계속 효력을 유지합니다: 제2.2조부터 제2.5조까지, 제3조 및 제4조부터 제10조까지.",
+    "src": "machine"
   },
   "Terms of Use": {
     "t": "이용약관",
@@ -1064,12 +1064,12 @@
     "src": "machine"
   },
   "The Elixxir team has put together the following RFPs which the Foundation is publishing as targets for this application program.": {
-    "t": "Elixxir 팀은 재단이 이 응용 프로그램의 대상으로 게시하고 있는 다음 RFP를 작성했습니다.",
-    "src": "trp-machine"
+    "t": "Elixxir 팀은 다음과 같은 RFP를 작성했으며, 재단은 이를 이번 신청 프로그램의 목표 과제로 게시합니다.",
+    "src": "machine"
   },
   "The Foundation generally uses the following disbursement schedule:": {
-    "t": "재단은 일반적으로 다음 지출 일정을 사용합니다.",
-    "src": "trp-machine"
+    "t": "재단은 일반적으로 다음과 같은 지급 일정을 따릅니다:",
+    "src": "machine"
   },
   "The Foundation is looking for both experienced and new developers to build out the unique platform offered by the xx network.": {
     "t": "재단은 xx network가 제공하는 고유한 플랫폼을 함께 구축할 숙련된 개발자와 신규 개발자를 모두 찾고 있습니다.",
@@ -1084,8 +1084,8 @@
     "src": "machine"
   },
   "The Foundation may accept, reject, or publish more questions about the application. If the Foundation publishes questions, the 7 days decision clock will restart once the applicant answers the questions.": {
-    "t": "재단은 신청서에 대한 추가 질문을 수락, 거부 또는 게시할 수 있습니다. 재단이 질문을 게시하는 경우 신청자가 질문에 답변하면 7일 결정 시계가 다시 시작됩니다.",
-    "src": "trp-machine"
+    "t": "재단은 신청서를 승인하거나 거절할 수 있으며, 신청서에 관한 추가 질문을 게시할 수도 있습니다. 재단이 질문을 게시하는 경우, 신청자가 질문에 답변하면 7일간의 결정 기한이 다시 시작됩니다.",
+    "src": "machine"
   },
   "The Foundation reserves the right to change this process at any time.": {
     "t": "재단은 이 프로세스를 언제든지 변경할 수 있는 권리를 보유합니다.",
@@ -1096,20 +1096,20 @@
     "src": "machine"
   },
   "The Foundation supports fundamental cryptographic research in areas critical to driving progress in the performance and useability of decentralized networks, blockchain technology and privacy platforms including supporting discoveries in digital signatures, consensus protocols, mix networks and MPC and smart contract computing.": {
-    "t": "재단은 디지털 서명, 합의 프로토콜, 혼합 네트워크 및 MPC 및 스마트 계약 컴퓨팅의 발견 지원을 포함하여 분산 네트워크, 블록체인 기술 및 개인 정보 보호 플랫폼의 성능 및 사용성을 향상시키는 데 중요한 영역에서 기본적인 암호화 연구를 지원합니다.",
-    "src": "trp-machine"
+    "t": "재단은 디지털 서명, 합의 프로토콜, 믹스 네트워크, MPC 및 스마트 계약 연산 분야의 발견을 지원하는 것을 비롯하여, 탈중앙화 네트워크, 블록체인 기술, 프라이버시 플랫폼의 성능과 사용성을 발전시키는 데 핵심적인 분야의 기초 암호학 연구를 지원합니다.",
+    "src": "machine"
   },
   "The Foundation supports fundamental cryptographic research in areas critical to driving progress in the performance and useability of decentralized…": {
     "t": "재단은 탈중앙화 시스템의 성능과 사용성 향상에 핵심적인 분야에서 기초 암호학 연구를 지원합니다…",
     "src": "machine"
   },
   "The Foundation will make an effort to either post or respond to all applicants within 1 week (7 days) of application submission. The Foundation may inform the applicant of improvements before publishing, giving the applicant the option to improve it. If the applicant wants it published as is, the Foundation will do so with a warning that the posting was against advice. If the applicant revises the application, that will create a new 7 day screening period.": {
-    "t": "재단은 지원서 제출 후 1주일(7일) 이내에 모든 지원서에 게시 또는 회신할 수 있도록 노력할 것입니다. 재단은 게시하기 전에 신청자에게 개선 사항을 알리고 신청자에게 개선 옵션을 제공할 수 있습니다. 신청인이 있는 그대로의 게시를 원할 경우 재단은 해당 게시물이 조언에 위배된다는 경고와 함께 게시할 것입니다. 신청자가 신청서를 수정하면 새로운 7일의 심사 기간이 생성됩니다.",
-    "src": "trp-machine"
+    "t": "재단은 신청서 제출 후 1주(7일) 이내에 모든 신청서를 게시하거나 신청자에게 회신하도록 노력합니다. 재단은 게시 전에 신청자에게 개선 사항을 알려 신청서를 보완할 기회를 줄 수 있습니다. 신청자가 신청서를 그대로 게시하기를 원하는 경우, 재단은 조언에 반하여 게시된 것이라는 경고와 함께 게시합니다. 신청자가 신청서를 수정하면 새로운 7일간의 심사 기간이 시작됩니다.",
+    "src": "machine"
   },
   "The Grant Program is live and are ready to be awarded now.": {
-    "t": "보조금 프로그램은 현재 진행 중이며 지금 수여할 준비가 되어 있습니다.",
-    "src": "trp-machine"
+    "t": "지원금 프로그램이 시작되었으며, 지금 바로 지원금을 지급할 준비가 되어 있습니다.",
+    "src": "machine"
   },
   "The Grants Program is live as of Jan 1, 2024 and grants are ready to be awarded upon.": {
     "t": "지원금 프로그램은 2024년 1월 1일부터 시행되며, 지원금을 지급할 준비가 되어 있습니다.",
@@ -1132,12 +1132,12 @@
     "src": "machine"
   },
   "The goal of this explorer was to provide users with an easy-to-use interface to explore blockchain data and transaction information. We hope this explorer will grow based upon user feedback to better accommodate needs and give greater access to everything users want to be part of the xx network.": {
-    "t": "이 탐색기의 목표는 블록체인 데이터와 거래 정보를 탐색할 수 있는 사용하기 쉬운 인터페이스를 사용자에게 제공하는 것이었습니다. 이 탐색기가 사용자 피드백을 기반으로 성장하여 요구 사항을 더 잘 수용하고 사용자가 xx network의 일부가 되기를 원하는 모든 것에 더 많이 액세스할 수 있기를 바랍니다.",
-    "src": "trp-machine"
+    "t": "이 탐색기의 목표는 사용자가 블록체인 데이터와 거래 정보를 살펴볼 수 있는 사용하기 쉬운 인터페이스를 제공하는 것이었습니다. 앞으로 이 탐색기가 사용자 피드백을 바탕으로 발전하여 요구 사항을 더 잘 반영하고, 사용자가 xx network에 참여하는 데 필요한 모든 것에 더 폭넓게 접근할 수 있게 되기를 바랍니다.",
+    "src": "machine"
   },
   "The mobile app, xx messenger (the “Services”) are copyrighted works belonging to Privategrity Corporation (“Company”, “us”, “our”, and “we”). Certain features of the Services may be subject to additional guidelines, terms, or rules, which will be posted on our website or App (together, the “Sites”) in connection with such features. All such additional terms, guidelines, and rules are incorporated by reference into these Terms.": {
-    "t": "모바일 앱인 xx messenger(이하 \"서비스\")는 Privategrity Corporation(이하 \"회사\", \"당사\", \"당사\" 및 \"당사\")에 속한 저작물입니다. 서비스의 특정 기능에는 해당 기능과 관련하여 당사 웹사이트 또는 앱(총칭하여 \"사이트\")에 게시되는 추가 지침, 조건 또는 규칙이 적용될 수 있습니다. 이러한 모든 추가 조건, 지침 및 규칙은 참조로 본 약관에 통합됩니다.",
-    "src": "trp-machine"
+    "t": "모바일 앱 xx messenger(“서비스”)는 Privategrity Corporation(“회사”, “당사”, “당사의”, “우리”)에 귀속되는 저작물입니다. 서비스의 특정 기능에는 추가 지침, 약관 또는 규칙이 적용될 수 있으며, 이는 해당 기능과 관련하여 당사 웹사이트 또는 앱(총칭하여 “사이트”)에 게시됩니다. 이러한 모든 추가 약관, 지침 및 규칙은 참조를 통해 본 약관에 포함됩니다.",
+    "src": "machine"
   },
   "The mobile app, xx messenger (the “Services”) are copyrighted works belonging to Privategrity Corporation (“Company”, “us”, “our”, and “we”). Certain…": {
     "t": "모바일 앱 xx messenger(“서비스”)는 Privategrity Corporation(“회사”, “당사”, “당사의”, “우리”)에 귀속되는 저작물입니다. 서비스의 특정…",
@@ -1184,8 +1184,8 @@
     "src": "machine"
   },
   "The xx Foundation is dedicated to building a Web3 ecosystem that prioritizes privacy, security and transparency.": {
-    "t": "xx Foundation은 개인 정보 보호, 보안 및 투명성을 우선시하는 Web3 생태계 구축에 전념하고 있습니다.",
-    "src": "trp-machine"
+    "t": "xx Foundation은 프라이버시, 보안, 투명성을 우선시하는 Web3 생태계 구축에 전념하고 있습니다.",
+    "src": "machine"
   },
   "The xx Foundation is excited to announce that it is Re launching it's grants initiative to jumpstart the construction of privacy protecting dApps using the xxDK and incentivize fundamental research on the xx network.…": {
     "t": "xx Foundation은 xxDK를 활용한 프라이버시 보호 dApp 구축을 촉진하고 xx network에 관한 기초 연구를 장려하기 위해 지원금 이니셔티브를 재개한다는 소식을 기쁘게 전합니다.…",
@@ -1236,32 +1236,32 @@
     "src": "machine"
   },
   "The xx network ecosystem maintains a transparent on-chain governance model where the community votes on all changes to the technology and network. The Foundation will expand and build new resources that make it easier and more accessible for xx network community members to participate in this vital process. We are building a community where everyone has a voice.": {
-    "t": "xx network 생태계는 커뮤니티가 기술 및 네트워크의 모든 변경 사항에 대해 투표하는 투명한 온체인 거버넌스 모델을 유지합니다. 재단은 xx network 커뮤니티 구성원이 이 중요한 프로세스에 더 쉽고 쉽게 접근할 수 있도록 하는 새로운 리소스를 확장하고 구축할 것입니다. 우리는 모두가 목소리를 내는 커뮤니티를 만들고 있습니다.",
-    "src": "trp-machine"
+    "t": "xx network 생태계는 커뮤니티가 기술과 네트워크의 모든 변경 사항에 투표하는 투명한 온체인 거버넌스 모델을 유지합니다. 재단은 xx network 커뮤니티 구성원이 이 중요한 과정에 더 쉽게 참여할 수 있도록 새로운 리소스를 확충하고 구축할 것입니다. 우리는 모두가 목소리를 낼 수 있는 커뮤니티를 만들고 있습니다.",
+    "src": "machine"
   },
   "The xx network is backed by a community of privacy-conscious, talented and passionate individuals from around the world. The xx Foundation supports the network through physical and virtual events, competitions, meetups, hackathons, and partnerships.": {
     "t": "xx network는 프라이버시를 중시하는 재능 있고 열정적인 전 세계 사람들로 이루어진 커뮤니티가 뒷받침하고 있습니다. xx Foundation은 오프라인 및 온라인 이벤트, 대회, 밋업, 해커톤, 파트너십을 통해 네트워크를 지원합니다.",
     "src": "machine"
   },
   "There may be KYC/AML and residence requirements for reception of grants. Requirements are subject to change without notice.": {
-    "t": "보조금 수령을 위한 KYC/AML 및 거주 요건이 있을 수 있습니다. 요구 사항은 예고 없이 변경될 수 있습니다.",
-    "src": "trp-machine"
+    "t": "지원금 수령을 위한 KYC/AML 및 거주 요건이 있을 수 있습니다. 요건은 예고 없이 변경될 수 있습니다.",
+    "src": "machine"
   },
   "These Terms of Use (these “Terms”) set forth the legally binding terms and conditions that govern your use of the Services. By accessing or using the Services, you are accepting these Terms (on behalf of yourself or the entity that you represent), and you represent and warrant that you have the right, authority, and capacity to enter into these Terms (on behalf of yourself or the entity that you represent). You may not access or use the Services or accept the Terms if you are not at least 18 years old. If you do not agree with all of the provisions of these Terms, and are not at least 18 years old, do not access and/or use the Services.": {
-    "t": "본 이용약관(이하 “약관”)은 귀하의 서비스 사용에 적용되는 법적 구속력이 있는 이용약관을 명시합니다. 서비스에 액세스하거나 서비스를 사용함으로써 귀하는 본 약관에 동의하게 되며(귀하 자신 또는 귀하가 대표하는 법인을 대신하여) 귀하가 본 약관을 체결할 권리, 권한 및 능력이 있음을 진술하고 보증합니다(귀하를 대신하여 또는 귀하가 대표하는 법인). 18세 이상이 아닌 경우 서비스에 액세스하거나 서비스를 사용하거나 약관에 동의할 수 없습니다. 본 약관의 모든 조항에 동의하지 않고 18세 미만인 경우 서비스에 액세스 및/또는 사용하지 마십시오.",
-    "src": "trp-machine"
+    "t": "본 이용약관(이하 “본 약관”)은 귀하의 서비스 사용에 적용되는 법적 구속력이 있는 조건을 규정합니다. 서비스에 접근하거나 서비스를 사용함으로써 귀하는 (귀하 본인 또는 귀하가 대표하는 법인을 대신하여) 본 약관을 수락하는 것이며, (귀하 본인 또는 귀하가 대표하는 법인을 대신하여) 본 약관을 체결할 권리, 권한 및 능력이 있음을 진술하고 보증합니다. 귀하가 18세 이상이 아닌 경우 서비스에 접근하거나 서비스를 사용하거나 본 약관을 수락할 수 없습니다. 귀하가 본 약관의 모든 조항에 동의하지 않고 18세 이상이 아닌 경우, 서비스에 접근 및/또는 서비스를 사용하지 마십시오.",
+    "src": "machine"
   },
   "These Terms of Use (these “Terms”) set forth the legally binding terms and conditions that govern your use of the Services. By accessing or using the Services, you are accepting these Terms (on behalf of yourself or the entity that you represent), and you represent and warrant that you have the right, authority, and capacity to enter into these Terms (on behalf of yourself or the entity that you represent). you may not access or use the Services or accept the Terms if you are not at least 18 years old. If you do not agree with all of the provisions of these Terms, do not access and/or use the Services.": {
-    "t": "본 이용약관(이하 “약관”)은 귀하의 서비스 사용에 적용되는 법적 구속력이 있는 이용약관을 명시합니다. 서비스에 액세스하거나 사용함으로써 귀하는 본 약관에 동의하는 것이며(귀하 또는 귀하가 대표하는 법인을 대신하여) 귀하는 귀하가 본 약관을 체결할 권리, 권한 및 능력이 있음을 진술하고 보증합니다(귀하를 대신하여 또는 귀하가 대표하는 법인). 18세 이상인 경우 서비스에 액세스하거나 서비스를 사용하거나 약관에 동의할 수 없습니다. 본 약관의 모든 조항에 동의하지 않는 경우 서비스에 액세스 및/또는 사용하지 마십시오.",
-    "src": "trp-machine"
+    "t": "본 이용약관(이하 “본 약관”)은 귀하의 서비스 사용에 적용되는 법적 구속력이 있는 조건을 규정합니다. 서비스에 접근하거나 서비스를 사용함으로써 귀하는 (귀하 본인 또는 귀하가 대표하는 법인을 대신하여) 본 약관을 수락하는 것이며, (귀하 본인 또는 귀하가 대표하는 법인을 대신하여) 본 약관을 체결할 권리, 권한 및 능력이 있음을 진술하고 보증합니다. 귀하가 18세 이상이 아닌 경우 서비스에 접근하거나 서비스를 사용하거나 본 약관을 수락할 수 없습니다. 본 약관의 모든 조항에 동의하지 않는 경우 서비스에 접근 및/또는 서비스를 사용하지 마십시오.",
+    "src": "machine"
   },
   "Third-Party Links & Ads; Other Users": {
     "t": "제삼자 링크 및 광고; 다른 사용자",
     "src": "machine"
   },
   "This Privacy Policy (this “Policy”) describes how Privategrity Corporation and its related companies and affiliates (collectively, the “Company”, “Privategrity”, “us”, “our” and “we”) collect, use, and share your personal information when you visit or interact with the xx messenger app or any other websites, content, APIs, or mobile applications we own or operate (collectively, the “App”). This Policy also applies to any of our other websites that post this Policy. By using the App including by submitting personal information to us through our App, you agree that you have read, understood, and accept all of the terms of this Policy.": {
-    "t": "이 개인 정보 보호 정책(이 \"정책\")은 Privategrity Corporation 및 관련 회사 및 계열사(총칭하여 \"회사\", \"Privategrity\", \"저희\", \"저희\" 및 \"당사\")가 귀하의 정보를 수집, 사용 및 공유하는 방법을 설명합니다. 귀하가 xx messenger 앱 또는 당사가 소유하거나 운영하는 다른 웹사이트, 콘텐츠, API 또는 모바일 애플리케이션(총칭하여 \"앱\")을 방문하거나 상호작용할 때의 개인 정보. 이 정책은 이 정책을 게시하는 당사의 다른 웹사이트에도 적용됩니다. 앱을 통해 개인 정보를 제출하는 것을 포함하여 앱을 사용함으로써 귀하는 본 정책의 모든 조건을 읽고 이해하고 수락하는 데 동의하는 것입니다.",
-    "src": "trp-machine"
+    "t": "본 개인정보 처리방침(“본 방침”)은 Privategrity Corporation 및 그 관련 회사와 계열사(총칭하여 “회사”, “Privategrity”, “당사”, “당사의”, “우리”)가 귀하가 xx messenger 앱 또는 당사가 소유하거나 운영하는 기타 웹사이트, 콘텐츠, API 또는 모바일 애플리케이션(총칭하여 “앱”)을 방문하거나 이와 상호작용할 때 귀하의 개인정보를 수집, 이용 및 공유하는 방법을 설명합니다. 본 방침은 본 방침을 게시하는 당사의 다른 웹사이트에도 적용됩니다. 당사 앱을 통해 당사에 개인정보를 제출하는 것을 포함하여 앱을 사용함으로써, 귀하는 본 방침의 모든 조건을 읽고 이해했으며 이를 수락함에 동의합니다.",
+    "src": "machine"
   },
   "This Privacy Policy is an integral part of the App's Terms of Use.": {
     "t": "본 개인정보 처리방침은 본 앱 이용약관의 필수적인 부분입니다.",
@@ -1308,12 +1308,12 @@
     "src": "machine"
   },
   "Unless otherwise noted, all terms not specifically defined in this Policy have the meaning assigned to them in our Terms of Use. This Policy forms part of the Terms of Use.": {
-    "t": "달리 명시되지 않는 한, 이 정책에 구체적으로 정의되지 않은 모든 용어는 사용 약관에서 할당된 의미를 가집니다. 이 정책은 사용 약관의 일부를 구성합니다.",
-    "src": "trp-machine"
+    "t": "달리 명시되지 않는 한, 본 방침에서 구체적으로 정의되지 않은 모든 용어는 당사 이용약관에서 부여된 의미를 가집니다. 본 방침은 이용약관의 일부를 구성합니다.",
+    "src": "machine"
   },
   "Use the official web-based wallet app to create quantum-ready wallets, stake your xx coins, and vote on network issues.": {
-    "t": "공식 웹 기반 지갑 앱을 사용하여 양자 준비 지갑을 만들고, xx coin를 스테이킹하고, 네트워크 문제에 투표하십시오.",
-    "src": "trp-machine"
+    "t": "공식 웹 기반 지갑 앱을 사용하여 양자 대비 지갑을 만들고, xx coin을 스테이킹하고, 네트워크 안건에 투표하십시오.",
+    "src": "machine"
   },
   "User Content": {
     "t": "사용자 콘텐츠",
@@ -1328,8 +1328,8 @@
     "src": "trp-machine"
   },
   "Votexx (Submitted, waiting for potential acceptance) [w/ many academic powerhouse names]": {
-    "t": "Votexx(제출됨, 잠재적 승인 대기 중) [많은 학문적 권위자 이름 포함]",
-    "src": "trp-machine"
+    "t": "Votexx(제출 완료, 채택 여부 대기 중) [다수의 저명한 학계 연구자 참여]",
+    "src": "machine"
   },
   "W-OTS(+) Up my Sleeve [w/ IOHK/Cardano]": {
     "t": "W-OTS(+) Up my Sleeve [IOHK/Cardano 공동 연구]",
@@ -1352,16 +1352,16 @@
     "src": "trp-machine"
   },
   "We assume that all visitors and/or users of the App have carefully read this document and, by using the App, you agree to its contents. If someone does not agree with this Privacy Policy, they should refrain from using the App.": {
-    "t": "우리는 앱의 모든 방문자 및/또는 사용자가 이 문서를 주의 깊게 읽었고 앱을 사용함으로써 해당 내용에 동의한다고 가정합니다. 누군가가 이 개인 정보 보호 정책에 동의하지 않으면 앱 사용을 삼가해야 합니다.",
-    "src": "trp-machine"
+    "t": "당사는 앱의 모든 방문자 및/또는 사용자가 이 문서를 주의 깊게 읽었다고 간주하며, 귀하는 앱을 사용함으로써 그 내용에 동의하는 것입니다. 본 개인정보 처리방침에 동의하지 않는 사람은 앱 사용을 삼가야 합니다.",
+    "src": "machine"
   },
   "We automatically collect certain information about your device when you use the App, including information about your time zone.": {
     "t": "당사는 귀하가 앱을 사용할 때 시간대에 대한 정보를 포함하여 귀하의 장치에 대한 특정 정보를 자동으로 수집합니다.",
     "src": "trp-machine"
   },
   "We get information about you in a range of ways and this includes personal information:": {
-    "t": "당사는 다양한 방법으로 귀하에 대한 정보를 얻으며 여기에는 개인 정보가 포함됩니다.",
-    "src": "trp-machine"
+    "t": "당사는 다양한 방법으로 귀하에 관한 정보를 얻으며, 여기에는 개인정보가 포함됩니다:",
+    "src": "machine"
   },
   "We may get information about you from other sources. We may add this to information we get from this App. We also receive information about you from Twilio, and potentially other third party services we partner with, to verify and authenticate your identity as required by applicable law.": {
     "t": "당사는 다른 출처로부터 귀하에 관한 정보를 얻을 수 있습니다. 당사는 이를 본 앱에서 얻은 정보에 추가할 수 있습니다. 또한 당사는 관련 법률에서 요구하는 바에 따라 귀하의 신원을 확인하고 인증하기 위해 Twilio 및 당사와 제휴한 기타 제삼자 서비스로부터 귀하에 관한 정보를 받습니다.",
@@ -1376,84 +1376,84 @@
     "src": "trp-machine"
   },
   "We may share information to protect the rights and property of the Company, our agents, customers, and others. This includes enforcing our agreements, policies, this Policy and Terms of Use.": {
-    "t": "우리는 회사, 대리인, 고객 및 타인의 권리와 재산을 보호하기 위해 정보를 공유할 수 있습니다. 여기에는 당사의 계약, 정책, 본 정책 및 이용 약관의 시행이 포함됩니다.",
-    "src": "trp-machine"
+    "t": "당사는 회사, 당사의 대리인, 고객 및 기타 사람의 권리와 재산을 보호하기 위해 정보를 공유할 수 있습니다. 여기에는 당사의 계약, 정책, 본 방침 및 이용약관의 집행이 포함됩니다.",
+    "src": "machine"
   },
   "We may share information to respond to law enforcement, officials, regulatory agencies and other lawful requests, subpoenas and legal processes.": {
-    "t": "우리는 법 집행 기관, 공무원, 규제 기관 및 기타 합법적인 요청, 소환장 및 법적 절차에 대응하기 위해 정보를 공유할 수 있습니다.",
-    "src": "trp-machine"
+    "t": "당사는 법 집행 기관, 공무원, 규제 기관의 요청 및 기타 적법한 요청, 소환장 및 법적 절차에 대응하기 위해 정보를 공유할 수 있습니다.",
+    "src": "machine"
   },
   "We may share personal information as follows:": {
-    "t": "당사는 다음과 같이 개인 정보를 공유할 수 있습니다.",
-    "src": "trp-machine"
+    "t": "당사는 다음과 같이 개인정보를 공유할 수 있습니다:",
+    "src": "machine"
   },
   "We may share personal information for legal, protection, compliance and safety purposes.": {
-    "t": "법적, 보호, 규정 준수 및 안전을 위해 개인 정보를 공유할 수 있습니다.",
-    "src": "trp-machine"
+    "t": "당사는 법률, 보호, 규정 준수 및 안전상의 목적으로 개인정보를 공유할 수 있습니다.",
+    "src": "machine"
   },
   "We may share personal information when we do a business deal, or negotiate a business deal, involving the sale or transfer of all or a part of our business or assets. These deals can include any merger, financing, acquisition, or bankruptcy transaction or proceeding.": {
-    "t": "우리는 사업 또는 자산의 전부 또는 일부를 매각 또는 양도하는 사업 거래를 하거나 사업 거래를 협상할 때 개인 정보를 공유할 수 있습니다. 이러한 거래에는 합병, 자금 조달, 인수 또는 파산 거래 또는 절차가 포함될 수 있습니다.",
-    "src": "trp-machine"
+    "t": "당사는 당사 사업 또는 자산의 전부 또는 일부의 매각 또는 양도와 관련된 사업 거래를 하거나 협상할 때 개인정보를 공유할 수 있습니다. 이러한 거래에는 합병, 자금 조달, 인수 또는 파산 관련 거래나 절차가 포함될 수 있습니다.",
+    "src": "machine"
   },
   "We may share personal information with your express consent.": {
-    "t": "당사는 귀하의 명시적인 동의하에 개인 정보를 공유할 수 있습니다.",
-    "src": "trp-machine"
+    "t": "당사는 귀하의 명시적인 동의를 받아 개인정보를 공유할 수 있습니다.",
+    "src": "machine"
   },
   "We may share your information with our corporate affiliates (i.e., our related companies) which assist in providing the App.": {
     "t": "당사는 앱 제공을 지원하는 당사 계열사(즉, 당사 관련 회사)와 귀하의 정보를 공유할 수 있습니다.",
     "src": "trp-machine"
   },
   "We may update this Policy from time to time at our sole discretion. We may update the Policy for a variety of reasons. For instance, we may update the Policy in order to reflect changes to our practices or for other operational, legal or regulatory reasons. If we make any substantial changes, we may notify you by sending you an e-mail to the last e-mail address you provided to us (if any), and/or by prominently posting notice of the changes on our App. You are responsible for providing us with your most current e-mail address or other contact information. In the event that the last e-mail address that you have provided us is not valid, or for any reason is not capable of delivering to you the notice described above, our dispatch of the e-mail containing such notice will nonetheless constitute effective notice of the changes described in the notice. Continued use of our App and any related services following notice of such changes shall indicate your acknowledgement of such changes and agreement to be bound by the terms and conditions of such changes.": {
-    "t": "당사는 단독 재량에 따라 이 정책을 수시로 업데이트할 수 있습니다. 당사는 다양한 이유로 정책을 업데이트할 수 있습니다. 예를 들어, 우리는 관행의 변경 사항을 반영하기 위해 또는 기타 운영, 법적 또는 규제상의 이유로 정책을 업데이트할 수 있습니다. 상당한 변경 사항이 있는 경우 귀하가 당사에 제공한 마지막 이메일 주소(있는 경우)로 이메일을 보내거나 당사 앱에 변경 사항을 눈에 띄게 게시하여 통지할 수 있습니다. 귀하는 최신 이메일 주소 또는 기타 연락처 정보를 제공할 책임이 있습니다. 귀하가 당사에 제공한 마지막 이메일 주소가 유효하지 않거나 어떤 이유로든 위에 설명된 통지를 귀하에게 전달할 수 없는 경우에도 그러한 통지가 포함된 이메일 발송은 유효한 통지를 구성합니다. 통지에 설명된 변경 사항. 이러한 변경 사항을 통지한 후 당사 앱 및 관련 서비스를 계속 사용하면 해당 변경 사항을 인정하고 해당 변경 사항의 이용 약관에 구속된다는 동의를 나타냅니다.",
-    "src": "trp-machine"
+    "t": "당사는 당사의 단독 재량에 따라 수시로 본 방침을 업데이트할 수 있습니다. 당사는 다양한 이유로 본 방침을 업데이트할 수 있습니다. 예를 들어, 당사는 당사 관행의 변경 사항을 반영하거나 기타 운영상, 법률상 또는 규제상의 이유로 본 방침을 업데이트할 수 있습니다. 중대한 변경을 하는 경우, 당사는 귀하가 당사에 마지막으로 제공한 이메일 주소(있는 경우)로 이메일을 보내는 방법 및/또는 당사 앱에 변경 사항에 대한 공지를 눈에 띄게 게시하는 방법으로 귀하에게 알릴 수 있습니다. 귀하는 당사에 최신 이메일 주소 또는 기타 연락처 정보를 제공할 책임이 있습니다. 귀하가 당사에 마지막으로 제공한 이메일 주소가 유효하지 않거나 어떤 이유로든 위에 설명된 통지를 귀하에게 전달할 수 없는 경우에도, 해당 통지가 포함된 이메일을 당사가 발송한 것은 통지에 설명된 변경 사항에 대한 유효한 통지가 됩니다. 이러한 변경 사항에 대한 통지 이후 당사 앱 및 관련 서비스를 계속 사용하는 것은 귀하가 해당 변경 사항을 인지하고 해당 변경 사항의 조건에 구속되는 데 동의함을 의미합니다.",
+    "src": "machine"
   },
   "We may use your personal information to conduct security investigations and risk assessments.": {
-    "t": "당사는 보안 조사 및 위험 평가를 수행하기 위해 귀하의 개인 정보를 사용할 수 있습니다.",
-    "src": "trp-machine"
+    "t": "당사는 보안 조사 및 위험 평가를 수행하기 위해 귀하의 개인정보를 이용할 수 있습니다.",
+    "src": "machine"
   },
   "We may use your personal information to operate, maintain, and improve the App, products, and our services.": {
-    "t": "당사는 앱, 제품 및 서비스를 운영, 유지 관리 및 개선하기 위해 귀하의 개인 정보를 사용할 수 있습니다.",
-    "src": "trp-machine"
+    "t": "당사는 앱, 제품 및 당사 서비스를 운영, 유지 및 개선하기 위해 귀하의 개인정보를 이용할 수 있습니다.",
+    "src": "machine"
   },
   "We may use your personal information to protect, investigate, and deter against fraudulent, unauthorized, or illegal activity or money laundering.": {
-    "t": "당사는 사기, 무단 또는 불법 활동이나 자금 세탁을 보호, 조사 및 방지하기 위해 귀하의 개인 정보를 사용할 수 있습니다.",
-    "src": "trp-machine"
+    "t": "당사는 사기, 무단 또는 불법 활동이나 자금 세탁으로부터 보호하고, 이를 조사하고 억제하기 위해 귀하의 개인정보를 이용할 수 있습니다.",
+    "src": "machine"
   },
   "We may use your personal information to respond to and provide customer service.": {
-    "t": "당사는 고객 서비스에 응답하고 제공하기 위해 귀하의 개인 정보를 사용할 수 있습니다.",
-    "src": "trp-machine"
+    "t": "당사는 고객 문의에 응답하고 고객 서비스를 제공하기 위해 귀하의 개인정보를 이용할 수 있습니다.",
+    "src": "machine"
   },
   "We may use your personal information to send information including confirmations, invoices, technical notices, updates, security alerts, and support and administrative messages.": {
-    "t": "당사는 확인, 송장, 기술 고지, 업데이트, 보안 경고, 지원 및 관리 메시지를 포함한 정보를 전송하기 위해 귀하의 개인 정보를 사용할 수 있습니다.",
-    "src": "trp-machine"
+    "t": "당사는 확인 메시지, 청구서, 기술 공지, 업데이트, 보안 경고, 지원 및 관리 메시지를 포함한 정보를 보내기 위해 귀하의 개인정보를 이용할 수 있습니다.",
+    "src": "machine"
   },
   "We take your privacy very seriously and work hard to protect the Company and you from unauthorized access to or unauthorized alteration, disclosure, or destruction of information we collect and store. Your personal information will be stored in salted hashes on a series of servers which have implemented industry standard security measures to prevent accidental or unlawful destruction, loss, alteration, unauthorized disclosure and/or access. We encrypt App data using TLS encryption technology and/or the xx anonymous communications network. All traffic on the App is forced to use TLS and/or the xx anonymous communications network. We review all information practices on a regular basis, and we restrict access to information on a need-to-know basis for all employees and other Company service providers who are subject to confidentiality obligations and are subject to termination or disciplinary action, including legal action, should such employees or service providers breach these obligations. By submitting to us personal information, you give your express consent to the transfer and storage of your personal information as described in this Policy.": {
-    "t": "우리는 귀하의 개인 정보를 매우 중요하게 생각하며 당사가 수집 및 저장하는 정보에 대한 무단 액세스 또는 무단 변경, 공개 또는 파괴로부터 회사와 귀하를 보호하기 위해 열심히 노력합니다. 귀하의 개인 정보는 우발적이거나 불법적인 파괴, 손실, 변경, 무단 공개 및/또는 액세스를 방지하기 위해 업계 표준 보안 조치를 구현한 일련의 서버에 솔티드 해시로 저장됩니다. 우리는 TLS 암호화 기술 및/또는 xx 익명 통신 네트워크를 사용하여 앱 데이터를 암호화합니다. 앱의 모든 트래픽은 TLS 및/또는 xx 익명 통신 네트워크를 사용해야 합니다. 우리는 모든 정보 관행을 정기적으로 검토하고 기밀 유지 의무가 있고 법적 조치를 포함한 해고 또는 징계 조치를 받을 수 있는 모든 직원 및 기타 회사 서비스 제공업체에 대해 알아야 할 정보에 대한 액세스를 제한합니다. , 그러한 직원이나 서비스 제공자가 이러한 의무를 위반하는 경우. 당사에 개인 정보를 제출함으로써 귀하는 이 정책에 설명된 대로 귀하의 개인 정보 전송 및 저장에 명시적으로 동의하는 것입니다.",
-    "src": "trp-machine"
+    "t": "당사는 귀하의 프라이버시를 매우 중요하게 생각하며, 당사가 수집하고 저장하는 정보에 대한 무단 접근 또는 무단 변경, 공개나 파기로부터 회사와 귀하를 보호하기 위해 최선을 다합니다. 귀하의 개인정보는 우발적이거나 불법적인 파기, 손실, 변경, 무단 공개 및/또는 접근을 방지하기 위해 업계 표준 보안 조치를 시행한 일련의 서버에 솔트가 적용된 해시 형태로 저장됩니다. 당사는 TLS 암호화 기술 및/또는 xx 익명 통신 네트워크를 사용하여 앱 데이터를 암호화합니다. 앱의 모든 트래픽은 TLS 및/또는 xx 익명 통신 네트워크를 사용하도록 강제됩니다. 당사는 모든 정보 처리 관행을 정기적으로 검토하며, 기밀 유지 의무를 지고 이를 위반할 경우 법적 조치를 포함한 해고 또는 징계 조치의 대상이 되는 모든 직원 및 기타 회사 서비스 제공업체에 대해 업무상 알아야 할 필요가 있는 경우에만 정보에 접근할 수 있도록 제한합니다. 당사에 개인정보를 제출함으로써 귀하는 본 방침에 설명된 대로 귀하의 개인정보가 이전되고 저장되는 것에 명시적으로 동의합니다.",
+    "src": "machine"
   },
   "We think this explorer will be a valuable asset to both new and old xxers and will help bring the xx network into the next phase!": {
-    "t": "우리는 이 탐색기가 신규 및 기존 xxers 모두에게 귀중한 자산이 될 것이며 xx network를 다음 단계로 가져오는 데 도움이 될 것이라고 생각합니다!",
-    "src": "trp-machine"
+    "t": "우리는 이 탐색기가 신규 및 기존 xxers 모두에게 귀중한 자산이 되고, xx network를 다음 단계로 이끄는 데 도움이 될 것이라고 생각합니다!",
+    "src": "machine"
   },
   "We use the personal information that we collect generally to fulfill the purpose for which it was provided. We have set out below a description of the ways we plan to use your personal information. We note that unless otherwise stated, we rely on the legal basis of legitimate interest to process your personal information:": {
-    "t": "당사는 일반적으로 수집한 개인 정보를 제공된 목적을 달성하기 위해 사용합니다. 당사는 귀하의 개인 정보를 사용할 계획에 대한 설명을 아래에 제시했습니다. 달리 명시되지 않는 한 당사는 귀하의 개인 정보를 처리하기 위해 정당한 이익의 법적 근거에 의존합니다.",
-    "src": "trp-machine"
+    "t": "당사는 일반적으로 수집한 개인정보를 그것이 제공된 목적을 달성하기 위해 이용합니다. 당사가 귀하의 개인정보를 이용하고자 하는 방법은 아래에 설명되어 있습니다. 달리 명시되지 않는 한, 당사는 정당한 이익이라는 법적 근거에 따라 귀하의 개인정보를 처리합니다:",
+    "src": "machine"
   },
   "We use your personal information as described in the “Sharing Your Personal Information” section below.": {
-    "t": "당사는 아래 \"귀하의 개인 정보 공유\" 섹션에 설명된 대로 귀하의 개인 정보를 사용합니다.",
-    "src": "trp-machine"
+    "t": "당사는 아래 “개인정보의 공유” 항목에 설명된 대로 귀하의 개인정보를 이용합니다.",
+    "src": "machine"
   },
   "We welcome you to use your creativity to explore new ideas that utilize the xx network. Find out more details about how to apply for xx-Grants <1>here</1>.": {
     "t": "창의력을 발휘하여 xx network를 활용하는 새로운 아이디어를 탐구해 보시기 바랍니다. xx-Grants 신청 방법에 대한 자세한 내용은 <1>여기</1>에서 확인하십시오.",
     "src": "machine"
   },
   "We will accept .doc, .docx, .rtf, and .pdf files.": {
-    "t": ".doc, .docx, .rtf 및 .pdf 파일을 허용합니다.",
-    "src": "trp-machine"
+    "t": ".doc, .docx, .rtf, .pdf 파일을 접수합니다.",
+    "src": "machine"
   },
   "We will only retain your personal information for as long as is reasonably required for you to use the App and our services (and in the event you have created an account with us, until you close such account), unless a longer retention period is required by law.": {
-    "t": "더 긴 보관 기간이 필요하지 않는 한, 당사는 귀하가 앱 및 당사 서비스를 사용하는 데 합당하게 필요한 기간 동안만(귀하가 당사 계정을 생성한 경우 해당 계정을 폐쇄할 때까지) 귀하의 개인 정보를 보유할 것입니다. 법으로.",
-    "src": "trp-machine"
+    "t": "법률에 의해 더 긴 보관 기간이 요구되지 않는 한, 당사는 귀하가 앱 및 당사 서비스를 이용하는 데 합리적으로 필요한 기간 동안만(귀하가 당사에 계정을 생성한 경우에는 해당 계정을 해지할 때까지) 귀하의 개인정보를 보관합니다.",
+    "src": "machine"
   },
   "We're thrilled to announce that the xx Foundation is now offering a total of 20,000,000xx for the grants program cap with up to 2,000,000xx potential for a single grant project!": {
     "t": "xx Foundation이 이제 지원금 프로그램 한도로 총 20,000,000xx를 제공하며, 단일 지원금 프로젝트당 최대 2,000,000xx를 지원할 수 있게 되었음을 알리게 되어 매우 기쁩니다!",
@@ -1504,8 +1504,8 @@
     "src": "machine"
   },
   "Working with you to build a more secure future": {
-    "t": "보다 안전한 미래를 구축하기 위해 귀하와 협력",
-    "src": "trp-machine"
+    "t": "더 안전한 미래를 만들기 위해 여러분과 함께합니다",
+    "src": "machine"
   },
   "XX Foundation Approves the Grant and Commencement of XX EVM Bridge Development": {
     "t": "XX Foundation, XX EVM Bridge 개발 지원금 승인 및 개발 착수",
@@ -1524,20 +1524,20 @@
     "src": "machine"
   },
   "You can also contact us to update or correct any inaccuracies in your personal information.": {
-    "t": "또한 당사에 연락하여 개인 정보의 부정확성을 업데이트하거나 수정할 수 있습니다.",
-    "src": "trp-machine"
+    "t": "또한 당사에 연락하여 귀하의 개인정보를 업데이트하거나 부정확한 내용을 정정할 수 있습니다.",
+    "src": "machine"
   },
   "You can help build the xxnetwork while doing what you love.": {
     "t": "좋아하는 일을 하면서 xxnetwork 구축에 기여할 수 있습니다.",
     "src": "machine"
   },
   "You have the right to access personal information we hold about you and to ask that your personal information be corrected, updated, or deleted. In accordance with applicable laws, you may send requests about personal information to our Contact Information below regarding the following:": {
-    "t": "귀하는 당사가 보유하고 있는 귀하의 개인 정보에 액세스하고 귀하의 개인 정보를 수정, 업데이트 또는 삭제하도록 요청할 권리가 있습니다. 관련 법률에 따라 다음과 관련하여 아래 연락처 정보로 개인 정보에 대한 요청을 보낼 수 있습니다.",
-    "src": "trp-machine"
+    "t": "귀하는 당사가 보유한 귀하의 개인정보에 접근하고 귀하의 개인정보를 정정, 업데이트 또는 삭제하도록 요청할 권리가 있습니다. 관련 법률에 따라 귀하는 다음 사항에 관한 개인정보 요청을 아래의 당사 연락처로 보낼 수 있습니다:",
+    "src": "machine"
   },
   "You may access the information we hold about you at any time by contacting us directly.": {
-    "t": "귀하는 당사에 직접 연락하여 당사가 보유하고 있는 귀하에 대한 정보에 언제든지 액세스할 수 있습니다.",
-    "src": "trp-machine"
+    "t": "귀하는 당사에 직접 연락하여 언제든지 당사가 보유한 귀하에 관한 정보에 접근할 수 있습니다.",
+    "src": "machine"
   },
   "Your Rights.": {
     "t": "귀하의 권리.",
@@ -1552,12 +1552,12 @@
     "src": "machine"
   },
   "a statement that the information in the notification is accurate, and under penalty of perjury, that you are either the owner of the copyright that has allegedly been infringed or that you are authorized to act on behalf of the copyright owner.": {
-    "t": "통지서의 정보가 정확하고 위증 시 처벌을 받는다는 조건 하에 귀하가 침해된 것으로 의심되는 저작권의 소유자이거나 귀하가 저작권 소유자를 대리할 권한이 있다는 진술.",
-    "src": "trp-machine"
+    "t": "통지서의 정보가 정확하다는 진술, 그리고 위증 시 처벌을 받을 것을 전제로 귀하가 침해되었다고 주장되는 저작권의 소유자이거나 저작권 소유자를 대리할 권한이 있다는 진술.",
+    "src": "machine"
   },
   "a statement that you have a good faith belief that use of the objectionable material is not authorized by the copyright owner, its agent, or under the law; and": {
-    "t": "불쾌감을 주는 자료의 사용이 저작권 소유자, 그 대리인 또는 법에 따라 승인되지 않았다는 선의의 믿음이 있다는 진술 그리고",
-    "src": "trp-machine"
+    "t": "이의가 제기된 자료의 사용이 저작권 소유자나 그 대리인 또는 법률에 의해 허락되지 않았다고 선의로 믿는다는 진술, 그리고",
+    "src": "machine"
   },
   "cMixx Plus Efficient, Continuous Queryable Re-encrypted codes": {
     "t": "cMixx Plus 효율적이고 지속적으로 조회 가능한 재암호화 코드",
@@ -1576,8 +1576,8 @@
     "src": "trp-machine"
   },
   "identification of the material on our services that you claim is infringing and that you request us to remove;": {
-    "t": "귀하가 침해한다고 주장하고 제거를 요청한 당사 서비스의 자료 식별,",
-    "src": "trp-machine"
+    "t": "귀하가 침해물이라고 주장하며 당사에 삭제를 요청하는 당사 서비스상 자료의 식별,",
+    "src": "machine"
   },
   "is a registered Cayman foundation company formed in April 2022.": {
     "t": "2022년 4월에 설립되어 케이맨 제도에 등록된 재단 회사입니다.",

@@ -92,3 +92,9 @@ test('a name must stay a whole word: a longer word that contains it does not cou
   expect(check('cMixx is the mixnet', 'cMixx ist das Mixnet')).toEqual([]);
   expect(check('xx coin holders can stake', 'Inhaber von xx coins können staken')).toEqual([]);
 });
+
+test('a word mixing Latin and Cyrillic letters (a look-alike х in xx) is refused', () => {
+  expect(check('Join the xx network', 'Присоединяйтесь к xх network', 'ru')).toContain('mixed scripts in "xх"');
+  expect(check('Join the xx network', 'Присоединяйтесь к xx network', 'ru')).toEqual([]);
+  expect(check('Run a cMixx server', 'Запустите cMixx-сервер', 'ru')).toEqual([]);
+});

@@ -1,19 +1,19 @@
 {
   "(a) Applicability of Arbitration Agreement. All claims and disputes (excluding claims for injunctive or other equitable relief as set forth below) in connection with the Terms or the use of the Services provided by the Company that cannot be resolved informally or in small claims court shall be resolved by binding arbitration on an individual basis under the terms of this Arbitration Agreement. Unless otherwise agreed to, all arbitration proceedings shall be held in English. This Arbitration Agreement applies to you and the Company, and to any subsidiaries, affiliates, agents, employees, predecessors in interest, successors, and assigns, as well as all authorized or unauthorized users or beneficiaries of services or goods provided under the Terms.": {
-    "t": "(a) 중재 합의의 적용. 비공식적으로 또는 소액 청구 법원에서 해결할 수 없는 본 약관 또는 회사가 제공하는 서비스의 사용과 관련된 모든 청구 및 분쟁(아래에 명시된 금지 명령 또는 기타 형평법적 구제에 대한 청구 제외)은 구속력 있는 중재에 의해 해결됩니다. 이 중재 계약 조건에 따른 개별 기준. 달리 합의하지 않는 한 모든 중재 절차는 영어로 진행됩니다. 이 중재 계약은 귀하와 회사, 모든 자회사, 계열사, 대리인, 직원, 이해 관계의 전임자, 승계인 및 양수인뿐만 아니라 본 약관에 따라 제공되는 서비스 또는 상품의 승인되거나 승인되지 않은 모든 사용자 또는 수혜자에게 적용됩니다.",
-    "src": "trp-machine"
+    "t": "(a) 중재 합의의 적용. 본 약관 또는 회사가 제공하는 서비스의 사용과 관련된 모든 청구 및 분쟁(아래에 명시된 금지명령 또는 기타 형평법상 구제에 대한 청구는 제외) 중 비공식적으로 또는 소액 청구 법원에서 해결할 수 없는 것은 본 중재 합의의 조건에 따라 개별적으로 구속력 있는 중재를 통해 해결됩니다. 달리 합의하지 않는 한 모든 중재 절차는 영어로 진행됩니다. 본 중재 합의는 귀하와 회사, 그리고 모든 자회사, 계열사, 대리인, 직원, 권리 전임자, 승계인 및 양수인뿐만 아니라 본 약관에 따라 제공되는 서비스 또는 상품의 승인되었거나 승인되지 않은 모든 사용자 또는 수혜자에게 적용됩니다.",
+    "src": "machine"
   },
   "(a) You agree not to use the Services to collect, upload, transmit, display, or distribute any User Content (i) that violates any third-party right, including any copyright, trademark, patent, trade secret, moral right, privacy right, right of publicity, or any other intellectual property or proprietary right; (ii) that is unlawful, harassing, abusive, tortious, threatening, harmful, invasive of another’s privacy, vulgar, defamatory, false, intentionally misleading, trade libelous, pornographic, obscene, patently offensive, promotes racism, bigotry, hatred, or physical harm of any kind against any group or individual or is otherwise objectionable; (iii) that is harmful to minors in any way; or (iv) that is in violation of any law, regulation, or obligations or restrictions imposed by any third party.": {
     "t": "(a) 귀하는 다음과 같은 사용자 콘텐츠를 수집, 업로드, 전송, 표시 또는 배포하기 위해 서비스를 사용하지 않는 데 동의합니다. (i) 저작권, 상표, 특허, 영업 비밀, 저작인격권, 프라이버시권, 퍼블리시티권 또는 기타 지적 재산권이나 소유권을 포함한 제삼자의 권리를 침해하는 콘텐츠, (ii) 불법적이거나, 괴롭히거나, 모욕적이거나, 불법 행위에 해당하거나, 위협적이거나, 유해하거나, 타인의 프라이버시를 침해하거나, 저속하거나, 명예를 훼손하거나, 허위이거나, 의도적으로 오해를 불러일으키거나, 영업상 비방에 해당하거나, 포르노그래피적이거나, 음란하거나, 명백히 불쾌감을 주거나, 집단 또는 개인에 대한 인종차별, 편견, 증오 또는 모든 종류의 신체적 위해를 조장하거나, 그 밖에 이의를 제기할 만한 콘텐츠, (iii) 어떤 방식으로든 미성년자에게 유해한 콘텐츠, 또는 (iv) 법률, 규정 또는 제삼자가 부과한 의무나 제한을 위반하는 콘텐츠.",
     "src": "machine"
   },
   "(b) In addition, you agree not to: (i) upload, transmit, or distribute to or through the Services any computer viruses, worms, or any software intended to damage or alter a computer system or data; (ii) send through the Services unsolicited or unauthorized advertising, promotional materials, junk mail, spam, chain letters, pyramid schemes, or any other form of duplicative or unsolicited messages, whether commercial or otherwise; (iii) use the Services to harvest, collect, gather or assemble information or data regarding other users, including e-mail addresses, without their consent; (iv) interfere with, disrupt, or create an undue burden on servers or networks connected to the Services, or violate the regulations, policies or procedures of such networks; (v) attempt to gain unauthorized access to the Services (or to other computer systems or networks connected to or used together with the Services), whether through password mining or any other means; (vi) harass or interfere with any other user’s use and enjoyment of the Services; or (vi) use software or automated agents or scripts to produce multiple accounts on the Services, or to generate automated searches, requests, or queries to (or to strip, scrape, or mine data from) the Services (provided, however, that we conditionally grant to the operators of public search engines revocable permission to use spiders to copy materials from the Site for the sole purpose of and solely to the extent necessary for creating publicly available searchable indices of the materials, but not caches or archives of such materials, subject to the parameters set forth in our robots.txt file).": {
-    "t": "(b) 추가로 귀하는 (i) 컴퓨터 시스템이나 데이터를 손상시키거나 변경하기 위한 컴퓨터 바이러스, 웜 또는 소프트웨어를 서비스에 업로드, 전송 또는 배포하지 않는다는 데 동의합니다. (ii) 서비스를 통해 원치 않거나 승인되지 않은 광고, 판촉 자료, 정크 메일, 스팸, 행운의 편지, 피라미드 방식 또는 기타 형태의 복제 또는 원치 않는 메시지를 상업적이든 기타 방식이든 전송합니다. (iii) 이메일 주소를 포함하여 다른 사용자에 관한 정보나 데이터를 동의 없이 수집, 수집, 수집 또는 수집하기 위해 서비스를 사용하는 행위 (iv) 서비스에 연결된 서버 또는 네트워크를 방해하거나 방해하거나 과도한 부담을 주거나 해당 네트워크의 규정, 정책 또는 절차를 위반하는 행위 (v) 암호 마이닝 또는 기타 수단을 통해 서비스(또는 서비스와 연결되거나 서비스와 함께 사용되는 다른 컴퓨터 시스템 또는 네트워크)에 대한 무단 액세스를 시도합니다. (vi) 다른 사용자의 서비스 사용 및 향유를 괴롭히거나 방해하는 행위 또는 (vi) 소프트웨어 또는 자동화된 에이전트 또는 스크립트를 사용하여 서비스에서 여러 계정을 생성하거나 서비스에 대한 자동화된 검색, 요청 또는 쿼리를 생성(또는 데이터를 제거, 스크랩 또는 마이닝하기 위해)(단, 우리는 조건부로 공개 검색 엔진 운영자에게 스파이더를 사용하여 사이트에서 자료를 복사할 수 있는 취소 가능한 권한을 조건부로 허용합니다. 해당 자료의 공개적으로 사용 가능한 검색 가능한 색인을 생성하는 데 필요한 범위 내에서만 해당 자료의 캐시나 아카이브가 아닙니다. , robots.txt 파일에 명시된 매개변수에 따름).",
-    "src": "trp-machine"
+    "t": "(b) 또한 귀하는 다음 행위를 하지 않는 데 동의합니다. (i) 컴퓨터 시스템이나 데이터를 손상시키거나 변경하기 위한 컴퓨터 바이러스, 웜 또는 기타 소프트웨어를 서비스에 또는 서비스를 통해 업로드, 전송 또는 배포하는 행위, (ii) 상업적 목적이든 아니든 원치 않거나 승인되지 않은 광고, 판촉 자료, 정크 메일, 스팸, 행운의 편지, 피라미드 방식 또는 기타 형태의 중복되거나 원치 않는 메시지를 서비스를 통해 발송하는 행위, (iii) 서비스를 이용하여 이메일 주소를 포함한 다른 사용자에 관한 정보나 데이터를 그들의 동의 없이 수확, 수집, 취합 또는 축적하는 행위, (iv) 서비스에 연결된 서버나 네트워크를 방해하거나 교란하거나 이에 과도한 부담을 주는 행위 또는 그러한 네트워크의 규정, 정책 또는 절차를 위반하는 행위, (v) 비밀번호 마이닝이나 기타 수단을 통해 서비스(또는 서비스에 연결되거나 서비스와 함께 사용되는 다른 컴퓨터 시스템이나 네트워크)에 대한 무단 접근을 시도하는 행위, (vi) 다른 사용자의 서비스 사용 및 향유를 괴롭히거나 방해하는 행위, 또는 (vi) 소프트웨어나 자동화된 에이전트 또는 스크립트를 사용하여 서비스에서 여러 계정을 생성하거나, 서비스에 대한 자동화된 검색, 요청 또는 쿼리를 생성하는(또는 서비스에서 데이터를 추출, 스크랩 또는 마이닝하는) 행위(단, 당사는 공개 검색 엔진 운영자에게 당사의 robots.txt 파일에 규정된 매개변수에 따라, 오로지 자료에 대한 공개적으로 이용 가능한 검색 색인을 생성하기 위한 목적으로 그에 필요한 범위 내에서만 스파이더를 사용하여 사이트의 자료를 복사할 수 있는 취소 가능한 권한을 조건부로 부여하며, 해당 자료의 캐시나 아카이브를 생성하는 것은 허용하지 않습니다).",
+    "src": "machine"
   },
   "(b) Notice Requirement and Informal Dispute Resolution. Before either party may seek arbitration, the party must first send to the other party a written Notice of Dispute (“Notice”) describing the nature and basis of the claim or dispute, and the requested relief. A Notice to the Company should be sent to: xx Foundation, ATTN: Legal Department, c/o Hermes Corporate Services Ltd., P.O. Box 31493, George Town, Grand Cayman KY1 1206, Cayman Islands. After the Notice is received, you and the Company may attempt to resolve the claim or dispute informally. If you and the Company do not resolve the claim or dispute within thirty (30) days after the Notice is received, either party may begin an arbitration proceeding. The amount of any settlement offer made by any party may not be disclosed to the arbitrator until after the arbitrator has determined the amount of the award, if any, to which either party is entitled.": {
-    "t": "(b) 통지 요건 및 비공식 분쟁 해결. 일방 당사자가 중재를 요청하기 전에 당사자는 먼저 청구 또는 분쟁의 성격과 근거, 요청한 구제를 설명하는 서면 분쟁 통지서(\"통지서\")를 상대방에게 보내야 합니다. 회사에 대한 통지는 xx Foundation, ATTN: Legal Department, c/o Hermes Corporate Services Ltd., PO Box 31493, George Town, Grand Cayman KY1 1206, Cayman Islands로 보내야 합니다. 통지를 받은 후 귀하와 회사는 청구 또는 분쟁을 비공식적으로 해결하려고 시도할 수 있습니다. 귀하와 회사가 통지를 받은 후 삼십(30)일 이내에 청구 또는 분쟁을 해결하지 않으면 어느 당사자든 중재 절차를 시작할 수 있습니다. 어느 당사자가 제시한 화해 제안 금액은 중재자가 어느 당사자에게나 자격이 있는 판정 금액(있는 경우)을 결정할 때까지 중재자에게 공개되지 않을 수 있습니다.",
-    "src": "trp-machine"
+    "t": "(b) 통지 요건 및 비공식 분쟁 해결. 어느 당사자든 중재를 청구하기 전에, 해당 당사자는 먼저 청구 또는 분쟁의 성격과 근거 및 요청하는 구제를 기술한 서면 분쟁 통지서(“통지서”)를 상대방 당사자에게 보내야 합니다. 회사에 대한 통지서는 다음 주소로 보내야 합니다: xx Foundation, ATTN: Legal Department, c/o Hermes Corporate Services Ltd., P.O. Box 31493, George Town, Grand Cayman KY1 1206, Cayman Islands. 통지서가 접수된 후 귀하와 회사는 청구 또는 분쟁을 비공식적으로 해결하기 위해 노력할 수 있습니다. 통지서가 접수된 후 삼십(30)일 이내에 귀하와 회사가 청구 또는 분쟁을 해결하지 못하는 경우, 어느 당사자든 중재 절차를 개시할 수 있습니다. 어느 당사자가 제시한 화해 제안의 금액도 중재인이 어느 당사자가 받을 권리가 있는 판정 금액(있는 경우)을 결정하기 전까지는 중재인에게 공개될 수 없습니다.",
+    "src": "machine"
   },
   "(c) Arbitration Rules. Arbitration shall be initiated through the American Arbitration Association (“AAA”), an established alternative dispute resolution provider (“ADR Provider”) that offers arbitration as set forth in this section. If AAA is not available to arbitrate, the parties shall agree to select an alternative ADR Provider. The rules of the ADR Provider shall govern all aspects of the arbitration, including but not limited to the method of initiating and/or demanding arbitration, except to the extent such rules are in conflict with the Terms. The AAA Consumer Arbitration Rules (“Arbitration Rules”) governing the arbitration are available online at (<1>www.adr.org</1>) or by calling the AAA at 1-800-778-7879. The arbitration shall be conducted by a single, neutral arbitrator. Any claims or disputes where the total amount of the award sought is less than Ten Thousand U.S. Dollars (US $10,000.00) may be resolved through binding non-appearance-based arbitration, at the option of the party seeking relief. For claims or disputes where the total amount of the award sought is Ten Thousand U.S. Dollars (US $10,000.00) or more, the right to a hearing will be determined by the Arbitration Rules. Any hearing will be held in a location within 100 miles of your residence, unless you reside outside of the United States, and unless the parties agree otherwise. If you reside outside of the U.S., the arbitrator shall give the parties reasonable notice of the date, time and place of any oral hearings. Any judgment on the award rendered by the arbitrator may be entered in any court of competent jurisdiction. If the arbitrator grants you an award that is greater than the last settlement offer that the Company made to you prior to the initiation of arbitration, the Company will pay you the greater of the award or $2,500.00. Each party shall bear its own costs (including attorney’s fees) and disbursements arising out of the arbitration and shall pay an equal share of the fees and costs of the ADR Provider.": {
     "t": "(c) 중재 규칙. 중재는 본 조항에 규정된 대로 중재를 제공하는 공인된 대체 분쟁 해결 제공기관(“ADR 제공기관”)인 미국중재협회(“AAA”)를 통해 개시됩니다. AAA가 중재를 할 수 없는 경우, 당사자들은 대체 ADR 제공기관을 선정하는 데 합의해야 합니다. ADR 제공기관의 규칙은 중재를 개시 및/또는 요구하는 방법을 포함하되 이에 국한되지 않는 중재의 모든 측면에 적용되며, 다만 그러한 규칙이 본 약관과 상충하는 범위는 예외로 합니다. 중재에 적용되는 AAA 소비자 중재 규칙(“중재 규칙”)은 온라인(<1>www.adr.org</1>)에서 확인하거나 AAA에 1-800-778-7879로 전화하여 받을 수 있습니다. 중재는 단일의 중립적인 중재인이 진행합니다. 청구하는 판정 총액이 미화 일만 달러(US $10,000.00) 미만인 청구 또는 분쟁은 구제를 구하는 당사자의 선택에 따라 구속력 있는 불출석 기반 중재를 통해 해결될 수 있습니다. 청구하는 판정 총액이 미화 일만 달러(US $10,000.00) 이상인 청구 또는 분쟁의 경우, 심리를 받을 권리는 중재 규칙에 따라 결정됩니다. 귀하가 미국 외 지역에 거주하지 않고 당사자들이 달리 합의하지 않는 한, 모든 심리는 귀하의 거주지로부터 100마일 이내의 장소에서 열립니다. 귀하가 미국 외 지역에 거주하는 경우, 중재인은 구두 심리의 날짜, 시간 및 장소를 당사자들에게 합리적으로 통지해야 합니다. 중재인이 내린 판정에 대한 판결은 관할권을 가진 모든 법원에 등록될 수 있습니다. 중재인이 중재 개시 전에 회사가 귀하에게 마지막으로 제시한 화해 제안보다 큰 금액을 귀하에게 판정하는 경우, 회사는 판정 금액 또는 $2,500.00 중 더 큰 금액을 귀하에게 지급합니다. 각 당사자는 중재로 인해 발생하는 자체 비용(변호사 수수료 포함)과 지출을 부담하며, ADR 제공기관의 수수료 및 비용을 균등하게 분담합니다.",
@@ -24,52 +24,52 @@
     "src": "trp-machine"
   },
   "(e) Time Limits. If you or the Company pursue arbitration, the arbitration action must be initiated and/or demanded within the statute of limitations (i.e., the legal deadline for filing a claim) and within any deadline imposed under the AAA Rules for the pertinent claim.": {
-    "t": "(e) 시간 제한. 귀하 또는 회사가 중재를 추구하는 경우, 중재 조치는 소멸시효(즉, 클레임 제출에 대한 법적 기한) 및 관련 클레임에 대해 AAA 규칙에 따라 부과된 기한 내에 개시 및/또는 요구되어야 합니다.",
-    "src": "trp-machine"
+    "t": "(e) 기한. 귀하 또는 회사가 중재를 진행하는 경우, 중재 절차는 소멸시효(즉, 청구를 제기할 수 있는 법적 기한) 및 해당 청구에 대해 AAA 규칙에 따라 부과되는 모든 기한 내에 개시 및/또는 요구되어야 합니다.",
+    "src": "machine"
   },
   "(f) Authority of Arbitrator. If arbitration is initiated, the arbitrator will decide the rights and liabilities, if any, of you and the Company, and the dispute will not be consolidated with any other matters or joined with any other cases or parties. The arbitrator shall have the authority to grant motions dispositive of all or part of any claim. The arbitrator shall have the authority to award monetary damages, and to grant any non-monetary remedy or relief available to an individual under applicable law, the AAA Rules, and the Terms. The arbitrator shall issue a written award and statement of decision describing the essential findings and conclusions on which the award is based, including the calculation of any damages awarded. The arbitrator has the same authority to award relief on an individual basis that a judge in a court of law would have. The award of the arbitrator is final and binding upon you and the Company.": {
-    "t": "(f) 중재인의 권한. 중재가 시작되면 중재인이 귀하와 회사의 권리와 책임(있는 경우)을 결정하며 분쟁은 다른 문제와 통합되거나 다른 사건 또는 당사자와 결합되지 않습니다. 중재인은 청구의 전부 또는 일부에 대한 동의를 승인할 권한이 있습니다. 중재인은 금전적 손해 배상을 결정하고 관련 법률, AAA 규칙 및 약관에 따라 개인이 이용할 수 있는 모든 비금전적 구제 또는 구제를 승인할 권한이 있습니다. 중재인은 판정된 손해액의 계산을 포함하여 판정의 근거가 되는 핵심적인 조사 결과와 결론을 설명하는 판정문과 서면 판정서를 발행해야 합니다. 중재인은 법원의 판사가 가질 수 있는 것과 동일한 개별 기준으로 구제를 판정할 권한이 있습니다. 중재자의 판정은 최종적이며 귀하와 회사를 구속합니다.",
-    "src": "trp-machine"
+    "t": "(f) 중재인의 권한. 중재가 개시되면 중재인은 귀하와 회사의 권리와 책임(있는 경우)을 결정하며, 분쟁은 다른 사안과 병합되거나 다른 사건 또는 당사자와 결합되지 않습니다. 중재인은 청구의 전부 또는 일부를 종결하는 신청을 인용할 권한을 가집니다. 중재인은 금전적 손해배상을 판정하고, 관련 법률, AAA 규칙 및 본 약관에 따라 개인이 받을 수 있는 모든 비금전적 구제 또는 구제 조치를 부여할 권한을 가집니다. 중재인은 판정된 손해배상액의 산정을 포함하여 판정의 근거가 되는 핵심적인 사실 인정과 결론을 기술한 서면 판정 및 결정 이유서를 발행해야 합니다. 중재인은 법원의 판사가 가지는 것과 동일하게 개별적으로 구제를 판정할 권한을 가집니다. 중재인의 판정은 최종적이며 귀하와 회사를 구속합니다.",
+    "src": "machine"
   },
   "(g) Waiver of Jury Trial. THE PARTIES HEREBY WAIVE THEIR CONSTITUTIONAL AND STATUTORY RIGHTS TO GO TO COURT AND HAVE A TRIAL IN FRONT OF A JUDGE OR A JURY, instead electing that all claims and disputes shall be resolved by arbitration under this Arbitration Agreement. Arbitration procedures are typically more limited, more efficient and less costly than rules applicable in a court and are subject to very limited review by a court. In the event any litigation should arise between you and the Company in any state or federal court in a suit to vacate or enforce an arbitration award or otherwise, YOU AND THE COMPANY WAIVE ALL RIGHTS TO A JURY TRIAL, instead electing that the dispute be resolved by a judge.": {
-    "t": "(g) 배심 재판의 포기. 이로써 당사자는 법원에 출두하고 판사 또는 배심원단 앞에서 재판을 받을 수 있는 헌법적 및 법적 권리를 포기하고 대신 모든 청구 및 분쟁이 이 중재 계약에 따른 중재를 통해 해결되도록 선택합니다. 중재 절차는 일반적으로 법원에서 적용되는 규칙보다 더 제한적이고 효율적이며 비용이 적게 들고 법원의 검토를 매우 제한적으로 받습니다. 중재 판정을 무효화하거나 집행하기 위한 소송에서 주 또는 연방 법원에서 귀하와 회사 사이에 소송이 발생하는 경우 귀하와 회사는 분쟁 해결을 선택하는 대신 배심원 재판에 대한 모든 권리를 포기합니다. 판사에 의해.",
-    "src": "trp-machine"
+    "t": "(g) 배심 재판의 포기. 당사자들은 이로써 법원에 소를 제기하여 판사 또는 배심원단 앞에서 재판을 받을 헌법상 및 법률상 권리를 포기하며, 대신 모든 청구 및 분쟁을 본 중재 합의에 따른 중재로 해결하기로 선택합니다. 중재 절차는 일반적으로 법원에 적용되는 규칙보다 더 제한적이고 효율적이며 비용이 적게 들고, 법원의 검토를 받는 범위도 매우 제한적입니다. 중재 판정의 취소 또는 집행을 구하는 소송 등에서 주 법원 또는 연방 법원에 귀하와 회사 간의 소송이 제기되는 경우, 귀하와 회사는 배심 재판을 받을 모든 권리를 포기하며, 대신 판사가 분쟁을 해결하도록 하기로 선택합니다.",
+    "src": "machine"
   },
   "(h) Waiver of Class or Consolidated Actions. ALL CLAIMS AND DISPUTES WITHIN THE SCOPE OF THIS ARBITRATION AGREEMENT MUST BE ARBITRATED OR LITIGATED ON AN INDIVIDUAL BASIS AND NOT ON A CLASS BASIS, AND CLAIMS OF MORE THAN ONE CUSTOMER OR USER CANNOT BE ARBITRATED OR LITIGATED JOINTLY OR CONSOLIDATED WITH THOSE OF ANY OTHER CUSTOMER OR USER.": {
-    "t": "(h) 집단 소송 또는 통합 조치의 포기. C 본 중재 계약의 범위 내에서 발생하는 모든 청구 및 분쟁은 집단이 아닌 개별적으로 중재 또는 소송을 제기해야 하며, 한 명 이상의 고객 또는 사용자가 공동으로 중재하거나 소송을 제기할 수 없습니다. 또는 사용자.",
-    "src": "trp-machine"
+    "t": "(h) 집단 소송 또는 병합 소송의 포기. 본 중재 합의의 범위에 속하는 모든 청구 및 분쟁은 집단이 아닌 개별적으로 중재 또는 소송으로 진행되어야 하며, 둘 이상의 고객 또는 사용자의 청구는 다른 고객 또는 사용자의 청구와 공동으로 중재 또는 소송으로 진행되거나 병합될 수 없습니다.",
+    "src": "machine"
   },
   "(i) Confidentiality. All aspects of the arbitration proceeding, including but not limited to the award of the arbitrator and compliance therewith, shall be strictly confidential. The parties agree to maintain confidentiality unless otherwise required by law. This paragraph shall not prevent a party from submitting to a court of law any information necessary to enforce this Agreement, to enforce an arbitration award, or to seek injunctive or equitable relief.": {
-    "t": "(i) 기밀성. 중재인의 판정 및 준수를 포함하되 이에 국한되지 않는 중재 절차의 모든 측면은 엄격하게 기밀로 유지됩니다. 당사자는 법에서 달리 요구하지 않는 한 기밀을 유지하는 데 동의합니다. 이 단락은 당사자가 본 계약을 시행하거나 중재 판정을 시행하거나 금지 명령 또는 형평법상의 구제를 구하는 데 필요한 정보를 법원에 제출하는 것을 방해하지 않습니다.",
-    "src": "trp-machine"
+    "t": "(i) 기밀 유지. 중재인의 판정 및 그 이행을 포함하되 이에 국한되지 않는 중재 절차의 모든 측면은 엄격히 기밀로 유지됩니다. 당사자들은 법률상 달리 요구되지 않는 한 기밀을 유지하는 데 동의합니다. 본 항은 당사자가 본 합의를 집행하거나, 중재 판정을 집행하거나, 금지명령 또는 형평법상 구제를 구하는 데 필요한 정보를 법원에 제출하는 것을 막지 않습니다.",
+    "src": "machine"
   },
   "(j) Severability. If any part or parts of this Arbitration Agreement are found under the law to be invalid or unenforceable by a court of competent jurisdiction, then such specific part or parts shall be of no force and effect and shall be severed and the remainder of the Agreement shall continue in full force and effect.": {
-    "t": "(j) 분리 가능성. 이 중재 계약의 일부 또는 일부가 법률에 따라 관할 법원에서 무효이거나 집행할 수 없는 것으로 판명되면 해당 특정 부분은 효력이 없으며 분리되고 계약의 나머지 부분은 다음과 같이 적용됩니다. 완전한 효력과 효력을 계속하십시오.",
-    "src": "trp-machine"
+    "t": "(j) 가분성. 본 중재 합의의 일부 또는 여러 부분이 관할 법원에 의해 법률상 무효이거나 집행 불가능하다고 판단되는 경우, 해당 특정 부분은 효력이 없으며 분리되고, 본 합의의 나머지 부분은 완전한 효력을 계속 유지합니다.",
+    "src": "machine"
   },
   "(k) Right to Waive. Any or all of the rights and limitations set forth in this Arbitration Agreement may be waived by the party against whom the claim is asserted. Such waiver shall not waive or affect any other portion of this Arbitration Agreement.": {
-    "t": "(k) 포기할 권리. 이 중재 합의에 명시된 권리 및 제한의 일부 또는 전부는 청구 대상이 되는 당사자가 포기할 수 있습니다. 그러한 포기는 이 중재 계약의 다른 부분을 포기하거나 영향을 미치지 않습니다.",
-    "src": "trp-machine"
+    "t": "(k) 포기할 권리. 본 중재 합의에 명시된 권리 및 제한의 일부 또는 전부는 청구를 받는 당사자가 포기할 수 있습니다. 그러한 포기는 본 중재 합의의 다른 부분을 포기하거나 이에 영향을 미치지 않습니다.",
+    "src": "machine"
   },
   "(l) Survival of Agreement. This Arbitration Agreement will survive the termination of your relationship with Company.": {
-    "t": "(l) 계약의 존속. 이 중재 계약은 귀하와 회사와의 관계가 종료된 후에도 유효합니다.",
-    "src": "trp-machine"
+    "t": "(l) 합의의 존속. 본 중재 합의는 귀하와 회사 간의 관계가 종료된 후에도 존속합니다.",
+    "src": "machine"
   },
   "(m) Small Claims Court. Notwithstanding the foregoing, either you or the Company may bring an individual action in small claims court.": {
     "t": "(m) 소액 청구 법원. 전술한 내용에도 불구하고 귀하 또는 회사는 소액 청구 법원에 개별 소송을 제기할 수 있습니다.",
     "src": "trp-machine"
   },
   "(n) Emergency Equitable Relief. Notwithstanding the foregoing, either party may seek emergency equitable relief before a state or federal court in order to maintain the status quo pending arbitration. A request for interim measures shall not be deemed a waiver of any other rights or obligations under this Arbitration Agreement.": {
-    "t": "(n) 긴급 공평 구제. 전술한 내용에도 불구하고, 어느 한쪽 당사자는 중재가 진행 중인 상태를 유지하기 위해 주 또는 연방 법원에 긴급 공평한 구제를 요청할 수 있습니다. 잠정 조치에 대한 요청은 본 중재 계약에 따른 다른 권리 또는 의무의 포기로 간주되지 않습니다.",
-    "src": "trp-machine"
+    "t": "(n) 긴급 형평법상 구제. 전술한 내용에도 불구하고, 어느 당사자든 중재가 진행되는 동안 현상을 유지하기 위해 주 법원 또는 연방 법원에 긴급 형평법상 구제를 청구할 수 있습니다. 임시 조치의 요청은 본 중재 합의에 따른 다른 권리 또는 의무의 포기로 간주되지 않습니다.",
+    "src": "machine"
   },
   "(o) Claims Not Subject to Arbitration. Notwithstanding the foregoing, claims of defamation, violation of the Computer Fraud and Abuse Act, and infringement or misappropriation of the other party’s patent, copyright, trademark or trade secrets shall not be subject to this Arbitration Agreement.": {
-    "t": "(o) 중재 대상이 아닌 청구. 전술한 내용에도 불구하고 명예 훼손, 컴퓨터 사기 및 남용에 관한 법률 위반, 상대방의 특허, 저작권, 상표 또는 영업 비밀의 침해 또는 유용에 대한 주장은 이 중재 계약의 적용을 받지 않습니다.",
-    "src": "trp-machine"
+    "t": "(o) 중재 대상이 아닌 청구. 전술한 내용에도 불구하고 명예훼손, 컴퓨터 사기 및 남용 방지법(Computer Fraud and Abuse Act) 위반, 상대방의 특허, 저작권, 상표 또는 영업 비밀의 침해 또는 부정 사용에 관한 청구는 본 중재 합의의 적용을 받지 않습니다.",
+    "src": "machine"
   },
   "(p) Courts. In any circumstances where the foregoing Arbitration Agreement permits the parties to litigate in court, the parties hereby agree to submit to the personal jurisdiction of the courts located within CA County, California, for such purpose": {
-    "t": "(p) 법원. 전술한 중재 계약에서 당사자가 법원에서 소송을 제기할 수 있는 모든 상황에서 당사자는 그러한 목적을 위해 캘리포니아 주 CA 카운티 내에 위치한 법원의 대인 관할권에 복종하는 데 동의합니다.",
-    "src": "trp-machine"
+    "t": "(p) 법원. 전술한 중재 합의에 따라 당사자들이 법원에서 소송을 진행할 수 있는 모든 경우, 당사자들은 이로써 그러한 목적을 위해 캘리포니아주 CA 카운티 내에 소재한 법원의 대인 관할권에 따르는 데 동의합니다.",
+    "src": "machine"
   },
   "1. Accounts": {
     "t": "1. 계정",
@@ -84,12 +84,12 @@
     "src": "machine"
   },
   "1.1 Account Creation. In order to use certain features of the Services, you must register for an account (“Account”) and provide certain information about yourself as prompted by the account registration form. You represent and warrant that: (a) all required registration information you submit is truthful and accurate; and that (b) you will maintain the accuracy of such information. You may delete your Account at any time, for any reason, by following the instructions on the Site or App. We may suspend or terminate your Account in accordance with Section 8.": {
-    "t": "1.1 계정 생성. 서비스의 특정 기능을 사용하려면 계정(\"계정\")에 등록하고 계정 등록 양식에 표시된 대로 자신에 대한 특정 정보를 제공해야 합니다. 귀하는 다음을 진술하고 보증합니다. (a) 귀하가 제출하는 모든 필수 등록 정보는 진실하고 정확합니다. (b) 귀하는 그러한 정보의 정확성을 유지할 것입니다. 귀하는 사이트 또는 앱의 지침에 따라 이유를 불문하고 언제든지 귀하의 계정을 삭제할 수 있습니다. 당사는 섹션 8에 따라 귀하의 계정을 정지 또는 해지할 수 있습니다.",
-    "src": "trp-machine"
+    "t": "1.1 계정 생성. 서비스의 특정 기능을 사용하려면 계정(“계정”)을 등록하고 계정 등록 양식의 안내에 따라 귀하에 관한 특정 정보를 제공해야 합니다. 귀하는 (a) 귀하가 제출하는 모든 필수 등록 정보가 진실하고 정확하며, (b) 귀하가 그러한 정보의 정확성을 유지할 것임을 진술하고 보증합니다. 귀하는 사이트 또는 앱의 안내에 따라 언제든지 어떠한 이유로든 귀하의 계정을 삭제할 수 있습니다. 당사는 제8조에 따라 귀하의 계정을 정지하거나 해지할 수 있습니다.",
+    "src": "machine"
   },
   "1.2 Account Responsibilities. You are responsible for maintaining the confidentiality of your Account login information and are fully responsible for all activities that occur under your Account. You agree to immediately notify Company of any unauthorized use, or suspected unauthorized use of your Account or any other breach of security. Company cannot and will not be liable for any loss or damage arising from your failure to comply with the above requirements.": {
-    "t": "1.2 계정 책임. 귀하는 귀하의 계정 로그인 정보를 기밀로 유지할 책임이 있으며 귀하의 계정에서 발생하는 모든 활동에 대한 전적인 책임이 있습니다. 귀하는 귀하의 계정의 무단 사용 또는 의심되는 무단 사용 또는 기타 보안 위반을 즉시 회사에 알리는 데 동의합니다. 회사는 귀하가 위의 요구 사항을 준수하지 않음으로써 발생하는 손실이나 손해에 대해 책임을 지지 않으며 책임을 지지 않습니다.",
-    "src": "trp-machine"
+    "t": "1.2 계정 관련 책임. 귀하는 귀하의 계정 로그인 정보의 기밀을 유지할 책임이 있으며, 귀하의 계정에서 발생하는 모든 활동에 대해 전적인 책임을 집니다. 귀하는 귀하의 계정에 대한 무단 사용 또는 무단 사용이 의심되는 경우나 기타 보안 침해가 있는 경우 이를 즉시 회사에 통지하는 데 동의합니다. 회사는 귀하가 위의 요구 사항을 준수하지 않아 발생하는 어떠한 손실이나 손해에 대해서도 책임을 질 수 없으며 책임을 지지 않습니다.",
+    "src": "machine"
   },
   "10. General": {
     "t": "10. 일반 조항",
@@ -100,24 +100,24 @@
     "src": "machine"
   },
   "10.2 Dispute Resolution. PLEASE READ THIS ARBITRATION AGREEMENT (“ARBITRATION AGREEMENT”) CAREFULLY. IT IS PART OF YOUR CONTRACT WITH COMPANY AND AFFECTS YOUR RIGHTS. IT CONTAINS PROCEDURES FOR MANDATORY BINDING ARBITRATION AND A CLASS ACTION WAIVER.": {
-    "t": "10.2 분쟁 해결. 이 중재 계약(\"중재 계약\")을 주의 깊게 읽으십시오. 이는 회사와의 계약의 일부이며 귀하의 권리에 영향을 미칩니다. 여기에는 강제 구속력 있는 중재 절차와 집단 소송 포기가 포함되어 있습니다.",
-    "src": "trp-machine"
+    "t": "10.2 분쟁 해결. 본 중재 합의(“중재 합의”)를 주의 깊게 읽으십시오. 본 중재 합의는 귀하와 회사 간 계약의 일부이며 귀하의 권리에 영향을 미칩니다. 여기에는 강제적이고 구속력 있는 중재 절차와 집단 소송 포기가 포함되어 있습니다.",
+    "src": "machine"
   },
   "10.3 Export. The Services may be subject to U.S. export control laws and may be subject to export or import regulations in other countries. You agree not to export, reexport, or transfer, directly or indirectly, any U.S. technical data acquired from Company, or any products utilizing such data, in violation of the United States export laws or regulations.": {
     "t": "10.3 수출. 서비스는 미국 수출 통제법의 적용을 받을 수 있으며 다른 국가의 수출 또는 수입 규정의 적용을 받을 수 있습니다. 귀하는 미국 수출법 또는 규정을 위반하여 회사로부터 취득한 미국 기술 데이터 또는 이러한 데이터를 활용하는 제품을 직간접적으로 수출, 재수출 또는 이전하지 않을 것에 동의합니다.",
     "src": "trp-machine"
   },
   "10.4 Disclosures. Company is located at the address in Section 10.8. If you are a California resident, you may report complaints to the Complaint Assistance Unit of the Division of Consumer Product of the California Department of Consumer Affairs by contacting them in writing at 400 R Street, Sacramento, CA 95814, or by telephone at (800) 952-5210.": {
-    "t": "10.4 공개. 회사는 섹션 10.8의 주소에 있습니다. 캘리포니아 거주자인 경우, 400 R Street, Sacramento, CA 95814로 서면으로 연락하거나 (800 ) 952-5210.",
-    "src": "trp-machine"
+    "t": "10.4 고지. 회사는 제10.8조에 기재된 주소에 소재합니다. 귀하가 캘리포니아 거주자인 경우, 캘리포니아주 소비자보호국(California Department of Consumer Affairs) 소비자 제품과(Division of Consumer Product)의 민원 지원 부서(Complaint Assistance Unit)에 400 R Street, Sacramento, CA 95814로 서면 연락하거나 (800) 952-5210으로 전화하여 민원을 제기할 수 있습니다.",
+    "src": "machine"
   },
   "10.5 Electronic Communications. The communications between you and Company use electronic means, whether you use the Services or send us emails, or whether Company posts notices on the Site or App or communicates with you via email. For contractual purposes, you (a) consent to receive communications from Company in an electronic form; and (b) agree that all terms and conditions, agreements, notices, disclosures, and other communications that Company provides to you electronically satisfy any legal requirement that such communications would satisfy if it were be in a hardcopy writing. The foregoing does not affect your non-waivable rights.": {
     "t": "10.5 전자 통신. 귀하와 회사 간의 통신은 귀하가 서비스를 사용하거나 당사에 이메일을 보내거나, 회사가 사이트 또는 앱에 공지를 게시하거나 이메일을 통해 귀하와 통신하는지 여부에 관계없이 전자적 수단을 사용합니다. 계약 목적을 위해 귀하는 (a) 회사로부터 전자 형식으로 통신을 수신하는 데 동의합니다. (b) 회사가 귀하에게 전자적으로 제공하는 모든 조건, 계약, 통지, 공개 및 기타 커뮤니케이션은 그러한 커뮤니케이션이 하드카피 서면으로 된 경우 충족할 법적 요구 사항을 충족한다는 데 동의합니다. 전술한 내용은 포기할 수 없는 권리에 영향을 미치지 않습니다.",
     "src": "trp-machine"
   },
   "10.6 Entire Terms. These Terms constitute the entire agreement between you and us regarding the use of the Services. Our failure to exercise or enforce any right or provision of these Terms shall not operate as a waiver of such right or provision. The section titles in these Terms are for convenience only and have no legal or contractual effect. The word “including” means “including without limitation”. If any provision of these Terms is, for any reason, held to be invalid or unenforceable, the other provisions of these Terms will be unimpaired and the invalid or unenforceable provision will be deemed modified so that it is valid and enforceable to the maximum extent permitted by law. Your relationship to Company is that of an independent contractor, and neither party is an agent or partner of the other. These Terms, and your rights and obligations herein, may not be assigned, subcontracted, delegated, or otherwise transferred by you without Company’s prior written consent, and any attempted assignment, subcontract, delegation, or transfer in violation of the foregoing will be null and void. Company may freely assign these Terms. The terms and conditions set forth in these Terms shall be binding upon assignees.": {
-    "t": "10.6 전체 약관. 본 약관은 서비스 사용에 관한 귀하와 당사 간의 완전한 합의를 구성합니다. 당사가 본 약관의 권리 또는 조항을 행사하거나 집행하지 못한다고 해서 그러한 권리 또는 조항의 포기로 작용하지 않습니다. 본 약관의 섹션 제목은 편의를 위한 것일 뿐이며 법적 또는 계약적 효력이 없습니다. \"포함하는\"이라는 단어는 \"제한 없이 포함하는\"을 의미합니다. 본 약관의 어떤 조항이 어떤 이유로든 무효하거나 시행할 수 없는 것으로 판명되는 경우, 본 약관의 다른 조항은 손상되지 않고 유효하지 않거나 시행할 수 없는 조항이 수정된 것으로 간주되어 허용되는 최대 범위 내에서 유효하고 시행할 수 있습니다. 법으로. 회사와 귀하의 관계는 독립 계약자의 관계이며 어느 당사자도 상대방의 대리인이나 파트너가 아닙니다. 본 약관과 여기에 명시된 귀하의 권리와 의무는 회사의 사전 서면 동의 없이 귀하에 의해 양도, 하도급, 위임 또는 이전될 수 없으며 전술한 내용을 위반하는 양도, 하도급, 위임 또는 이전 시도는 무효이며 무효의. 회사는 본 약관을 자유롭게 양도할 수 있습니다. 본 약관에 명시된 조건은 양수인을 구속합니다.",
-    "src": "trp-machine"
+    "t": "10.6 전체 약관. 본 약관은 서비스 사용에 관한 귀하와 당사 간의 완전한 합의를 구성합니다. 당사가 본 약관의 권리 또는 조항을 행사하거나 집행하지 않더라도 이는 그러한 권리 또는 조항의 포기로 간주되지 않습니다. 본 약관의 조항 제목은 편의를 위한 것일 뿐이며 법적 또는 계약상 효력이 없습니다. “포함하여”라는 표현은 “제한 없이 포함하여”를 의미합니다. 본 약관의 어떤 조항이 어떤 이유로든 무효이거나 집행 불가능한 것으로 판단되는 경우, 본 약관의 다른 조항은 영향을 받지 않으며, 무효이거나 집행 불가능한 조항은 법률이 허용하는 최대 범위 내에서 유효하고 집행 가능하도록 수정된 것으로 간주됩니다. 귀하와 회사의 관계는 독립 계약자의 관계이며, 어느 당사자도 상대방의 대리인이나 파트너가 아닙니다. 본 약관 및 본 약관에 따른 귀하의 권리와 의무는 회사의 사전 서면 동의 없이 귀하가 양도, 하도급, 위임 또는 기타 방식으로 이전할 수 없으며, 이를 위반한 양도, 하도급, 위임 또는 이전 시도는 무효입니다. 회사는 본 약관을 자유롭게 양도할 수 있습니다. 본 약관에 명시된 조건은 양수인을 구속합니다.",
+    "src": "machine"
   },
   "10.7 Copyright/Trademark Information. Copyright ©2022 xx Foundation all rights reserved. All trademarks, logos and service marks (“Marks”) displayed on the Site are our property or the property of other third parties. You are not permitted to use these Marks without our prior written consent or the consent of such third party which may own the Marks.": {
     "t": "10.7 저작권/상표 정보. Copyright ©2022 xx Foundation. 모든 권리 보유. 사이트에 표시된 모든 상표, 로고 및 서비스 마크(“마크”)는 당사 또는 다른 제삼자의 재산입니다. 귀하는 당사의 사전 서면 동의 또는 해당 마크를 소유할 수 있는 제삼자의 동의 없이 이러한 마크를 사용할 수 없습니다.",
@@ -140,12 +140,12 @@
     "src": "trp-machine"
   },
   "2.1 License. Subject to these Terms, Company grants you a non-transferable, non-exclusive, revocable, limited license to use and access the Services solely for your own personal, noncommercial use.": {
-    "t": "2.1 라이선스. 본 약관에 따라 회사는 귀하의 개인적, 비상업적 용도로만 서비스를 사용하고 액세스할 수 있는 양도 불가능하고 비독점적이며 취소 가능하고 제한된 라이선스를 부여합니다.",
-    "src": "trp-machine"
+    "t": "2.1 라이선스. 본 약관에 따라 회사는 귀하에게 오로지 귀하의 개인적, 비상업적 용도로만 서비스를 사용하고 서비스에 접근할 수 있는 양도 불가능하고 비독점적이며 취소 가능한 제한적 라이선스를 부여합니다.",
+    "src": "machine"
   },
   "2.2 Certain Restrictions. The rights granted to you in these Terms are subject to the following restrictions: (a) you shall not license, sell, rent, lease, transfer, assign, distribute, host, or otherwise commercially exploit the Services, whether in whole or in part, or any content displayed on the Services; (b) you shall not modify, make derivative works of, disassemble, reverse compile or reverse engineer any part of the Services; (c) you shall not access the Services in order to build a similar or competitive website, product, or service; and (d) except as expressly stated herein, no part of the Services may be copied, reproduced, distributed, republished, downloaded, displayed, posted or transmitted in any form or by any means without our prior written consent. Unless otherwise indicated, any future release, update, or other addition to functionality of the Services shall be subject to these Terms. All copyright and other proprietary notices on the Site or App (or on any content displayed on the Site or App) must be retained on all copies thereof.": {
-    "t": "2.2 특정 제한. 본 약관에서 귀하에게 부여된 권리에는 다음 제한 사항이 적용됩니다. (a) 귀하는 서비스의 전체 또는 일부를 불문하고 라이선스, 판매, 임대, 임대, 양도, 할당, 배포, 호스팅 또는 기타 상업적으로 이용해서는 안 됩니다. , 또는 서비스에 표시된 모든 콘텐츠 (b) 귀하는 서비스의 어떤 부분도 수정, 파생물 제작, 분해, 역컴파일 또는 역엔지니어링해서는 안 됩니다. (c) 귀하는 유사하거나 경쟁적인 웹사이트, 제품 또는 서비스를 구축하기 위해 서비스에 액세스해서는 안 됩니다. (d) 여기에 명시적으로 명시된 경우를 제외하고 서비스의 어떤 부분도 당사의 사전 서면 동의 없이 복사, 복제, 배포, 재출판, 다운로드, 표시, 게시 또는 전송될 수 없습니다. 달리 명시되지 않는 한, 서비스의 향후 릴리스, 업데이트 또는 기타 추가 기능은 본 약관의 적용을 받습니다. 사이트 또는 앱(또는 사이트 또는 앱에 표시된 모든 콘텐츠)에 대한 모든 저작권 및 기타 소유권 고지는 모든 사본에 유지되어야 합니다.",
-    "src": "trp-machine"
+    "t": "2.2 특정 제한 사항. 본 약관에 따라 귀하에게 부여된 권리에는 다음과 같은 제한이 적용됩니다. (a) 귀하는 서비스의 전부 또는 일부, 또는 서비스에 표시된 어떠한 콘텐츠도 라이선스, 판매, 대여, 리스, 이전, 양도, 배포, 호스팅하거나 기타 방식으로 상업적으로 이용해서는 안 됩니다. (b) 귀하는 서비스의 어떠한 부분도 수정하거나, 그 2차적 저작물을 만들거나, 디스어셈블, 역컴파일 또는 리버스 엔지니어링해서는 안 됩니다. (c) 귀하는 유사하거나 경쟁하는 웹사이트, 제품 또는 서비스를 구축하기 위해 서비스에 접근해서는 안 됩니다. (d) 본 약관에 명시적으로 규정된 경우를 제외하고, 서비스의 어떠한 부분도 당사의 사전 서면 동의 없이 어떠한 형태나 수단으로도 복사, 복제, 배포, 재발행, 다운로드, 표시, 게시 또는 전송될 수 없습니다. 달리 명시되지 않는 한, 서비스의 향후 릴리스, 업데이트 또는 기타 기능 추가는 본 약관의 적용을 받습니다. 사이트 또는 앱(또는 사이트 또는 앱에 표시된 모든 콘텐츠)에 있는 모든 저작권 및 기타 소유권 고지는 그 모든 사본에 그대로 유지되어야 합니다.",
+    "src": "machine"
   },
   "2.3 Modification. Company reserves the right, at any time, to modify, suspend, or discontinue the Services (in whole or in part) with or without notice to you. You agree that Company will not be liable to you or to any third party for any modification, suspension, or discontinuation of the Services or any part thereof.": {
     "t": "2.3 변경. 회사는 귀하에게 통지하거나 통지하지 않고 언제든지 서비스(전체 또는 일부)를 변경, 중단 또는 종료할 권리를 보유합니다. 귀하는 서비스 또는 그 일부의 변경, 중단 또는 종료에 대해 회사가 귀하 또는 제삼자에게 책임을 지지 않는다는 데 동의합니다.",
@@ -160,36 +160,36 @@
     "src": "machine"
   },
   "3. Securing Private Keys and Cross-Chain Security": {
-    "t": "3. 개인 키 보안 및 교차 체인 보안",
-    "src": "trp-machine"
+    "t": "3. 개인 키 보호 및 크로스체인 보안",
+    "src": "machine"
   },
   "3. User Content": {
     "t": "3. 사용자 콘텐츠",
     "src": "trp-machine"
   },
   "3. identification of the material on our services that you claim is infringing and that you request us to remove;": {
-    "t": "3. 귀하가 침해한다고 주장하고 제거를 요청한 당사 서비스의 자료 식별",
-    "src": "trp-machine"
+    "t": "3. 귀하가 침해물이라고 주장하며 당사에 삭제를 요청하는 당사 서비스상 자료의 식별",
+    "src": "machine"
   },
   "3.1 User Content. “User Content” means any and all information and content that a user submits to, or uses with, the Services (e.g., content in the user’s profile or postings). You are solely responsible for your User Content. You assume all risks associated with use of your User Content, including any reliance on its accuracy, completeness or usefulness by others, or any disclosure of your User Content that personally identifies you or any third party. You hereby represent and warrant that your User Content does not violate our Acceptable Use Policy (defined in Section 3.3). You may not represent or imply to others that your User Content is in any way provided, sponsored or endorsed by Company. Because you alone are responsible for your User Content, you may expose yourself to liability if, for example, your User Content violates the Acceptable Use Policy. Company is not obligated to backup any User Content, and your User Content may be deleted at any time without prior notice. You are solely responsible for creating and maintaining your own backup copies of your User Content if you desire.": {
     "t": "3.1 사용자 콘텐츠. “사용자 콘텐츠”란 사용자가 서비스에 제출하거나 서비스와 함께 사용하는 모든 정보 및 콘텐츠(예: 사용자의 프로필 또는 게시물에 있는 콘텐츠)를 의미합니다. 귀하는 귀하의 사용자 콘텐츠에 대해 전적으로 책임을 집니다. 귀하는 타인이 귀하의 사용자 콘텐츠의 정확성, 완전성 또는 유용성에 의존하는 것이나, 귀하 또는 제삼자를 개인적으로 식별할 수 있는 사용자 콘텐츠가 공개되는 것을 포함하여 귀하의 사용자 콘텐츠 사용과 관련된 모든 위험을 부담합니다. 귀하는 이로써 귀하의 사용자 콘텐츠가 당사의 허용 가능한 사용 정책(제3.3조에 정의됨)을 위반하지 않음을 진술하고 보증합니다. 귀하는 귀하의 사용자 콘텐츠가 어떤 방식으로든 회사에 의해 제공, 후원 또는 보증된 것이라고 타인에게 표명하거나 암시해서는 안 됩니다. 귀하만이 귀하의 사용자 콘텐츠에 대해 책임을 지므로, 예를 들어 귀하의 사용자 콘텐츠가 허용 가능한 사용 정책을 위반하는 경우 귀하는 책임을 질 수 있습니다. 회사는 사용자 콘텐츠를 백업할 의무가 없으며, 귀하의 사용자 콘텐츠는 사전 통지 없이 언제든지 삭제될 수 있습니다. 원하는 경우 귀하의 사용자 콘텐츠의 백업 사본을 생성하고 유지하는 것은 전적으로 귀하의 책임입니다.",
     "src": "machine"
   },
   "3.2 License. You hereby grant (and you represent and warrant that you have the right to grant) to Company an irrevocable, nonexclusive, royalty-free and fully paid, worldwide license to reproduce, distribute, publicly display and perform, prepare derivative works of, incorporate into other works, and otherwise use and exploit your User Content, and to grant sublicenses of the foregoing rights, solely for the purposes of including your User Content in the Services. You hereby irrevocably waive (and agree to cause to be waived) any claims and assertions of moral rights or attribution with respect to your User Content.": {
-    "t": "3.2 라이선스. 귀하는 재생산, 배포, 공개 전시 및 수행, 파생 작업 준비, 귀하의 사용자 콘텐츠를 서비스에 포함하기 위한 목적으로만 다른 작업을 수행하고 귀하의 사용자 콘텐츠를 사용 및 활용하고 전술한 권리의 재라이센스를 부여합니다. 이로써 귀하는 귀하의 사용자 콘텐츠와 관련된 저작인격권 또는 귀속에 대한 모든 주장 및 주장을 철회할 수 없게 포기합니다(그리고 포기하도록 하는 데 동의합니다).",
-    "src": "trp-machine"
+    "t": "3.2 라이선스. 귀하는 이로써 회사에 귀하의 사용자 콘텐츠를 서비스에 포함하기 위한 목적으로만, 귀하의 사용자 콘텐츠를 복제, 배포, 공개적으로 전시 및 실연하고, 그 2차적 저작물을 작성하고, 다른 저작물에 포함하며, 기타 방식으로 사용 및 활용할 수 있고 전술한 권리에 대한 서브라이선스를 부여할 수 있는, 취소 불가능하고 비독점적이며 로열티가 없고 대가가 완납된 전 세계적 라이선스를 부여합니다(그리고 귀하는 그러한 라이선스를 부여할 권리가 있음을 진술하고 보증합니다). 귀하는 이로써 귀하의 사용자 콘텐츠와 관련된 저작인격권 또는 저작자 표시에 관한 모든 청구 및 주장을 취소 불가능하게 포기합니다(그리고 포기되도록 하는 데 동의합니다).",
+    "src": "machine"
   },
   "3.3 Acceptable Use Policy. The following terms constitute our “Acceptable Use Policy”:": {
-    "t": "3.3 이용 제한 정책. 다음 조건은 당사의 \"사용 제한 정책\"을 구성합니다.",
-    "src": "trp-machine"
+    "t": "3.3 허용 가능한 사용 정책. 다음 조건은 당사의 “허용 가능한 사용 정책”을 구성합니다:",
+    "src": "machine"
   },
   "3.4 Enforcement. We reserve the right (but have no obligation) to review any User Content, and to investigate and/or take appropriate action against you in our sole discretion if you violate the Acceptable Use Policy or any other provision of these Terms or otherwise create liability for us or any other person. Such action may include removing or modifying your User Content, terminating your Account in accordance with Section 8, and/or reporting you to law enforcement authorities.": {
-    "t": "3.4 시행. 당사는 사용자 콘텐츠를 검토할 권리(의무는 없음)를 보유하고 귀하가 사용 제한 정책 또는 본 약관의 기타 조항을 위반하거나 이에 대한 책임이 발생하는 경우 단독 재량으로 귀하를 조사 및/또는 적절한 조치를 취할 수 있습니다. 우리 또는 다른 사람. 이러한 조치에는 사용자 콘텐츠 제거 또는 수정, 섹션 8에 따라 계정 해지 및/또는 법 집행 기관에 신고가 포함될 수 있습니다.",
-    "src": "trp-machine"
+    "t": "3.4 집행. 당사는 사용자 콘텐츠를 검토하고, 귀하가 허용 가능한 사용 정책 또는 본 약관의 기타 조항을 위반하거나 기타 방식으로 당사 또는 다른 사람에게 책임을 발생시키는 경우 당사의 단독 재량으로 귀하를 조사 및/또는 귀하에 대해 적절한 조치를 취할 권리(의무는 아님)를 보유합니다. 그러한 조치에는 귀하의 사용자 콘텐츠 삭제 또는 수정, 제8조에 따른 귀하의 계정 해지 및/또는 귀하를 법 집행 기관에 신고하는 것이 포함될 수 있습니다.",
+    "src": "machine"
   },
   "3.5 Feedback. If you provide Company with any feedback or suggestions regarding the Services (“Feedback”), you hereby assign to Company all rights in such Feedback and agree that Company shall have the right to use and fully exploit such Feedback and related information in any manner it deems appropriate. Company will treat any Feedback you provide to Company as non-confidential and non-proprietary. You agree that you will not submit to Company any information or ideas that you consider to be confidential or proprietary.": {
-    "t": "3.5 피드백. 귀하가 회사에 서비스에 관한 피드백이나 제안(\"피드백\")을 제공하는 경우, 귀하는 이로써 그러한 피드백에 대한 모든 권리를 회사에 양도하고 회사가 어떠한 방식으로든 그러한 피드백 및 관련 정보를 사용하고 완전히 활용할 권리가 있다는 데 동의합니다. 적절하다고 판단됨. 회사는 귀하가 회사에 제공한 모든 피드백을 기밀이 아니며 소유권이 없는 것으로 취급합니다. 귀하는 기밀 또는 독점으로 간주되는 정보나 아이디어를 회사에 제출하지 않을 것에 동의합니다.",
-    "src": "trp-machine"
+    "t": "3.5 피드백. 귀하가 회사에 서비스에 관한 피드백이나 제안(“피드백”)을 제공하는 경우, 귀하는 이로써 그러한 피드백에 대한 모든 권리를 회사에 양도하며, 회사가 적절하다고 판단하는 어떠한 방식으로든 그러한 피드백 및 관련 정보를 사용하고 완전히 활용할 권리를 가진다는 데 동의합니다. 회사는 귀하가 회사에 제공한 모든 피드백을 기밀이 아니며 독점적이지 않은 것으로 취급합니다. 귀하는 귀하가 기밀이거나 독점적이라고 간주하는 정보나 아이디어를 회사에 제출하지 않는 데 동의합니다.",
+    "src": "machine"
   },
   "4. Indemnification. You agree to indemnify and hold Company (and its officers, employees, and agents) harmless, including costs and attorneys’ fees, from any claim or demand made by any third party due to or arising out of (a) your use of the Services, (b) your violation of these Terms, (c) your violation of applicable laws or regulations or (d) your User Content. Company reserves the right, at your expense, to assume the exclusive defense and control of any matter for which you are required to indemnify us, and you agree to cooperate with our defense of these claims. You agree not to settle any matter pertaining to your use of the Services without the prior written consent of Company. Company will use reasonable efforts to notify you of any such claim, action or proceeding upon becoming aware of it.": {
     "t": "4. 면책. 귀하는 (a) 귀하의 서비스 사용, (b) 귀하의 본 약관 위반, (c) 귀하의 관련 법률 또는 규정 위반, 또는 (d) 귀하의 사용자 콘텐츠로 인해 또는 그로부터 제삼자가 제기하는 모든 청구 또는 요구에 대해, 비용 및 변호사 수수료를 포함하여 회사(및 그 임원, 직원 및 대리인)를 면책하고 손해를 입지 않도록 하는 데 동의합니다. 회사는 귀하가 당사를 면책해야 하는 모든 사안에 대해 귀하의 비용으로 독점적인 방어 및 통제를 맡을 권리를 보유하며, 귀하는 이러한 청구에 대한 당사의 방어에 협조하는 데 동의합니다. 귀하는 회사의 사전 서면 동의 없이 귀하의 서비스 사용과 관련된 어떠한 사안도 합의로 해결하지 않는 데 동의합니다. 회사는 그러한 청구, 소송 또는 절차를 인지하는 즉시 이를 귀하에게 알리기 위해 합리적인 노력을 기울일 것입니다.",
@@ -228,20 +228,20 @@
     "src": "trp-machine"
   },
   "6. a statement that you have a good faith belief that use of the objectionable material is not authorized by the copyright owner, its agent, or under the law; and": {
-    "t": "6. 불쾌감을 주는 자료의 사용이 저작권 소유자, 그 대리인 또는 법에 따라 승인되지 않았다고 선의로 믿는다는 진술, 그리고",
-    "src": "trp-machine"
+    "t": "6. 이의가 제기된 자료의 사용이 저작권 소유자나 그 대리인 또는 법률에 의해 허락되지 않았다고 선의로 믿는다는 진술, 그리고",
+    "src": "machine"
   },
   "7. Limitation on Liability": {
     "t": "7. 책임의 제한",
     "src": "trp-machine"
   },
   "7. a statement that the information in the notification is accurate, and under penalty of perjury, that you are either the owner of the copyright that has allegedly been infringed or that you are authorized to act on behalf of the copyright owner.": {
-    "t": "7. 통지서의 정보가 정확하고 위증 시 처벌을 받는다는 조건하에 귀하가 침해된 것으로 의심되는 저작권의 소유자이거나 귀하가 저작권 소유자를 대리할 권한이 있다는 진술.",
-    "src": "trp-machine"
+    "t": "7. 통지서의 정보가 정확하다는 진술, 그리고 위증 시 처벌을 받을 것을 전제로 귀하가 침해되었다고 주장되는 저작권의 소유자이거나 저작권 소유자를 대리할 권한이 있다는 진술.",
+    "src": "machine"
   },
   "8. Term and Termination. Subject to this Section, these Terms will remain in full force and effect while you use the Services. We may suspend or terminate your rights to use the Services (including your Account) at any time for any reason at our sole discretion, including for any use of the Services in violation of these Terms. Upon termination of your rights under these Terms, your Account and right to access and use the Services will terminate immediately. You understand that any termination of your Account may involve deletion of your User Content associated with your Account from our live databases. Company will not have any liability whatsoever to you for any termination of your rights under these Terms, including for termination of your Account or deletion of your User Content. Even after your rights under these Terms are terminated, the following provisions of these Terms will remain in effect: Sections 2.2 through 2.5, Section 3 and Sections 4 through 10.": {
-    "t": "8. 기간 및 종료. 이 섹션에 따라 본 약관은 귀하가 서비스를 사용하는 동안 완전한 효력을 유지합니다. 당사는 본 약관을 위반하는 서비스 사용을 포함하여 당사의 단독 재량에 따라 언제든지 어떤 이유로든 서비스(귀하의 계정 포함)를 사용할 수 있는 귀하의 권리를 일시 중지하거나 종료할 수 있습니다. 본 약관에 따른 귀하의 권리가 종료되면 귀하의 계정과 서비스 액세스 및 사용 권한이 즉시 종료됩니다. 귀하는 귀하의 계정이 해지되면 당사의 라이브 데이터베이스에서 귀하의 계정과 관련된 사용자 콘텐츠가 삭제될 수 있음을 이해합니다. 회사는 귀하의 계정 종료 또는 사용자 콘텐츠 삭제를 포함하여 본 약관에 따른 귀하의 권리 종료에 대해 귀하에게 어떠한 책임도 지지 않습니다. 본 약관에 따른 귀하의 권리가 종료된 후에도 본 약관의 다음 조항은 유효합니다: 섹션 2.2 ~ 2.5, 섹션 3 및 섹션 4 ~ 10.",
-    "src": "trp-machine"
+    "t": "8. 기간 및 해지. 본 조의 규정에 따라, 본 약관은 귀하가 서비스를 사용하는 동안 완전한 효력을 유지합니다. 당사는 본 약관을 위반하는 서비스 사용을 포함하여 어떠한 이유로든 당사의 단독 재량에 따라 언제든지 귀하의 서비스 사용 권리(귀하의 계정 포함)를 정지하거나 해지할 수 있습니다. 본 약관에 따른 귀하의 권리가 해지되면 귀하의 계정과 서비스에 접근하고 이를 사용할 권리는 즉시 종료됩니다. 귀하는 귀하의 계정이 해지되면 당사의 라이브 데이터베이스에서 귀하의 계정과 관련된 사용자 콘텐츠가 삭제될 수 있음을 이해합니다. 회사는 귀하의 계정 해지 또는 사용자 콘텐츠 삭제를 포함하여 본 약관에 따른 귀하의 권리 해지에 대해 귀하에게 어떠한 책임도 지지 않습니다. 본 약관에 따른 귀하의 권리가 해지된 후에도 본 약관의 다음 조항은 계속 효력을 유지합니다: 제2.2조부터 제2.5조까지, 제3조 및 제4조부터 제10조까지.",
+    "src": "machine"
   },
   "9. Copyright Policy.": {
     "t": "9. 저작권 정책.",
@@ -368,16 +368,16 @@
     "src": "trp-machine"
   },
   "A node will be fine running older code until future updates become incompatible, at which point it must update or it will be considered offline.": {
-    "t": "노드는 향후 업데이트가 호환되지 않을 때까지 이전 코드를 정상적으로 실행할 수 있으며, 이 시점에서 업데이트해야 하거나 오프라인으로 간주됩니다.",
-    "src": "trp-machine"
+    "t": "노드는 향후 업데이트로 호환성이 깨지기 전까지는 이전 코드로도 문제없이 실행됩니다. 호환성이 깨지는 시점에는 업데이트해야 하며, 그렇지 않으면 오프라인으로 간주됩니다.",
+    "src": "machine"
   },
   "A quantum leap in connection": {
     "t": "연결의 퀀텀 점프",
     "src": "machine"
   },
   "A share of the fees paid into the network in xx coins plus an inflationary reward of newly minted xx coins are used to reward the xx nodes which are essential to the security and core operations of the xx network. Running a full node requires expertise, time, and money to acquire and maintain the requisite computing hardware, bandwidth allocation, and minimum bond amount.": {
-    "t": "xx coin로 네트워크에 지불된 수수료의 일부와 새로 발행되는 xx coin의 인플레이션 보상은 xx network의 보안과 핵심 운영에 필수적인 xx개의 노드에 보상을 제공하는 데 사용됩니다. 전체 노드를 운영하려면 필요한 컴퓨팅 하드웨어, 대역폭 할당, 최소 채권 금액을 확보하고 유지하기 위한 전문 지식, 시간, 비용이 필요합니다.",
-    "src": "trp-machine"
+    "t": "xx coin으로 네트워크에 지불된 수수료의 일부와 새로 발행된 xx coin의 인플레이션 보상은 xx network의 보안과 핵심 운영에 필수적인 xx 노드에 보상을 지급하는 데 사용됩니다. 풀 노드를 운영하려면 필요한 컴퓨팅 하드웨어, 대역폭 할당, 최소 본딩 금액을 확보하고 유지하기 위한 전문 지식, 시간, 비용이 필요합니다.",
+    "src": "machine"
   },
   "A world without private communication is a world without freedom. And as governments begin to crack down on private communication tools, it’s essential to remember that this type of censorship doesn’t just impact those directly targeted—it impacts the broader ecosystem of creativity, innovation, and freedom.": {
     "t": "사적인 커뮤니케이션이 없는 세상은 자유가 없는 세상입니다. 각국 정부가 사적인 커뮤니케이션 도구를 단속하기 시작하면서 이러한 유형의 검열은 직접적인 표적이 된 사람들에게만 영향을 미치는 것이 아니라 창의성, 혁신, 자유의 더 넓은 생태계에 영향을 미친다는 사실을 기억해야 합니다.",
@@ -400,8 +400,8 @@
     "src": "trp-machine"
   },
   "After completing the precomputation, each team advertises their availability to users so that each user can connect with a team. These mixing teams then process user data in real time. Each user’s data is included in an “anonymity set” consisting of 1,000 pieces of data from other users that includes messages, payment instructions, and/or smart contract information.": {
-    "t": "사전 계산을 완료한 후 각 팀은 각 사용자가 팀에 연결할 수 있도록 사용자에게 가용성을 알립니다. 그런 다음 이러한 믹싱 팀은 사용자 데이터를 실시간으로 처리합니다. 각 사용자의 데이터는 메시지, 지불 지침 및/또는 스마트 계약 정보를 포함하는 다른 사용자의 데이터 1,000개로 구성된 \"익명성 세트\"에 포함됩니다.",
-    "src": "trp-machine"
+    "t": "사전 연산을 마친 후 각 팀은 사용자에게 자신이 처리 가능함을 알려 각 사용자가 팀에 연결할 수 있도록 합니다. 그런 다음 이 믹싱 팀들이 사용자 데이터를 실시간으로 처리합니다. 각 사용자의 데이터는 메시지, 결제 지시 및/또는 스마트 계약 정보를 포함하는 다른 사용자들의 데이터 1,000개로 구성된 “익명 집합”에 포함됩니다.",
+    "src": "machine"
   },
   "All xx network technology is proudly built by xx labs, our team of cryptography, digital currency, and telecommunication experts spread across the globe. The xx labs team built these platforms, including the xx blockchain and the cMixx mixnet, to be completely decentralized. Today, users from around the globe now oversee the xx network, helping to manage its governance and structure.": {
     "t": "모든 xx network 기술은 전 세계에 흩어져 있는 암호학, 디지털 화폐, 통신 전문가로 구성된 우리 팀 xx labs가 자부심을 가지고 만들었습니다. xx labs 팀은 xx blockchain과 cMixx 믹스넷을 비롯한 이 플랫폼들을 완전히 탈중앙화된 형태로 구축했습니다. 오늘날에는 전 세계의 사용자들이 xx network를 감독하며 거버넌스와 구조의 관리에 참여하고 있습니다.",
@@ -412,16 +412,16 @@
     "src": "trp-machine"
   },
   "An unmanipulable and unpredictable node selection process for temporal xx node teams: We randomly select nodes for mixing, endorser, and block producer teams, making it almost impossible for malicious nodes to seize control of these teams.": {
-    "t": "임시 xx 노드 팀을 위한 조작 불가능하고 예측할 수 없는 노드 선택 프로세스: 믹싱, 보증자 및 블록 프로듀서 팀을 위한 노드를 무작위로 선택하므로 악의적인 노드가 이러한 팀을 장악하는 것이 거의 불가능합니다.",
-    "src": "trp-machine"
+    "t": "임시 xx 노드 팀을 위한 조작 불가능하고 예측 불가능한 노드 선정 과정: 믹싱 팀, 보증인 팀, 블록 생성자 팀의 노드를 무작위로 선정하므로 악의적인 노드가 이러한 팀을 장악하는 것은 거의 불가능합니다.",
+    "src": "machine"
   },
   "And don’t forget to check out the xx Foundation’s <1>privacy dApp grants</1> to learn just a little more about how you can help build out the xx network platform!": {
     "t": "그리고 잊지 말고 xx Foundation의 <1>프라이버시 dApp 지원금</1>을 확인하여 xx network 플랫폼 구축에 어떻게 기여할 수 있는지 조금 더 알아보십시오!",
     "src": "machine"
   },
   "Anyone who has seen a police procedural or spy dramas knows the scenario: a suspect is tracked down not by the content of their messages, but by their phone activity and contacts. The information about who they called or communicated with, when they did it, and how often—that’s all metadata. What many people don’t realize is that this type of data is often much easier to access and analyze than the content of the communication itself.": {
-    "t": "경찰 수사물이나 첩보 드라마를 본 사람이라면 누구나 용의자가 메시지 내용이 아니라 전화 활동과 연락처를 통해 추적되는 시나리오를 알고 있을 것입니다. 누구와 통화하거나 연락을 했는지, 언제, 얼마나 자주 했는지에 대한 정보가 모두 메타데이터입니다. 많은 사람들이 인식하지 못하는 것은 이러한 유형의 데이터가 통신 내용 자체보다 훨씬 더 쉽게 액세스하고 분석할 수 있다는 것입니다.",
-    "src": "trp-machine"
+    "t": "경찰 수사물이나 첩보 드라마를 본 사람이라면 누구나 용의자가 메시지 내용이 아니라 전화 활동과 연락처를 통해 추적되는 시나리오를 알고 있을 것입니다. 누구와 통화하거나 연락했는지, 언제, 얼마나 자주 했는지에 대한 정보가 모두 메타데이터입니다. 많은 사람들이 깨닫지 못하는 점은 이러한 유형의 데이터가 통신 내용 자체보다 접근하고 분석하기가 훨씬 쉬운 경우가 많다는 것입니다.",
+    "src": "machine"
   },
   "April 2025 — The XX Network is proud to announce the release of its <1>2025 Roadmap</1>, highlighting a series of key advancements aimed at accelerating the development of quantum-secure, privacy-respecting technologies for the decentralized web.": {
     "t": "2025년 4월 — XX Network가 <1>2025 로드맵</1> 공개를 자랑스럽게 발표합니다. 이번 로드맵은 탈중앙화 웹을 위한 양자 보안 및 프라이버시 존중 기술의 개발을 가속화하기 위한 일련의 핵심 진전을 중점적으로 소개합니다.",
@@ -472,8 +472,8 @@
     "src": "machine"
   },
   "Be part of a community dedicated to private and secure communication for all. The xx movement is a diverse group of people from around the globe that care about protecting personal data from bad actors. Together, we can support a world where privacy is an inalienable right for everyone.": {
-    "t": "모두를 위한 사적이고 안전한 통신에 전념하는 커뮤니티의 일원이 되십시오. xx 운동은 악의적인 행위자로부터 개인 데이터를 보호하는 데 관심을 갖고 있는 전 세계의 다양한 사람들 그룹입니다. 우리는 함께 사생활이 모든 사람에게 양도할 수 없는 권리인 세상을 지원할 수 있습니다.",
-    "src": "trp-machine"
+    "t": "모두를 위한 프라이빗하고 안전한 통신에 힘쓰는 커뮤니티의 일원이 되십시오. xx 운동은 악의적인 행위자로부터 개인 데이터를 보호하는 데 관심을 가진 전 세계의 다양한 사람들로 이루어져 있습니다. 우리는 함께 프라이버시가 모든 사람의 양도할 수 없는 권리인 세상을 뒷받침할 수 있습니다.",
+    "src": "machine"
   },
   "Become a Node Runner": {
     "t": "노드 운영자 되기",
@@ -504,8 +504,8 @@
     "src": "trp-machine"
   },
   "Breakthrough compact signatures support unprecedented efficiency in endorsing blocks. Signatures can easily be created, sent, and checked even by smartphones for each block.": {
-    "t": "획기적인 컴팩트 서명은 블록을 승인하는 데 있어 전례 없는 효율성을 지원합니다. 스마트폰으로도 블록별로 손쉽게 서명을 생성하고 전송하고 확인할 수 있습니다.",
-    "src": "trp-machine"
+    "t": "획기적인 컴팩트 서명은 블록 보증에서 전례 없는 효율성을 제공합니다. 스마트폰으로도 블록마다 손쉽게 서명을 생성하고 전송하고 확인할 수 있습니다.",
+    "src": "machine"
   },
   "Breakthrough consensus algorithm​": {
     "t": "획기적인 합의 알고리즘",
@@ -544,8 +544,8 @@
     "src": "trp-machine"
   },
   "Communication is the foundation of the Internet. Social media, news, shopping, and educational platforms are all underpinned by the ability to communicate across the world, at any time, with anyone. We form relationships, we learn, we grow, and we share our lives and our secrets online – and up until now, we’ve done it by selling our identities to the most powerful companies in the world.": {
-    "t": "통신은 인터넷의 기초입니다. 소셜 미디어, 뉴스, 쇼핑 및 교육 플랫폼은 모두 언제 어디서나 누구와도 소통할 수 있는 능력으로 뒷받침됩니다. 우리는 관계를 형성하고 배우고 성장하며 온라인에서 삶과 비밀을 공유합니다. 그리고 지금까지 우리는 세계에서 가장 강력한 회사에 우리의 정체성을 판매함으로써 이를 해왔습니다.",
-    "src": "trp-machine"
+    "t": "소통은 인터넷의 기반입니다. 소셜 미디어, 뉴스, 쇼핑, 교육 플랫폼은 모두 언제든, 누구와도, 전 세계와 소통할 수 있는 능력을 토대로 합니다. 우리는 관계를 맺고, 배우고, 성장하며, 온라인에서 삶과 비밀을 공유합니다. 그런데 지금까지 우리는 세계에서 가장 강력한 기업들에 우리의 신원을 팔아 가며 그렇게 해 왔습니다.",
+    "src": "machine"
   },
   "Communication is the foundation of the Internet. Social media, news, shopping, and educational platforms are all underpinned by the ability to communicate across the world, at any time, with anyone. We form…": {
     "t": "소통은 인터넷의 기반입니다. 소셜 미디어, 뉴스, 쇼핑, 교육 플랫폼은 모두 언제든, 누구와도, 전 세계와 소통할 수 있는 능력을 토대로 합니다. 우리는…",
@@ -568,12 +568,12 @@
     "src": "trp-machine"
   },
   "Company respects the intellectual property of others and asks that users of our Services do the same. In connection with our Services, we have adopted and implemented a policy respecting copyright law that provides for the removal of any infringing materials and for the termination, in appropriate circumstances, of users of our online Services who are repeat infringers of intellectual property rights, including copyrights. If you believe that one of our users is, through the use of our Services, unlawfully infringing the copyright(s) in a work, and wish to have the allegedly infringing material removed, the following information in the form of a written notification (pursuant to 17 U.S.C. § 512(c)) must be provided to our designated Copyright Agent:": {
-    "t": "회사는 타인의 지적 재산을 존중하며 당사 서비스 사용자도 그렇게 하도록 요청합니다. 당사 서비스와 관련하여 당사는 저작권법에 관한 정책을 채택하고 시행하여 저작권 침해 자료를 제거하고 다음을 포함하여 지적 재산권을 반복적으로 침해하는 당사 온라인 서비스 사용자를 적절한 상황에서 종료하도록 규정하고 있습니다. 저작권. 당사 사용자 중 한 명이 당사 서비스를 사용하여 저작물의 저작권을 불법적으로 침해하고 있다고 생각하고 침해 혐의가 있는 자료를 제거하기를 원하는 경우 다음 정보를 서면 통지 형식으로(에 따라 to 17 USC § 512(c))는 지정된 저작권 대리인에게 제공해야 합니다.",
-    "src": "trp-machine"
+    "t": "회사는 타인의 지적 재산을 존중하며 당사 서비스의 사용자에게도 이를 존중해 줄 것을 요청합니다. 당사는 당사 서비스와 관련하여 저작권법을 존중하는 정책을 채택하여 시행하고 있으며, 이 정책은 침해 자료의 삭제와, 적절한 경우 저작권을 포함한 지적 재산권을 반복적으로 침해하는 당사 온라인 서비스 사용자의 이용 해지를 규정합니다. 당사 사용자 중 한 명이 당사 서비스를 이용하여 저작물에 대한 저작권을 불법적으로 침해하고 있다고 판단하고 침해가 주장되는 자료의 삭제를 원하는 경우, 다음 정보를 (17 U.S.C. § 512(c)에 따른) 서면 통지 형식으로 당사가 지정한 저작권 대리인에게 제공해야 합니다:",
+    "src": "machine"
   },
   "Conclusion: The Threat Is Real, But Solutions Are Already Here": {
-    "t": "결론 위협은 현실이지만 해결책은 이미 있습니다.",
-    "src": "trp-machine"
+    "t": "결론: 위협은 현실이지만 해결책은 이미 존재합니다",
+    "src": "machine"
   },
   "Connect With Us": {
     "t": "소통 채널",
@@ -584,8 +584,8 @@
     "src": "machine"
   },
   "Connect with others in the community on Telegram": {
-    "t": "Telegram에서 커뮤니티의 다른 사람들과 연결",
-    "src": "trp-machine"
+    "t": "Telegram에서 커뮤니티의 다른 사람들과 소통하십시오",
+    "src": "machine"
   },
   "Connect with the xx community across the web on <1>YouTube</1>, <2>Twitter</2>, <3>Telegram</3>, and <4>Discord</4>. To learn more about xx network, read our whitepapers!": {
     "t": "<1>YouTube</1>, <2>Twitter</2>, <3>Telegram</3>, <4>Discord</4>에서 웹 곳곳의 xx 커뮤니티와 소통하십시오. xx network에 대해 더 알아보려면 백서를 읽어 보십시오!",
@@ -644,12 +644,12 @@
     "src": "trp-machine"
   },
   "Designed by leading experts in cryptography, blockchain technology, and privacy. Read more in our whitepapers.": {
-    "t": "암호화, 블록체인 기술 및 개인 정보 보호 분야의 선도적인 전문가가 설계했습니다. 백서에서 자세히 읽어보세요.",
-    "src": "trp-machine"
+    "t": "암호학, 블록체인 기술, 프라이버시 분야의 선도적인 전문가들이 설계했습니다. 자세한 내용은 백서에서 확인하십시오.",
+    "src": "machine"
   },
   "Despite its potential to penetrate our day-to-day lives, blockchain remains a mysterious technology to many. It doesn’t need to be that way!": {
-    "t": "블록체인은 우리의 일상 생활에 침투할 수 있는 잠재력에도 불구하고 많은 사람들에게 신비한 기술로 남아 있습니다. 그렇게 될 필요는 없습니다!",
-    "src": "trp-machine"
+    "t": "블록체인은 우리의 일상생활 깊숙이 스며들 잠재력을 지니고 있음에도 불구하고 많은 사람들에게 여전히 수수께끼 같은 기술로 남아 있습니다. 꼭 그럴 필요는 없습니다!",
+    "src": "machine"
   },
   "Develop on xx blockchain": {
     "t": "xx blockchain에서 개발하기",
@@ -664,20 +664,20 @@
     "src": "machine"
   },
   "Develop your privacy dApp on the xx network - or just integrate next-generation privacy into your app.": {
-    "t": "xx network에서 프라이버시 디앱을 개발하거나 차세대 프라이버시 기능을 앱에 통합하세요.",
-    "src": "trp-machine"
+    "t": "xx network에서 프라이버시 dApp을 개발하거나 앱에 차세대 프라이버시를 통합하십시오.",
+    "src": "machine"
   },
   "Developer community": {
     "t": "개발자 커뮤니티",
     "src": "trp-machine"
   },
   "Discord: The best place for all things technical": {
-    "t": "Discord: 기술적인 모든 것을 위한 최고의 장소",
-    "src": "trp-machine"
+    "t": "Discord: 기술에 관한 모든 것을 위한 최적의 장소",
+    "src": "machine"
   },
   "Discover how xx network is leading the way in quantum-resistant encryption, protecting data and blockchain security from future quantum threats.": {
-    "t": "xx network가 어떻게 양자 내성 암호화 분야를 선도하며 미래의 양자 위협으로부터 데이터와 블록체인 보안을 보호하는지 알아보세요.",
-    "src": "trp-machine"
+    "t": "xx network가 양자 내성 암호화 분야를 어떻게 선도하며 미래의 양자 위협으로부터 데이터와 블록체인 보안을 지키고 있는지 알아보십시오.",
+    "src": "machine"
   },
   "Documentation": {
     "t": "문서",
@@ -704,8 +704,8 @@
     "src": "machine"
   },
   "Efficiency shouldn’t come at the cost of security. Using quantum cryptography and scalable consensus to provide an efficient decentralized network for developers.": {
-    "t": "효율성을 위해 보안을 희생해서는 안 됩니다. 양자 암호화 및 확장 가능한 합의를 사용하여 개발자에게 효율적인 분산 네트워크를 제공합니다.",
-    "src": "trp-machine"
+    "t": "효율성을 위해 보안을 희생해서는 안 됩니다. 양자 암호와 확장 가능한 합의를 사용하여 개발자에게 효율적인 탈중앙화 네트워크를 제공합니다.",
+    "src": "machine"
   },
   "Efficiency shouldn’t come at the cost of security. Using quantum cryptography and scalable consensus to provide an efficient decentralized network for…": {
     "t": "효율성이 보안을 희생해서는 안 됩니다. 양자 암호와 확장 가능한 합의를 사용하여 효율적인 탈중앙화 네트워크를 제공합니다…",
@@ -724,20 +724,20 @@
     "src": "machine"
   },
   "End-to-end tests of the entire mixing platform": {
-    "t": "전체 혼합 플랫폼의 종단 간 테스트",
-    "src": "trp-machine"
+    "t": "전체 믹싱 플랫폼의 종단 간 테스트",
+    "src": "machine"
   },
   "Even though the situation is not an immediate threat, the potential for quantum computers to break encryption is real and growing. Small but notable progress is inching us closer to a world where quantum computers could eventually crack encryption systems previously thought unbreakable. In the near future, quantum computers might:": {
-    "t": "당장 위협이 되는 상황은 아니지만, 양자 컴퓨터가 암호화를 해독할 수 있는 가능성은 현실이며 점점 커지고 있습니다. 작지만 주목할 만한 진전으로 인해 양자 컴퓨터가 이전에는 깨지지 않는다고 여겨졌던 암호화 시스템을 해독할 수 있는 세상이 점점 더 가까워지고 있습니다. 가까운 미래에 양자 컴퓨터는 그렇게 될지도 모릅니다:",
-    "src": "trp-machine"
+    "t": "당장 위협이 되는 상황은 아니지만, 양자 컴퓨터가 암호화를 깨뜨릴 가능성은 현실이며 점점 커지고 있습니다. 작지만 주목할 만한 진전으로 인해, 이전에는 깨지지 않는다고 여겨졌던 암호화 시스템을 양자 컴퓨터가 결국 해독할 수 있는 세상이 조금씩 가까워지고 있습니다. 가까운 미래에 양자 컴퓨터는 다음과 같은 일을 할 수 있을지도 모릅니다:",
+    "src": "machine"
   },
   "Examples": {
     "t": "예제",
     "src": "machine"
   },
   "Existing social media and payment platforms have built their businesses on the monetization of your data, leading to negative outcomes like election manipulation and the selling and leaking of personal data that we regularly see in news headlines. The xx network transforms this narrative by taking away the incentive and ability for centralized organizations to abuse your data.": {
-    "t": "기존 소셜 미디어 및 결제 플랫폼은 데이터의 수익화를 기반으로 비즈니스를 구축하여 뉴스 헤드라인에서 정기적으로 볼 수 있는 선거 조작 및 개인 데이터 판매 및 유출과 같은 부정적인 결과를 초래했습니다. xx network는 중앙 집중식 조직이 데이터를 남용할 수 있는 인센티브와 능력을 제거하여 이 이야기를 변화시킵니다.",
-    "src": "trp-machine"
+    "t": "기존 소셜 미디어와 결제 플랫폼은 여러분의 데이터를 수익화하여 비즈니스를 구축해 왔으며, 그 결과 뉴스 헤드라인에서 자주 접하는 선거 조작, 개인 데이터 판매 및 유출과 같은 부정적인 결과를 낳았습니다. xx network는 중앙화된 조직이 여러분의 데이터를 남용할 유인과 능력을 없앰으로써 이러한 흐름을 바꿉니다.",
+    "src": "machine"
   },
   "Explore our <1>documentation</1> or contact us via the social media and email links below.": {
     "t": "<1>문서</1>를 살펴보거나 아래의 소셜 미디어 및 이메일 링크를 통해 문의하십시오.",
@@ -752,12 +752,12 @@
     "src": "machine"
   },
   "Explore the xx network's Quantum Resistant Decentralized Blockchain. With advanced consensus algorithms, energy efficiency, and scalability.": {
-    "t": "xx network의 양자 내성 탈중앙화 블록체인을 살펴보세요. 고급 합의 알고리즘, 에너지 효율성 및 확장성을 제공합니다.",
-    "src": "trp-machine"
+    "t": "xx network의 양자 내성 탈중앙화 블록체인을 살펴보십시오. 고급 합의 알고리즘, 에너지 효율성, 확장성을 갖추고 있습니다.",
+    "src": "machine"
   },
   "Explorer to learn more about xx network blockchain and to inspect on-chain data, such as transfers, votes and staking activity.": {
-    "t": "탐색기를 통해 xx network 블록체인에 대해 자세히 알아보고 전송, 투표, 스테이킹 활동과 같은 온체인 데이터를 살펴보세요.",
-    "src": "trp-machine"
+    "t": "탐색기에서 xx network 블록체인에 대해 자세히 알아보고 전송, 투표, 스테이킹 활동과 같은 온체인 데이터를 살펴보십시오.",
+    "src": "machine"
   },
   "FAQ": {
     "t": "자주 묻는 질문",
@@ -772,8 +772,8 @@
     "src": "trp-machine"
   },
   "Follow @xx_network on Twitter for the latest news": {
-    "t": "최신 뉴스를 보려면 Twitter에서 @xx_network를 팔로우하세요.",
-    "src": "trp-machine"
+    "t": "최신 소식을 받아 보려면 Twitter에서 @xx_network를 팔로우하십시오.",
+    "src": "machine"
   },
   "For all inquiries, please email <1>support@xx.network</1>.": {
     "t": "모든 문의는 <1>support@xx.network</1>로 이메일을 보내 주십시오.",
@@ -800,8 +800,8 @@
     "src": "machine"
   },
   "Furthermore, the use of private communication is crucial in contexts far beyond gaming or casual conversation. It is an essential tool for journalists, human rights activists, whistleblowers, and political dissidents who rely on encrypted communication to expose corruption, advocate for justice, and uphold democratic values. Silencing these voices under the guise of \"national security\" creates an environment where only the state-controlled narrative can thrive.": {
-    "t": "또한, 비공개 커뮤니케이션의 사용은 게임이나 일상적인 대화 그 이상의 맥락에서 매우 중요합니다. 암호화 통신은 부패를 폭로하고 정의를 옹호하며 민주적 가치를 지키기 위해 암호화된 통신에 의존하는 언론인, 인권 운동가, 내부 고발자, 정치적 반체제 인사에게 필수적인 도구입니다. '국가 안보'라는 미명하에 이러한 목소리를 침묵시키는 것은 국가가 통제하는 이야기만 번성할 수 있는 환경을 조성하는 것입니다.",
-    "src": "trp-machine"
+    "t": "또한 프라이빗한 소통은 게임이나 일상적인 대화를 훨씬 넘어서는 맥락에서도 매우 중요합니다. 그것은 부패를 폭로하고 정의를 옹호하며 민주적 가치를 지키기 위해 암호화된 통신에 의존하는 언론인, 인권 운동가, 내부 고발자, 정치적 반체제 인사에게 필수적인 도구입니다. \"국가 안보\"라는 미명하에 이러한 목소리를 침묵시키면 국가가 통제하는 서사만 번성할 수 있는 환경이 만들어집니다.",
+    "src": "machine"
   },
   "Get in Touch": {
     "t": "연락하기",
@@ -840,8 +840,8 @@
     "src": "machine"
   },
   "How are nodes rewarded for running the network?": {
-    "t": "네트워크 실행에 대한 노드 보상은 어떻게 됩니까?",
-    "src": "trp-machine"
+    "t": "노드는 네트워크 운영에 대해 어떻게 보상을 받습니까?",
+    "src": "machine"
   },
   "How cMixx Protects Users and Their Data": {
     "t": "cMixx가 사용자와 데이터를 보호하는 방법",
@@ -876,12 +876,12 @@
     "src": "machine"
   },
   "However, if nodes do not perform well, they will be penalized and lose some, or all, of the block rewards that they would normally earn.": {
-    "t": "그러나 노드가 잘 수행되지 않으면 패널티를 받고 일반적으로 얻을 수 있는 블록 보상의 일부 또는 전부를 잃게 됩니다.",
-    "src": "trp-machine"
+    "t": "그러나 노드가 제대로 성능을 발휘하지 못하면 페널티를 받아, 평소 받을 수 있는 블록 보상의 일부 또는 전부를 잃게 됩니다.",
+    "src": "machine"
   },
   "However, these networks have been burdened by large fees, slow payment confirmation, high energy consumption, and outdated cryptography. This has slowed user adoption and prevented decentralized networks from moving fully away from centralization.": {
-    "t": "그러나 이러한 네트워크는 높은 수수료, 느린 지불 확인, 높은 에너지 소비 및 구식 암호화로 인해 부담이 되었습니다. 이로 인해 사용자 채택이 느려지고 분산 네트워크가 중앙 집중화에서 완전히 멀어지는 것을 방지했습니다.",
-    "src": "trp-machine"
+    "t": "그러나 이러한 네트워크는 높은 수수료, 느린 결제 확인, 높은 에너지 소비, 구식 암호 기술이라는 부담을 안고 있었습니다. 이로 인해 사용자 채택이 더뎌졌고, 탈중앙화 네트워크가 중앙화에서 완전히 벗어나지 못했습니다.",
+    "src": "machine"
   },
   "I found a critical security flaw, what should I do?": {
     "t": "심각한 보안 결함을 발견했습니다. 어떻게 해야 합니까?",
@@ -908,8 +908,8 @@
     "src": "machine"
   },
   "In 2016, Chaum and a team of researchers published a design for an “accelerated” mix net called “cmix”. “Precomputation” was proposed as the solution to the slowness of typical mix nets.": {
-    "t": "2016년, 차움과 연구팀은 \"cmix\"라는 '가속화된' 믹스 넷의 설계를 발표했습니다. \"일반적인 믹스 넷의 느린 속도에 대한 해결책으로 '사전 계산'이 제안되었습니다.",
-    "src": "trp-machine"
+    "t": "2016년, 차움과 연구진은 “cmix”라는 “가속화된” 믹스넷의 설계를 발표했습니다. 일반적인 믹스넷의 느린 속도에 대한 해결책으로 “사전 연산”이 제안되었습니다.",
+    "src": "machine"
   },
   "In August 2017, under Chaum’s leadership, a development group began creating a decentralized, secure and scalable implementation called cMixx. The team included pioneers who developed early practical, anonymous, and verifiable cryptographic systems. Its members were among the first to propose and deploy digital currencies, mix networks, un-permissioned cryptography, verifiable voting systems, and many other advances in cryptography.": {
     "t": "2017년 8월, 차움의 주도 아래 한 개발 그룹이 cMixx라는 탈중앙화되고 안전하며 확장 가능한 구현을 만들기 시작했습니다. 이 팀에는 초기의 실용적이고 익명적이며 검증 가능한 암호 시스템을 개발한 선구자들이 포함되어 있었습니다. 팀원들은 디지털 화폐, 믹스 네트워크, 무허가형 암호, 검증 가능한 투표 시스템을 비롯한 수많은 암호학적 진보를 가장 먼저 제안하고 구현한 이들이었습니다.",
@@ -920,40 +920,40 @@
     "src": "machine"
   },
   "In essence, blockchain gives power to the users, removing the incentive and ability of self-interested organizations to take advantage of user data. Blockchain underpins the incentivized governance mechanisms that power decentralization and puts users and other stakeholders in control of the development and operation of the platform.": {
-    "t": "본질적으로 블록체인은 사용자에게 권한을 부여하여 이기적인 조직이 사용자 데이터를 이용하려는 인센티브와 능력을 제거합니다. 블록체인은 분권화를 지원하고 사용자와 기타 이해 관계자가 플랫폼의 개발 및 운영을 제어할 수 있도록 하는 인센티브화된 거버넌스 메커니즘을 뒷받침합니다.",
-    "src": "trp-machine"
+    "t": "본질적으로 블록체인은 사용자에게 권한을 부여하여, 이기적인 조직이 사용자 데이터를 이용하려는 유인과 능력을 없앱니다. 블록체인은 탈중앙화를 이끄는 인센티브 기반 거버넌스 메커니즘을 뒷받침하며, 사용자와 기타 이해관계자가 플랫폼의 개발과 운영을 통제하도록 합니다.",
+    "src": "machine"
   },
   "In our world today, even your most personal data isn’t truly controlled by you. That goes for everything from communicating online to how you spend your money. Your information doesn’t belong to you, and more than that: it’s for sale.": {
-    "t": "오늘날의 세상에서는 가장 개인적인 데이터조차도 사용자가 진정으로 통제할 수 없습니다. 온라인 커뮤니케이션부터 돈 쓰는 방법까지 모든 것이 마찬가지입니다. 회원님의 정보는 회원님의 소유가 아니며, 더 나아가 판매 대상입니다.",
-    "src": "trp-machine"
+    "t": "오늘날 세상에서는 가장 개인적인 데이터조차 여러분이 진정으로 통제하지 못합니다. 온라인 소통부터 돈을 쓰는 방식까지 모든 것이 그렇습니다. 여러분의 정보는 여러분의 것이 아니며, 그뿐 아니라 판매되고 있습니다.",
+    "src": "machine"
   },
   "In precomputation, after a new team of xx nodes is randomly selected, the nodes undertake a series of quantum resistant cryptographic computations to produce a template that dictates how the team must process information during mixing. The template is completely defined before the batch of messages arrives, ensuring confidentiality while dramatically increasing the speed at which information can be processed in the real time phase.": {
-    "t": "사전 계산에서 xx개의 노드로 구성된 새로운 팀이 무작위로 선택된 후, 노드는 일련의 양자 내성 암호화 계산을 수행하여 믹싱 중에 팀이 정보를 처리해야 하는 방법을 지시하는 템플릿을 생성합니다. 템플릿은 메시지 배치가 도착하기 전에 완전히 정의되어 기밀성을 보장하는 동시에 실시간 단계에서 정보를 처리하는 속도를 획기적으로 향상시킵니다.",
-    "src": "trp-machine"
+    "t": "사전 연산 단계에서는 새로운 xx 노드 팀이 무작위로 선정된 후, 노드들이 일련의 양자 내성 암호 연산을 수행하여 믹싱 중에 팀이 정보를 어떻게 처리해야 하는지 규정하는 템플릿을 생성합니다. 템플릿은 메시지 배치가 도착하기 전에 완전히 정의되므로, 기밀성을 보장하는 동시에 실시간 단계에서 정보를 처리하는 속도를 획기적으로 높입니다.",
+    "src": "machine"
   },
   "In real-time, senders query gateways and then send their data. Gateways then aggregate the data in anonymity sets. The network routes the data sets through a randomly selected team of nodes. The first team node uses the template to effectively encrypt each piece of data; the node also uses the template to change the order of data in the set. Successive team nodes repeat this process. The last node sends the anonymity set, of now encrypted data, out to a gateway. Recipients then query xx gateways to retrieve their data.": {
-    "t": "발신자는 실시간으로 게이트웨이에 쿼리한 다음 데이터를 전송합니다. 그러면 게이트웨이가 익명성 집합으로 데이터를 집계합니다. 네트워크는 무작위로 선택된 노드 팀을 통해 데이터 세트를 라우팅합니다. 첫 번째 팀 노드는 템플릿을 사용하여 각 데이터를 효과적으로 암호화하고, 템플릿을 사용하여 세트의 데이터 순서를 변경합니다. 이후 팀 노드들은 이 과정을 반복합니다. 마지막 노드는 이제 암호화된 데이터로 구성된 익명성 세트를 게이트웨이로 보냅니다. 그러면 수신자는 xx개의 게이트웨이를 쿼리하여 데이터를 검색합니다.",
-    "src": "trp-machine"
+    "t": "실시간 단계에서는 발신자가 게이트웨이에 요청한 다음 데이터를 보냅니다. 그러면 게이트웨이는 데이터를 익명 집합으로 모읍니다. 네트워크는 이 데이터 집합을 무작위로 선정된 노드 팀을 거쳐 전달합니다. 첫 번째 팀 노드는 템플릿을 사용하여 각 데이터를 효과적으로 암호화하며, 템플릿을 사용하여 집합 내 데이터의 순서도 바꿉니다. 이어지는 팀 노드들도 이 과정을 반복합니다. 마지막 노드는 이제 암호화된 데이터의 익명 집합을 게이트웨이로 내보냅니다. 그러면 수신자는 xx 게이트웨이에 요청하여 자신의 데이터를 가져옵니다.",
+    "src": "machine"
   },
   "In recent discussions, experts within the quantum security community have pointed out that many blockchains, such as Bitcoin, still rely on ECDSA, which could be vulnerable to quantum attacks in the future. However, wallets using WOTS+ would provide significantly stronger protection against quantum threats. While integrating quantum-safe signatures into existing blockchains is challenging, the xx network's Sleeve system provides a key advantage by embedding quantum-safe wallets from the start, allowing for seamless upgrades without overhauling the entire infrastructure.": {
     "t": "최근 논의에서 양자 보안 커뮤니티의 전문가들은 비트코인을 비롯한 많은 블록체인이 여전히 ECDSA에 의존하고 있으며, 이는 향후 양자 공격에 취약할 수 있다고 지적했습니다. 반면 WOTS+를 사용하는 지갑은 양자 위협에 대해 훨씬 더 강력한 보호를 제공합니다. 기존 블록체인에 양자 안전 서명을 통합하는 일은 쉽지 않지만, xx network의 Sleeve 시스템은 처음부터 양자 안전 지갑을 내장하여 전체 인프라를 전면 개편하지 않고도 원활하게 업그레이드할 수 있다는 핵심적인 이점을 제공합니다.",
     "src": "machine"
   },
   "In some cases, this can be especially problematic. For example, during protests or in politically sensitive situations, metadata can reveal not just who is communicating, but also where they are, thanks to the geographic information linked to IP addresses. Turning on airplane mode or using privacy-focused messaging apps that collect less metadata can help reduce exposure, but these steps only go so far.": {
-    "t": "경우에 따라 이는 특히 문제가 될 수 있습니다. 예를 들어, 시위 중이거나 정치적으로 민감한 상황에서는 IP 주소에 연결된 지리 정보 덕분에 메타데이터를 통해 누가 대화하고 있는지뿐만 아니라 현재 위치도 알 수 있습니다. 비행기 모드를 켜거나 메타데이터를 덜 수집하는 개인정보 보호 중심의 메시징 앱을 사용하면 노출을 줄이는 데 도움이 될 수 있지만, 이러한 단계는 어디까지만 가능합니다.",
-    "src": "trp-machine"
+    "t": "경우에 따라 이는 특히 문제가 될 수 있습니다. 예를 들어 시위 중이거나 정치적으로 민감한 상황에서는 IP 주소에 연결된 지리 정보 때문에 메타데이터가 누가 소통하고 있는지뿐만 아니라 그들이 어디에 있는지까지 드러낼 수 있습니다. 비행기 모드를 켜거나 메타데이터를 덜 수집하는 프라이버시 중심 메시징 앱을 사용하면 노출을 줄이는 데 도움이 될 수 있지만, 이러한 조치에는 한계가 있습니다.",
+    "src": "machine"
   },
   "In the modern tech world, the introduction of the high-speed, global internet has enabled email, social media, and mobile applications to transform the way we communicate and exchange value. However, mainstream companies that have become dominant during this transformation have proven unwilling or unable to protect user privacy and, instead, have prioritized maximizing profits with exploitative advertising.": {
-    "t": "현대 기술 세계에서 초고속 글로벌 인터넷의 도입으로 이메일, 소셜 미디어 및 모바일 애플리케이션이 우리가 의사 소통하고 가치를 교환하는 방식을 변화시킬 수 있었습니다. 그러나 이러한 변화 동안 지배적인 위치에 있는 주류 회사는 사용자 개인 정보를 보호할 의사가 없거나 보호할 수 없는 것으로 판명되었으며 대신 착취 광고로 이익 극대화를 우선시했습니다.",
-    "src": "trp-machine"
+    "t": "현대 기술 세계에서 고속 글로벌 인터넷이 도입되면서 이메일, 소셜 미디어, 모바일 애플리케이션은 우리가 소통하고 가치를 교환하는 방식을 바꿀 수 있었습니다. 그러나 이러한 변화 과정에서 지배적인 위치에 오른 주류 기업들은 사용자 프라이버시를 보호할 의지나 능력이 없음이 드러났으며, 대신 착취적인 광고를 통한 이익 극대화를 우선시해 왔습니다.",
+    "src": "machine"
   },
   "In the world of messaging and online communication, metadata includes details about who is communicating with whom, when the communication happens, and how much data is exchanged. While it doesn’t reveal the content of the communication, it can still be incredibly revealing. Knowing who spoke with whom and when can be enough to draw detailed conclusions about someone’s life, social network, and daily routines.": {
-    "t": "메시징 및 온라인 커뮤니케이션의 세계에서 메타데이터에는 누가 누구와 커뮤니케이션하는지, 언제 커뮤니케이션이 이루어졌는지, 얼마나 많은 데이터가 교환되었는지에 대한 세부 정보가 포함됩니다. 이 정보가 커뮤니케이션의 내용을 드러내지는 않지만 매우 유용한 정보를 제공할 수 있습니다. 누가 언제 누구와 대화했는지 아는 것만으로도 누군가의 삶, 소셜 네트워크, 일상에 대한 상세한 결론을 도출할 수 있습니다.",
-    "src": "trp-machine"
+    "t": "메시징 및 온라인 커뮤니케이션의 세계에서 메타데이터에는 누가 누구와 커뮤니케이션하는지, 언제 커뮤니케이션이 이루어지는지, 얼마나 많은 데이터가 교환되는지에 대한 세부 정보가 포함됩니다. 메타데이터는 커뮤니케이션의 내용을 드러내지는 않지만, 그럼에도 매우 많은 것을 드러낼 수 있습니다. 누가 언제 누구와 대화했는지 아는 것만으로도 누군가의 삶, 사회적 관계망, 일상에 대한 상세한 결론을 도출하기에 충분할 수 있습니다.",
+    "src": "machine"
   },
   "In the xx network, dApps (short for decentralized applications) refer to the numerous solutions we offer to those who require high-speed and secure transaction support.": {
-    "t": "xx network에서 dApp(탈중앙화 애플리케이션의 약자)은 고속의 안전한 트랜잭션 지원이 필요한 사람들에게 제공하는 수많은 솔루션을 나타냅니다.",
-    "src": "trp-machine"
+    "t": "xx network에서 dApp(탈중앙화 애플리케이션의 약자)은 고속의 안전한 거래 지원이 필요한 이들에게 우리가 제공하는 다양한 솔루션을 말합니다.",
+    "src": "machine"
   },
   "Incentivization of the xx Network": {
     "t": "xx Network의 인센티브 구조",
@@ -988,8 +988,8 @@
     "src": "machine"
   },
   "Join the fully decentralized xx network with 350+ independently operated nodes across 50+ countries.": {
-    "t": "50개 이상의 국가에서 350개 이상의 독립적으로 운영되는 노드가 있는 완전 탈중앙화된 xx network에 참여하세요.",
-    "src": "trp-machine"
+    "t": "50개 이상의 국가에서 독립적으로 운영되는 350개 이상의 노드로 이루어진 완전히 탈중앙화된 xx network에 참여하십시오.",
+    "src": "machine"
   },
   "Join the xx network": {
     "t": "xx network에 참여하기",
@@ -1048,8 +1048,8 @@
     "src": "trp-machine"
   },
   "Library for iOS, built on go implementation": {
-    "t": "이동 구현에 구축된 iOS용 라이브러리",
-    "src": "trp-machine"
+    "t": "Go 구현을 기반으로 구축된 iOS용 라이브러리",
+    "src": "machine"
   },
   "Like any website, the servers that deliver these pages receive your IP address and basic details of each request. The sites are hosted on the Flux network and delivered through Cloudflare, which process this information to serve the pages and to protect them from abuse. We do not use it to identify you.": {
     "t": "여느 웹사이트와 마찬가지로, 이 페이지를 전송하는 서버는 귀하의 IP 주소와 각 요청의 기본 정보를 받습니다. 이 사이트는 Flux 네트워크에서 호스팅되고 Cloudflare를 통해 전송되며, 이들은 페이지를 제공하고 악용으로부터 보호하기 위해 이 정보를 처리합니다. 당사는 이 정보를 귀하를 식별하는 데 사용하지 않습니다.",
@@ -1064,8 +1064,8 @@
     "src": "machine"
   },
   "Llibrary for Android, built on go implementation": {
-    "t": "이동 구현에 구축된 Android용 라이브러리",
-    "src": "trp-machine"
+    "t": "Go 구현을 기반으로 구축된 Android용 라이브러리",
+    "src": "machine"
   },
   "Local testnet": {
     "t": "로컬 테스트넷",
@@ -1084,12 +1084,12 @@
     "src": "trp-machine"
   },
   "Metadata Shredding: Protecting Your Privacy in a Digital World": {
-    "t": "메타데이터 파쇄: 디지털 세상에서 개인 정보 보호",
-    "src": "trp-machine"
+    "t": "메타데이터 파쇄: 디지털 세상에서 여러분의 프라이버시를 지키는 방법",
+    "src": "machine"
   },
   "Metadata is data that describes other data. For example, it could include information about when and where a photo was taken or the technical details of a file. Websites, for instance, rely on metadata to help search engines index them properly. Metadata plays an important role in making digital information easier to manage, but it can also expose sensitive details about our digital behavior.": {
-    "t": "메타데이터는 다른 데이터를 설명하는 데이터입니다. 예를 들어, 사진을 찍은 시간과 장소에 대한 정보나 파일의 기술적 세부 정보가 포함될 수 있습니다. 예를 들어 웹사이트는 메타데이터를 통해 검색 엔진이 적절하게 색인을 생성할 수 있습니다. 메타데이터는 디지털 정보를 관리하기 쉽게 만드는 데 중요한 역할을 하지만, 디지털 행동에 대한 민감한 세부 정보가 노출될 수도 있습니다.",
-    "src": "trp-machine"
+    "t": "메타데이터는 다른 데이터를 설명하는 데이터입니다. 예를 들어 사진을 언제 어디서 찍었는지에 대한 정보나 파일의 기술적 세부 정보가 포함될 수 있습니다. 웹사이트도 검색 엔진이 자신을 제대로 색인할 수 있도록 메타데이터에 의존합니다. 메타데이터는 디지털 정보를 더 쉽게 관리할 수 있게 하는 중요한 역할을 하지만, 우리의 디지털 행동에 관한 민감한 세부 정보를 노출할 수도 있습니다.",
+    "src": "machine"
   },
   "Metadata is generated automatically when we use digital services, from websites to messaging apps. In many cases, it’s a crucial part of how these systems function. For example, search engines need metadata to find websites, and messaging services use it to route and deliver messages. However, while the content of messages is often protected by end-to-end encryption, metadata typically isn’t.": {
     "t": "메타데이터는 웹사이트부터 메시징 앱에 이르기까지 디지털 서비스를 사용할 때 자동으로 생성됩니다. 대부분의 경우 메타데이터는 이러한 시스템이 작동하는 방식에서 중요한 부분을 차지합니다. 예를 들어 검색 엔진은 웹사이트를 찾기 위해 메타데이터가 필요하고, 메시징 서비스는 메시지를 라우팅하고 전달하기 위해 메타데이터를 사용합니다. 그러나 메시지의 콘텐츠는 종단 간 암호화로 보호되는 경우가 많지만 메타데이터는 일반적으로 보호되지 않습니다.",
@@ -1100,12 +1100,12 @@
     "src": "machine"
   },
   "More specifically, the xx network will use nominated staking to incentivize all coin holders to participate in node selection, operation, bonding, and governance. There are four main ways to contribute to the xx network and start earning xx coins:": {
-    "t": "보다 구체적으로, xx network는 지명된 스테이킹을 사용하여 모든 코인 보유자가 노드 선택, 운영, 본딩 및 거버넌스에 참여하도록 장려합니다. xx network에 기여하고 xx coin를 벌기 시작하는 네 가지 주요 방법이 있습니다.",
-    "src": "trp-machine"
+    "t": "보다 구체적으로, xx network는 지명 스테이킹을 통해 모든 코인 보유자가 노드 선정, 운영, 본딩, 거버넌스에 참여하도록 장려합니다. xx network에 기여하고 xx coin을 벌기 시작하는 주요 방법은 다음 네 가지입니다:",
+    "src": "machine"
   },
   "National-lab-level cryptography secures the network and consensus against emerging quantum computing.": {
-    "t": "국립 연구소 수준의 암호화는 신흥 양자 컴퓨팅에 대한 네트워크와 합의를 보호합니다.",
-    "src": "trp-machine"
+    "t": "국립 연구소 수준의 암호가 새롭게 부상하는 양자 컴퓨팅으로부터 네트워크와 합의를 보호합니다.",
+    "src": "machine"
   },
   "Need Some Help?": {
     "t": "도움이 필요하십니까?",
@@ -1120,16 +1120,16 @@
     "src": "trp-machine"
   },
   "New quantum-secure signatures: The new compact, quantum-secure endorser group signatures used by xx network make it impossible for malicious nodes to control these signatures by breaking xx network’s hash-based quantum secure crypto.": {
-    "t": "새로운 양자 보안 서명: xx network에서 사용하는 새로운 소형 양자 보안 보증자 그룹 서명을 사용하면 악성 노드가 xx network의 해시 기반 양자 보안 암호화를 깨뜨려 이러한 서명을 제어할 수 없습니다.",
-    "src": "trp-machine"
+    "t": "새로운 양자 보안 서명: xx network가 사용하는 새롭고 간결한 양자 보안 보증인 그룹 서명은 악의적인 노드가 xx network의 해시 기반 양자 보안 암호를 깨뜨려 이러한 서명을 장악하는 것을 불가능하게 만듭니다.",
+    "src": "machine"
   },
   "News and announcements from the xx network.": {
     "t": "xx network의 뉴스와 공지 사항입니다.",
     "src": "machine"
   },
   "Next, in the real-time phase, mix nodes receive messages, activate the encryption and decryption work prepared during precomputation, perform mixing and pass the message on to the next mix node.": {
-    "t": "다음으로 실시간 단계에서 믹스 노드는 메시지를 수신하고 사전 계산 중에 준비된 암호화 및 복호화 작업을 활성화한 후 믹싱을 수행하고 다음 믹스 노드로 메시지를 전달합니다.",
-    "src": "trp-machine"
+    "t": "다음으로 실시간 단계에서 믹스 노드는 메시지를 수신하고, 사전 연산 중에 준비된 암호화 및 복호화 작업을 활성화한 후 믹싱을 수행하고 다음 믹스 노드로 메시지를 전달합니다.",
+    "src": "machine"
   },
   "No future updates from PrivaTegrity Corporation to the mobile applications published in the Google Play or Apple App store are expected.": {
     "t": "Google Play 또는 Apple App store에 게시된 모바일 애플리케이션에 대한 PrivaTegrity Corporation의 향후 업데이트는 예정되어 있지 않습니다.",
@@ -1144,20 +1144,20 @@
     "src": "trp-machine"
   },
   "Node operators are a valuable part of the xx ecosystem. Nodes receive a share of the reward generated for each block. Assuming that each node performs well in every role it plays, then, over time, the network will allocate the same amount of block rewards to each node. This is due to the random selection of nodes participating in mixing, endorser, and block producer teams.": {
-    "t": "노드 운영자는 xx 생태계의 중요한 부분입니다. 노드는 각 블록에 대해 생성된 보상의 일부를 받습니다. 각 노드가 수행하는 모든 역할을 잘 수행한다고 가정하면 시간이 지남에 따라 네트워크는 각 노드에 동일한 양의 블록 보상을 할당합니다. 이것은 믹싱, 보증인 및 블록 프로듀서 팀에 참여하는 노드를 무작위로 선택하기 때문입니다.",
-    "src": "trp-machine"
+    "t": "노드 운영자는 xx 생태계의 소중한 구성원입니다. 노드는 각 블록마다 생성되는 보상의 일부를 받습니다. 각 노드가 맡은 모든 역할을 잘 수행한다고 가정하면, 시간이 지남에 따라 네트워크는 각 노드에 같은 양의 블록 보상을 배분하게 됩니다. 이는 믹싱 팀, 보증인 팀, 블록 생성자 팀에 참여하는 노드가 무작위로 선정되기 때문입니다.",
+    "src": "machine"
   },
   "Node staking: node operators are highly motivated to fulfill their roles. They can stake their nodes, earn block rewards, or lose rewards in case of poor performance, which encourages efficient work in the network.": {
-    "t": "노드 스테이킹: 노드 운영자는 자신의 역할을 수행하려는 의욕이 높습니다. 그들은 노드를 스테이킹하거나 블록 보상을 얻거나 성능이 좋지 않은 경우 보상을 잃을 수 있으므로 네트워크에서 효율적인 작업을 장려합니다.",
-    "src": "trp-machine"
+    "t": "노드 스테이킹: 노드 운영자는 자신의 역할을 다할 강한 동기를 갖습니다. 노드 운영자는 노드를 스테이킹하고 블록 보상을 받을 수 있으며, 성능이 저조하면 보상을 잃을 수 있으므로 네트워크에서 효율적으로 작업하도록 장려됩니다.",
+    "src": "machine"
   },
   "Nodes": {
     "t": "노드",
     "src": "trp-machine"
   },
   "Nodes must commit to unmanipulatable, unpredictable randomness when joining – thereby sacrificing the ability to control node and endorser selection.": {
-    "t": "노드는 조인할 때 조작할 수 없고 예측할 수 없는 임의성을 보장해야 하므로 노드 및 승인자 선택을 제어하는 기능이 희생됩니다.",
-    "src": "trp-machine"
+    "t": "노드는 참여할 때 조작할 수 없고 예측할 수 없는 무작위성을 따르기로 약속해야 하며, 그 결과 노드 및 보증인 선정을 통제할 수 있는 능력을 포기하게 됩니다.",
+    "src": "machine"
   },
   "Nothing about you. The sites have no accounts, no forms, no analytics and no advertising, and they set no cookies.": {
     "t": "귀하에 관한 정보는 아무것도 수집하지 않습니다. 이 사이트에는 계정, 양식, 분석 도구, 광고가 없으며 쿠키도 설정하지 않습니다.",
@@ -1168,8 +1168,8 @@
     "src": "trp-machine"
   },
   "On top of that, xx coin plays an essential role in incentivizing network participation and decentralized governance through xx network’s multifaceted, tokenized reward structure.": {
-    "t": "또한 xx coin는 xx network의 다면적이고 토큰화된 보상 구조를 통해 네트워크 참여와 분산 거버넌스를 장려하는 데 필수적인 역할을 합니다.",
-    "src": "trp-machine"
+    "t": "또한 xx coin은 xx network의 다면적이고 토큰화된 보상 구조를 통해 네트워크 참여와 탈중앙화 거버넌스를 장려하는 데 필수적인 역할을 합니다.",
+    "src": "machine"
   },
   "Once your node and gateway are live, you can see how your node is doing on the <1>cMixx Dashboard</1>.": {
     "t": "노드와 게이트웨이가 가동되면 <1>cMixx 대시보드</1>에서 노드의 상태를 확인할 수 있습니다.",
@@ -1220,36 +1220,36 @@
     "src": "machine"
   },
   "Please note that, pursuant to 17 U.S.C. § 512(f), any misrepresentation of material fact (falsities) in a written notification automatically subjects the complaining party to liability for any damages, costs and attorney’s fees incurred by us in connection with the written notification and allegation of copyright infringement.": {
-    "t": "17 USC § 512(f)에 따라 서면 통지에서 중대한 사실(거짓)에 대한 허위 진술은 서면 통지와 관련하여 당사에 의해 발생한 모든 손해, 비용 및 변호사 비용에 대해 불만을 제기하는 당사자에게 자동으로 책임이 있음을 유의하십시오. 및 저작권 침해 혐의.",
-    "src": "trp-machine"
+    "t": "17 U.S.C. § 512(f)에 따라, 서면 통지에 중요한 사실에 관한 허위 진술(거짓)이 있는 경우 불만을 제기한 당사자는 서면 통지 및 저작권 침해 주장과 관련하여 당사가 부담한 모든 손해, 비용 및 변호사 수수료에 대해 자동으로 책임을 지게 된다는 점에 유의하십시오.",
+    "src": "machine"
   },
   "Please visit the <1>xx network Hub</1>.": {
     "t": "<1>xx network Hub</1>를 방문하십시오.",
     "src": "machine"
   },
   "Precomputation allows mix nodes to execute the time-consuming public key cryptography before the real-time phase of handling messages or data transmission between senders and recipients. The result is a very efficient type of mixnet that allows users to send and receive in real-time without compromising security or privacy.": {
-    "t": "사전 계산을 통해 믹스 노드는 발신자와 수신자 간의 메시지 또는 데이터 전송을 처리하는 실시간 단계 이전에 시간이 많이 소요되는 공개 키 암호화를 실행할 수 있습니다. 그 결과, 사용자는 보안이나 개인정보 보호에 영향을 주지 않으면서 실시간으로 메시지를 주고받을 수 있는 매우 효율적인 유형의 믹스넷을 구축할 수 있습니다.",
-    "src": "trp-machine"
+    "t": "사전 연산을 통해 믹스 노드는 발신자와 수신자 간의 메시지나 데이터 전송을 처리하는 실시간 단계에 앞서 시간이 많이 걸리는 공개 키 암호 연산을 미리 실행할 수 있습니다. 그 결과 보안이나 프라이버시를 희생하지 않고도 사용자가 실시간으로 데이터를 주고받을 수 있는 매우 효율적인 유형의 믹스넷이 만들어집니다.",
+    "src": "machine"
   },
   "Precomputation with cMixx delivers real-time calculations hundreds of times faster than other mixnets.": {
-    "t": "cMixx를 사용한 사전 계산은 다른 믹스넷보다 수백 배 빠른 실시간 계산을 제공합니다.",
-    "src": "trp-machine"
+    "t": "cMixx의 사전 연산은 다른 믹스넷보다 수백 배 빠른 실시간 연산을 제공합니다.",
+    "src": "machine"
   },
   "Primarily Golang, with a little Python, C++, and CUDA.": {
-    "t": "Python, C++ 및 CUDA가 약간 있는 주로 Golang입니다.",
-    "src": "trp-machine"
+    "t": "주로 Golang이며, Python, C++, CUDA도 일부 사용합니다.",
+    "src": "machine"
   },
   "Privacy Policy": {
     "t": "개인정보 처리방침",
     "src": "machine"
   },
   "Private communication is not a luxury; it is a cornerstone of human freedom, enabling creativity, innovation, and social growth. Without it, individuals risk losing their voice, becoming passive recipients of government-controlled narratives. As the world becomes increasingly interconnected, the need for private, secure communication has only grown, not diminished. The rapid exchange of information is essential for both personal development and societal progress.": {
-    "t": "사적인 의사소통은 사치가 아니라 창의성, 혁신, 사회 성장을 가능하게 하는 인간 자유의 초석입니다. 사적 커뮤니케이션이 없다면 개인은 자신의 목소리를 잃고 정부가 통제하는 이야기의 수동적인 수용자가 될 위험이 있습니다. 전 세계가 점점 더 서로 연결됨에 따라 개인적이고 안전한 커뮤니케이션의 필요성은 줄어들지 않고 더욱 커지고 있습니다. 신속한 정보 교환은 개인의 발전과 사회 발전 모두에 필수적입니다.",
-    "src": "trp-machine"
+    "t": "프라이빗한 소통은 사치가 아니라 창의성, 혁신, 사회적 성장을 가능하게 하는 인간 자유의 초석입니다. 그것이 없다면 개인은 자신의 목소리를 잃고 정부가 통제하는 서사를 수동적으로 받아들이는 존재가 될 위험이 있습니다. 세계가 점점 더 긴밀하게 연결될수록 프라이빗하고 안전한 소통의 필요성은 줄어들기는커녕 더욱 커져 왔습니다. 신속한 정보 교환은 개인의 발전과 사회의 진보 모두에 필수적입니다.",
+    "src": "machine"
   },
   "Protect metadata for dApps, chains, and businesses with advanced quantum-resistant security.": {
-    "t": "고급 양자 내성 보안으로 디앱, 체인, 비즈니스의 메타데이터를 보호하세요.",
-    "src": "trp-machine"
+    "t": "고급 양자 내성 보안으로 dApp, 체인, 비즈니스의 메타데이터를 보호하십시오.",
+    "src": "machine"
   },
   "Quantum Hype or Quantum Hope? The Quantum Challenge and How xx Network Is Solving It.": {
     "t": "양자 열풍인가, 양자 희망인가? 양자 과제와 xx Network의 해결 방법",
@@ -1336,8 +1336,8 @@
     "src": "machine"
   },
   "Run your own local xx network blockchain for the development and testing of our groundbreaking quantum-ready wallets in a nPoS environment.": {
-    "t": "nPoS 환경에서 획기적인 양자 준비 지갑의 개발 및 테스트를 위해 로컬 xx network 블록체인을 실행하십시오.",
-    "src": "trp-machine"
+    "t": "nPoS 환경에서 획기적인 양자 대비 지갑을 개발하고 테스트할 수 있도록 자체 로컬 xx network 블록체인을 실행하십시오.",
+    "src": "machine"
   },
   "Runs a local cMix network for testing": {
     "t": "테스트를 위해 로컬 cMix 네트워크 실행",
@@ -1360,8 +1360,8 @@
     "src": "trp-machine"
   },
   "SOME JURISDICTIONS DO NOT ALLOW THE LIMITATION OR EXCLUSION OF LIABILITY FOR INCIDENTAL OR CONSEQUENTIAL DAMAGES, SO THE ABOVE LIMITATION OR EXCLUSION MAY NOT APPLY TO YOU.": {
-    "t": "일부 관할 구역에서는 우발적 또는 결과적 손해에 대한 책임의 제한 또는 배제를 허용하지 않으므로 위의 제한 또는 배제가 귀하에게 적용되지 않을 수 있습니다.",
-    "src": "trp-machine"
+    "t": "일부 관할지에서는 부수적 또는 결과적 손해에 대한 책임의 제한 또는 배제를 허용하지 않으므로 위의 제한 또는 배제가 귀하에게 적용되지 않을 수 있습니다.",
+    "src": "machine"
   },
   "Search": {
     "t": "검색",
@@ -1380,12 +1380,12 @@
     "src": "machine"
   },
   "Since the early days of Bitcoin, many projects have attempted to develop decentralized platforms capable of providing global-scale payments systems. However, these networks are burdened by hefty fees, slow payment confirmation times, high energy consumption, and outdated cryptography. This has slowed user adoption and prevented decentralized networks from achieving global scale.": {
-    "t": "비트코인 초기부터 많은 프로젝트가 글로벌 규모의 지불 시스템을 제공할 수 있는 분산 플랫폼을 개발하려고 시도했습니다. 그러나 이러한 네트워크는 높은 수수료, 느린 지불 확인 시간, 높은 에너지 소비 및 구식 암호화로 인해 부담이 됩니다. 이로 인해 사용자 채택이 느려지고 분산 네트워크가 글로벌 규모를 달성하는 데 방해가 되었습니다.",
-    "src": "trp-machine"
+    "t": "비트코인 초기부터 많은 프로젝트가 글로벌 규모의 결제 시스템을 제공할 수 있는 탈중앙화 플랫폼을 개발하려고 시도해 왔습니다. 그러나 이러한 네트워크는 높은 수수료, 느린 결제 확인 시간, 높은 에너지 소비, 구식 암호 기술이라는 부담을 안고 있습니다. 이로 인해 사용자 채택이 더뎌졌고, 탈중앙화 네트워크가 글로벌 규모에 도달하지 못했습니다.",
+    "src": "machine"
   },
   "Since the early days of bitcoin, many projects have attempted to develop decentralized platforms that can support global payments systems.": {
-    "t": "비트코인 초기부터 많은 프로젝트가 글로벌 결제 시스템을 지원할 수 있는 분산 플랫폼을 개발하려고 시도했습니다.",
-    "src": "trp-machine"
+    "t": "비트코인 초기부터 많은 프로젝트가 글로벌 결제 시스템을 지원할 수 있는 탈중앙화 플랫폼을 개발하려고 시도해 왔습니다.",
+    "src": "machine"
   },
   "Slashes communication/time requirements, resulting in linear scaling for the network.": {
     "t": "통신/시간 요구 사항을 줄여 네트워크에 선형 확장을 제공합니다.",
@@ -1416,20 +1416,20 @@
     "src": "machine"
   },
   "Stay in touch with other xx network enthusiasts on our platforms across the web. Connect with the xx community to ensure you never miss exciting announcements, network updates, bug fixes and more.": {
-    "t": "웹 전반에 걸쳐 당사 플랫폼에서 다른 xx network 애호가들과 연락을 유지하십시오. xx 커뮤니티와 연결하여 흥미로운 발표, 네트워크 업데이트, 버그 수정 등을 놓치지 마세요.",
-    "src": "trp-machine"
+    "t": "웹 곳곳에 있는 우리 플랫폼에서 다른 xx network 애호가들과 계속 소통하십시오. xx 커뮤니티와 연결되어 흥미로운 발표, 네트워크 업데이트, 버그 수정 등을 놓치지 마십시오.",
+    "src": "machine"
   },
   "Sustainable & equitable blockchain governance": {
     "t": "지속 가능하고 공평한 블록체인 거버넌스",
     "src": "trp-machine"
   },
   "THE SERVICES ARE PROVIDED ON AN “AS-IS” AND “AS AVAILABLE” BASIS, AND COMPANY (AND OUR SUPPLIERS) EXPRESSLY DISCLAIMS ANY AND ALL WARRANTIES AND CONDITIONS OF ANY KIND, WHETHER EXPRESS, IMPLIED, OR STATUTORY, INCLUDING ALL WARRANTIES OR CONDITIONS OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, TITLE, QUIET ENJOYMENT, ACCURACY, OR NON-INFRINGEMENT. WE (AND OUR SUPPLIERS) MAKE NO WARRANTY THAT THE SERVICES WILL MEET YOUR REQUIREMENTS, WILL BE AVAILABLE ON AN UNINTERRUPTED, TIMELY, SECURE, OR ERROR-FREE BASIS, OR WILL BE ACCURATE, RELIABLE, FREE OF VIRUSES OR OTHER HARMFUL CODE, COMPLETE, LEGAL, OR SAFE. IF APPLICABLE LAW REQUIRES ANY WARRANTIES WITH RESPECT TO THE SERVICES, ALL SUCH WARRANTIES ARE LIMITED IN DURATION TO NINETY (90) DAYS FROM THE DATE OF FIRST USE.": {
-    "t": "서비스는 \"있는 그대로\" 및 \"이용 가능한 대로\" 제공되며 회사(및 당사의 공급업체)는 명시적, 묵시적 또는 법적 보증에 관계없이 모든 종류의 보증 및 조건을 명시적으로 부인합니다. 상품성, 특정 목적에의 적합성, 제목, 조용한 즐기기, 정확성 또는 비침해. 당사(및 당사의 공급업체)는 서비스가 귀하의 요구 사항을 충족하거나, 중단 없이, 적시에, 안전하거나, 오류가 없는 기반으로 제공되거나, 정확하고, 신뢰할 수 있으며, 바이러스 또는 기타 코드가 없을 것이라는 보증을 하지 않습니다. , 합법 또는 안전. 관련 법률이 서비스와 관련하여 보증을 요구하는 경우, 그러한 모든 보증은 최초 사용일로부터 구십(90)일 동안으로 제한됩니다.",
-    "src": "trp-machine"
+    "t": "서비스는 “있는 그대로” 및 “이용 가능한 상태로” 제공되며, 회사(및 당사의 공급업체)는 상품성, 특정 목적에의 적합성, 권원, 평온한 향유, 정확성 또는 비침해에 대한 모든 보증 또는 조건을 포함하여, 명시적이든 묵시적이든 법정이든 관계없이 모든 종류의 모든 보증 및 조건을 명시적으로 부인합니다. 당사(및 당사의 공급업체)는 서비스가 귀하의 요구 사항을 충족하거나, 중단 없이, 적시에, 안전하게 또는 오류 없이 제공되거나, 정확하고, 신뢰할 수 있고, 바이러스나 기타 유해한 코드가 없고, 완전하고, 합법적이거나, 안전할 것이라고 보증하지 않습니다. 관련 법률이 서비스와 관련하여 어떠한 보증을 요구하는 경우, 그러한 모든 보증의 기간은 최초 사용일로부터 구십(90)일로 제한됩니다.",
+    "src": "machine"
   },
   "THESE TERMS REQUIRE THE USE OF ARBITRATION (SECTION 10.2) ON AN INDIVIDUAL BASIS TO RESOLVE DISPUTES, RATHER THAN JURY TRIALS OR CLASS ACTIONS, AND ALSO LIMIT THE REMEDIES AVAILABLE TO YOU IN THE EVENT OF A DISPUTE.": {
-    "t": "이 약관은 배심원 재판이나 집단 소송이 아닌 분쟁을 해결하기 위해 개별적으로 중재(섹션 10.2)를 사용해야 하며, 또한 분쟁 발생 시 귀하에게 제공되는 구제 수단을 제한합니다.",
-    "src": "trp-machine"
+    "t": "본 약관은 분쟁을 해결하기 위해 배심원 재판이나 집단 소송이 아닌 개별적인 중재(제10.2조)를 이용하도록 요구하며, 분쟁 발생 시 귀하가 이용할 수 있는 구제 수단도 제한합니다.",
+    "src": "machine"
   },
   "TO THE MAXIMUM EXTENT PERMITTED BY LAW, IN NO EVENT SHALL COMPANY (OR OUR SUPPLIERS) BE LIABLE TO YOU OR ANY THIRD PARTY FOR ANY LOST PROFITS, LOST DATA, COSTS OF PROCUREMENT OF SUBSTITUTE PRODUCTS, OR ANY INDIRECT, CONSEQUENTIAL, EXEMPLARY, INCIDENTAL, SPECIAL OR PUNITIVE DAMAGES ARISING FROM OR RELATING TO THESE TERMS OR YOUR USE OF, OR INABILITY TO USE, THE SERVICES, EVEN IF COMPANY HAS BEEN ADVISED OF THE POSSIBILITY OF SUCH DAMAGES. ACCESS TO, AND USE OF, THE SERVICES IS AT YOUR OWN DISCRETION AND RISK, AND YOU WILL BE SOLELY RESPONSIBLE FOR ANY DAMAGE TO YOUR DEVICE OR COMPUTER SYSTEM, OR LOSS OF DATA RESULTING THEREFROM.": {
     "t": "법률이 허용하는 최대 범위 내에서, 회사(또는 당사의 공급업체)는 본 약관 또는 귀하의 서비스 사용이나 사용 불능으로 인해 발생하거나 이와 관련된 일실 이익, 데이터 손실, 대체 제품 조달 비용, 또는 간접적, 결과적, 예시적, 부수적, 특별 또는 징벌적 손해에 대해, 회사가 그러한 손해의 가능성을 고지받은 경우라도 어떠한 경우에도 귀하 또는 제삼자에게 책임을 지지 않습니다. 서비스에 대한 접근 및 사용은 귀하의 재량과 위험 부담하에 이루어지며, 귀하는 그로 인해 발생하는 귀하의 기기 또는 컴퓨터 시스템의 손상이나 데이터 손실에 대해 전적으로 책임을 집니다.",
@@ -1468,8 +1468,8 @@
     "src": "trp-machine"
   },
   "The First High-Speed Quantum Resistant Decentralized Mixnet with Blockchain.": {
-    "t": "최초의 고속 양자 내성 탈중앙화 믹스넷과 블록체인.",
-    "src": "trp-machine"
+    "t": "블록체인을 갖춘 최초의 고속 양자 내성 탈중앙화 믹스넷.",
+    "src": "machine"
   },
   "The Growing Threat: Why We Can't Ignore Quantum Computing": {
     "t": "커져가는 위협: 양자 컴퓨팅을 무시할 수 없는 이유",
@@ -1484,8 +1484,8 @@
     "src": "trp-machine"
   },
   "The Reality of Quantum Computing: Real Progress, But Far From a Crisis": {
-    "t": "양자 컴퓨팅의 현실: 진정한 진전, 하지만 위기와는 거리가 멀다",
-    "src": "trp-machine"
+    "t": "양자 컴퓨팅의 현실: 실질적인 진전, 그러나 위기와는 거리가 멉니다",
+    "src": "machine"
   },
   "The Risks of Metadata Exposure": {
     "t": "메타데이터 노출의 위험성",
@@ -1496,12 +1496,12 @@
     "src": "machine"
   },
   "The aim of cryptocurrencies (and blockchain more generally) is to decentralize ownership and power, so that coin holders, nodes, and users have control, rather than entrenched, centralized entities. To a large extent, the blockchain movement is a reaction to a global history of self-serving groups attaining power at the expense of the individual.": {
-    "t": "암호 화폐(및 보다 일반적으로 블록체인)의 목표는 소유권과 권력을 분산시켜 코인 소유자, 노드 및 사용자가 확고한 중앙 집중식 개체가 아니라 제어할 수 있도록 하는 것입니다. 대체로 블록체인 운동은 개인을 희생하여 권력을 획득한 이기적인 그룹의 글로벌 역사에 대한 반작용입니다.",
-    "src": "trp-machine"
+    "t": "암호화폐(더 넓게는 블록체인)의 목표는 소유권과 권력을 탈중앙화하여, 기득권을 쥔 중앙화된 주체가 아니라 코인 보유자, 노드, 사용자가 통제권을 갖도록 하는 것입니다. 블록체인 운동은 상당 부분 이기적인 집단이 개인을 희생시켜 권력을 얻어 온 세계 역사에 대한 반작용입니다.",
+    "src": "machine"
   },
   "The best place for all things technical": {
-    "t": "기술적인 모든 것을 위한 최고의 장소",
-    "src": "trp-machine"
+    "t": "기술에 관한 모든 것을 위한 최적의 장소",
+    "src": "machine"
   },
   "The cMixx node and gateway computers run the <1>cMixx software</1>. Additionally, each cMixx node computer acts as an <2>xx network chain</2> validator and each cMixx gateway computer acts as an <3>xx network chain</3> node.": {
     "t": "cMixx 노드 컴퓨터와 게이트웨이 컴퓨터는 <1>cMixx 소프트웨어</1>를 실행합니다. 또한 각 cMixx 노드 컴퓨터는 <2>xx network chain</2> 검증인 역할을, 각 cMixx 게이트웨이 컴퓨터는 <3>xx network chain</3> 노드 역할을 합니다.",
@@ -1512,8 +1512,8 @@
     "src": "trp-machine"
   },
   "The full suite of xx network tech makes it easier than ever to connect with other like-minded individuals across the decentralized ecosystem. The future of privacy is calling–join us to reshape what this looks like in the tech world.": {
-    "t": "xx network 기술의 전체 제품군을 사용하면 분산형 생태계에서 생각이 비슷한 다른 개인과 쉽게 연결할 수 있습니다. 개인 정보 보호의 미래가 다가오고 있습니다. 기술 세계에서 개인 정보가 어떻게 보이는지 재편하기 위해 우리와 함께하십시오.",
-    "src": "trp-machine"
+    "t": "xx network의 모든 기술을 활용하면 탈중앙화 생태계 전반에서 뜻을 같이하는 사람들과 그 어느 때보다 쉽게 연결될 수 있습니다. 프라이버시의 미래가 부르고 있습니다. 기술 세계에서 프라이버시의 모습을 새롭게 만들어 가는 데 함께하십시오.",
+    "src": "machine"
   },
   "The key advantage of metadata shredding is that it offers comprehensive privacy protection. Both the content of the messages and the metadata are kept private, making it impossible to draw conclusions about who is communicating or when. While this technique has primarily been applied to messaging services, it also has potential applications in payment systems and other online activities where metadata exposure is a concern.": {
     "t": "메타데이터 파쇄의 가장 큰 장점은 포괄적인 개인정보 보호 기능을 제공한다는 점입니다. 메시지의 내용과 메타데이터가 모두 비공개로 유지되므로 누가 언제 누구와 소통했는지 추측할 수 없습니다. 이 기술은 주로 메시징 서비스에 적용되어 왔지만, 메타데이터 노출이 우려되는 결제 시스템 및 기타 온라인 활동에도 적용될 수 있습니다.",
@@ -1528,8 +1528,8 @@
     "src": "trp-machine"
   },
   "The one place with the basics on cMixx, the mixnet protocol powering privacy in the xx network.": {
-    "t": "xx network에서 프라이버시를 강화하는 믹스넷 프로토콜인 cMixx에 대한 기본 사항을 확인할 수 있는 유일한 곳입니다.",
-    "src": "trp-machine"
+    "t": "xx network의 프라이버시를 뒷받침하는 믹스넷 프로토콜인 cMixx의 기본 사항을 한곳에 모았습니다.",
+    "src": "machine"
   },
   "The problem with metadata": {
     "t": "메타데이터의 문제",
@@ -1548,8 +1548,8 @@
     "src": "trp-machine"
   },
   "The protocol can be seamlessly integrated as a Layer-2 privacy solution across various blockchain networks, enhancing security for decentralized applications, businesses, and other digital services. With cMixx, the xx network is building the infrastructure for secure, private, and scalable communication in the digital age.": {
-    "t": "이 프로토콜은 다양한 블록체인 네트워크에서 레이어 2 개인 정보 보호 솔루션으로 원활하게 통합되어 탈중앙화된 애플리케이션, 비즈니스 및 기타 디지털 서비스의 보안을 강화할 수 있습니다. cMixx를 통해 xx network는 디지털 시대에 안전하고 비공개적이며 확장 가능한 통신을 위한 인프라를 구축하고 있습니다.",
-    "src": "trp-machine"
+    "t": "이 프로토콜은 다양한 블록체인 네트워크에 레이어 2 프라이버시 솔루션으로 원활하게 통합되어 탈중앙화 애플리케이션, 비즈니스, 기타 디지털 서비스의 보안을 강화할 수 있습니다. cMixx를 통해 xx network는 디지털 시대에 안전하고 프라이빗하며 확장 가능한 통신을 위한 인프라를 구축하고 있습니다.",
+    "src": "machine"
   },
   "The roadmap will evolve over the course of the year as milestones are met and new partnerships take shape.": {
     "t": "로드맵은 한 해 동안 마일스톤이 달성되고 새로운 파트너십이 구체화됨에 따라 발전해 나갈 것입니다.",
@@ -1576,16 +1576,16 @@
     "src": "machine"
   },
   "The xx chain uses a Nominated Proof of Stake (NPoS) protocol to secure the network economically. The network’s decentralized governance mechanisms allow every xx coin holder to propose, second, and vote in the referendums that shape the network. These referendums may modify the code of the network, add new features, change economic structures, and control just about every aspect of the platform.": {
-    "t": "xx 체인은 네트워크를 경제적으로 보호하기 위해 NPoS(Nominated Proof of Stake) 프로토콜을 사용합니다. 네트워크의 분산된 거버넌스 메커니즘을 통해 모든 xx coin 보유자는 네트워크를 형성하는 국민투표에서 제안, 두 번째 및 투표할 수 있습니다. 이러한 투표는 네트워크 코드를 수정하고, 새로운 기능을 추가하고, 경제 구조를 변경하고, 플랫폼의 거의 모든 측면을 제어할 수 있습니다.",
-    "src": "trp-machine"
+    "t": "xx 체인은 지명 지분 증명(NPoS) 프로토콜을 사용하여 경제적으로 네트워크를 보호합니다. 네트워크의 탈중앙화 거버넌스 메커니즘을 통해 모든 xx coin 보유자는 네트워크의 방향을 결정하는 레퍼렌덤을 제안하고, 재청하고, 투표할 수 있습니다. 이러한 레퍼렌덤을 통해 네트워크의 코드를 수정하고, 새로운 기능을 추가하고, 경제 구조를 변경하는 등 플랫폼의 거의 모든 측면을 제어할 수 있습니다.",
+    "src": "machine"
   },
   "The xx coin is your way of participating in the xx network. It’s used to incentivize running a cMixx/blockchain node, to back those who do through an incentivized system called Nominated Proof Of Stake (NPOS), to vote and govern the network and to exchange value. The xx coin gives uncensorable access to the most private decentralized communications network in the world.": {
-    "t": "xx coin는 xx network에 참여하는 방식입니다. cMixx/블록체인 노드 운영을 장려하고, 지명 지분 증명(NPOS)이라는 인센티브 시스템을 통해 노드를 지원하고, 네트워크를 투표하고 관리하며, 가치를 교환하는 데 사용됩니다. xx coin는 세계에서 가장 프라이빗한 탈중앙화 통신 네트워크에 검열 없이 액세스할 수 있도록 합니다.",
-    "src": "trp-machine"
+    "t": "xx coin은 여러분이 xx network에 참여하는 수단입니다. xx coin은 cMixx/블록체인 노드 운영을 장려하고, 지명 지분 증명(NPOS)이라는 인센티브 시스템을 통해 노드 운영자를 지원하며, 네트워크에서 투표하고 거버넌스에 참여하고, 가치를 교환하는 데 사용됩니다. xx coin은 세계에서 가장 프라이빗한 탈중앙화 통신 네트워크에 검열 없이 접근할 수 있게 해 줍니다.",
+    "src": "machine"
   },
   "The xx coin is your way of participating in the xx network. It’s used to incentivize the operation of a cMixx/blockchain node, to back those who do through an incentivized system called Nominated Proof Of Stake (NPOS), to vote and govern the network and to exchange value. The xx coin gives uncensorable access to the most private decentralized communications network in the world.": {
-    "t": "xx coin는 xx network에 참여할 수 있는 방법입니다. cMixx/블록체인 노드의 운영을 장려하고, 지명 지분 증명(NPOS)이라는 인센티브 시스템을 통해 노드를 지원하고, 투표하고, 네트워크를 관리하고, 가치를 교환하는 데 사용됩니다. xx coin는 세계에서 가장 프라이빗한 탈중앙화 통신 네트워크에 검열 없이 액세스할 수 있도록 해줍니다.",
-    "src": "trp-machine"
+    "t": "xx coin은 여러분이 xx network에 참여하는 수단입니다. xx coin은 cMixx/블록체인 노드 운영을 장려하고, 지명 지분 증명(NPOS)이라는 인센티브 시스템을 통해 노드 운영자를 지원하며, 네트워크에서 투표하고 거버넌스에 참여하고, 가치를 교환하는 데 사용됩니다. xx coin은 세계에서 가장 프라이빗한 탈중앙화 통신 네트워크에 검열 없이 접근할 수 있게 해 줍니다.",
+    "src": "machine"
   },
   "The xx coin represents your voice in the network. It’s used to vote, exchange value, and incentivize you to run a server or node, and it gives uncensorable access to the most private decentralized communications network in the world. The full rundown on <1>the xx network’s tokenomics can be found here</1>, and we’ve put together a high-level overview of the xx coin below for those of you who are interested in helping build a truly protected digital society.": {
     "t": "xx coin은 네트워크에서 여러분의 목소리를 대변합니다. xx coin은 투표, 가치 교환, 그리고 서버나 노드 운영에 대한 인센티브에 사용되며, 세계에서 가장 사적인 탈중앙화 통신 네트워크에 검열 불가능한 방식으로 접근할 수 있게 해 줍니다. <1>xx network의 토크노믹스에 대한 자세한 내용은 여기에서 확인할 수 있으며</1>, 진정으로 보호받는 디지털 사회를 만드는 데 관심이 있는 분들을 위해 아래에 xx coin의 개요를 정리했습니다.",
@@ -1596,16 +1596,16 @@
     "src": "machine"
   },
   "The xx movement is a diverse group of individuals from around the globe that care about protecting personal data in messages and the blockchain; we invite you to join us!": {
-    "t": "xx 운동은 메시지와 블록체인에서 개인 데이터를 보호하는 데 관심을 갖고 있는 전 세계의 다양한 개인 그룹입니다. 우리는 당신을 우리와 함께 초대합니다!",
-    "src": "trp-machine"
+    "t": "xx 운동은 메시지와 블록체인 속 개인 데이터를 보호하는 데 관심을 가진 전 세계의 다양한 사람들로 이루어져 있습니다. 여러분도 함께하시기 바랍니다!",
+    "src": "machine"
   },
   "The xx network is a quantum-resistant decentralized blockchain that facilitates thousands of transactions per second and protects against cryptography-breaking quantum computing.": {
-    "t": "xx network는 양자 내성 탈중앙화 블록체인으로, 초당 수천 건의 트랜잭션을 처리하고 암호화를 깨는 양자 컴퓨팅으로부터 보호합니다.",
-    "src": "trp-machine"
+    "t": "xx network는 초당 수천 건의 거래를 처리하고, 암호를 깨뜨리는 양자 컴퓨팅으로부터 보호하는 양자 내성 탈중앙화 블록체인입니다.",
+    "src": "machine"
   },
   "The xx network is a revolution in the way we build and use the communications platforms that make the Internet so ubiquitous in our daily lives. The xx network provides private communications infrastructure that isn’t owned by a corporation, individual, or government. On top of that, the xx network can’t scoop up your data or your identity, and it can’t be censored - nor be discovered - even by the most determined actors. Ensured by cryptography, the xx network is owned and operated by its users, meaning you can run the servers and make the decisions.": {
-    "t": "xx network는 일상 생활에 인터넷을 보편화시키는 통신 플랫폼을 구축하고 사용하는 방식에 혁명을 일으켰습니다. xx network는 기업, 개인 또는 정부가 소유하지 않는 사설 통신 인프라를 제공합니다. 또한 xx network는 사용자의 데이터나 신원을 수집할 수 없으며, 아무리 악의적인 행위자라도 이를 검열하거나 발견할 수 없습니다. 암호화로 보호되는 xx network는 사용자가 소유하고 운영하므로 사용자가 서버를 실행하고 결정을 내릴 수 있습니다.",
-    "src": "trp-machine"
+    "t": "xx network는 인터넷을 우리 일상 곳곳에 자리 잡게 한 통신 플랫폼을 구축하고 사용하는 방식의 혁명입니다. xx network는 기업이나 개인, 정부가 소유하지 않는 프라이빗 통신 인프라를 제공합니다. 게다가 xx network는 여러분의 데이터나 신원을 수집할 수 없으며, 아무리 집요한 행위자라도 이를 검열하거나 찾아낼 수 없습니다. 암호 기술로 보장되는 xx network는 사용자가 소유하고 운영하므로, 여러분이 직접 서버를 운영하고 결정을 내릴 수 있습니다.",
+    "src": "machine"
   },
   "The xx network is supported by a robust, decentralized, global network of nodes, each independently owned/operated and running the xx network software.": {
     "t": "xx network는 견고하고 탈중앙화된 전 세계 노드 네트워크가 뒷받침하며, 각 노드는 독립적으로 소유·운영되고 xx network 소프트웨어를 실행합니다.",
@@ -1616,32 +1616,32 @@
     "src": "trp-machine"
   },
   "The xx network was founded on the belief that no matter where you are in the world, you should be able to communicate and transact privately without worrying about whether your digital footprint can be viewed or compromised by any external party. That’s why our open-source technology is designed to enable two primary functions: private communications and secure payments, both of which are planned to rely on a mix of free and paid “postage,” the unit that quantifies the amount of computing power and bandwidth required to transmit data privately across the xx network.": {
-    "t": "xx network는 당신이 세계 어디에 있든 당신의 디지털 발자국이 외부 사람에 의해 보여지거나 손상될 수 있는지에 대해 걱정하지 않고 개인적으로 통신하고 거래할 수 있어야 한다는 신념에 기반을 두고 있습니다. 이것이 바로 우리의 오픈 소스 기술이 개인 통신과 보안 지불이라는 두 가지 기본 기능을 가능하게 하도록 설계된 이유입니다. 둘 다 컴퓨팅 성능과 대역폭의 양을 수량화하는 단위인 무료 및 유료 \"우송료\"를 혼합하여 사용하도록 계획되어 있습니다. xx network를 통해 개인적으로 데이터를 전송하는 데 필요합니다.",
-    "src": "trp-machine"
+    "t": "xx network는 세계 어디에 있든 여러분이 자신의 디지털 발자국이 외부의 누군가에게 노출되거나 침해될까 걱정하지 않고 프라이빗하게 소통하고 거래할 수 있어야 한다는 신념에서 출발했습니다. 그래서 우리의 오픈 소스 기술은 프라이빗 통신과 안전한 결제라는 두 가지 주요 기능을 제공하도록 설계되었으며, 두 기능 모두 무료 및 유료 “우편 요금(postage)”을 혼합하여 사용할 계획입니다. 우편 요금은 xx network를 통해 데이터를 프라이빗하게 전송하는 데 필요한 컴퓨팅 성능과 대역폭의 양을 수치화한 단위입니다.",
+    "src": "machine"
   },
   "The xx network's <1><2>cMixx</2></1> protocol offers quantum-resistant privacy by anonymizing metadata as well as content, making it incredibly difficult, even for quantum computers, to trace or decipher communications. While other blockchains may secure data, the xx network goes further by ensuring that the context of your communications—who you're talking to, when, and where—is also protected.": {
     "t": "xx network의 <1><2>cMixx</2></1> 프로토콜은 콘텐츠뿐 아니라 메타데이터까지 익명화하여 양자 내성 프라이버시를 제공하며, 양자 컴퓨터조차 통신을 추적하거나 해독하기가 극도로 어렵게 만듭니다. 다른 블록체인은 데이터를 보호할 수 있을 뿐이지만, xx network는 한 걸음 더 나아가 누구와, 언제, 어디서 대화하는지와 같은 통신의 맥락까지 보호합니다.",
     "src": "machine"
   },
   "The xx network. A Quantum Resistant Decentralized Mixnet & Blockchain, providing secure, private communication for dApps and businesses.": {
-    "t": "xx network. 양자 내성 탈중앙화 믹스넷 및 블록체인으로, 디앱과 비즈니스에 안전한 프라이빗 통신을 제공합니다.",
-    "src": "trp-machine"
+    "t": "xx network. dApp과 비즈니스에 안전하고 프라이빗한 통신을 제공하는 양자 내성 탈중앙화 믹스넷 및 블록체인입니다.",
+    "src": "machine"
   },
   "The xx network’s blockchain enables digital sovereignty by putting the users in control of the messaging and payments infrastructure. The xx blockchain utilizes breakthroughs in stake-based consensus protocols to provide energy-efficient and quantum-secure transactions at a scale to meet the needs for global payments.": {
-    "t": "xx network의 블록체인은 사용자가 메시징 및 결제 인프라를 제어할 수 있도록 하여 디지털 주권을 가능하게 합니다. xx blockchain는 지분 기반 합의 프로토콜의 혁신을 활용하여 글로벌 지불 요구 사항을 충족하는 규모로 에너지 효율적이고 양자 보안 거래를 제공합니다.",
-    "src": "trp-machine"
+    "t": "xx network의 블록체인은 사용자가 메시징 및 결제 인프라를 통제하도록 하여 디지털 주권을 실현합니다. xx blockchain은 지분 기반 합의 프로토콜의 획기적인 발전을 활용하여 글로벌 결제 수요를 충족하는 규모로 에너지 효율적이고 양자 보안이 적용된 거래를 제공합니다.",
+    "src": "machine"
   },
   "The xx network’s “mixing” process breaks the link between senders and recipients, guaranteeing total anonymity and making it impossible to track interaction patterns or identify users. Unlike traditional communication or data transfer methods that expose metadata such as IP addresses and timestamps, cMixx effectively encrypts and randomizes data traffic, preventing any form of tracing. This level of privacy is crucial for securing sensitive data.": {
-    "t": "xx network의 '혼합' 프로세스는 발신자와 수신자 간의 연결 고리를 끊어 완전한 익명성을 보장하고 상호 작용 패턴을 추적하거나 사용자를 식별할 수 없도록 합니다. IP 주소나 타임스탬프와 같은 메타데이터를 노출하는 기존의 통신 또는 데이터 전송 방식과 달리 cMixx는 데이터 트래픽을 효과적으로 암호화하고 무작위화하여 모든 형태의 추적을 방지합니다. 이러한 수준의 개인정보 보호는 민감한 데이터를 보호하는 데 매우 중요합니다.",
-    "src": "trp-machine"
+    "t": "xx network의 “믹싱” 과정은 발신자와 수신자 사이의 연결을 끊어 완전한 익명성을 보장하며, 상호작용 패턴을 추적하거나 사용자를 식별하는 것을 불가능하게 만듭니다. IP 주소나 타임스탬프 같은 메타데이터를 노출하는 전통적인 통신 또는 데이터 전송 방식과 달리, cMixx는 데이터 트래픽을 효과적으로 암호화하고 무작위화하여 어떠한 형태의 추적도 차단합니다. 이러한 수준의 프라이버시는 민감한 데이터를 보호하는 데 매우 중요합니다.",
+    "src": "machine"
   },
   "There are already various methods for reducing metadata exposure. One example is <1>Sealed Sending</1>, a technique where messages are sent without revealing the sender’s identity—similar to dropping off a letter at the post office without a return address. However, even this doesn’t fully solve the problem. It’s still possible to infer who is communicating with whom based on the size and timing of the data exchanges. If IP address 1 sends a packet of data to a server and then the server sends an identical packet of data to IP address 2, it’s easy to conclude that IP 1 is communicating with IP 2.": {
     "t": "메타데이터 노출을 줄이는 방법은 이미 여러 가지가 있습니다. 그중 하나가 <1>봉인 발신(Sealed Sending)</1>으로, 발신자의 신원을 드러내지 않고 메시지를 보내는 기법입니다. 보내는 사람 주소 없이 우체국에 편지를 맡기는 것과 비슷합니다. 하지만 이것만으로는 문제가 완전히 해결되지 않습니다. 데이터 교환의 크기와 시점을 바탕으로 누가 누구와 소통하는지 여전히 추론할 수 있기 때문입니다. IP 주소 1이 서버에 데이터 패킷을 보내고 이어서 서버가 동일한 데이터 패킷을 IP 주소 2로 보낸다면, IP 1이 IP 2와 소통하고 있다고 쉽게 결론 내릴 수 있습니다.",
     "src": "machine"
   },
   "These Terms of Use (these “Terms”) set forth the legally binding terms and conditions that govern your use of the Services. By accessing or using the Services, you are accepting these Terms (on behalf of yourself or the entity that you represent), and you represent and warrant that you have the right, authority, and capacity to enter into these Terms (on behalf of yourself or the entity that you represent). you may not access or use the Services or accept the Terms if you are not at least 18 years old. If you do not agree with all of the provisions of these Terms, do not access and/or use the Services.": {
-    "t": "본 이용약관(이하 “약관”)은 귀하의 서비스 사용에 적용되는 법적 구속력이 있는 이용약관을 명시합니다. 서비스에 액세스하거나 사용함으로써 귀하는 본 약관에 동의하는 것이며(귀하 또는 귀하가 대표하는 법인을 대신하여) 귀하는 귀하가 본 약관을 체결할 권리, 권한 및 능력이 있음을 진술하고 보증합니다(귀하를 대신하여 또는 귀하가 대표하는 법인). 18세 이상인 경우 서비스에 액세스하거나 서비스를 사용하거나 약관에 동의할 수 없습니다. 본 약관의 모든 조항에 동의하지 않는 경우 서비스에 액세스 및/또는 사용하지 마십시오.",
-    "src": "trp-machine"
+    "t": "본 이용약관(이하 “본 약관”)은 귀하의 서비스 사용에 적용되는 법적 구속력이 있는 조건을 규정합니다. 서비스에 접근하거나 서비스를 사용함으로써 귀하는 (귀하 본인 또는 귀하가 대표하는 법인을 대신하여) 본 약관을 수락하는 것이며, (귀하 본인 또는 귀하가 대표하는 법인을 대신하여) 본 약관을 체결할 권리, 권한 및 능력이 있음을 진술하고 보증합니다. 귀하가 18세 이상이 아닌 경우 서비스에 접근하거나 서비스를 사용하거나 본 약관을 수락할 수 없습니다. 본 약관의 모든 조항에 동의하지 않는 경우 서비스에 접근 및/또는 서비스를 사용하지 마십시오.",
+    "src": "machine"
   },
   "These are some of the reasons why conversations about <1>quantum-safe encryption</1> are more urgent than ever and why forward-thinking projects like the xx network are crucial in the fight against quantum threats.": {
     "t": "이것이 바로 <1>양자 안전 암호화</1>에 대한 논의가 그 어느 때보다 시급하고, xx network와 같은 미래 지향적 프로젝트가 양자 위협에 맞서는 데 결정적인 이유 중 일부입니다.",
@@ -1656,12 +1656,12 @@
     "src": "trp-machine"
   },
   "This allotted free postage is sufficient for most users’ day-to-day messaging needs. However, in the future, organizations and independent developers who want to deploy and operate dApps and smart contracts on the xx network will need to pay for additional bandwidth using xx coins. In the future, we will roll out additional mechanisms for acquiring and using free postage in order to benefit regular xx users, but the demand for xx coin will continue to grow as more privacy-minded businesses and builders use the xx network to communicate en masse.": {
-    "t": "이 할당된 무료 우편 요금은 대부분의 사용자의 일상적인 메시징 요구 사항을 충족하기에 충분합니다. 하지만 앞으로 xx network에서 dApp과 스마트 컨트랙트를 배포하고 운영하고자 하는 조직과 독립 개발자는 xx coin를 사용해 추가 대역폭을 지불해야 합니다. 향후에는 일반 xx 사용자에게 혜택을 제공하기 위해 무료 우편 요금을 획득하고 사용할 수 있는 추가 메커니즘을 출시할 예정이지만, 프라이버시를 중시하는 기업과 구축업체가 xx network를 대량으로 사용함에 따라 xx coin에 대한 수요는 계속 증가할 것입니다.",
-    "src": "trp-machine"
+    "t": "이렇게 할당된 무료 우편 요금은 대부분의 사용자가 일상적으로 주고받는 메시지에 충분합니다. 그러나 앞으로 xx network에서 dApp과 스마트 계약을 배포하고 운영하려는 조직과 독립 개발자는 xx coin을 사용하여 추가 대역폭 비용을 지불해야 합니다. 향후 우리는 일반 xx 사용자에게 혜택을 주기 위해 무료 우편 요금을 얻고 사용할 수 있는 추가 메커니즘을 도입할 예정이지만, 프라이버시를 중시하는 더 많은 기업과 빌더가 xx network를 이용해 대규모로 소통함에 따라 xx coin에 대한 수요는 계속 늘어날 것입니다.",
+    "src": "machine"
   },
   "This allotted free postage is sufficient for most users’ day-to-day messaging needs. However, organizations and independent developers who want to deploy and operate dApps and smart contracts on the xx network will need to pay for additional bandwidth using xx coins. In the future, we will roll out additional mechanisms for acquiring and using free postage in order to benefit regular xx users, but the demand for xx coin will continue to grow as more privacy-minded businesses and builders use the xx network to communicate en masse.": {
-    "t": "이 할당된 무료 우편 요금은 대부분의 사용자가 일상적으로 필요로 하는 메시지에 충분합니다. 그러나 xx network에서 dApp 및 스마트 계약을 배포 및 운영하려는 조직 및 독립 개발자는 xx coin를 사용하여 추가 대역폭을 지불해야 합니다. 앞으로 일반 xx 사용자에게 혜택을 주기 위해 무료 우표를 획득하고 사용하는 추가 메커니즘을 출시할 예정이지만, 개인 정보 보호를 중시하는 기업과 건축업자가 xx network를 사용하여 대량으로 통신함에 따라 xx coin에 대한 수요는 계속해서 증가할 것입니다.",
-    "src": "trp-machine"
+    "t": "이렇게 할당된 무료 우편 요금은 대부분의 사용자가 일상적으로 주고받는 메시지에 충분합니다. 그러나 xx network에서 dApp과 스마트 계약을 배포하고 운영하려는 조직과 독립 개발자는 xx coin을 사용하여 추가 대역폭 비용을 지불해야 합니다. 앞으로 우리는 일반 xx 사용자에게 혜택을 주기 위해 무료 우편 요금을 얻고 사용할 수 있는 추가 메커니즘을 도입할 예정이지만, 프라이버시를 중시하는 더 많은 기업과 빌더가 xx network를 이용해 대규모로 소통함에 따라 xx coin에 대한 수요는 계속 늘어날 것입니다.",
+    "src": "machine"
   },
   "This article explores how quantum computing is evolving and why it's important to pay attention. We also explain why the <1><2>xx network</2></1> is positioning itself to provide a proactive, quantum-resistant solution for all.": {
     "t": "이 글에서는 양자 컴퓨팅이 어떻게 발전하고 있는지, 그리고 왜 주목해야 하는지 살펴봅니다. 또한 <1><2>xx network</2></1>가 왜 모두를 위한 선제적인 양자 내성 해법을 제공하고자 나서고 있는지 설명합니다.",
@@ -1680,16 +1680,16 @@
     "src": "machine"
   },
   "This proactive approach contrasts with other blockchains that may need to implement disruptive upgrades when quantum threats become more immediate.": {
-    "t": "이러한 사전 예방적 접근 방식은 양자 위협이 더 즉각적으로 발생했을 때 파괴적인 업그레이드를 구현해야 하는 다른 블록체인과 대조적입니다.",
-    "src": "trp-machine"
+    "t": "이러한 선제적 접근 방식은 양자 위협이 더 임박했을 때 혼란을 초래하는 업그레이드를 구현해야 할 수도 있는 다른 블록체인과 대조적입니다.",
+    "src": "machine"
   },
   "This translation is provided for convenience only. If it differs from the <1>English version</1>, the English version governs.": {
     "t": "이 번역은 편의를 위해 제공되는 것입니다. <1>영어 원문</1>과 내용이 다를 경우 영어 원문이 우선합니다.",
     "src": "machine"
   },
   "This “mixing” obscures the metadata associated with user activity, creating a privacy-protecting communication system. Metadata is the​ who​,what​, ​when​, ​where​, and ​how​ details associated with any message or activity.": {
-    "t": "이러한 '혼합'은 사용자 활동과 관련된 메타데이터를 모호하게 만들어 프라이버시를 보호하는 커뮤니케이션 시스템을 만듭니다. 메타데이터는 메시지나 활동과 관련된 누가, 무엇을, 언제, 어디서, 어떻게 했는지에 대한 세부 정보를 말합니다.",
-    "src": "trp-machine"
+    "t": "이러한 “믹싱”은 사용자 활동과 관련된 메타데이터를 감추어 프라이버시를 보호하는 통신 시스템을 만들어 냅니다. 메타데이터란 모든 메시지나 활동과 관련된 누가, 무엇을, 언제, 어디서, 어떻게에 관한 세부 정보입니다.",
+    "src": "machine"
   },
   "Trading access remains available on our primary venues, including <1>MEXC (XX/USDT), LBANK (XX/USDT), Coinstore(XX/WXX/USDT), and Uniswap (WXX).</1>": {
     "t": "<1>MEXC(XX/USDT), LBANK(XX/USDT), Coinstore(XX/WXX/USDT), Uniswap(WXX)</1> 등 주요 거래 시장에서는 계속 거래할 수 있습니다.",
@@ -1700,16 +1700,16 @@
     "src": "trp-machine"
   },
   "Use the official web-based wallet app to create quantum-ready wallets, stake your xx coins, and vote on network issues.": {
-    "t": "공식 웹 기반 지갑 앱을 사용하여 양자 준비 지갑을 만들고, xx coin를 스테이킹하고, 네트워크 문제에 투표하십시오.",
-    "src": "trp-machine"
+    "t": "공식 웹 기반 지갑 앱을 사용하여 양자 대비 지갑을 만들고, xx coin을 스테이킹하고, 네트워크 안건에 투표하십시오.",
+    "src": "machine"
   },
   "Visit the Technical Forum": {
     "t": "기술 포럼 방문",
     "src": "trp-machine"
   },
   "Visit the cMixx dashboard to see nodes processing messages in real time while checking statistics on their performance, uptime, and network throughput.": {
-    "t": "cMixx 대시보드를 방문하여 노드의 성능, 가동 시간, 네트워크 처리량에 대한 통계를 확인하면서 실시간으로 메시지를 처리하는 노드를 확인하세요.",
-    "src": "trp-machine"
+    "t": "cMixx 대시보드를 방문하여 실시간으로 메시지를 처리하는 노드를 확인하고, 노드의 성능, 가동 시간, 네트워크 처리량에 관한 통계도 살펴보십시오.",
+    "src": "machine"
   },
   "Visit the xx Hub for all of the xx network <1>exchanges</1>, <2>mobile wallets</2>, <3>partners</3> and <4>more</4>!": {
     "t": "xx network의 모든 <1>거래소</1>, <2>모바일 지갑</2>, <3>파트너</3> 및 <4>그 밖의 정보</4>를 xx Hub에서 확인하십시오!",
@@ -1732,12 +1732,12 @@
     "src": "machine"
   },
   "Want to build a privacy dApp or integrate next generation privacy into your app?": {
-    "t": "개인 정보 보호 dApp을 구축하거나 차세대 개인 정보를 앱에 통합하고 싶으십니까?",
-    "src": "trp-machine"
+    "t": "프라이버시 dApp을 만들거나 앱에 차세대 프라이버시를 통합하고 싶으십니까?",
+    "src": "machine"
   },
   "Want to build a privacy dApp or just integrate next generation privacy into your app? Start here.": {
-    "t": "개인 정보 보호 dApp을 구축하거나 차세대 개인 정보를 앱에 통합하고 싶으십니까? 여기에서 시작하세요.",
-    "src": "trp-machine"
+    "t": "프라이버시 dApp을 만들거나 앱에 차세대 프라이버시를 통합하고 싶으십니까? 여기에서 시작하십시오.",
+    "src": "machine"
   },
   "Want to build a privacy dApp or just integrate next generation privacy into your app? Start here. And don’t forget to check out the xx Foundation’s…": {
     "t": "프라이버시 dApp을 만들거나 앱에 차세대 프라이버시를 통합하고 싶으십니까? 여기에서 시작하십시오. 그리고 잊지 말고 xx Foundation의…",
@@ -1748,8 +1748,8 @@
     "src": "trp-machine"
   },
   "Want to run your own local xx network blockchain for the development and testing of our groundbreaking quantum-ready wallets in a nPoS environment?": {
-    "t": "nPoS 환경에서 획기적인 양자 준비 지갑의 개발 및 테스트를 위해 로컬 xx network 블록체인을 실행하고 싶으십니까?",
-    "src": "trp-machine"
+    "t": "nPoS 환경에서 획기적인 양자 대비 지갑을 개발하고 테스트하기 위해 자체 로컬 xx network 블록체인을 실행하고 싶으십니까?",
+    "src": "machine"
   },
   "Want to start developing your dApp on the xx network?": {
     "t": "xx network에서 dApp 개발을 시작하고 싶으십니까?",
@@ -1768,24 +1768,24 @@
     "src": "machine"
   },
   "We are building a world where your life belongs to you.": {
-    "t": "우리는 당신의 삶이 당신의 것인 세상을 만들고 있습니다.",
-    "src": "trp-machine"
+    "t": "우리는 여러분의 삶이 여러분의 것인 세상을 만들어 가고 있습니다.",
+    "src": "machine"
   },
   "We are looking into creating a bounty program for critical bugs and vulnerabilities. We hope to make an announcement soon.": {
-    "t": "우리는 중요한 버그 및 취약점에 대한 현상금 프로그램을 만드는 방법을 찾고 있습니다. 곧 발표할 수 있기를 바랍니다.",
-    "src": "trp-machine"
+    "t": "우리는 심각한 버그와 취약점에 대한 바운티 프로그램 마련을 검토하고 있습니다. 곧 발표할 수 있기를 바랍니다.",
+    "src": "machine"
   },
   "We believe in a future where communication remains free, private, and secure. Haven is more than just an app; it’s a movement towards reclaiming privacy as a human right. Let us come together to protect this right, ensuring that no government can strip individuals of their ability to communicate freely.": {
     "t": "저희는 커뮤니케이션이 자유롭고, 비공개적이며, 안전하게 유지되는 미래를 믿습니다. Haven은 단순한 앱이 아니라 프라이버시를 인권으로 되찾기 위한 운동입니다. 어떤 정부도 개인의 자유로운 커뮤니케이션 능력을 박탈할 수 없도록 이 권리를 보호하기 위해 함께 노력합시다.",
     "src": "trp-machine"
   },
   "We believe that your financial life and activity should be enriched and not threatened by technology, and our entire privacy-enhancing ecosystem is underpinned by xx coin, in terms of both on-chain governance and dApp development and usage. The positive flywheel effects made possible through the xx network’s quantum-resistant, stake-based consensus protocols enable the user growth and scale required to create a truly global, truly decentralized community of users.": {
-    "t": "우리는 귀하의 재정적 삶과 활동이 기술에 의해 위협받지 않고 풍부해야 한다고 믿으며, 우리의 전체 개인 정보 보호 강화 생태계는 온체인 거버넌스와 dApp 개발 및 사용 측면에서 xx coin에 의해 뒷받침됩니다. xx network의 양자 저항, 지분 기반 합의 프로토콜을 통해 가능해진 긍정적인 플라이휠 효과는 진정한 글로벌, 진정으로 분산된 사용자 커뮤니티를 만드는 데 필요한 사용자 성장과 규모를 가능하게 합니다.",
-    "src": "trp-machine"
+    "t": "우리는 여러분의 금융 생활과 활동이 기술로 인해 위협받는 것이 아니라 더욱 풍요로워져야 한다고 믿으며, 프라이버시를 강화하는 우리 생태계 전체는 온체인 거버넌스와 dApp 개발 및 사용 모두의 측면에서 xx coin이 뒷받침하고 있습니다. xx network의 양자 내성 지분 기반 합의 프로토콜이 만들어 내는 긍정적인 플라이휠 효과는 진정으로 글로벌하고 진정으로 탈중앙화된 사용자 커뮤니티를 만드는 데 필요한 사용자 증가와 규모를 가능하게 합니다.",
+    "src": "machine"
   },
   "We recommend joining our community on the <1>MainNet Forum </1>and our <2>Discord</2>.": {
-    "t": "<1>MainNet 포럼</1> 및 <2>Discord</2> 에서 커뮤니티에 가입하는 것이 좋습니다.",
-    "src": "trp-machine"
+    "t": "<1>MainNet 포럼</1>과 <2>Discord</2>에서 커뮤니티에 참여하실 것을 권장합니다.",
+    "src": "machine"
   },
   "We will provide clear timelines for any deposit/withdrawal and trading deadlines on Biconomy.": {
     "t": "Biconomy의 입출금 및 거래 마감 기한에 대해 명확한 일정을 안내하겠습니다.",
@@ -1808,8 +1808,8 @@
     "src": "machine"
   },
   "We’re on a mission to make your life genuinely yours, sovereign and protected.": {
-    "t": "저희는 사용자의 삶이 진정으로 주권적이고 보호받을 수 있도록 하는 것을 사명으로 삼고 있습니다.",
-    "src": "trp-machine"
+    "t": "우리는 여러분의 삶을 주권을 지니고 보호받는, 진정한 여러분의 것으로 만드는 것을 사명으로 삼고 있습니다.",
+    "src": "machine"
   },
   "We’ve built powerful tools to help you use the xx network. Whether you want to see real time mixnet metrics, access blockchain transaction history, or use your xx coins to stake or vote in the network, we've got you covered.": {
     "t": "xx network를 활용할 수 있도록 강력한 도구를 마련했습니다. 실시간 믹스넷 지표를 확인하거나, 블록체인 거래 내역을 조회하거나, xx coin으로 네트워크에서 스테이킹하거나 투표하고 싶을 때 필요한 모든 것을 제공합니다.",
@@ -1900,16 +1900,16 @@
     "src": "machine"
   },
   "Where can I find more xx network projects?": {
-    "t": "더 많은 xx network 프로젝트는 어디에서 찾을 수 있나요?",
-    "src": "trp-machine"
+    "t": "더 많은 xx network 프로젝트는 어디에서 찾을 수 있습니까?",
+    "src": "machine"
   },
   "Where is the source code?": {
     "t": "소스 코드는 어디에 있습니까?",
     "src": "trp-machine"
   },
   "Where’s the best place to discuss the source code?": {
-    "t": "소스 코드를 논의하기에 가장 좋은 곳은 어디인가요?",
-    "src": "trp-machine"
+    "t": "소스 코드를 논의하기에 가장 좋은 곳은 어디입니까?",
+    "src": "machine"
   },
   "While Russia and Turkey point to the dangers posed by illegal activities—whether in the context of war, terrorism, or child exploitation—it is misguided to punish millions of law-abiding users for the actions of relatively few individuals. Blocking platforms like Discord not only disrupts social connections and collaborative efforts but also stifles the very creativity that fuels innovation and social progress. By focusing on banning the platform itself, these governments are avoiding the real issue: the need for stronger enforcement and smarter regulation that targets the perpetrators of harmful behavior without infringing on the rights of citizens.": {
     "t": "러시아와 터키는 전쟁, 테러, 아동 착취 등 불법 활동으로 인한 위험성을 지적하지만, 상대적으로 소수의 행동을 이유로 법을 준수하는 수백만 명의 사용자를 처벌하는 것은 잘못된 방향입니다. Discord와 같은 플랫폼을 차단하는 것은 사회적 연결과 협업 노력을 방해할 뿐만 아니라 혁신과 사회 발전을 이끄는 창의성 자체를 억압합니다. 각국 정부는 플랫폼 자체를 금지하는 데 집중함으로써 진짜 문제를 회피하고 있습니다. 진짜 문제는 시민의 권리를 침해하지 않으면서 유해한 행동의 가해자를 겨냥하는 더 강력한 법 집행과 더 현명한 규제가 필요하다는 것입니다.",
@@ -1924,8 +1924,8 @@
     "src": "machine"
   },
   "While xx network messaging is currently free to use, the xx community may adopt a postage system in which all xx coin holders would have rate-limited access to the network depending on their needs. As envisioned, all xx accounts would automatically accrue free postage gradually over time to ensure that xx network remains universally accessible. Advanced messaging functionality, enterprise adoption, and integration with other blockchains or dApps will require additional postage gained by purchasing xx coins. The xx network’s unique network architecture is structured in a way that enables every new node to provide additional transaction processing power and relay capacity. This means that as the number of xx nodes increases, both security and performance improve. These scaling characteristics thereby enable a virtuous cycle of growth, in which validator revenue increases as network utilization increases, which then allows the network to onboard and support additional nodes and further increase capacity.": {
-    "t": "xx network 메시징은 현재 무료로 사용할 수 있지만 xx 커뮤니티는 모든 xx coin 보유자가 필요에 따라 네트워크에 대한 요금 제한 액세스 권한을 갖는 우표 시스템을 채택할 수 있습니다. 계획한 대로 모든 xx 계정은 xx network가 보편적으로 액세스할 수 있도록 보장하기 위해 시간이 지남에 따라 무료 우표가 자동으로 누적됩니다. 고급 메시징 기능, 엔터프라이즈 채택 및 다른 블록체인 또는 dApp과의 통합에는 xx coin를 구매하여 추가 우편 요금이 필요합니다. xx network의 고유한 네트워크 아키텍처는 모든 새로운 노드가 추가 트랜잭션 처리 능력과 릴레이 용량을 제공할 수 있도록 하는 방식으로 구성되어 있습니다. 즉, xx 노드의 수가 증가할수록 보안과 성능이 모두 향상됩니다. 따라서 이러한 확장 특성은 네트워크 활용도가 증가함에 따라 검증인 수익이 증가하는 선순환 성장을 가능하게 하며, 이를 통해 네트워크는 추가 노드를 온보딩 및 지원하고 용량을 추가로 늘릴 수 있습니다.",
-    "src": "trp-machine"
+    "t": "xx network 메시징은 현재 무료로 이용할 수 있지만, xx 커뮤니티는 모든 xx coin 보유자가 필요에 따라 속도 제한이 적용된 방식으로 네트워크에 접근하는 우편 요금 시스템을 도입할 수 있습니다. 구상에 따르면 모든 xx 계정은 시간이 지남에 따라 무료 우편 요금을 자동으로 조금씩 적립하여, xx network를 누구나 이용할 수 있는 상태로 유지하게 됩니다. 고급 메시징 기능, 기업 도입, 다른 블록체인 또는 dApp과의 통합에는 xx coin을 구매하여 얻는 추가 우편 요금이 필요합니다. xx network의 고유한 네트워크 아키텍처는 새로운 노드가 추가될 때마다 거래 처리 능력과 중계 용량이 늘어나도록 구성되어 있습니다. 즉, xx 노드 수가 늘어날수록 보안과 성능이 모두 향상됩니다. 이러한 확장 특성은 네트워크 활용도가 높아짐에 따라 검증인 수익이 늘어나고, 이를 통해 네트워크가 추가 노드를 받아들이고 지원하여 용량을 더욱 늘릴 수 있는 성장의 선순환을 가능하게 합니다.",
+    "src": "machine"
   },
   "Whitepaper: Consensus": {
     "t": "백서: 합의",
@@ -1948,8 +1948,8 @@
     "src": "machine"
   },
   "Why Blockchain? Why are blockchain-based services better than Venmo, Facebook, Paypal, WhatsApp, etc.?": {
-    "t": "왜 블록체인인가? Venmo, Facebook, Paypal, WhatsApp 등보다 블록체인 기반 서비스가 더 나은 이유는 무엇입니까?",
-    "src": "trp-machine"
+    "t": "왜 블록체인입니까? 블록체인 기반 서비스가 Venmo, Facebook, Paypal, WhatsApp 등보다 나은 이유는 무엇입니까?",
+    "src": "machine"
   },
   "Why is cMixx so fast?": {
     "t": "cMixx는 왜 그렇게 빠릅니까?",
@@ -1988,16 +1988,16 @@
     "src": "trp-machine"
   },
   "You can start a discussion in our software and network-focused communities in the <1>MainNet Forum</1> and <2>Discord</2>. In the event that you discover a critical security flaw, we request that you inform us as soon as possible so that we can correct the problem before it can negatively impact the network.": {
-    "t": "<1>MainNet 포럼</1> 및 <2>Discord</2> 의 소프트웨어 및 네트워크 중심 커뮤니티에서 토론을 시작할 수 있습니다. 심각한 보안 결함을 발견한 경우 네트워크에 부정적인 영향을 미치기 전에 문제를 수정할 수 있도록 최대한 빨리 알려주시기 바랍니다.",
-    "src": "trp-machine"
+    "t": "<1>MainNet 포럼</1>과 <2>Discord</2>의 소프트웨어 및 네트워크 중심 커뮤니티에서 토론을 시작할 수 있습니다. 심각한 보안 결함을 발견한 경우, 네트워크에 부정적인 영향을 미치기 전에 문제를 수정할 수 있도록 최대한 빨리 알려 주시기 바랍니다.",
+    "src": "machine"
   },
   "YouTube video": {
     "t": "YouTube 동영상",
     "src": "machine"
   },
   "an endorsing team that checks and confirms results and reaches consensus for each xx block.": {
-    "t": "결과를 확인 및 확인하고 각 xx 블록에 대해 합의에 도달하는 승인 팀.",
-    "src": "trp-machine"
+    "t": "결과를 점검하고 확인하며 각 xx 블록에 대한 합의에 도달하는 보증인 팀.",
+    "src": "machine"
   },
   "cMixx Dashboard": {
     "t": "cMixx 대시보드",
@@ -2012,12 +2012,12 @@
     "src": "machine"
   },
   "cMixx is a very fast mixnet. More generally, mixnets, also known as mixing networks, were first described by xx network Founder David Chaum in 1979. A mixnet lays down cryptographic rules for messages or transactions to be relayed by a sequence of trusted intermediaries known as mix nodes. These mix nodes receive a batch of encrypted pieces of data from users, randomly permute or “mix” them, and then send the reordered, encrypted data forward to the next mix node.": {
-    "t": "cMixx는 매우 빠른 믹스넷입니다. 일반적으로 믹스넷은 믹싱 네트워크라고도 하며, 1979년 xx network의 설립자 데이비드 차움이 처음 설명했습니다. 믹스넷은 믹스 노드라고 하는 일련의 신뢰할 수 있는 중개자가 메시지 또는 트랜잭션을 중계하기 위한 암호화 규칙을 규정합니다. 이러한 믹스 노드는 사용자로부터 암호화된 데이터 조각을 일괄적으로 받아 무작위로 순열하거나 '믹스'한 다음, 다시 정렬된 암호화된 데이터를 다음 믹스 노드로 전송합니다.",
-    "src": "trp-machine"
+    "t": "cMixx는 매우 빠른 믹스넷입니다. 더 일반적으로 말하면, 믹싱 네트워크라고도 하는 믹스넷은 1979년 xx network의 설립자 데이비드 차움이 처음 제시했습니다. 믹스넷은 믹스 노드라고 하는 일련의 신뢰할 수 있는 중개자가 메시지나 거래를 중계하도록 하는 암호학적 규칙을 정합니다. 이러한 믹스 노드는 사용자로부터 암호화된 데이터 조각을 배치 단위로 받아 무작위로 순서를 뒤섞어 “믹스”한 다음, 순서가 바뀐 암호화 데이터를 다음 믹스 노드로 전달합니다.",
+    "src": "machine"
   },
   "cMixx is the xx network’s advanced privacy protocol designed to eliminate metadata exposure in online interactions among people, chains, and businesses.": {
-    "t": "cMixx는 사람, 체인, 기업 간의 온라인 상호작용에서 메타데이터 노출을 없애기 위해 설계된 xx network의 고급 개인정보 보호 프로토콜입니다.",
-    "src": "trp-machine"
+    "t": "cMixx는 사람, 체인, 기업 간의 온라인 상호작용에서 메타데이터 노출을 없애도록 설계된 xx network의 고급 프라이버시 프로토콜입니다.",
+    "src": "machine"
   },
   "cMixx is the xx network’s advanced privacy protocol designed to eliminate metadata exposure in online interactions among people, chains, and businesses. Senders query gateways sending their data. Gateways then aggregate the data in anonymity sets. The network routes the data in anonymity sets through a randomly selected team of nodes from the decentralized network. The first node encrypts each piece of data using quantum resistant cryptography while also changing the order of the set. Successive team nodes repeat this process. The last node sends the anonymity set of, now encrypted data, out to a gateway. Recipients then query xx gateways to retrieve their data.<1/><2/>Unlike existing data transfer and communication software using legacy cryptography, cMixx is quantum-resistant, safeguarding your data even against future quantum computing threats.<3/><4/>The \"mixing\" process breaks the link between senders and recipients, guaranteeing total anonymity and making it impossible to track interaction patterns or identify users. <5>Unlike traditional communication methods that expose metadata such as IP addresses and timestamps, cMixx encrypts and randomizes data traffic, effectively preventing any form of tracing. This level of privacy is crucial for securing sensitive data.</5>": {
     "t": "cMixx는 사람, 체인, 기업 간의 온라인 상호작용에서 메타데이터 노출을 없애도록 설계된 xx network의 고급 프라이버시 프로토콜입니다. 발신자는 게이트웨이에 요청하여 데이터를 보냅니다. 그러면 게이트웨이는 데이터를 익명 집합으로 모읍니다. 네트워크는 익명 집합에 담긴 데이터를 탈중앙화 네트워크에서 무작위로 선정된 노드 팀을 거쳐 전달합니다. 첫 번째 노드는 양자 내성 암호를 사용하여 각 데이터를 암호화하는 동시에 집합의 순서를 바꿉니다. 이어지는 팀 노드들도 이 과정을 반복합니다. 마지막 노드는 이제 암호화된 데이터의 익명 집합을 게이트웨이로 내보냅니다. 그러면 수신자는 xx 게이트웨이에 요청하여 자신의 데이터를 가져옵니다.<1/><2/>기존 암호를 사용하는 기존의 데이터 전송 및 통신 소프트웨어와 달리 cMixx는 양자 내성을 갖추고 있어, 향후 양자 컴퓨팅 위협으로부터도 데이터를 보호합니다.<3/><4/>\"믹싱\" 과정은 발신자와 수신자 사이의 연결을 끊어 완전한 익명성을 보장하며, 상호작용 패턴을 추적하거나 사용자를 식별하는 것을 불가능하게 만듭니다. <5>IP 주소나 타임스탬프 같은 메타데이터를 노출하는 전통적인 통신 방식과 달리, cMixx는 데이터 트래픽을 암호화하고 무작위화하여 어떠한 형태의 추적도 효과적으로 차단합니다. 이러한 수준의 프라이버시는 민감한 데이터를 보호하는 데 매우 중요합니다.</5>",
@@ -2080,12 +2080,12 @@
     "src": "machine"
   },
   "xx coin and the Future of Privacy": {
-    "t": "xx coin와 프라이버시의 미래",
-    "src": "trp-machine"
+    "t": "xx coin과 프라이버시의 미래",
+    "src": "machine"
   },
   "xx coin is the native digital currency of the xx network. This secure digital currency can be traded among individuals and institutions and all xx coin wallets are embedded with quantum-secure keys which will protect your assets in the event of a quantum computing breakthrough.": {
-    "t": "xx coin는 xx network의 기본 디지털 통화입니다. 이 안전한 디지털 통화는 개인과 기관 간에 거래될 수 있으며 모든 xx coin 지갑에는 양자 컴퓨팅 혁신이 발생할 경우 자산을 보호할 양자 보안 키가 내장되어 있습니다.",
-    "src": "trp-machine"
+    "t": "xx coin은 xx network의 네이티브 디지털 화폐입니다. 이 안전한 디지털 화폐는 개인과 기관 간에 거래될 수 있으며, 모든 xx coin 지갑에는 양자 컴퓨팅이 획기적으로 발전하더라도 여러분의 자산을 보호할 양자 보안 키가 내장되어 있습니다.",
+    "src": "machine"
   },
   "xx coins are also used to financially commit node runners and node-nominators, ensuring that xx nodes will act honestly and according to the network's rules. If a node behaves maliciously, part or all of the bonded xx coins may be forfeited as a penalty.": {
     "t": "xx coin은 노드 운영자와 노드 지명인에게 재정적 책임을 지워, xx 노드가 정직하게 그리고 네트워크 규칙에 따라 행동하도록 하는 데에도 사용됩니다. 노드가 악의적으로 행동하면 예치된 xx coin의 일부 또는 전부가 벌칙으로 몰수될 수 있습니다.",
@@ -2148,20 +2148,20 @@
     "src": "machine"
   },
   "xx nodes are essential to the security and core operations of the xx network, and node rewards are composed of a share of the fees paid into the network plus an inflationary reward of newly minted xx coins. That said, we understand that running a full node requires some expertise, time, and money to acquire and maintain the requisite computing hardware and minimum bond amount. That’s why we’ve incorporated node nominations and other reward mechanisms – so every active xx user has the ability to participate in xx network’s governance and development and earn xx coins for their contributions.": {
-    "t": "xx 노드는 xx network의 보안 및 핵심 운영에 필수적이며 노드 보상은 네트워크에 지불된 수수료의 일부와 새로 발행된 xx coin의 인플레이션 보상으로 구성됩니다. 즉, 전체 노드를 실행하려면 필요한 컴퓨팅 하드웨어와 최소 채권 금액을 확보하고 유지 관리하는 데 약간의 전문 지식, 시간 및 돈이 필요하다는 것을 알고 있습니다. 이것이 우리가 노드 지명 및 기타 보상 메커니즘을 통합한 이유입니다. 따라서 모든 활성 xx 사용자는 xx network의 거버넌스 및 개발에 참여하고 기여에 대해 xx coin를 받을 수 있습니다.",
-    "src": "trp-machine"
+    "t": "xx 노드는 xx network의 보안과 핵심 운영에 필수적이며, 노드 보상은 네트워크에 지불된 수수료의 일부와 새로 발행된 xx coin의 인플레이션 보상으로 구성됩니다. 그렇지만 우리는 풀 노드를 운영하려면 필요한 컴퓨팅 하드웨어와 최소 본딩 금액을 확보하고 유지하는 데 어느 정도의 전문 지식, 시간, 비용이 든다는 점을 잘 알고 있습니다. 그래서 우리는 노드 지명을 비롯한 여러 보상 메커니즘을 도입했습니다. 이를 통해 활동 중인 모든 xx 사용자가 xx network의 거버넌스와 개발에 참여하고 기여에 대한 보상으로 xx coin을 받을 수 있습니다.",
+    "src": "machine"
   },
   "xx nodes perform cMixx rounds in two phases: precomputation and real-time. During the precomputation phase, the mix nodes use quantum resistant cryptography to establish shared values to circumvent the need for real-time public key operations. Thus the precomputation phase is where most of the computing takes place.": {
-    "t": "xx 노드는 사전 계산과 실시간의 두 단계로 cMixx 라운드를 수행합니다. 사전 계산 단계에서 믹스 노드는 양자 내성 암호화를 사용해 공유 값을 설정함으로써 실시간 공개 키 연산의 필요성을 회피합니다. 따라서 사전 계산 단계는 대부분의 연산이 이루어지는 곳입니다.",
-    "src": "trp-machine"
+    "t": "xx 노드는 사전 연산과 실시간의 두 단계로 cMixx 라운드를 수행합니다. 사전 연산 단계에서 믹스 노드는 양자 내성 암호를 사용해 공유 값을 설정함으로써 실시간 공개 키 연산이 필요하지 않도록 합니다. 따라서 대부분의 연산은 사전 연산 단계에서 이루어집니다.",
+    "src": "machine"
   },
   "xx nodes run the xx network. Independent operators located around the world participate in an on-chain election for a slot in the xx network. Once elected, they are responsible for running the xx network blockchain and cMixx software. xx nodes keep a copy of the xx blockchain and make sure all operations function as intended. They work in teams to complete steps like approving blockchain transactions and transmitting cMixx messages.": {
-    "t": "xx 노드가 xx network를 운영합니다. 전 세계에 위치한 독립 운영자는 xx network의 슬롯을 차지하기 위해 온체인 선거에 참여합니다. 선출되면, 이들은 xx network 블록체인과 cMixx 소프트웨어를 운영할 책임이 있습니다. xx 노드는 xx blockchain의 사본을 보관하고 모든 운영이 의도한 대로 작동하는지 확인합니다. 이들은 팀을 이루어 블록체인 트랜잭션 승인과 cMixx 메시지 전송과 같은 단계를 완료합니다.",
-    "src": "trp-machine"
+    "t": "xx 노드가 xx network를 운영합니다. 전 세계에 있는 독립 운영자들은 xx network의 슬롯을 얻기 위해 온체인 선거에 참여합니다. 선출되면 이들은 xx network 블록체인과 cMixx 소프트웨어를 운영할 책임을 집니다. xx 노드는 xx blockchain의 사본을 보관하고 모든 작업이 의도한 대로 작동하는지 확인합니다. 노드들은 팀을 이루어 블록체인 거래 승인과 cMixx 메시지 전송 같은 단계를 수행합니다.",
+    "src": "machine"
   },
   "xx revolutionizes the platforms that make the Internet so ubiquitous in our daily lives.": {
-    "t": "xx는 일상 생활에서 인터넷을 어디에나 존재하는 플랫폼에 혁명을 일으켰습니다.",
-    "src": "trp-machine"
+    "t": "xx는 인터넷을 우리 일상 곳곳에 자리 잡게 한 플랫폼들을 혁신합니다.",
+    "src": "machine"
   },
   "xxChain Developers": {
     "t": "xxChain 개발자",
@@ -2176,12 +2176,12 @@
     "src": "machine"
   },
   "xxMPC is our approach to multiparty computation, a form of data validation that ensures security and privacy. Unlike traditional smart contracts, xxMPC does not disclose confidential information to undesired parties. Your data has never been safer.": {
-    "t": "xxMPC는 보안 및 개인 정보 보호를 보장하는 데이터 유효성 검사의 한 형태인 다자간 계산에 대한 당사의 접근 방식입니다. 전통적인 스마트 계약과 달리 xxMPC는 원치 않는 당사자에게 기밀 정보를 공개하지 않습니다. 데이터가 그 어느 때보다 안전합니다.",
-    "src": "trp-machine"
+    "t": "xxMPC는 보안과 프라이버시를 보장하는 데이터 검증의 한 형태인 다자간 연산에 대한 우리의 접근 방식입니다. 기존 스마트 계약과 달리 xxMPC는 원치 않는 당사자에게 기밀 정보를 공개하지 않습니다. 여러분의 데이터가 이보다 안전했던 적은 없습니다.",
+    "src": "machine"
   },
   "— An xx node can be selected to participate in": {
-    "t": "— xx 노드를 선택하여 참여할 수 있습니다.",
-    "src": "trp-machine"
+    "t": "— xx 노드는 다음 팀에 참여하도록 선정될 수 있습니다:",
+    "src": "machine"
   },
   "— An xx node can be selected to participate in a block producer team that produces each xx block and records it on the xx blockchain.": {
     "t": "— xx 노드는 각 xx 블록을 생성하여 xx blockchain에 기록하는 블록 생성자 팀에 참여하도록 선정될 수 있습니다.",
