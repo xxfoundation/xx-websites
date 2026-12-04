@@ -55,3 +55,9 @@ test('filling a dictionary: existing entries stay, then each source in order; th
   expect(missing).toEqual(['New text']);
   expect(from).toEqual([1, 1]);
 });
+
+test('old rows that translate a product name or lose an address are not used', () => {
+  expect(tpIndex([row('Contact Us - xx Foundation', 'Kontakt - xx Stiftung')], 'de').size).toBe(0);
+  expect(tpIndex([row('Write to support@xx.network today', 'Schreib heute an bugs@xx.network')], 'de').size).toBe(0);
+  expect(tpIndex([row('Contact Us - xx Foundation', 'Kontakt - xx Foundation')], 'de').size).toBe(1);
+});

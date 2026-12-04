@@ -1,11 +1,13 @@
 // The old sites' TranslatePress dictionaries, reduced to translations the new pages can reuse as they are.
-import he from 'he';
 import { readCache } from '../migrate/cache.ts';
 import type { SiteId } from '../migrate/types.ts';
 import { localeOf } from '../../packages/design/src/i18n.ts';
 import { normalizeKey, type Entry } from './dictionary.ts';
 import { encodeLike, encodeRun, placeholderProblems } from './placeholders.ts';
 import { parseHtml, trimRun } from './segment.ts';
+import glossary from './glossary.json' with { type: 'json' };
+import { numbers, plain, SCRIPTS, wordCount } from './text.ts';
+import { translationProblems } from './validate.ts';
 
 export interface TpRow {
   original: string;
@@ -15,19 +17,6 @@ export interface TpRow {
   /** 1 when someone merged a block with its inline markup in the TranslatePress editor. */
   block_type: number;
 }
-
-const SCRIPTS: Record<string, RegExp> = {
-  ja: /[\p{Script=Hiragana}\p{Script=Katakana}\p{Script=Han}]/u,
-  ko: /\p{Script=Hangul}/u,
-  zh: /\p{Script=Han}/u,
-  ru: /\p{Script=Cyrillic}/u,
-  uk: /\p{Script=Cyrillic}/u,
-};
-
-const plain = (s: string) => he.decode(s.replace(/<[^>]*>/g, ' ')).replace(/\s+/g, ' ').trim();
-const wordCount = (s: string) => (s ? s.split(' ').length : 0);
-/** The numbers in a text, grouping separators ignored, in sorted order (a translation may move them). */
-const numbers = (s: string) => (s.match(/\d{1,3}(?:[.,   ]\d{3})+(?!\d)|\d+/g) ?? []).map((n) => n.replace(/\D/g, '')).sort().join(' ');
 
 /** Rows that can't be trusted on the new pages: untranslated, still English, the wrong script, or changed numbers. */
 export function isBadRow(row: TpRow, code: string): boolean {
@@ -61,7 +50,7 @@ export function tpIndex(rows: TpRow[], code: string): Map<string, Entry> {
   for (const row of rows) {
     if (isBadRow(row, code)) continue;
     const k = rowKey(row);
-    if (!k?.key || !k.t) continue;
+    if (!k?.key || !k.t || translationProblems(k.key, k.t, code, glossary.keep).length) continue;
     const options = seen.get(k.key) ?? new Map();
     const o = options.get(k.t) ?? { status: 0, count: 0 };
     options.set(k.t, { status: Math.max(o.status, row.status), count: o.count + 1 });
