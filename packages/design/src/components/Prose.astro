@@ -1,0 +1,10 @@
+---
+/** Renders cleaned HTML from the old sites; YouTube markers become privacy-enhanced embeds. */
+interface Props { html: string; class?: string }
+const { html, class: className = '' } = Astro.props;
+const rendered = html.replace(
+  /<div data-youtube="([A-Za-z0-9_-]+)"><\/div>/g,
+  '<iframe src="https://www.youtube-nocookie.com/embed/$1" title="YouTube video" loading="lazy" allowfullscreen></iframe>',
+);
+---
+<div class:list={['prose-xx', className]} set:html={rendered} />

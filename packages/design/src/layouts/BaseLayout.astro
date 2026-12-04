@@ -1,0 +1,53 @@
+---
+import '../styles/theme.css';
+import type { SiteConfig } from '../config.ts';
+import { canonical, metaDescription, pageTitle } from '../seo.ts';
+import Footer from '../components/Footer.astro';
+import Header from '../components/Header.astro';
+interface Props {
+  site: SiteConfig;
+  title: string;
+  path: string;
+  description?: string;
+  /** Opening text, used when there is no description. */
+  fallbackText?: string;
+  image?: string;
+  noindex?: boolean;
+}
+const { site, title, path, description = '', fallbackText = '', image, noindex = false } = Astro.props;
+const fullTitle = pageTitle(title, site, path);
+const desc = metaDescription(description, fallbackText || site.description);
+const url = canonical(path, site);
+const ogImage = canonical(image && image.startsWith('/') ? image : '/android-chrome-512x512.png', site);
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{fullTitle}</title>
+    <meta name="description" content={desc} />
+    <link rel="canonical" href={url} />
+    {noindex && <meta name="robots" content="noindex" />}
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content={site.name} />
+    <meta property="og:title" content={fullTitle} />
+    <meta property="og:description" content={desc} />
+    <meta property="og:url" content={url} />
+    <meta property="og:image" content={ogImage} />
+    <meta name="twitter:card" content="summary" />
+    <link rel="icon" href="/favicon.ico" sizes="any" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+    <link rel="mask-icon" href="/safari-pinned-tab.svg" color="#08CDD7" />
+    <link rel="alternate" type="application/rss+xml" title={`${site.name} blog`} href="/rss.xml" />
+    <meta name="generator" content={Astro.generator} />
+  </head>
+  <body class="flex min-h-screen flex-col">
+    <Header site={site} path={path} />
+    <main class="flex-1"><slot /></main>
+    <Footer site={site} />
+  </body>
+</html>

@@ -1,0 +1,55 @@
+@import "tailwindcss";
+@import "@fontsource/roboto/400.css";
+@import "@fontsource/roboto/500.css";
+@import "@fontsource/roboto/700.css";
+
+/* The design package's own components must be scanned for class names too. */
+@source "../";
+
+@theme {
+  /* Brand (both old sites shared one Elementor palette) */
+  --color-cyan: #08CDD7;
+  --color-cyan-ink: #0A7E89; /* text and buttons on white: 4.8:1 contrast */
+  --color-cyan-ink-dark: #086A73;
+  --color-cyan-bg: #E8F8FA;
+  --color-purple: #5388FF;
+  --color-purple-deep: #7E61FF;
+  --color-dark: #1A1D2E;
+
+  --color-slate-900: #1A1D23;
+  --color-slate-800: #2D3139;
+  --color-slate-700: #404550;
+  --color-slate-600: #5A6070;
+  --color-slate-500: #747B8B;
+  --color-slate-400: #9CA2B0;
+  --color-slate-300: #C4C9D4;
+  --color-slate-200: #E2E5EB;
+  --color-slate-100: #F1F3F6;
+  --color-slate-50: #F8F9FB;
+
+  --font-sans: 'Roboto', ui-sans-serif, system-ui, -apple-system, sans-serif;
+}
+
+html { scroll-behavior: smooth; }
+body { font-family: var(--font-sans); background-color: #fff; color: var(--color-slate-700); line-height: 1.7; }
+
+/* Text from the old sites (paragraphs, lists, tables, embedded video). */
+.prose-xx { max-width: 72ch; }
+.prose-xx > * + * { margin-top: 1em; }
+.prose-xx h2 { font-size: 1.5rem; line-height: 1.3; font-weight: 700; color: var(--color-slate-900); margin-top: 2em; }
+.prose-xx h3 { font-size: 1.2rem; line-height: 1.35; font-weight: 700; color: var(--color-slate-900); margin-top: 1.6em; }
+.prose-xx h4 { font-weight: 700; color: var(--color-slate-900); margin-top: 1.4em; }
+.prose-xx a { color: var(--color-cyan-ink); text-decoration: underline; text-underline-offset: 2px; }
+.prose-xx a:hover { color: var(--color-cyan-ink-dark); }
+.prose-xx ul { list-style: disc; padding-left: 1.4em; }
+.prose-xx ol { list-style: decimal; padding-left: 1.4em; }
+.prose-xx li + li { margin-top: 0.35em; }
+.prose-xx strong, .prose-xx b { color: var(--color-slate-900); font-weight: 700; }
+.prose-xx blockquote { border-left: 3px solid var(--color-cyan); padding-left: 1em; color: var(--color-slate-600); }
+.prose-xx img { max-width: 100%; height: auto; border-radius: 0.5rem; }
+.prose-xx table { width: 100%; border-collapse: collapse; font-size: 0.95em; display: block; overflow-x: auto; }
+.prose-xx th, .prose-xx td { border: 1px solid var(--color-slate-200); padding: 0.4em 0.6em; text-align: left; }
+.prose-xx pre { background: var(--color-slate-100); padding: 1em; border-radius: 0.5rem; overflow-x: auto; font-size: 0.9em; }
+.prose-xx iframe { width: 100%; aspect-ratio: 16 / 9; height: auto; border: 0; border-radius: 0.5rem; }
+.prose-invert { color: var(--color-slate-300); }
+.prose-invert a { color: #fff; }

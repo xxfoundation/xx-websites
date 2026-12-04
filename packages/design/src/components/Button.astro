@@ -1,0 +1,16 @@
+---
+interface Props { href: string; variant?: 'primary' | 'secondary'; class?: string }
+const { href, variant = 'primary', class: className = '' } = Astro.props;
+const external = /^https?:\/\//.test(href);
+---
+<a
+  href={href}
+  {...(external ? { rel: 'noopener' } : {})}
+  class:list={[
+    'inline-flex items-center gap-2 rounded-md px-5 py-2.5 text-sm font-medium transition-colors',
+    variant === 'primary'
+      ? 'bg-cyan-ink text-white hover:bg-cyan-ink-dark'
+      : 'border border-slate-300 text-slate-800 hover:border-cyan-ink hover:text-cyan-ink',
+    className,
+  ]}
+><slot /></a>

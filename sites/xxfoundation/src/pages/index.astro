@@ -1,6 +1,61 @@
 ---
+import Card from '@xx/design/components/Card.astro';
+import Hero from '@xx/design/components/Hero.astro';
+import Section from '@xx/design/components/Section.astro';
+import BaseLayout from '@xx/design/layouts/BaseLayout.astro';
+import { site } from '../site.config.ts';
 ---
-<html lang="en">
-  <head><meta charset="utf-8" /><title>xx Foundation</title></head>
-  <body><h1>xx Foundation</h1></body>
-</html>
+<BaseLayout site={site} title="xx Foundation" path="/" description="The xx Foundation is dedicated to building a Web3 ecosystem that prioritizes privacy, security and transparency.">
+  <Hero
+    title="Working with you to build a more secure future"
+    subtitle="The xx Foundation is dedicated to building a Web3 ecosystem that prioritizes privacy, security and transparency."
+  />
+
+  <Section title="The xx Foundation goal" lead="To support the development of a privacy-oriented Web3 community">
+    <p class="max-w-3xl text-lg">
+      The xx network is backed by a community of privacy-conscious, talented and passionate individuals from around the world.
+      The xx Foundation supports the network through physical and virtual events, competitions, meetups, hackathons, and partnerships.
+    </p>
+  </Section>
+
+  <Section title="Featured Projects" tone="muted">
+    <div class="grid gap-6 md:grid-cols-3">
+      <Card title="New xx explorer" icon="globe" href="/new-xx-explorer-released/" linkText="Learn More">
+        <p>Easy to use tools to access the xx network</p>
+      </Card>
+      <Card title="Vote xx" image="/wp-content/uploads/2022/08/project_icon-1.png" href="https://votexx.org/" linkText="Learn More">
+        <p>End-to-end verifiable coercion-resistant remote election system</p>
+      </Card>
+      <Card title="cMixx Plus" image="/wp-content/uploads/2023/11/cMixx__Dark-Green-e1700192996268.png" href="/wp-content/uploads/2023/11/cmixx.pdf" linkText="Learn More">
+        <p>Efficient, Continuous Queryable Re-encrypted Codes</p>
+      </Card>
+    </div>
+  </Section>
+
+  <Section>
+    <div class="grid gap-6 md:grid-cols-2">
+      <Card title="Research Grants" subtitle="Funding breakthroughs in web3, security, privacy, and decentralization paradigms" href="/xx-grants-program-reboot/" linkText="Learn More">
+        <p>
+          The Foundation supports fundamental cryptographic research in areas critical to driving progress in the performance and
+          useability of decentralized networks, blockchain technology and privacy platforms including supporting discoveries in digital
+          signatures, consensus protocols, mix networks and MPC and smart contract computing.
+        </p>
+      </Card>
+      <Card title="dApp Grants" subtitle="Supporting Web3 apps built on the xx network" href="/xx-grants-program-reboot/" linkText="Apply Here">
+        <p>
+          Get funding for your world-changing idea. The Foundation is proud to offer grant funding for community members to develop
+          their own dApps using xx network technology, especially related to promoting social good principles such as transparency,
+          sustainability, access to information, open communication, and individual privacy. Be a part of our world-changing mission
+        </p>
+      </Card>
+    </div>
+  </Section>
+
+  <Section title="Our Commitment to Transparency" tone="muted">
+    <p class="max-w-3xl text-lg">
+      The xx network ecosystem maintains a transparent on-chain governance model where the community votes on all changes to the
+      technology and network. The Foundation will expand and build new resources that make it easier and more accessible for xx
+      network community members to participate in this vital process. We are building a community where everyone has a voice.
+    </p>
+  </Section>
+</BaseLayout>

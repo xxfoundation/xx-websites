@@ -1,0 +1,18 @@
+---
+import Icon from './Icon.astro';
+interface Props { title: string; subtitle?: string; image?: string; icon?: 'globe'; href?: string | null; linkText?: string }
+const { title, subtitle, image, icon, href, linkText } = Astro.props;
+const external = href ? /^https?:\/\//.test(href) : false;
+---
+<article class="flex h-full flex-col rounded-xl border border-slate-200 bg-white p-6">
+  {image && <img src={image} alt="" class="mb-4 h-14 w-14 rounded-lg object-contain" loading="lazy" />}
+  {!image && icon && <div class="mb-4 flex h-14 w-14 items-center justify-center rounded-lg bg-cyan-bg text-cyan-ink"><Icon name={icon} size={26} /></div>}
+  <h3 class="text-lg font-bold text-slate-900">{title}</h3>
+  {subtitle && <p class="mt-1 font-medium text-slate-800">{subtitle}</p>}
+  <div class="mt-2 flex-1 text-slate-600"><slot /></div>
+  {href && linkText && (
+    <a href={href} {...(external ? { rel: 'noopener' } : {})} class="mt-5 inline-flex items-center gap-1.5 text-sm font-medium text-cyan-ink hover:text-cyan-ink-dark">
+      {linkText}<Icon name={external ? 'external-link' : 'arrow-right'} size={16} />
+    </a>
+  )}
+</article>

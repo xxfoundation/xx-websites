@@ -3,5 +3,10 @@
   "version": "0.0.0",
   "private": true,
   "type": "module",
-  "exports": { "./*": "./src/*" }
+  "exports": {
+    "./*": "./src/*"
+  },
+  "dependencies": {
+    "@fontsource/roboto": "^5.1.0"
+  }
 }

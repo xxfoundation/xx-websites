@@ -1,0 +1,39 @@
+---
+import type { Block } from '../blocks.ts';
+import type { SiteConfig } from '../config.ts';
+import Prose from './Prose.astro';
+interface Props { site: SiteConfig }
+const { site } = Astro.props;
+const plain = (s: string) => s.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim();
+const isCopyright = (b: Block) => (b.kind === 'heading' && /^copyright/i.test(b.text)) || (b.kind === 'text' && /^copyright/i.test(plain(b.html)));
+const blocks = site.footer.filter((b) => b.kind !== 'image' && !isCopyright(b));
+const year = new Date().getFullYear();
+---
+<footer class="mt-auto bg-dark text-slate-300">
+  <div class="mx-auto max-w-6xl px-4 py-12 sm:px-6 lg:px-8">
+    <div class="grid gap-10 md:grid-cols-3">
+      <div>
+        <img src={site.logo} alt={site.name} class="h-7 w-auto brightness-0 invert" loading="lazy" />
+        {site.menus.footer.length > 0 && (
+          <ul class="mt-6 space-y-2 text-sm">
+            {site.menus.footer.map((l) => <li><a href={l.href} class="hover:text-white">{l.label}</a></li>)}
+          </ul>
+        )}
+      </div>
+      <div class="space-y-4 text-sm md:col-span-2">
+        {blocks.map((b) =>
+          b.kind === 'heading' ? <h2 class="text-base font-bold text-white">{b.text}</h2>
+          : b.kind === 'text' ? <Prose html={b.html} class="prose-invert max-w-none" />
+          : b.kind === 'button' && b.href ? <p><a href={b.href} class="font-medium text-white underline underline-offset-2">{b.text}</a></p>
+          : b.kind === 'list' ? (
+            <ul class="flex flex-wrap gap-x-4 gap-y-1">
+              {b.items.map((i) => <li>{i.href ? <a href={i.href} class="hover:text-white">{i.text}</a> : i.text}</li>)}
+            </ul>
+          )
+          : null,
+        )}
+      </div>
+    </div>
+    <p class="mt-10 border-t border-slate-700 pt-6 text-sm text-slate-400">© {year} xx Foundation</p>
+  </div>
+</footer>
