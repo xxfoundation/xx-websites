@@ -33,6 +33,13 @@ test('Elementor blocks render to HTML in order', () => {
   ).toBe('<h2>A &amp; B</h2><p><a href="/nodes/">Go</a></p><ul><li>one</li><li><a href="/two/">two</a></li></ul><div data-youtube="dQw4w9WgXcQ"></div>');
 });
 
+test("a disclosure's trailing spaces stay inside it (no blank line between two disclosures)", () => {
+  const toggle = { kind: 'toggle' as const, items: [{ title: 'One?', html: '<p>Answer. </p>' }, { title: 'Two?', html: '<p>Other.&nbsp; </p>' }] };
+  const html = blocksToHtml([toggle], { toggles: 'details' });
+  expect(html).toBe('<details><summary>One?</summary><p>Answer.</p></details><details><summary>Two?</summary><p>Other.</p></details>');
+  expect(htmlToMarkdown(html, 'xxn')).not.toMatch(/<\/details>[^<]/);
+});
+
 test('trailing line breaks inside list items and paragraphs are dropped', () => {
   expect(htmlToMarkdown('<ul><li>a<br><br></li><li>b</li></ul><p>c<br></p>', 'xxn')).toBe('-   a\n-   b\n\nc');
 });

@@ -17,6 +17,11 @@ export const ARCHIVED_POSTS: Record<SiteId, string[]> = { xxn: ['crowdswap'], xx
 
 const esc = (s: string) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 const link = (text: string, href: string | null) => (href ? `<a href="${esc(href)}">${esc(text)}</a>` : esc(text));
+/**
+ * Spaces at the very end of an answer ("whitepaper.&nbsp;") are invisible, but Markdown conversion copies them out
+ * after the closing </details>, where they render as a blank line between two disclosures.
+ */
+const trimEnd = (html: string) => html.replace(/(?:\s|&nbsp;)+((?:<\/p>)?\s*)$/, '$1').trimEnd();
 
 export function blocksToHtml(blocks: Block[], opts: { toggles?: 'headings' | 'details' } = {}): string {
   return blocks
@@ -30,7 +35,7 @@ export function blocksToHtml(blocks: Block[], opts: { toggles?: 'headings' | 'de
         case 'list': return `<ul>${b.items.map((i) => `<li>${link(i.text, i.href)}</li>`).join('')}</ul>`;
         case 'toggle':
           return opts.toggles === 'details'
-            ? b.items.map((i) => `<details><summary>${esc(i.title)}</summary>${i.html}</details>`).join('')
+            ? b.items.map((i) => `<details><summary>${esc(i.title)}</summary>${trimEnd(i.html)}</details>`).join('')
             : b.items.map((i) => `<h3>${esc(i.title)}</h3>${i.html}`).join('');
         case 'card': return `<h3>${link(b.title, b.href)}</h3>${b.image ? `<p><img src="${esc(b.image)}" alt=""></p>` : ''}${b.html}`;
         case 'unhandled': return '';
