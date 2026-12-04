@@ -500,8 +500,8 @@
     "src": "machine"
   },
   "Control of the core software that is run by xx nodes and that underpins the xx network is vested in xx onchain governance that is ultimately controlled by and voted on by xx coinholders. The xx Foundation is a support organization as laid out in its charter.": {
-    "t": "Die Kontrolle über die Kernsoftware, die von den xx-Knoten betrieben wird und der xx network zugrunde liegt, liegt bei der xx-Onchain-Governance, die letztlich von den xx coineilnehmern kontrolliert und abgestimmt wird. Die xx Foundation ist eine Unterstützungsorganisation, wie sie in ihrer Satzung festgelegt ist.",
-    "src": "trp-machine"
+    "t": "Die Kontrolle über die Kernsoftware, die von den xx-Knoten betrieben wird und dem xx network zugrunde liegt, liegt bei der xx-Onchain-Governance, die letztlich von den Inhabern von xx coins kontrolliert und per Abstimmung gesteuert wird. Die xx Foundation ist eine Unterstützungsorganisation, wie sie in ihrer Satzung festgelegt ist.",
+    "src": "machine"
   },
   "Copyright Policy.": {
     "t": "Urheberrechtsrichtlinie.",
@@ -1120,8 +1120,8 @@
     "src": "trp-machine"
   },
   "The explorer is backed by a database of all transactions on the xx network. This allows users to easily view their own transaction history as well as detailed information about all on-chain transactions.": {
-    "t": "Der Explorer wird von einer Datenbank mit allen Transaktionen auf der xx network unterstützt. So können die Nutzer ihre eigene Transaktionshistorie sowie detaillierte Informationen über alle Transaktionen auf der Kette einsehen.",
-    "src": "trp-machine"
+    "t": "Der Explorer wird von einer Datenbank mit allen Transaktionen im xx network unterstützt. So können die Nutzer ihre eigene Transaktionshistorie sowie detaillierte Informationen über alle Transaktionen auf der Kette einsehen.",
+    "src": "machine"
   },
   "The foregoing notice should be sent to our designated Copyright Agent, Richard Carback at <1>support@xx.network</1>.": {
     "t": "Die vorstehende Mitteilung ist an unseren benannten Urheberrechtsbeauftragten Richard Carback unter <1>support@xx.network</1> zu richten.",
@@ -1132,8 +1132,8 @@
     "src": "machine"
   },
   "The goal of this explorer was to provide users with an easy-to-use interface to explore blockchain data and transaction information. We hope this explorer will grow based upon user feedback to better accommodate needs and give greater access to everything users want to be part of the xx network.": {
-    "t": "Das Ziel dieses Explorers war es, den Nutzern eine einfach zu bedienende Oberfläche zu bieten, um Blockchain-Daten und Transaktionsinformationen zu erkunden. Wir hoffen, dass dieser Explorer auf der Grundlage des Nutzerfeedbacks wachsen wird, um den Bedürfnissen besser gerecht zu werden und einen besseren Zugang zu allem zu ermöglichen, was die Nutzerinnen und Nutzer in die xx network einbringen wollen.",
-    "src": "trp-machine"
+    "t": "Das Ziel dieses Explorers war es, den Nutzern eine einfach zu bedienende Oberfläche zu bieten, um Blockchain-Daten und Transaktionsinformationen zu erkunden. Wir hoffen, dass dieser Explorer auf der Grundlage des Nutzerfeedbacks wachsen wird, um den Bedürfnissen besser gerecht zu werden und einen besseren Zugang zu allem zu ermöglichen, was die Nutzerinnen und Nutzer in das xx network einbringen wollen.",
+    "src": "machine"
   },
   "The mobile app, xx messenger (the “Services”) are copyrighted works belonging to Privategrity Corporation (“Company”, “us”, “our”, and “we”). Certain features of the Services may be subject to additional guidelines, terms, or rules, which will be posted on our website or App (together, the “Sites”) in connection with such features. All such additional terms, guidelines, and rules are incorporated by reference into these Terms.": {
     "t": "Die mobile App xx messenger (die \"Dienste\") sind urheberrechtlich geschützte Werke der Privategrity Corporation (\"Unternehmen\", \"uns\", \"unser\" und \"wir\"). Bestimmte Funktionen der Dienste können zusätzlichen Richtlinien, Bedingungen oder Regeln unterliegen, die auf unserer Website oder App (zusammen die \"Sites\") in Verbindung mit diesen Funktionen veröffentlicht werden. Alle diese zusätzlichen Bedingungen, Richtlinien und Regeln werden durch Verweis in diese Bedingungen aufgenommen.",
@@ -1148,8 +1148,8 @@
     "src": "trp-machine"
   },
   "The partnership among the xx Foundation, Bulldog as the project lead and BitFashioned as the 3rd party developer, underscores the collaborative spirit that defines the xx network. This synergy is not just about technological development but also a testament to the Foundation’s commitment to nurturing and supporting talent within the blockchain community.": {
-    "t": "Die Partnerschaft zwischen der xx Foundation, Bulldog als Projektleiter und BitFashioned als 3rd-Party-Entwickler unterstreicht den kollaborativen Geist, der die xx network ausmacht. Bei dieser Synergie geht es nicht nur um die technologische Entwicklung, sondern auch um das Engagement der Stiftung für die Förderung und Unterstützung von Talenten innerhalb der Blockchain-Community.",
-    "src": "trp-machine"
+    "t": "Die Partnerschaft zwischen der xx Foundation, Bulldog als Projektleiter und BitFashioned als 3rd-Party-Entwickler unterstreicht den kollaborativen Geist, der das xx network ausmacht. Bei dieser Synergie geht es nicht nur um die technologische Entwicklung, sondern auch um das Engagement der Stiftung für die Förderung und Unterstützung von Talenten innerhalb der Blockchain-Community.",
+    "src": "machine"
   },
   "The program will award individual grants of up to <1>1,000,000 xx coins each from an initial pool of 10,000,000xx</1>. The Foundation is looking for both experienced and new developers to build out the unique platform offered by the xx network.": {
     "t": "Das Programm vergibt Einzelförderungen von jeweils bis zu <1>1.000.000 xx coins aus einem anfänglichen Pool von 10.000.000 xx</1>. Die Foundation sucht sowohl erfahrene als auch neue Entwickler, um die einzigartige Plattform des xx network weiter auszubauen.",

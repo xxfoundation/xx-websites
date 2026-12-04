@@ -824,8 +824,8 @@
     "src": "trp-machine"
   },
   "Navigate through the block explorer to learn more about xx network blockchain and to inspect on-chain data, such as transfers, votes and staking activity.": {
-    "t": "Перейдите в блокчейн-проводник, чтобы узнать больше о блокчейне xx network и просмотреть данные по цепочке, такие как переводы, голосования и активность в ставках.",
-    "src": "trp-machine"
+    "t": "Перейдите в обозреватель блоков, чтобы узнать больше о блокчейне xx network и просмотреть ончейн-данные, такие как переводы, голосования и активность стейкинга.",
+    "src": "machine"
   },
   "New xx explorer": {
     "t": "Новый xx explorer",
@@ -1308,8 +1308,8 @@
     "src": "trp-machine"
   },
   "Use the official web-based wallet app to create quantum-ready wallets, stake your xx coins, and vote on network issues.": {
-    "t": "Используйте официальное веб-приложение для создания квантовых кошельков, делайте ставки на xx coin и голосуйте по вопросам сети.",
-    "src": "trp-machine"
+    "t": "Используйте официальное веб-приложение кошелька, чтобы создавать квантово-устойчивые кошельки, вносить свои xx coin в стейк и голосовать по вопросам сети.",
+    "src": "machine"
   },
   "User Content": {
     "t": "Пользовательский контент",
@@ -1320,8 +1320,8 @@
     "src": "machine"
   },
   "Visit the cMix dashboard to see nodes processing messages in real time while checking statistics on their performance, uptime, and network throughput.": {
-    "t": "Посетите приборную панель cMix, чтобы увидеть узлы, обрабатывающие сообщения в режиме реального времени, и проверить статистику их производительности, времени безотказной работы и пропускной способности сети.",
-    "src": "trp-machine"
+    "t": "Посетите панель мониторинга cMix, чтобы увидеть узлы, обрабатывающие сообщения в режиме реального времени, и проверить статистику их производительности, времени безотказной работы и пропускной способности сети.",
+    "src": "machine"
   },
   "Votexx (Submitted, waiting for potential acceptance) [w/ many academic powerhouse names]": {
     "t": "Votexx (подана, ожидает потенциального принятия) [с многими академическими именами]",

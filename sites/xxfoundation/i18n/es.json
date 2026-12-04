@@ -824,8 +824,8 @@
     "src": "trp-machine"
   },
   "Navigate through the block explorer to learn more about xx network blockchain and to inspect on-chain data, such as transfers, votes and staking activity.": {
-    "t": "Navegue por el explorador de bloques para saber más sobre la cadena de bloques xx network y para inspeccionar los datos de la cadena, como las transferencias, los votos y la actividad de las apuestas.",
-    "src": "trp-machine"
+    "t": "Navegue por el explorador de bloques para saber más sobre la cadena de bloques de la xx network y para inspeccionar los datos de la cadena, como las transferencias, los votos y la actividad de staking.",
+    "src": "machine"
   },
   "New xx explorer": {
     "t": "Nuevo xx explorer",
@@ -1308,8 +1308,8 @@
     "src": "trp-machine"
   },
   "Use the official web-based wallet app to create quantum-ready wallets, stake your xx coins, and vote on network issues.": {
-    "t": "Utilice la aplicación oficial de monederos basada en la web para crear monederos preparados para el quantum, apostar sus xx coin y votar sobre cuestiones de la red.",
-    "src": "trp-machine"
+    "t": "Utilice la aplicación web oficial de monederos para crear monederos preparados para la computación cuántica, hacer staking de sus xx coins y votar sobre cuestiones de la red.",
+    "src": "machine"
   },
   "User Content": {
     "t": "Contenido del usuario",

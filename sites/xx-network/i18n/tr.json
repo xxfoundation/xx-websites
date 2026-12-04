@@ -376,8 +376,8 @@
     "src": "trp-machine"
   },
   "A share of the fees paid into the network in xx coins plus an inflationary reward of newly minted xx coins are used to reward the xx nodes which are essential to the security and core operations of the xx network. Running a full node requires expertise, time, and money to acquire and maintain the requisite computing hardware, bandwidth allocation, and minimum bond amount.": {
-    "t": "xx coin'lerde ağa ödenen ücretlerin bir payı artı yeni basılan xx coin'lerin enflasyonist bir ödülü, xx network'nin güvenliği ve temel işlemleri için gerekli olan xx düğümlerini ödüllendirmek için kullanılır. Tam bir düğümü çalıştırmak, gerekli bilgi işlem donanımını, bant genişliği tahsisini ve minimum tahvil miktarını elde etmek ve sürdürmek için uzmanlık, zaman ve para gerektirir.",
-    "src": "trp-machine"
+    "t": "Ağa xx coin olarak ödenen ücretlerin bir payı artı yeni basılan xx coin'lerin enflasyonist bir ödülü, xx network'ün güvenliği ve temel operasyonları için gerekli olan xx düğümlerini ödüllendirmek için kullanılır. Tam bir düğümü çalıştırmak, gerekli bilgi işlem donanımını, bant genişliği tahsisini ve minimum teminat miktarını elde etmek ve sürdürmek için uzmanlık, zaman ve para gerektirir.",
+    "src": "machine"
   },
   "A world without private communication is a world without freedom. And as governments begin to crack down on private communication tools, it’s essential to remember that this type of censorship doesn’t just impact those directly targeted—it impacts the broader ecosystem of creativity, innovation, and freedom.": {
     "t": "Özel iletişimin olmadığı bir dünya özgürlüğün olmadığı bir dünyadır. Hükümetler özel iletişim araçlarını baskı altına almaya başladıkça, bu tür sansürlerin sadece doğrudan hedef alınan kişileri değil, daha geniş bir yaratıcılık, yenilikçilik ve özgürlük ekosistemini etkilediğini unutmamak gerekir.",
@@ -680,8 +680,8 @@
     "src": "trp-machine"
   },
   "Discover how xx network is leading the way in quantum-resistant encryption, protecting data and blockchain security from future quantum threats.": {
-    "t": "xx network'nin kuantuma dirençli şifrelemede nasıl öncülük ettiğini, verileri ve blok zinciri güvenliğini gelecekteki kuantum tehditlerinden nasıl koruduğunu keşfedin.",
-    "src": "trp-machine"
+    "t": "xx network'ün kuantuma dayanıklı şifrelemede nasıl öncülük ettiğini, verileri ve blok zinciri güvenliğini gelecekteki kuantum tehditlerinden nasıl koruduğunu keşfedin.",
+    "src": "machine"
   },
   "Documentation": {
     "t": "Dokümantasyon",
@@ -756,8 +756,8 @@
     "src": "machine"
   },
   "Explore the xx network's Quantum Resistant Decentralized Blockchain. With advanced consensus algorithms, energy efficiency, and scalability.": {
-    "t": "xx network'nin Kuantuma Dayanıklı Merkezi Olmayan Blok Zincirini keşfedin. Gelişmiş fikir birliği algoritmaları, enerji verimliliği ve ölçeklenebilirlik ile.",
-    "src": "trp-machine"
+    "t": "xx network'ün Kuantuma Dayanıklı Merkezi Olmayan Blok Zincirini keşfedin. Gelişmiş fikir birliği algoritmaları, enerji verimliliği ve ölçeklenebilirlik ile.",
+    "src": "machine"
   },
   "Explorer to learn more about xx network blockchain and to inspect on-chain data, such as transfers, votes and staking activity.": {
     "t": "xx network blok zinciri hakkında daha fazla bilgi edinmek ve transferler, oylar ve stake etme etkinliği gibi zincir üzerindeki verileri incelemek için Explorer.",
@@ -940,8 +940,8 @@
     "src": "trp-machine"
   },
   "In recent discussions, experts within the quantum security community have pointed out that many blockchains, such as Bitcoin, still rely on ECDSA, which could be vulnerable to quantum attacks in the future. However, wallets using WOTS+ would provide significantly stronger protection against quantum threats. While integrating quantum-safe signatures into existing blockchains is challenging, the xx network's Sleeve system provides a key advantage by embedding quantum-safe wallets from the start, allowing for seamless upgrades without overhauling the entire infrastructure.": {
-    "t": "Son tartışmalarda, kuantum güvenlik topluluğu içindeki uzmanlar, Bitcoin gibi birçok blok zincirinin hala ECDSA'ya dayandığını ve bunun gelecekte kuantum saldırılarına karşı savunmasız olabileceğini belirttiler. Bununla birlikte, WOTS+ kullanan cüzdanlar kuantum tehditlerine karşı önemli ölçüde daha güçlü koruma sağlayacaktır. Kuantum güvenli imzaları mevcut blok zincirlerine entegre etmek zor olsa da, xx network'nin Sleeve sistemi, kuantum güvenli cüzdanları en baştan yerleştirerek önemli bir avantaj sağlar ve tüm altyapıyı elden geçirmeden sorunsuz yükseltmelere izin verir.",
-    "src": "trp-machine"
+    "t": "Son tartışmalarda, kuantum güvenlik topluluğu içindeki uzmanlar, Bitcoin gibi birçok blok zincirinin hâlâ ECDSA'ya dayandığını ve bunun gelecekte kuantum saldırılarına karşı savunmasız olabileceğini belirttiler. Bununla birlikte, WOTS+ kullanan cüzdanlar kuantum tehditlerine karşı önemli ölçüde daha güçlü koruma sağlayacaktır. Kuantum güvenli imzaları mevcut blok zincirlerine entegre etmek zor olsa da, xx network'ün Sleeve sistemi, kuantum güvenli cüzdanları en baştan yerleştirerek önemli bir avantaj sağlar ve tüm altyapıyı elden geçirmeden sorunsuz yükseltmelere izin verir.",
+    "src": "machine"
   },
   "In some cases, this can be especially problematic. For example, during protests or in politically sensitive situations, metadata can reveal not just who is communicating, but also where they are, thanks to the geographic information linked to IP addresses. Turning on airplane mode or using privacy-focused messaging apps that collect less metadata can help reduce exposure, but these steps only go so far.": {
     "t": "Bazı durumlarda bu özellikle sorunlu olabilir. Örneğin, protestolar sırasında veya siyasi açıdan hassas durumlarda, meta veriler yalnızca kimin iletişim kurduğunu değil, IP adreslerine bağlı coğrafi bilgiler sayesinde nerede olduklarını da ortaya çıkarabilir. Uçak modunu açmak veya daha az meta veri toplayan gizlilik odaklı mesajlaşma uygulamalarını kullanmak, maruz kalmayı azaltmaya yardımcı olabilir, ancak bu adımlar yalnızca bir yere kadar gider.",
@@ -956,8 +956,8 @@
     "src": "trp-machine"
   },
   "In the xx network, dApps (short for decentralized applications) refer to the numerous solutions we offer to those who require high-speed and secure transaction support.": {
-    "t": "xx network'de dApp'ler (merkezi olmayan uygulamaların kısaltması), yüksek hızlı ve güvenli işlem desteğine ihtiyaç duyanlara sunduğumuz çok sayıda çözümü ifade eder.",
-    "src": "trp-machine"
+    "t": "xx network'te dApp'ler (merkezi olmayan uygulamaların kısaltması), yüksek hızlı ve güvenli işlem desteğine ihtiyaç duyanlara sunduğumuz çok sayıda çözümü ifade eder.",
+    "src": "machine"
   },
   "Incentivization of the xx Network": {
     "t": "xx Network'ün Teşvik Yapısı",
@@ -992,8 +992,8 @@
     "src": "machine"
   },
   "Join the fully decentralized xx network with 350+ independently operated nodes across 50+ countries.": {
-    "t": "50'den fazla ülkede 350'den fazla bağımsız olarak işletilen düğümle tamamen merkezi olmayan xx network'ye katılın.",
-    "src": "trp-machine"
+    "t": "50'den fazla ülkede bağımsız olarak işletilen 350'den fazla düğümden oluşan, tamamen merkezi olmayan xx network'e katılın.",
+    "src": "machine"
   },
   "Join the xx network": {
     "t": "xx network’e katılın",
@@ -1104,8 +1104,8 @@
     "src": "machine"
   },
   "More specifically, the xx network will use nominated staking to incentivize all coin holders to participate in node selection, operation, bonding, and governance. There are four main ways to contribute to the xx network and start earning xx coins:": {
-    "t": "Daha spesifik olarak, xx network, tüm coin sahiplerini node seçimi, işletimi, bağlanması ve yönetişimine katılmaya teşvik etmek için aday gösterilmiş staking kullanacaktır. xx network'ye katkıda bulunmanın ve xx coin kazanmaya başlamanın dört ana yolu vardır:",
-    "src": "trp-machine"
+    "t": "Daha spesifik olarak, xx network, tüm coin sahiplerini düğüm seçimine, işletimine, teminat bağlamaya ve yönetişime katılmaya teşvik etmek için aday gösterimli staking kullanacaktır. xx network'e katkıda bulunmanın ve xx coin kazanmaya başlamanın dört ana yolu vardır:",
+    "src": "machine"
   },
   "National-lab-level cryptography secures the network and consensus against emerging quantum computing.": {
     "t": "Uluslararası laboratuvar seviyesindeki şifreleme, ağı ve konsensüsü (fikir birliği ) yakın zamanda ortaya çıkan kuantum bilgisayarların tehdidine karşı korur.",
@@ -1124,8 +1124,8 @@
     "src": "trp-machine"
   },
   "New quantum-secure signatures: The new compact, quantum-secure endorser group signatures used by xx network make it impossible for malicious nodes to control these signatures by breaking xx network’s hash-based quantum secure crypto.": {
-    "t": "Yeni kuantum güvenli imzalar: xx network tarafından kullanılan yeni kompakt, kuantum güvenli onaylayıcı grup imzaları, kötü niyetli düğümlerin xx network'nin hash tabanlı kuantum güvenli kriptosunu kırarak bu imzaları kontrol etmesini imkansız hale getirir.",
-    "src": "trp-machine"
+    "t": "Yeni kuantum güvenli imzalar: xx network tarafından kullanılan yeni kompakt, kuantum güvenli onaylayıcı grup imzaları, kötü niyetli düğümlerin xx network'ün hash tabanlı kuantum güvenli kriptosunu kırarak bu imzaları kontrol etmesini imkansız hale getirir.",
+    "src": "machine"
   },
   "News and announcements from the xx network.": {
     "t": "xx network'ten haberler ve duyurular.",
@@ -1172,8 +1172,8 @@
     "src": "trp-machine"
   },
   "On top of that, xx coin plays an essential role in incentivizing network participation and decentralized governance through xx network’s multifaceted, tokenized reward structure.": {
-    "t": "Bunun da ötesinde, xx coin, xx network'nin çok yönlü, tokenize ödül yapısı aracılığıyla ağ katılımını ve merkezi olmayan yönetişimi teşvik etmede önemli bir rol oynamaktadır.",
-    "src": "trp-machine"
+    "t": "Bunun da ötesinde, xx coin, xx network'ün çok yönlü, tokenize ödül yapısı aracılığıyla ağ katılımını ve merkezi olmayan yönetişimi teşvik etmede önemli bir rol oynamaktadır.",
+    "src": "machine"
   },
   "Once your node and gateway are live, you can see how your node is doing on the <1>cMixx Dashboard</1>.": {
     "t": "Düğümünüz ve ağ geçidiniz yayına girdikten sonra düğümünüzün durumunu <1>cMixx Paneli</1> üzerinden görebilirsiniz.",
@@ -1196,8 +1196,8 @@
     "src": "machine"
   },
   "Over the next five years, the essential elements were developed in stealth. In November of 2021, xx Mainnet launched merging these innovations to form the xx network.": {
-    "t": "Önümüzdeki beş yıl boyunca, temel unsurlar gizlilik içinde geliştirildi. Kasım 2021'de, xx Mainnet bu yenilikleri birleştirerek xx network'yi oluşturmaya başladı.",
-    "src": "trp-machine"
+    "t": "Sonraki beş yıl boyunca temel unsurlar gizlilik içinde geliştirildi. Kasım 2021'de xx Mainnet, bu yenilikleri birleştirip xx network'ü oluşturarak yayına girdi.",
+    "src": "machine"
   },
   "Part of the initial research project was an academic reference implementation that served as a proof of concept for cmix; it included a backend team of mix nodes and a rudimentary smartphone client.": {
     "t": "İlk araştırma projesinin bir parçası, cmix için bir kavram kanıtı olarak hizmet eden akademik bir referans uygulamasıydı; mix düğümlerinden oluşan bir arka uç ekibi ve ilkel bir akıllı telefon istemcisi içeriyordu.",
@@ -1288,8 +1288,8 @@
     "src": "machine"
   },
   "Rather than wait until quantum computers are fully capable, the xx network is building quantum-resistant technologies today. Unlike other projects that might have to scramble to update wallet software, the xx network’s Sleeve wallet allows for a smooth transition. The integration of WOTS+ cryptography has already been prototyped and tested, providing a clear upgrade path for xx users, ensuring their assets remain secure in the face of quantum threats.": {
-    "t": "xx network, kuantum bilgisayarların tam kapasiteye ulaşmasını beklemek yerine, kuantuma dayanıklı teknolojileri bugünden inşa ediyor. Cüzdan yazılımını güncellemek için uğraşmak zorunda kalabilecek diğer projelerin aksine, xx network'nin Sleeve cüzdanı sorunsuz bir geçiş sağlar. WOTS+ kriptografisinin entegrasyonu halihazırda prototip haline getirilmiş ve test edilmiş olup xx kullanıcıları için net bir yükseltme yolu sunarak varlıklarının kuantum tehditleri karşısında güvende kalmasını sağlamaktadır.",
-    "src": "trp-machine"
+    "t": "xx network, kuantum bilgisayarların tam kapasiteye ulaşmasını beklemek yerine, kuantuma dayanıklı teknolojileri bugünden inşa ediyor. Cüzdan yazılımını güncellemek için uğraşmak zorunda kalabilecek diğer projelerin aksine, xx network'ün Sleeve cüzdanı sorunsuz bir geçiş sağlar. WOTS+ kriptografisinin entegrasyonu halihazırda prototip haline getirilmiş ve test edilmiş olup xx kullanıcıları için net bir yükseltme yolu sunarak varlıklarının kuantum tehditleri karşısında güvende kalmasını sağlamaktadır.",
+    "src": "machine"
   },
   "Read Overview": {
     "t": "Genel Bakışı Okuyun",
@@ -1532,8 +1532,8 @@
     "src": "trp-machine"
   },
   "The one place with the basics on cMixx, the mixnet protocol powering privacy in the xx network.": {
-    "t": "cMixx ile ilgili temel bilgileri içeren tek yer, xx network'de gizliliğe güç veren mixnet protokolü.",
-    "src": "trp-machine"
+    "t": "xx network'te gizliliği sağlayan mixnet protokolü cMixx hakkındaki temel bilgilerin bir arada bulunduğu tek yer.",
+    "src": "machine"
   },
   "The problem with metadata": {
     "t": "Meta verilerle ilgili sorun",
@@ -1584,12 +1584,12 @@
     "src": "trp-machine"
   },
   "The xx coin is your way of participating in the xx network. It’s used to incentivize running a cMixx/blockchain node, to back those who do through an incentivized system called Nominated Proof Of Stake (NPOS), to vote and govern the network and to exchange value. The xx coin gives uncensorable access to the most private decentralized communications network in the world.": {
-    "t": "xx coin, xx network'ye katılmanın bir yoludur. Bir cMixx/blok zinciri düğümü çalıştırmayı teşvik etmek, Nominated Proof Of Stake (NPOS) adı verilen teşvikli bir sistem aracılığıyla bunu yapanları desteklemek, ağı oylamak ve yönetmek ve değer alışverişinde bulunmak için kullanılır. xx coin, dünyadaki en özel merkezi olmayan iletişim ağına sansürsüz erişim sağlar.",
-    "src": "trp-machine"
+    "t": "xx coin, xx network'e katılma yolunuzdur. Bir cMixx/blok zinciri düğümü çalıştırmayı teşvik etmek, Nominated Proof Of Stake (NPOS) adı verilen teşvikli bir sistem aracılığıyla bunu yapanları desteklemek, oy kullanıp ağı yönetmek ve değer alışverişinde bulunmak için kullanılır. xx coin, dünyanın en gizli merkezi olmayan iletişim ağına sansürlenemez erişim sağlar.",
+    "src": "machine"
   },
   "The xx coin is your way of participating in the xx network. It’s used to incentivize the operation of a cMixx/blockchain node, to back those who do through an incentivized system called Nominated Proof Of Stake (NPOS), to vote and govern the network and to exchange value. The xx coin gives uncensorable access to the most private decentralized communications network in the world.": {
-    "t": "xx coin, xx network'ye katılmanın bir yoludur. Bir cMixx/blok zinciri düğümünün çalışmasını teşvik etmek, Nominated Proof Of Stake (NPOS) adı verilen teşvikli bir sistem aracılığıyla bunu yapanları desteklemek, ağı oylamak ve yönetmek ve değer alışverişinde bulunmak için kullanılır. xx coin, dünyadaki en özel merkezi olmayan iletişim ağına sansürsüz erişim sağlar.",
-    "src": "trp-machine"
+    "t": "xx coin, xx network'e katılma yolunuzdur. Bir cMixx/blok zinciri düğümünün çalışmasını teşvik etmek, Nominated Proof Of Stake (NPOS) adı verilen teşvikli bir sistem aracılığıyla bunu yapanları desteklemek, oy kullanıp ağı yönetmek ve değer alışverişinde bulunmak için kullanılır. xx coin, dünyanın en gizli merkezi olmayan iletişim ağına sansürlenemez erişim sağlar.",
+    "src": "machine"
   },
   "The xx coin represents your voice in the network. It’s used to vote, exchange value, and incentivize you to run a server or node, and it gives uncensorable access to the most private decentralized communications network in the world. The full rundown on <1>the xx network’s tokenomics can be found here</1>, and we’ve put together a high-level overview of the xx coin below for those of you who are interested in helping build a truly protected digital society.": {
     "t": "xx coin, ağdaki sesinizi temsil eder. Oy kullanmak, değer alışverişi yapmak ve sizi bir sunucu ya da düğüm çalıştırmaya teşvik etmek için kullanılır; ayrıca dünyanın en gizli merkeziyetsiz iletişim ağına sansürlenemez erişim sağlar. <1>xx network'ün token ekonomisine ilişkin ayrıntılı bilgiye buradan ulaşabilirsiniz</1>; gerçekten korunan bir dijital toplumun inşasına yardımcı olmak isteyenler için aşağıda xx coin'e ilişkin üst düzey bir genel bakış hazırladık.",
@@ -1632,12 +1632,12 @@
     "src": "trp-machine"
   },
   "The xx network’s blockchain enables digital sovereignty by putting the users in control of the messaging and payments infrastructure. The xx blockchain utilizes breakthroughs in stake-based consensus protocols to provide energy-efficient and quantum-secure transactions at a scale to meet the needs for global payments.": {
-    "t": "xx network'nin blok zinciri, mesajlaşma ve ödeme altyapısının kontrolünü kullanıcılara vererek dijital egemenliği mümkün kılmaktadır. xx blockchain, küresel ödeme ihtiyaçlarını karşılayacak ölçekte enerji tasarruflu ve kuantum güvenlikli işlemler sağlamak için pay tabanlı mutabakat protokollerindeki atılımları kullanır.",
-    "src": "trp-machine"
+    "t": "xx network'ün blok zinciri, mesajlaşma ve ödeme altyapısının kontrolünü kullanıcılara vererek dijital egemenliği mümkün kılmaktadır. xx blockchain, küresel ödeme ihtiyaçlarını karşılayacak ölçekte enerji tasarruflu ve kuantum güvenli işlemler sağlamak için pay tabanlı mutabakat protokollerindeki atılımları kullanır.",
+    "src": "machine"
   },
   "The xx network’s “mixing” process breaks the link between senders and recipients, guaranteeing total anonymity and making it impossible to track interaction patterns or identify users. Unlike traditional communication or data transfer methods that expose metadata such as IP addresses and timestamps, cMixx effectively encrypts and randomizes data traffic, preventing any form of tracing. This level of privacy is crucial for securing sensitive data.": {
-    "t": "xx network'nin \"karıştırma\" işlemi, gönderenler ve alıcılar arasındaki bağı kopararak tam anonimliği garanti eder ve etkileşim modellerini izlemeyi veya kullanıcıları tanımlamayı imkansız hale getirir. IP adresleri ve zaman damgaları gibi meta verileri açığa çıkaran geleneksel iletişim veya veri aktarım yöntemlerinin aksine, cMixx veri trafiğini etkili bir şekilde şifreler ve rastgele hale getirerek her türlü izlemeyi önler. Bu gizlilik seviyesi hassas verilerin güvenliğini sağlamak için çok önemlidir.",
-    "src": "trp-machine"
+    "t": "xx network'ün “karıştırma” işlemi, gönderenler ve alıcılar arasındaki bağı kopararak tam anonimliği garanti eder ve etkileşim modellerini izlemeyi veya kullanıcıları tanımlamayı imkansız hale getirir. IP adresleri ve zaman damgaları gibi meta verileri açığa çıkaran geleneksel iletişim veya veri aktarım yöntemlerinin aksine, cMixx veri trafiğini etkili bir şekilde şifreler ve rastgele hale getirerek her türlü izlemeyi önler. Bu gizlilik seviyesi hassas verilerin güvenliğini sağlamak için çok önemlidir.",
+    "src": "machine"
   },
   "There are already various methods for reducing metadata exposure. One example is <1>Sealed Sending</1>, a technique where messages are sent without revealing the sender’s identity—similar to dropping off a letter at the post office without a return address. However, even this doesn’t fully solve the problem. It’s still possible to infer who is communicating with whom based on the size and timing of the data exchanges. If IP address 1 sends a packet of data to a server and then the server sends an identical packet of data to IP address 2, it’s easy to conclude that IP 1 is communicating with IP 2.": {
     "t": "Meta veri ifşasını azaltmak için halihazırda çeşitli yöntemler mevcuttur. Bunlardan biri <1>Sealed Sending</1> (mühürlü gönderim) adlı tekniktir: Mesajlar, gönderenin kimliği açığa çıkarılmadan gönderilir; bu, bir mektubu gönderici adresi yazmadan postaneye bırakmaya benzer. Ancak bu yöntem bile sorunu tamamen çözmez. Veri alışverişlerinin boyutuna ve zamanlamasına bakarak kimin kiminle iletişim kurduğunu çıkarmak hâlâ mümkündür. 1 numaralı IP adresi bir sunucuya bir veri paketi gönderir ve ardından sunucu 2 numaralı IP adresine aynı veri paketini gönderirse, IP 1'in IP 2 ile iletişim kurduğu sonucuna varmak kolaydır.",
@@ -1660,12 +1660,12 @@
     "src": "trp-machine"
   },
   "This allotted free postage is sufficient for most users’ day-to-day messaging needs. However, in the future, organizations and independent developers who want to deploy and operate dApps and smart contracts on the xx network will need to pay for additional bandwidth using xx coins. In the future, we will roll out additional mechanisms for acquiring and using free postage in order to benefit regular xx users, but the demand for xx coin will continue to grow as more privacy-minded businesses and builders use the xx network to communicate en masse.": {
-    "t": "Tahsis edilen bu ücretsiz posta ücreti, çoğu kullanıcının günlük mesajlaşma ihtiyaçları için yeterlidir. Ancak gelecekte, xx network üzerinde dApp'leri ve akıllı sözleşmeleri dağıtmak ve işletmek isteyen kuruluşların ve bağımsız geliştiricilerin xx coin'leri kullanarak ek bant genişliği için ödeme yapmaları gerekecektir. Gelecekte, düzenli xx kullanıcılarına fayda sağlamak amacıyla ücretsiz posta ücreti almak ve kullanmak için ek mekanizmalar sunacağız, ancak xx coin'ye olan talep, daha fazla gizlilik düşünen işletme ve inşaatçılar toplu iletişim kurmak için xx network'yi kullandıkça artmaya devam edecek.",
-    "src": "trp-machine"
+    "t": "Tahsis edilen bu ücretsiz posta hakkı, çoğu kullanıcının günlük mesajlaşma ihtiyaçları için yeterlidir. Ancak gelecekte, xx network üzerinde dApp'leri ve akıllı sözleşmeleri dağıtmak ve işletmek isteyen kuruluşların ve bağımsız geliştiricilerin xx coin'leri kullanarak ek bant genişliği için ödeme yapmaları gerekecektir. Gelecekte, bireysel xx kullanıcılarına fayda sağlamak amacıyla ücretsiz posta hakkı almak ve kullanmak için ek mekanizmalar sunacağız, ancak gizliliğe önem veren daha fazla işletme ve geliştirici toplu iletişim için xx network'ü kullandıkça xx coin'e olan talep artmaya devam edecek.",
+    "src": "machine"
   },
   "This allotted free postage is sufficient for most users’ day-to-day messaging needs. However, organizations and independent developers who want to deploy and operate dApps and smart contracts on the xx network will need to pay for additional bandwidth using xx coins. In the future, we will roll out additional mechanisms for acquiring and using free postage in order to benefit regular xx users, but the demand for xx coin will continue to grow as more privacy-minded businesses and builders use the xx network to communicate en masse.": {
-    "t": "Tahsis edilen bu ücretsiz posta ücreti, çoğu kullanıcının günlük mesajlaşma ihtiyaçları için yeterlidir. Ancak, xx network üzerinde dApp'ler ve akıllı sözleşmeler kurmak ve işletmek isteyen kuruluşların ve bağımsız geliştiricilerin xx coin'leri kullanarak ek bant genişliği için ödeme yapmaları gerekecektir. Gelecekte, düzenli xx kullanıcılarına fayda sağlamak amacıyla ücretsiz posta ücreti elde etmek ve kullanmak için ek mekanizmalar sunacağız, ancak xx coin'ye olan talep, daha fazla gizlilik düşünen işletme ve inşaatçılar toplu iletişim kurmak için xx network'yi kullandıkça artmaya devam edecektir.",
-    "src": "trp-machine"
+    "t": "Tahsis edilen bu ücretsiz posta hakkı, çoğu kullanıcının günlük mesajlaşma ihtiyaçları için yeterlidir. Ancak, xx network üzerinde dApp'ler ve akıllı sözleşmeler kurmak ve işletmek isteyen kuruluşların ve bağımsız geliştiricilerin xx coin'leri kullanarak ek bant genişliği için ödeme yapmaları gerekecektir. Gelecekte, bireysel xx kullanıcılarına fayda sağlamak amacıyla ücretsiz posta hakkı elde etmek ve kullanmak için ek mekanizmalar sunacağız, ancak gizliliğe önem veren daha fazla işletme ve geliştirici toplu iletişim için xx network'ü kullandıkça xx coin'e olan talep artmaya devam edecektir.",
+    "src": "machine"
   },
   "This article explores how quantum computing is evolving and why it's important to pay attention. We also explain why the <1><2>xx network</2></1> is positioning itself to provide a proactive, quantum-resistant solution for all.": {
     "t": "Bu makale, kuantum bilişimin nasıl geliştiğini ve buna neden dikkat etmek gerektiğini ele alıyor. Ayrıca <1><2>xx network</2></1>'ün neden herkes için proaktif, kuantuma dayanıklı bir çözüm sunacak şekilde konumlandığını açıklıyoruz.",
@@ -1744,8 +1744,8 @@
     "src": "machine"
   },
   "Want to join the xx network by running an xx blockchain validator and cMix node?": {
-    "t": "Bir xx blockchain doğrulayıcı ve cMix düğümü çalıştırarak xx network'ye katılmak ister misiniz?",
-    "src": "trp-machine"
+    "t": "Bir xx blockchain doğrulayıcısı ve cMix düğümü çalıştırarak xx network'e katılmak ister misiniz?",
+    "src": "machine"
   },
   "Want to run your own local xx network blockchain for the development and testing of our groundbreaking quantum-ready wallets in a nPoS environment?": {
     "t": "Çığır açan kuantuma hazır cüzdanlarımızın nPoS ortamında geliştirilmesi ve test edilmesi için kendi yerel xx network blok zincirinizi çalıştırmak ister misiniz?",
@@ -1780,8 +1780,8 @@
     "src": "trp-machine"
   },
   "We believe that your financial life and activity should be enriched and not threatened by technology, and our entire privacy-enhancing ecosystem is underpinned by xx coin, in terms of both on-chain governance and dApp development and usage. The positive flywheel effects made possible through the xx network’s quantum-resistant, stake-based consensus protocols enable the user growth and scale required to create a truly global, truly decentralized community of users.": {
-    "t": "Finansal yaşamınızın ve faaliyetlerinizin teknoloji tarafından tehdit edilmemesi ve zenginleştirilmesi gerektiğine inanıyoruz ve gizliliği artıran tüm ekosistemimiz, hem zincir içi yönetişim hem de dApp geliştirme ve kullanımı açısından xx coin tarafından desteklenmektedir. xx network'nin kuantuma dayanıklı, pay tabanlı mutabakat protokolleri aracılığıyla mümkün kılınan pozitif volan etkileri, gerçekten küresel, gerçekten merkezi olmayan bir kullanıcı topluluğu oluşturmak için gereken kullanıcı büyümesini ve ölçeğini sağlar.",
-    "src": "trp-machine"
+    "t": "Finansal yaşamınızın ve faaliyetlerinizin teknoloji tarafından tehdit edilmemesi ve zenginleştirilmesi gerektiğine inanıyoruz ve gizliliği artıran tüm ekosistemimiz, hem zincir içi yönetişim hem de dApp geliştirme ve kullanımı açısından xx coin tarafından desteklenmektedir. xx network'ün kuantuma dayanıklı, pay tabanlı mutabakat protokolleri aracılığıyla mümkün kılınan pozitif volan etkileri, gerçekten küresel, gerçekten merkezi olmayan bir kullanıcı topluluğu oluşturmak için gereken kullanıcı büyümesini ve ölçeğini sağlar.",
+    "src": "machine"
   },
   "We recommend joining our community on the <1>MainNet Forum </1>and our <2>Discord</2>.": {
     "t": "<1>MainNet Forum </1> ve <2>Discord</2>umuzdaki topluluğumuza katılmınızı tavsiye ederiz.",
@@ -1924,8 +1924,8 @@
     "src": "machine"
   },
   "While xx network messaging is currently free to use, the xx community may adopt a postage system in which all xx coin holders would have rate-limited access to the network depending on their needs. As envisioned, all xx accounts would automatically accrue free postage gradually over time to ensure that xx network remains universally accessible. Advanced messaging functionality, enterprise adoption, and integration with other blockchains or dApps will require additional postage gained by purchasing xx coins. The xx network’s unique network architecture is structured in a way that enables every new node to provide additional transaction processing power and relay capacity. This means that as the number of xx nodes increases, both security and performance improve. These scaling characteristics thereby enable a virtuous cycle of growth, in which validator revenue increases as network utilization increases, which then allows the network to onboard and support additional nodes and further increase capacity.": {
-    "t": "xx network mesajlaşmasının kullanımı şu anda ücretsiz olsa da xx topluluğu, tüm xx coin sahiplerinin ihtiyaçlarına bağlı olarak ağa sınırlı erişime sahip olacağı bir posta sistemini benimseyebilir. Öngörüldüğü gibi, xx network'nin evrensel olarak erişilebilir kalmasını sağlamak için tüm xx hesapları otomatik olarak zaman içinde kademeli olarak ücretsiz posta ücreti tahakkuk ettirecektir. Gelişmiş mesajlaşma işlevselliği, kurumsal benimseme ve diğer blok zincirleri veya dApp'lerle entegrasyon, xx coin'lerin satın alınmasıyla kazanılan ek posta ücreti gerektirecektir. xx network'nin benzersiz ağ mimarisi, her yeni düğümün ek işlem işleme gücü ve röle kapasitesi sağlamasına olanak tanıyacak şekilde yapılandırılmıştır. Bu, xx düğümlerinin sayısı arttıkça hem güvenliğin hem de performansın arttığı anlamına gelir. Bu ölçeklendirme özellikleri, ağ kullanımı arttıkça doğrulayıcı gelirinin de arttığı ve böylece ağın ek düğümler kurup desteklemesine ve kapasiteyi daha da artırmasına olanak tanıyan erdemli bir büyüme döngüsü sağlar.",
-    "src": "trp-machine"
+    "t": "xx network mesajlaşmasının kullanımı şu anda ücretsiz olsa da xx topluluğu, tüm xx coin sahiplerinin ihtiyaçlarına bağlı olarak ağa hız sınırlamalı erişime sahip olacağı bir posta sistemini benimseyebilir. Öngörüldüğü gibi, xx network'ün evrensel olarak erişilebilir kalmasını sağlamak için tüm xx hesapları zaman içinde otomatik ve kademeli olarak ücretsiz posta hakkı biriktirecektir. Gelişmiş mesajlaşma işlevselliği, kurumsal benimseme ve diğer blok zincirleri veya dApp'lerle entegrasyon, xx coin'lerin satın alınmasıyla kazanılan ek posta ücreti gerektirecektir. xx network'ün benzersiz ağ mimarisi, her yeni düğümün ek işlem işleme gücü ve röle kapasitesi sağlamasına olanak tanıyacak şekilde yapılandırılmıştır. Bu, xx düğümlerinin sayısı arttıkça hem güvenliğin hem de performansın arttığı anlamına gelir. Bu ölçeklendirme özellikleri, ağ kullanımı arttıkça doğrulayıcı gelirinin de arttığı ve böylece ağın ek düğümler kurup desteklemesine ve kapasiteyi daha da artırmasına olanak tanıyan erdemli bir büyüme döngüsü sağlar.",
+    "src": "machine"
   },
   "Whitepaper: Consensus": {
     "t": "Teknik Doküman: Konsensüs",
@@ -2016,8 +2016,8 @@
     "src": "trp-machine"
   },
   "cMixx is the xx network’s advanced privacy protocol designed to eliminate metadata exposure in online interactions among people, chains, and businesses.": {
-    "t": "cMixx, xx network'nin insanlar, zincirler ve işletmeler arasındaki çevrimiçi etkileşimlerde meta verilerin açığa çıkmasını ortadan kaldırmak için tasarlanmış gelişmiş gizlilik protokolüdür.",
-    "src": "trp-machine"
+    "t": "cMixx, xx network'ün insanlar, zincirler ve işletmeler arasındaki çevrimiçi etkileşimlerde meta verilerin açığa çıkmasını ortadan kaldırmak için tasarlanmış gelişmiş gizlilik protokolüdür.",
+    "src": "machine"
   },
   "cMixx is the xx network’s advanced privacy protocol designed to eliminate metadata exposure in online interactions among people, chains, and businesses. Senders query gateways sending their data. Gateways then aggregate the data in anonymity sets. The network routes the data in anonymity sets through a randomly selected team of nodes from the decentralized network. The first node encrypts each piece of data using quantum resistant cryptography while also changing the order of the set. Successive team nodes repeat this process. The last node sends the anonymity set of, now encrypted data, out to a gateway. Recipients then query xx gateways to retrieve their data.<1/><2/>Unlike existing data transfer and communication software using legacy cryptography, cMixx is quantum-resistant, safeguarding your data even against future quantum computing threats.<3/><4/>The \"mixing\" process breaks the link between senders and recipients, guaranteeing total anonymity and making it impossible to track interaction patterns or identify users. <5>Unlike traditional communication methods that expose metadata such as IP addresses and timestamps, cMixx encrypts and randomizes data traffic, effectively preventing any form of tracing. This level of privacy is crucial for securing sensitive data.</5>": {
     "t": "cMixx, xx network'ün insanlar, zincirler ve işletmeler arasındaki çevrim içi etkileşimlerde meta veri ifşasını ortadan kaldırmak için tasarlanmış gelişmiş gizlilik protokolüdür. Gönderenler, verilerini göndererek ağ geçitlerine sorgu yapar. Ağ geçitleri ardından verileri anonimlik kümelerinde toplar. Ağ, anonimlik kümelerindeki verileri merkeziyetsiz ağdan rastgele seçilen bir düğüm ekibi üzerinden yönlendirir. İlk düğüm, kümenin sırasını değiştirirken her veri parçasını kuantuma dayanıklı kriptografiyle şifreler. Ekipteki sonraki düğümler bu işlemi tekrarlar. Son düğüm, artık şifrelenmiş verilerden oluşan anonimlik kümesini bir ağ geçidine gönderir. Alıcılar ise verilerini almak için xx ağ geçitlerine sorgu yapar.<1/><2/>Eski kriptografiyi kullanan mevcut veri aktarım ve iletişim yazılımlarının aksine cMixx kuantuma dayanıklıdır ve verilerinizi gelecekteki kuantum bilişim tehditlerine karşı bile korur.<3/><4/>“Karıştırma” süreci gönderenlerle alıcılar arasındaki bağlantıyı koparır; tam anonimliği garanti eder ve etkileşim örüntülerinin izlenmesini veya kullanıcıların tanımlanmasını imkânsız hâle getirir. <5>IP adresleri ve zaman damgaları gibi meta verileri açığa çıkaran geleneksel iletişim yöntemlerinin aksine cMixx, veri trafiğini şifreleyip rastgele hâle getirerek her türlü izlemeyi etkili bir şekilde önler. Bu düzeyde gizlilik, hassas verilerin güvenliğini sağlamak için kritik öneme sahiptir.</5>",
@@ -2088,8 +2088,8 @@
     "src": "trp-machine"
   },
   "xx coin is the native digital currency of the xx network. This secure digital currency can be traded among individuals and institutions and all xx coin wallets are embedded with quantum-secure keys which will protect your assets in the event of a quantum computing breakthrough.": {
-    "t": "xx coin, xx network'nin yerel dijital para birimidir. Bu güvenli dijital para birimi bireyler ve kurumlar arasında alınıp satılabilir ve tüm xx coin cüzdanları bir kuantum bilişim atılımı durumunda varlıklarınızı koruyacak kuantum güvenli anahtarlarla gömülüdür.",
-    "src": "trp-machine"
+    "t": "xx coin, xx network'ün yerel dijital para birimidir. Bu güvenli dijital para birimi bireyler ve kurumlar arasında alınıp satılabilir ve tüm xx coin cüzdanları, bir kuantum bilişim atılımı durumunda varlıklarınızı koruyacak kuantum güvenli anahtarlarla donatılmıştır.",
+    "src": "machine"
   },
   "xx coins are also used to financially commit node runners and node-nominators, ensuring that xx nodes will act honestly and according to the network's rules. If a node behaves maliciously, part or all of the bonded xx coins may be forfeited as a penalty.": {
     "t": "xx coin'ler ayrıca düğüm operatörlerini ve düğüm aday göstericilerini finansal olarak bağlamak için kullanılır; böylece xx düğümlerinin dürüst ve ağın kurallarına uygun davranması sağlanır. Bir düğüm kötü niyetli davranırsa, teminat olarak bağlanan xx coin'lerin bir kısmına veya tamamına ceza olarak el konulabilir.",
@@ -2152,16 +2152,16 @@
     "src": "machine"
   },
   "xx nodes are essential to the security and core operations of the xx network, and node rewards are composed of a share of the fees paid into the network plus an inflationary reward of newly minted xx coins. That said, we understand that running a full node requires some expertise, time, and money to acquire and maintain the requisite computing hardware and minimum bond amount. That’s why we’ve incorporated node nominations and other reward mechanisms – so every active xx user has the ability to participate in xx network’s governance and development and earn xx coins for their contributions.": {
-    "t": "xx düğümleri xx network'nin güvenliği ve temel operasyonları için gereklidir ve düğüm ödülleri, ağa ödenen ücretlerin bir payı artı yeni basılan xx coin'lerin enflasyonist bir ödülünden oluşur. Bununla birlikte, tam bir düğüm çalıştırmanın, gerekli bilgi işlem donanımını ve minimum tahvil miktarını elde etmek ve sürdürmek için biraz uzmanlık, zaman ve para gerektirdiğinin farkındayız. Bu nedenle, düğüm adaylıklarını ve diğer ödül mekanizmalarını dahil ettik - böylece her aktif xx kullanıcısı xx network'nin yönetişimine ve gelişimine katılma ve katkıları için xx coin kazanma olanağına sahip oldu.",
-    "src": "trp-machine"
+    "t": "xx düğümleri xx network'ün güvenliği ve temel operasyonları için gereklidir ve düğüm ödülleri, ağa ödenen ücretlerin bir payı artı yeni basılan xx coin'lerin enflasyonist bir ödülünden oluşur. Bununla birlikte, tam bir düğüm çalıştırmanın, gerekli bilgi işlem donanımını ve minimum teminat miktarını elde etmek ve sürdürmek için biraz uzmanlık, zaman ve para gerektirdiğinin farkındayız. Bu nedenle, düğüm adaylıklarını ve diğer ödül mekanizmalarını dahil ettik - böylece her aktif xx kullanıcısı xx network'ün yönetişimine ve gelişimine katılma ve katkıları için xx coin kazanma olanağına sahip olur.",
+    "src": "machine"
   },
   "xx nodes perform cMixx rounds in two phases: precomputation and real-time. During the precomputation phase, the mix nodes use quantum resistant cryptography to establish shared values to circumvent the need for real-time public key operations. Thus the precomputation phase is where most of the computing takes place.": {
     "t": "xx düğümleri cMixx turlarını iki aşamada gerçekleştirir: ön hesaplama ve gerçek zamanlı. Ön hesaplama aşamasında, karma düğümler gerçek zamanlı açık anahtar işlemlerine olan ihtiyacı ortadan kaldırmak amacıyla paylaşılan değerler oluşturmak için kuantuma dirençli kriptografi kullanır. Bu nedenle ön hesaplama aşaması, hesaplamanın çoğunun gerçekleştiği yerdir.",
     "src": "trp-machine"
   },
   "xx nodes run the xx network. Independent operators located around the world participate in an on-chain election for a slot in the xx network. Once elected, they are responsible for running the xx network blockchain and cMixx software. xx nodes keep a copy of the xx blockchain and make sure all operations function as intended. They work in teams to complete steps like approving blockchain transactions and transmitting cMixx messages.": {
-    "t": "xx düğümleri xx network'yi çalıştırır. Dünyanın dört bir yanında bulunan bağımsız operatörler, xx network'deki bir yuva için zincir üzerinde yapılan bir seçime katılırlar. Seçildikten sonra, xx network blok zincirini ve cMixx yazılımını çalıştırmaktan sorumludurlar. xx düğümleri xx blockchain'nin bir kopyasını tutar ve tüm işlemlerin amaçlandığı gibi çalıştığından emin olur. Blok zinciri işlemlerini onaylamak ve cMixx mesajlarını iletmek gibi adımları tamamlamak için ekipler halinde çalışırlar.",
-    "src": "trp-machine"
+    "t": "xx düğümleri xx network'ü çalıştırır. Dünyanın dört bir yanında bulunan bağımsız operatörler, xx network'te bir yer edinmek için zincir üzerinde yapılan bir seçime katılırlar. Seçildikten sonra, xx network blok zincirini ve cMixx yazılımını çalıştırmaktan sorumludurlar. xx düğümleri xx blockchain'in bir kopyasını tutar ve tüm işlemlerin amaçlandığı gibi çalıştığından emin olur. Blok zinciri işlemlerini onaylamak ve cMixx mesajlarını iletmek gibi adımları tamamlamak için ekipler halinde çalışırlar.",
+    "src": "machine"
   },
   "xx revolutionizes the platforms that make the Internet so ubiquitous in our daily lives.": {
     "t": "xx, interneti günlük hayatımızda bu kadar yaygın hale getiren platformlarda devrim yaratıyor.",

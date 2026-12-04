@@ -824,8 +824,8 @@
     "src": "trp-machine"
   },
   "Navigate through the block explorer to learn more about xx network blockchain and to inspect on-chain data, such as transfers, votes and staking activity.": {
-    "t": "Перейдіть за допомогою провідника блоків, щоб дізнатися більше про блокчейн xx network і перевірити дані в ланцюжку, такі як перекази, голоси і активність стейкінга.",
-    "src": "trp-machine"
+    "t": "Скористайтеся оглядачем блоків, щоб дізнатися більше про блокчейн xx network і переглянути ончейн-дані, такі як перекази, голосування та активність стейкінгу.",
+    "src": "machine"
   },
   "New xx explorer": {
     "t": "Новий xx explorer",
@@ -1120,8 +1120,8 @@
     "src": "trp-machine"
   },
   "The explorer is backed by a database of all transactions on the xx network. This allows users to easily view their own transaction history as well as detailed information about all on-chain transactions.": {
-    "t": "Провідник підтримується базою даних всіх транзакцій на xx network. Це дозволяє користувачам легко переглядати власну історію транзакцій, а також детальну інформацію про всі транзакції в ланцюжку.",
-    "src": "trp-machine"
+    "t": "Оглядач працює на основі бази даних усіх транзакцій у xx network. Це дає змогу користувачам легко переглядати власну історію транзакцій, а також детальну інформацію про всі ончейн-транзакції.",
+    "src": "machine"
   },
   "The foregoing notice should be sent to our designated Copyright Agent, Richard Carback at <1>support@xx.network</1>.": {
     "t": "Зазначене вище повідомлення слід надіслати нашому призначеному Агенту з питань авторських прав Річарду Карбеку на адресу <1>support@xx.network</1>.",
@@ -1132,8 +1132,8 @@
     "src": "machine"
   },
   "The goal of this explorer was to provide users with an easy-to-use interface to explore blockchain data and transaction information. We hope this explorer will grow based upon user feedback to better accommodate needs and give greater access to everything users want to be part of the xx network.": {
-    "t": "Метою цього провідника було надати користувачам простий у використанні інтерфейс для вивчення даних блокчейну та інформації про транзакції. Ми сподіваємося, що цей дослідник буде розвиватися на основі зворотного зв'язку з користувачами, щоб краще відповідати потребам і надавати більший доступ до всього, що користувачі хочуть бути частиною xx network.",
-    "src": "trp-machine"
+    "t": "Метою цього оглядача було надати користувачам простий у використанні інтерфейс для вивчення даних блокчейну та інформації про транзакції. Ми сподіваємося, що цей оглядач розвиватиметься з урахуванням відгуків користувачів, щоб краще відповідати їхнім потребам і відкривати ширший доступ до всього, що потрібно користувачам, аби бути частиною xx network.",
+    "src": "machine"
   },
   "The mobile app, xx messenger (the “Services”) are copyrighted works belonging to Privategrity Corporation (“Company”, “us”, “our”, and “we”). Certain features of the Services may be subject to additional guidelines, terms, or rules, which will be posted on our website or App (together, the “Sites”) in connection with such features. All such additional terms, guidelines, and rules are incorporated by reference into these Terms.": {
     "t": "Мобільний додаток, xx messenger (\"Послуги\") є об'єктами авторського права, що належать Privategrity Corporation (\"Компанія\", \"нас\", \"наш\", \"ми\"). Певні функції Послуг можуть регулюватися додатковими інструкціями, умовами або правилами, які будуть розміщені на нашому веб-сайті або в Додатку (разом - \"Сайти\") у зв'язку з такими функціями. Всі такі додаткові умови, інструкції та правила включені в ці Умови шляхом посилання на них.",
@@ -1308,8 +1308,8 @@
     "src": "trp-machine"
   },
   "Use the official web-based wallet app to create quantum-ready wallets, stake your xx coins, and vote on network issues.": {
-    "t": "Використовуйте офіційний веб-додаток гаманця, щоб створювати квантові гаманці, робити ставки на xx coins та голосувати за питання мережі.",
-    "src": "trp-machine"
+    "t": "Використовуйте офіційний веб-додаток гаманця, щоб створювати гаманці, готові до квантової ери, вкладати свої xx coin у стейкінг і голосувати з питань мережі.",
+    "src": "machine"
   },
   "User Content": {
     "t": "Вміст користувача",

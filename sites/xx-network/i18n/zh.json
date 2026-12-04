@@ -760,8 +760,8 @@
     "src": "trp-machine"
   },
   "Explorer to learn more about xx network blockchain and to inspect on-chain data, such as transfers, votes and staking activity.": {
-    "t": "Explorer 了解有关 xx network 区块链的更多信息，并检查链上数据，如转账、投票和投注活动。",
-    "src": "trp-machine"
+    "t": "Explorer 了解有关 xx network 区块链的更多信息，并检查链上数据，如转账、投票和质押活动。",
+    "src": "machine"
   },
   "FAQ": {
     "t": "常见问题",
@@ -1104,8 +1104,8 @@
     "src": "machine"
   },
   "More specifically, the xx network will use nominated staking to incentivize all coin holders to participate in node selection, operation, bonding, and governance. There are four main ways to contribute to the xx network and start earning xx coins:": {
-    "t": "更具体地说，xx network将使用提名桩来激励所有持币人参与节点选择、运营、绑定和治理。有四种主要方式为xx network做贡献并开始赚取xx coin。",
-    "src": "trp-machine"
+    "t": "更具体地说，xx network 将采用提名质押来激励所有持币人参与节点选择、运营、绑定和治理。为 xx network 做贡献并开始赚取 xx coin 的主要方式有四种：",
+    "src": "machine"
   },
   "National-lab-level cryptography secures the network and consensus against emerging quantum computing.": {
     "t": "国家实验室级别的密码学保证了网络和共识的安全，以对抗新兴的量子计算。",
@@ -1152,8 +1152,8 @@
     "src": "trp-machine"
   },
   "Node staking: node operators are highly motivated to fulfill their roles. They can stake their nodes, earn block rewards, or lose rewards in case of poor performance, which encourages efficient work in the network.": {
-    "t": "节点押注：节点操作者有很强的动力来履行他们的职责。他们可以用自己的节点做赌注，赚取区块奖励，或者在表现不佳的情况下失去奖励，这鼓励了网络的高效工作。",
-    "src": "trp-machine"
+    "t": "节点质押：节点运营者有很强的动力履行自己的职责。他们可以为自己的节点质押并赚取区块奖励，若表现不佳则会失去奖励，这激励了网络的高效运作。",
+    "src": "machine"
   },
   "Nodes": {
     "t": "节点",
@@ -1632,8 +1632,8 @@
     "src": "trp-machine"
   },
   "The xx network’s blockchain enables digital sovereignty by putting the users in control of the messaging and payments infrastructure. The xx blockchain utilizes breakthroughs in stake-based consensus protocols to provide energy-efficient and quantum-secure transactions at a scale to meet the needs for global payments.": {
-    "t": "xx network的区块链通过让用户控制信息传递和支付基础设施来实现数字主权。xx blockchain利用基于桩的共识协议的突破，提供节能和量子安全的交易规模，以满足全球支付的需要。",
-    "src": "trp-machine"
+    "t": "xx network 的区块链让用户掌控消息传递和支付基础设施，从而实现数字主权。xx blockchain 利用基于质押的共识协议所取得的突破，提供节能且量子安全的交易，其规模足以满足全球支付的需求。",
+    "src": "machine"
   },
   "The xx network’s “mixing” process breaks the link between senders and recipients, guaranteeing total anonymity and making it impossible to track interaction patterns or identify users. Unlike traditional communication or data transfer methods that expose metadata such as IP addresses and timestamps, cMixx effectively encrypts and randomizes data traffic, preventing any form of tracing. This level of privacy is crucial for securing sensitive data.": {
     "t": "xx network 的 \"混合 \"过程切断了发送方和接收方之间的联系，保证了完全匿名性，无法跟踪交互模式或识别用户。与暴露 IP 地址和时间戳等元数据的传统通信或数据传输方法不同，cMixx 能有效地对数据流量进行加密和随机化，从而防止任何形式的跟踪。这种隐私级别对于确保敏感数据的安全至关重要。",
@@ -1780,8 +1780,8 @@
     "src": "trp-machine"
   },
   "We believe that your financial life and activity should be enriched and not threatened by technology, and our entire privacy-enhancing ecosystem is underpinned by xx coin, in terms of both on-chain governance and dApp development and usage. The positive flywheel effects made possible through the xx network’s quantum-resistant, stake-based consensus protocols enable the user growth and scale required to create a truly global, truly decentralized community of users.": {
-    "t": "我们相信，你的金融生活和活动应该是丰富的，而不是受到技术的威胁，我们整个增强隐私的生态系统是由xx coin支撑的，在链上治理和dApp开发和使用方面都是如此。通过xx network的抗量子、基于桩的共识协议所产生的积极的飞轮效应，使用户的增长和规模成为可能，以创建一个真正的全球、真正的去中心化的用户社区。",
-    "src": "trp-machine"
+    "t": "我们相信，技术应当丰富而不是威胁您的金融生活和活动。我们整个增强隐私的生态系统都以 xx coin 为支撑，无论是链上治理，还是 dApp 的开发和使用，都是如此。xx network 抗量子、基于质押的共识协议所带来的良性飞轮效应，能够实现建立一个真正全球化、真正去中心化的用户社区所需的用户增长和规模。",
+    "src": "machine"
   },
   "We recommend joining our community on the <1>MainNet Forum </1>and our <2>Discord</2>.": {
     "t": "我们建议您加入我们在 <1>MainNet 论坛</1>和 <2>Discord</2> 上的社区。",

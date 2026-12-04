@@ -1152,8 +1152,8 @@
     "src": "trp-machine"
   },
   "Node staking: node operators are highly motivated to fulfill their roles. They can stake their nodes, earn block rewards, or lose rewards in case of poor performance, which encourages efficient work in the network.": {
-    "t": "Ставки на вузли: оператори вузлів мають високу мотивацію для виконання своїх ролей. Вони можуть виставляти свої вузли, отримувати винагороду за блок або втрачати винагороду в разі поганої роботи, що стимулює ефективну роботу в мережі.",
-    "src": "trp-machine"
+    "t": "Стейкінг вузлів: оператори вузлів мають високу мотивацію для виконання своїх ролей. Вони можуть робити стейкінг на свої вузли, отримувати винагороду за блоки або втрачати винагороду в разі поганої роботи, що стимулює ефективну роботу в мережі.",
+    "src": "machine"
   },
   "Nodes": {
     "t": "Вузли",
@@ -1700,8 +1700,8 @@
     "src": "trp-machine"
   },
   "Use the official web-based wallet app to create quantum-ready wallets, stake your xx coins, and vote on network issues.": {
-    "t": "Використовуйте офіційний веб-додаток гаманця, щоб створювати квантові гаманці, робити ставки на xx coins та голосувати за питання мережі.",
-    "src": "trp-machine"
+    "t": "Використовуйте офіційний веб-додаток гаманця, щоб створювати гаманці, готові до квантової ери, вкладати свої xx coin у стейкінг і голосувати з питань мережі.",
+    "src": "machine"
   },
   "Visit the Technical Forum": {
     "t": "Відвідайте технічний форум",
@@ -1780,8 +1780,8 @@
     "src": "trp-machine"
   },
   "We believe that your financial life and activity should be enriched and not threatened by technology, and our entire privacy-enhancing ecosystem is underpinned by xx coin, in terms of both on-chain governance and dApp development and usage. The positive flywheel effects made possible through the xx network’s quantum-resistant, stake-based consensus protocols enable the user growth and scale required to create a truly global, truly decentralized community of users.": {
-    "t": "Ми вважаємо, що ваше фінансове життя і діяльність повинні збагачуватися, а не загрожувати технологіями, і вся наша екосистема, що підвищує конфіденційність, базується на xx coin, як з точки зору управління ланцюжком, так і з точки зору розробки та використання додатків. Позитивні ефекти маховика, що стали можливими завдяки квантово-стійким протоколам консенсусу на основі ставок xx network, забезпечують зростання користувачів і масштаби, необхідні для створення дійсно глобальної, дійсно децентралізованої спільноти користувачів.",
-    "src": "trp-machine"
+    "t": "Ми вважаємо, що технології мають збагачувати ваше фінансове життя й діяльність, а не загрожувати їм, і вся наша екосистема, що підвищує конфіденційність, базується на xx coin — як в ончейн-управлінні, так і в розробці та використанні dApps. Позитивний ефект маховика, який уможливлюють квантово-стійкі протоколи консенсусу xx network на основі стейкінгу, забезпечує зростання кількості користувачів і масштаб, необхідні для створення справді глобальної, справді децентралізованої спільноти користувачів.",
+    "src": "machine"
   },
   "We recommend joining our community on the <1>MainNet Forum </1>and our <2>Discord</2>.": {
     "t": "Радимо приєднатися до нашої спільноти на <1>форумі MainNet</1> та в <2>Discord</2>.",

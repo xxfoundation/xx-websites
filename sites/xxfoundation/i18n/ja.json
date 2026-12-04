@@ -344,7 +344,7 @@
     "src": "machine"
   },
   "After review of the first batch or 2024 grant applications, the xx Foundation is thrilled to announce the approval of its first grant under the newly revamped 2024 xx network development grants program. This marks a major milestone for the Foundation and the xx network community. The grant, awarded to a collaborative project led by longtime community leader and node runner, Bulldog, developed in partnership with <1>BitFashioned</1>, focuses on the development of the much-anticipated XX EVM Bridge. More grant approvals are expected in the next 30 days.": {
-    "t": "2024年の助成金申請の第一陣を審査した結果、xx Foundationは、刷新された2024年xx network開発助成金プログラムのもとで初となる助成金を承認したことを発表いたします。これは財団とxx networkコミュニティにとって大きな節目となります。この助成金は、長年のコミュニティリーダーでありノードランナーでもあるBulldogが率い、<1>BitFashioned</1>との提携により開発される共同プロジェクトに授与されたもので、待望のXX EVMブリッジの開発に焦点を当てています。今後30日以内に、さらなる助成金の承認が見込まれています。",
+    "t": "2024年の助成金申請の第一陣を審査した結果、xx Foundationは、刷新された2024年xx network開発助成金プログラムのもとで初となる助成金を承認したことを発表いたします。これは財団とxx networkコミュニティにとって大きな節目となります。この助成金は、長年のコミュニティリーダーでありノードオペレーターでもあるBulldogが率い、<1>BitFashioned</1>との提携により開発される共同プロジェクトに授与されたもので、待望のXX EVMブリッジの開発に焦点を当てています。今後30日以内に、さらなる助成金の承認が見込まれています。",
     "src": "machine"
   },
   "After review of the first batch or 2024 grant applications, the xx Foundation is thrilled to announce the approval of its first grant under the newly revamped 2024 xx network development grants program. This marks a…": {
@@ -500,8 +500,8 @@
     "src": "trp-machine"
   },
   "Control of the core software that is run by xx nodes and that underpins the xx network is vested in xx onchain governance that is ultimately controlled by and voted on by xx coinholders. The xx Foundation is a support organization as laid out in its charter.": {
-    "t": "xxノードによって実行され、xx networkを支えるコアソフトウェアの制御は、最終的にxx coinholdersによって制御され、投票されるxxオンチェーンガバナンスに委ねられています。 xx Foundationは、その憲章にあるように支援組織である。",
-    "src": "trp-machine"
+    "t": "xxノードが実行し、xx networkを支えるコアソフトウェアの管理権限は、xxのオンチェーンガバナンスに委ねられており、最終的にはxx coin保有者の投票によって管理されます。xx Foundationは、その憲章に定められているとおり、支援組織です。",
+    "src": "machine"
   },
   "Copyright Policy.": {
     "t": "著作権ポリシー",
@@ -1172,7 +1172,7 @@
     "src": "machine"
   },
   "The xx Foundation board is currently made up of 4 directors. One is an original node runner and community leader who joined the Foundation. One is an expert in DAO and crypto legal compliance. One is a core software developer for the xx network and one is an expert in corporate structuring and management.": {
-    "t": "xx Foundationの理事会は現在、4名の理事で構成されています。一人は、財団に加わった当初からのノードランナーであり、コミュニティリーダーです。一人は、DAOと暗号資産の法令遵守に関する専門家です。一人はxx networkのコアソフトウェア開発者で、もう一人は企業組織と経営の専門家です。",
+    "t": "xx Foundationの理事会は現在、4名の理事で構成されています。一人は、財団に加わった当初からのノードオペレーターであり、コミュニティリーダーです。一人は、DAOと暗号資産の法令遵守に関する専門家です。一人はxx networkのコアソフトウェア開発者で、もう一人は企業組織と経営の専門家です。",
     "src": "machine"
   },
   "The xx Foundation goal": {
@@ -1180,8 +1180,8 @@
     "src": "machine"
   },
   "The xx Foundation is a Cayman foundation company legally chartered to focus on supporting and marketing the xx network through backing community efforts in holding physical and virtual events, dApp development, competitions, research, hackathons and partnerships.": {
-    "t": "xx Foundationはケイマンの財団法人で、物理的および仮想的なイベントの開催、dAppの開発、コンペティション、研究、ハッカソン、パートナーシップなど、コミュニティの努力を支援することを通じて、xx networkのサポートとマーケティングに注力することを目的に法的に設立された。",
-    "src": "trp-machine"
+    "t": "xx Foundationはケイマン諸島の財団会社であり、対面およびオンラインのイベント開催、dAppの開発、コンペティション、研究、ハッカソン、パートナーシップといったコミュニティの取り組みを後押しすることを通じて、xx networkの支援とマーケティングに注力することを目的として法的に設立されています。",
+    "src": "machine"
   },
   "The xx Foundation is dedicated to building a Web3 ecosystem that prioritizes privacy, security and transparency.": {
     "t": "xx Foundationは、プライバシー、セキュリティ、透明性を優先するWeb3のエコシステムを構築することに専念しています。",

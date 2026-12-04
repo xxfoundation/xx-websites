@@ -76,3 +76,13 @@ body { font-family: var(--font-sans); background-color: #fff; color: var(--color
   --pagefind-ui-border-radius: 6px;
   --pagefind-ui-font: var(--font-sans);
 }
+
+/* Line breaking in the translated pages: Japanese and Chinese never start a line with a closing mark or a long-vowel
+   mark (ー); Korean breaks between words, as it is written with spaces. */
+:lang(ja),
+:lang(zh) {
+  line-break: strict;
+}
+:lang(ko) {
+  word-break: keep-all;
+}

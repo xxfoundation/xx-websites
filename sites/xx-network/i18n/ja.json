@@ -576,8 +576,8 @@
     "src": "trp-machine"
   },
   "Conclusion: The Threat Is Real, But Solutions Are Already Here": {
-    "t": "結論脅威は現実だが、解決策はすでにある",
-    "src": "trp-machine"
+    "t": "結論：脅威は現実だが、解決策はすでにある",
+    "src": "machine"
   },
   "Connect With Us": {
     "t": "私たちとつながる",
@@ -912,8 +912,8 @@
     "src": "machine"
   },
   "In 2016, Chaum and a team of researchers published a design for an “accelerated” mix net called “cmix”. “Precomputation” was proposed as the solution to the slowness of typical mix nets.": {
-    "t": "2016年、チャウムと研究者チームは \"cmix \"と呼ばれる \"加速 \"ミックスネットの設計を発表した。 一般的なミックスネットの遅さの解決策として「事前計算」が提案された。",
-    "src": "trp-machine"
+    "t": "2016年、Chaumと研究者チームは、「cmix」と呼ばれる「高速化」ミックスネットの設計を発表しました。一般的なミックスネットの遅さを解決する手段として提案されたのが「事前計算」です。",
+    "src": "machine"
   },
   "In August 2017, under Chaum’s leadership, a development group began creating a decentralized, secure and scalable implementation called cMixx. The team included pioneers who developed early practical, anonymous, and verifiable cryptographic systems. Its members were among the first to propose and deploy digital currencies, mix networks, un-permissioned cryptography, verifiable voting systems, and many other advances in cryptography.": {
     "t": "2017年8月、Chaumの指揮のもと、ある開発グループがcMixxと呼ばれる、分散型で安全かつスケーラブルな実装の開発を開始しました。チームには、初期の実用的で匿名性を備えた検証可能な暗号システムを開発した先駆者たちが含まれていました。そのメンバーは、デジタル通貨、ミックスネットワーク、許可を必要としない暗号技術、検証可能な投票システムをはじめ、暗号技術における数多くの進歩をいち早く提案し、導入した人々でした。",
@@ -972,8 +972,8 @@
     "src": "machine"
   },
   "Introducing a revolutionary metadata shredding technology that obscures information that is typically revealed when messages are sent, payments are made, or data is transferred. cMixx uses unprecedented “precomputation” to prepare teams of nodes before a mix is actually needed. Then user data is aggregated into batches or “anonymity sets”, which are mixed and processed all at once in real time. As a result cMixx denies third parties the ability to analyze activity patterns, preventing them from connecting senders to recipients.": {
-    "t": "メッセージの送信、支払い、データ転送の際に通常明らかになる情報を見えなくする、画期的なメタデータ・シュレッダー・テクノロジーを紹介する。cMixxは前例のない「事前計算」を使い、実際にミックスが必要になる前にノードのチームを準備する。その後、ユーザーデータはバッチまたは「匿名セット」に集約され、リアルタイムで一度に混合・処理される。その結果、cMixxは第三者が活動パターンを分析する能力を否定し、送信者と受信者を結びつけることを防ぎます。",
-    "src": "trp-machine"
+    "t": "メッセージの送信、支払い、データ転送の際に通常明らかになってしまう情報を見えなくする、画期的なメタデータシュレッディング技術をご紹介します。cMixxは前例のない「事前計算」を用いて、実際にミックスが必要になる前にノードのチームを準備します。その後、ユーザーデータはバッチ、すなわち「匿名セット」に集約され、リアルタイムで一括して混合・処理されます。その結果、cMixxは第三者が活動パターンを分析できないようにし、送信者と受信者が結び付けられるのを防ぎます。",
+    "src": "machine"
   },
   "Is there a bounty program?": {
     "t": "バグ報奨金プログラムはありますか？",
@@ -1148,12 +1148,12 @@
     "src": "machine"
   },
   "Node operators are a valuable part of the xx ecosystem. Nodes receive a share of the reward generated for each block. Assuming that each node performs well in every role it plays, then, over time, the network will allocate the same amount of block rewards to each node. This is due to the random selection of nodes participating in mixing, endorser, and block producer teams.": {
-    "t": "ノードオペレータは、xxのエコシステムの貴重な一部です。ノードは各ブロックで発生する報酬の分け前を受け取ります。各ノードが果たすすべての役割で優れたパフォーマンスを発揮すると仮定すると、時間の経過とともに、ネットワークは各ノードに同じ量のブロック報酬を割り当てることになります。これは、ミキシングチーム、エンドーサーチーム、ブロックプロデューサーチームに参加するノードがランダムに選択されるためです。",
-    "src": "trp-machine"
+    "t": "ノードオペレーターは、xxのエコシステムの貴重な一員です。ノードは各ブロックで生成される報酬の一部を受け取ります。各ノードが担うすべての役割で優れたパフォーマンスを発揮すると仮定すると、時間の経過とともに、ネットワークは各ノードに同じ量のブロック報酬を割り当てることになります。これは、ミキシングチーム、エンドーサーチーム、ブロックプロデューサーチームに参加するノードがランダムに選択されるためです。",
+    "src": "machine"
   },
   "Node staking: node operators are highly motivated to fulfill their roles. They can stake their nodes, earn block rewards, or lose rewards in case of poor performance, which encourages efficient work in the network.": {
-    "t": "ノードステーキング：ノードオペレータは、その役割を果たすために高いモチベーションを持っています。ノードのステーキングを行い、ブロック報酬を得たり、パフォーマンスが悪い場合は報酬を失うことができるため、ネットワークでの効率的な作業が促進されます。",
-    "src": "trp-machine"
+    "t": "ノードステーキング：ノードオペレーターには、その役割を果たす強い動機があります。ノードをステーキングしてブロック報酬を得られる一方、パフォーマンスが低い場合は報酬を失うこともあるため、ネットワーク全体の効率的な運用が促されます。",
+    "src": "machine"
   },
   "Nodes": {
     "t": "ノード",
@@ -2092,7 +2092,7 @@
     "src": "trp-machine"
   },
   "xx coins are also used to financially commit node runners and node-nominators, ensuring that xx nodes will act honestly and according to the network's rules. If a node behaves maliciously, part or all of the bonded xx coins may be forfeited as a penalty.": {
-    "t": "xx coinは、ノードランナーとノードのノミネーターに経済的なコミットメントを求めるためにも使われ、xxノードが誠実に、ネットワークのルールに従って行動することを担保します。ノードが悪意のある行動をとった場合、ボンドされたxx coinの一部または全部がペナルティとして没収されることがあります。",
+    "t": "xx coinは、ノードオペレーターとノードのノミネーターに経済的なコミットメントを求めるためにも使われ、xxノードが誠実に、ネットワークのルールに従って行動することを担保します。ノードが悪意のある行動をとった場合、ボンドされたxx coinの一部または全部がペナルティとして没収されることがあります。",
     "src": "machine"
   },
   "xx consensus is the unique consensus protocol that protects and secures the xx network blockchain. After transactional data is neutralized through <1>xx cMix</1>, payments are passed to the decentralized xx nodes running the xx consensus protocol. The nodes then confirm transactions and add them to the xx blockchain. Learn more in the <2>xx consensus whitepaper</2>.": {

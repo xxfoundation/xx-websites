@@ -824,8 +824,8 @@
     "src": "trp-machine"
   },
   "Navigate through the block explorer to learn more about xx network blockchain and to inspect on-chain data, such as transfers, votes and staking activity.": {
-    "t": "Navegue pelo explorador de blocos para saber mais sobre a cadeia de bloqueio xx network e para inspecionar dados na cadeia, tais como transferências, votos e atividade de estaqueamento.",
-    "src": "trp-machine"
+    "t": "Navegue pelo explorador de blocos para saber mais sobre a blockchain do xx network e para inspecionar dados on-chain, como transferências, votos e atividade de staking.",
+    "src": "machine"
   },
   "New xx explorer": {
     "t": "Novo xx explorer",
@@ -1132,8 +1132,8 @@
     "src": "machine"
   },
   "The goal of this explorer was to provide users with an easy-to-use interface to explore blockchain data and transaction information. We hope this explorer will grow based upon user feedback to better accommodate needs and give greater access to everything users want to be part of the xx network.": {
-    "t": "O objetivo deste explorador era fornecer aos usuários uma interface fácil de usar para explorar dados da cadeia de bloqueio e informações sobre transações. Esperamos que este explorador cresça com base no feedback dos usuários para melhor acomodar as necessidades e dar maior acesso a tudo o que os usuários querem fazer parte do xx network.",
-    "src": "trp-machine"
+    "t": "O objetivo deste explorador era oferecer aos usuários uma interface fácil de usar para explorar dados da blockchain e informações sobre transações. Esperamos que este explorador evolua com base no feedback dos usuários, para atender melhor às necessidades e dar mais acesso a tudo o que os usuários desejam para fazer parte do xx network.",
+    "src": "machine"
   },
   "The mobile app, xx messenger (the “Services”) are copyrighted works belonging to Privategrity Corporation (“Company”, “us”, “our”, and “we”). Certain features of the Services may be subject to additional guidelines, terms, or rules, which will be posted on our website or App (together, the “Sites”) in connection with such features. All such additional terms, guidelines, and rules are incorporated by reference into these Terms.": {
     "t": "O aplicativo móvel, xx messenger (os \"Serviços\") são obras protegidas por direitos autorais pertencentes à Privategrity Corporation (\"Empresa\", \"nós\", \"nosso\", e \"nós\"). Certas características dos Serviços podem estar sujeitas a diretrizes, termos ou regras adicionais, que serão publicadas em nosso website ou App (juntos, os \"Sites\") em conexão com tais características. Todos esses termos, diretrizes e regras adicionais são incorporados por referência a estes Termos.",
@@ -1144,8 +1144,8 @@
     "src": "machine"
   },
   "The old explorer is sticking around to become the xx network wallet, and is still the tool for xx coin transfers and governance, staking, nominating, and validating transactions.": {
-    "t": "O antigo explorador está se tornando a carteira do xx network, e ainda é a ferramenta para transferências e governança do xx coin, apostando, nomeando e validando transações.",
-    "src": "trp-machine"
+    "t": "O antigo explorador continuará disponível e se tornará a carteira do xx network, e segue sendo a ferramenta para transferências e governança do xx coin, staking, nomeação e validação de transações.",
+    "src": "machine"
   },
   "The partnership among the xx Foundation, Bulldog as the project lead and BitFashioned as the 3rd party developer, underscores the collaborative spirit that defines the xx network. This synergy is not just about technological development but also a testament to the Foundation’s commitment to nurturing and supporting talent within the blockchain community.": {
     "t": "A parceria entre a xx Foundation, Bulldog como líder do projeto e a BitFashioned como desenvolvedora terceirizada reforça o espírito colaborativo que define o xx network. Essa sinergia não se resume ao desenvolvimento tecnológico: ela também demonstra o compromisso da Fundação de cultivar e apoiar talentos na comunidade blockchain.",
@@ -1268,8 +1268,8 @@
     "src": "trp-machine"
   },
   "This program has been released to support continued work to make blockchain technology faster, more secure, more reliable and more private.": {
-    "t": "Este programa foi lançado para apoiar o trabalho contínuo de tornar a tecnologia da cadeia de bloqueio mais rápida, mais segura, mais confiável e mais privada.",
-    "src": "trp-machine"
+    "t": "Este programa foi lançado para apoiar o trabalho contínuo de tornar a tecnologia blockchain mais rápida, mais segura, mais confiável e mais privada.",
+    "src": "machine"
   },
   "To submit a grant application either fill out the google form, or email your completed custom application to <1>support@xx.network</1>": {
     "t": "Para enviar uma solicitação de subsídio, preencha o formulário do Google ou envie sua solicitação personalizada preenchida por e-mail para <1>support@xx.network</1>",
@@ -1308,8 +1308,8 @@
     "src": "trp-machine"
   },
   "Use the official web-based wallet app to create quantum-ready wallets, stake your xx coins, and vote on network issues.": {
-    "t": "Use o aplicativo oficial de carteiras baseado na web para criar carteiras prontas para quantum, aposte seus xx coins e vote em questões de rede.",
-    "src": "trp-machine"
+    "t": "Use o aplicativo oficial de carteira baseado na web para criar carteiras prontas para a computação quântica, fazer staking dos seus xx coins e votar em questões da rede.",
+    "src": "machine"
   },
   "User Content": {
     "t": "Conteúdo do usuário",

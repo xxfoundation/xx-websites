@@ -524,8 +524,8 @@
     "src": "trp-machine"
   },
   "Developers are encouraged to put forth their own ideas for dApps that leverage the xx network’s unique technology. We’ve also outlined a number of initial concepts that fit well into the platform and are available for developers to apply for. Examples include a decentralized town square with twitter like functionality, a pirate radio app which allows users to privately broadcast to a subscribed audience, and a tunneling feature which allows any blockchain wallet and user to add metadata protection to their transactions by routing through the xx cMix layer, the most private and decentralized communications network in the world.": {
-    "t": "Geliştiriciler, xx network'nin benzersiz teknolojisinden yararlanan dApp'ler için kendi fikirlerini ortaya koymaya teşvik edilmektedir. Ayrıca platforma iyi uyan ve geliştiricilerin başvurabileceği bir dizi ilk konseptin ana hatlarını belirledik. Örnekler arasında twitter benzeri işlevselliğe sahip merkezi olmayan bir şehir meydanı, kullanıcıların abone olan bir kitleye özel olarak yayın yapmasına olanak tanıyan bir korsan radyo uygulaması ve herhangi bir blok zinciri cüzdanının ve kullanıcısının, dünyanın en özel ve merkezi olmayan iletişim ağı olan xx cMix katmanı üzerinden yönlendirme yaparak işlemlerine meta veri koruması eklemesine olanak tanıyan bir tünelleme özelliği bulunmaktadır.",
-    "src": "trp-machine"
+    "t": "Geliştiriciler, xx network'ün benzersiz teknolojisinden yararlanan dApp'ler için kendi fikirlerini ortaya koymaya teşvik edilmektedir. Ayrıca platforma iyi uyan ve geliştiricilerin başvurabileceği bir dizi ilk konseptin ana hatlarını belirledik. Örnekler arasında twitter benzeri işlevselliğe sahip merkezi olmayan bir şehir meydanı, kullanıcıların abone olan bir kitleye özel olarak yayın yapmasına olanak tanıyan bir korsan radyo uygulaması ve herhangi bir blok zinciri cüzdanının ve kullanıcısının, dünyanın en gizli ve en merkeziyetsiz iletişim ağı olan xx cMix katmanı üzerinden yönlendirme yaparak işlemlerine meta veri koruması eklemesine olanak tanıyan bir tünelleme özelliği bulunmaktadır.",
+    "src": "machine"
   },
   "Development for the XX EVM Bridge is set to begin immediately, with an ambitious target for completion in April Q2 of this year. This project, representing innovation and technical prowess, aims to create a seamless bridge from the xx network blockchain to EVM-enabled blockchains, starting with the Ethereum blockchain. We purposefully launched with the native xxcoin at MainNet in November 2021 to assure the security of the network through staking of the native coin. That said, since MainNet, an EVM Bridge had been hoped for by the Foundation.": {
     "t": "XX EVM Köprüsü'nün geliştirilmesine hemen başlanacak; iddialı hedef, çalışmaların bu yılın 2. çeyreğinde, Nisan ayında tamamlanması. Yenilikçiliği ve teknik ustalığı temsil eden bu proje, Ethereum blok zincirinden başlayarak xx network blok zincirinden EVM uyumlu blok zincirlerine sorunsuz bir köprü oluşturmayı amaçlıyor. Ağın güvenliğini yerel coin'in stake edilmesi yoluyla sağlamak için Kasım 2021'de MainNet'i bilinçli olarak yerel xxcoin ile başlattık. Bununla birlikte, MainNet'ten bu yana Vakıf bir EVM Köprüsü'nün hayata geçmesini umuyordu.",
@@ -544,8 +544,8 @@
     "src": "machine"
   },
   "Easy to use tools to access the xx network": {
-    "t": "xx network'ye erişmek için kullanımı kolay araçlar",
-    "src": "trp-machine"
+    "t": "xx network'e erişmek için kullanımı kolay araçlar",
+    "src": "machine"
   },
   "Effective December 2026. This policy covers xx.network and xxfoundation.org, which the xx Foundation operates.": {
     "t": "Yürürlük tarihi: Aralık 2026. Bu politika, xx Foundation tarafından işletilen xx.network ve xxfoundation.org sitelerini kapsar.",
@@ -768,8 +768,8 @@
     "src": "trp-machine"
   },
   "Join the xx network today to help support our work.": {
-    "t": "Çalışmalarımızı desteklemeye yardımcı olmak için bugün xx network'ye katılın.",
-    "src": "trp-machine"
+    "t": "Çalışmalarımızı desteklemeye yardımcı olmak için bugün xx network'e katılın.",
+    "src": "machine"
   },
   "Language": {
     "t": "Dil",
@@ -1116,8 +1116,8 @@
     "src": "trp-machine"
   },
   "The XX EVM Bridge is more than just a technical endeavor; it’s a step towards enhancing the overall xx network ecosystem. By enabling a bridge to Ethereum and other EVM-compatible blockchains, the project aims to significantly increase the utility and reach of the xx network. The Bridge paves the way for a myriad of privacy-focused applications and services, while also making it easier to hold and trade the xx coin.": {
-    "t": "XX EVM Köprüsü teknik bir çabadan daha fazlasıdır; genel xx network ekosistemini geliştirmeye yönelik bir adımdır. Proje, Ethereum ve diğer EVM uyumlu blok zincirlerine bir köprü sağlayarak, xx network'nin kullanımını ve erişimini önemli ölçüde artırmayı amaçlamaktadır. Köprü, gizlilik odaklı sayısız uygulama ve hizmetin önünü açarken, xx coin'yi elde tutmayı ve takas etmeyi de kolaylaştırıyor.",
-    "src": "trp-machine"
+    "t": "XX EVM Köprüsü teknik bir çabadan daha fazlasıdır; genel xx network ekosistemini geliştirmeye yönelik bir adımdır. Proje, Ethereum ve diğer EVM uyumlu blok zincirlerine bir köprü sağlayarak, xx network'ün kullanım alanını ve erişimini önemli ölçüde artırmayı amaçlamaktadır. Köprü, gizlilik odaklı sayısız uygulama ve hizmetin önünü açarken, xx coin'i elde tutmayı ve takas etmeyi de kolaylaştırıyor.",
+    "src": "machine"
   },
   "The explorer is backed by a database of all transactions on the xx network. This allows users to easily view their own transaction history as well as detailed information about all on-chain transactions.": {
     "t": "Gezgin, xx network'deki tüm işlemlerin bir veritabanı tarafından desteklenmektedir. Bu sayede kullanıcılar kendi işlem geçmişlerinin yanı sıra zincir üzerindeki tüm işlemler hakkında ayrıntılı bilgileri de kolayca görüntüleyebilmektedir.",
@@ -1132,8 +1132,8 @@
     "src": "machine"
   },
   "The goal of this explorer was to provide users with an easy-to-use interface to explore blockchain data and transaction information. We hope this explorer will grow based upon user feedback to better accommodate needs and give greater access to everything users want to be part of the xx network.": {
-    "t": "Bu gezginin amacı, kullanıcılara blok zinciri verilerini ve işlem bilgilerini keşfetmeleri için kullanımı kolay bir arayüz sağlamaktı. Bu gezginin, ihtiyaçları daha iyi karşılamak ve kullanıcıların xx network'nin bir parçası olmasını istedikleri her şeye daha fazla erişim sağlamak için kullanıcı geri bildirimlerine dayanarak büyüyeceğini umuyoruz.",
-    "src": "trp-machine"
+    "t": "Bu gezginin amacı, kullanıcılara blok zinciri verilerini ve işlem bilgilerini keşfetmeleri için kullanımı kolay bir arayüz sağlamaktı. Bu gezginin, ihtiyaçları daha iyi karşılamak ve kullanıcıların xx network'ün bir parçası olmasını istedikleri her şeye daha fazla erişim sağlamak için kullanıcı geri bildirimlerine dayanarak büyüyeceğini umuyoruz.",
+    "src": "machine"
   },
   "The mobile app, xx messenger (the “Services”) are copyrighted works belonging to Privategrity Corporation (“Company”, “us”, “our”, and “we”). Certain features of the Services may be subject to additional guidelines, terms, or rules, which will be posted on our website or App (together, the “Sites”) in connection with such features. All such additional terms, guidelines, and rules are incorporated by reference into these Terms.": {
     "t": "xx messenger mobil uygulaması (\"Hizmetler\") Privategrity Corporation'a (\"Şirket\", \"biz\", \"bizim\" ve \"biz\") ait telifli eserlerdir. Hizmetlerin belirli özellikleri, bu özelliklerle bağlantılı olarak web sitemizde veya Uygulamamızda (birlikte \"Siteler\") yayınlanacak olan ek yönergelere, şartlara veya kurallara tabi olabilir. Tüm bu ek şartlar, yönergeler ve kurallar referans yoluyla bu Şartlara dahil edilir.",
@@ -1292,8 +1292,8 @@
     "src": "machine"
   },
   "Today, the Foundation is excited to release the new xx network explorer that was announced last month. This is your one-stop shop for all things mainnet. It provides a comprehensive view of the xx network, including token economics metrics, staking information, and data on all on-chain transactions and events.": {
-    "t": "Vakıf bugün, geçen ay duyurulan yeni xx network gezginini yayınlamaktan heyecan duyuyor. Bu, mainnet ile ilgili her şey için tek adresiniz. Token ekonomisi ölçümleri, staking bilgileri ve zincir üzerindeki tüm işlem ve etkinliklere ilişkin veriler dahil olmak üzere xx network'nin kapsamlı bir görünümünü sunar.",
-    "src": "trp-machine"
+    "t": "Vakıf bugün, geçen ay duyurulan yeni xx network gezginini yayınlamaktan heyecan duyuyor. Bu, mainnet ile ilgili her şey için tek adresiniz. Token ekonomisi ölçümleri, staking bilgileri ve zincir üzerindeki tüm işlem ve etkinliklere ilişkin veriler dahil olmak üzere xx network'ün kapsamlı bir görünümünü sunar.",
+    "src": "machine"
   },
   "Truly private and secure messaging": {
     "t": "Gerçekten özel ve güvenli mesajlaşma",
@@ -1428,8 +1428,8 @@
     "src": "trp-machine"
   },
   "We think this explorer will be a valuable asset to both new and old xxers and will help bring the xx network into the next phase!": {
-    "t": "Bu kaşifin hem yeni hem de eski xxer'lar için değerli bir varlık olacağını ve xx network'yi bir sonraki aşamaya taşımaya yardımcı olacağını düşünüyoruz!",
-    "src": "trp-machine"
+    "t": "Bu gezginin hem yeni hem de eski xxer'ler için değerli bir varlık olacağını ve xx network'ü bir sonraki aşamaya taşımaya yardımcı olacağını düşünüyoruz!",
+    "src": "machine"
   },
   "We use the personal information that we collect generally to fulfill the purpose for which it was provided. We have set out below a description of the ways we plan to use your personal information. We note that unless otherwise stated, we rely on the legal basis of legitimate interest to process your personal information:": {
     "t": "Topladığımız kişisel bilgileri genellikle sağlanma amacını yerine getirmek için kullanırız. Aşağıda kişisel bilgilerinizi kullanmayı planladığımız yöntemlerin bir açıklamasını sunuyoruz. Aksi belirtilmedikçe, kişisel bilgilerinizi işlemek için meşru menfaat yasal dayanağına dayandığımızı belirtmek isteriz:",

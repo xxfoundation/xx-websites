@@ -648,12 +648,12 @@
     "src": "trp-machine"
   },
   "Designed by leading experts in cryptography, blockchain technology, and privacy. Read more in our whitepapers.": {
-    "t": "Projetado por especialistas líderes em criptografia, tecnologia de cadeia de bloqueios e privacidade. Leia mais em nossos whitepapers.",
-    "src": "trp-machine"
+    "t": "Projetado pelos principais especialistas em criptografia, tecnologia blockchain e privacidade. Leia mais em nossos whitepapers.",
+    "src": "machine"
   },
   "Despite its potential to penetrate our day-to-day lives, blockchain remains a mysterious technology to many. It doesn’t need to be that way!": {
-    "t": "Apesar de seu potencial para penetrar em nossa vida cotidiana, a cadeia de bloqueio continua sendo uma tecnologia misteriosa para muitos. Não é preciso ser assim!",
-    "src": "trp-machine"
+    "t": "Apesar de seu potencial para fazer parte do nosso dia a dia, a blockchain continua sendo uma tecnologia misteriosa para muitos. Não precisa ser assim!",
+    "src": "machine"
   },
   "Develop on xx blockchain": {
     "t": "Desenvolva na xx blockchain",
@@ -924,8 +924,8 @@
     "src": "machine"
   },
   "In essence, blockchain gives power to the users, removing the incentive and ability of self-interested organizations to take advantage of user data. Blockchain underpins the incentivized governance mechanisms that power decentralization and puts users and other stakeholders in control of the development and operation of the platform.": {
-    "t": "Em essência, a cadeia de bloqueio dá poder aos usuários, eliminando o incentivo e a capacidade das organizações interessadas em tirar proveito dos dados dos usuários. A Blockchain sustenta os mecanismos de governança incentivados que impulsionam a descentralização e colocam os usuários e outros interessados no controle do desenvolvimento e operação da plataforma.",
-    "src": "trp-machine"
+    "t": "Em essência, a blockchain dá poder aos usuários, eliminando o incentivo e a capacidade de organizações movidas por interesses próprios de tirar proveito dos dados dos usuários. A blockchain sustenta os mecanismos de governança baseados em incentivos que impulsionam a descentralização e coloca os usuários e as demais partes interessadas no controle do desenvolvimento e da operação da plataforma.",
+    "src": "machine"
   },
   "In our world today, even your most personal data isn’t truly controlled by you. That goes for everything from communicating online to how you spend your money. Your information doesn’t belong to you, and more than that: it’s for sale.": {
     "t": "Em nosso mundo atual, nem mesmo seus dados mais pessoais são realmente controlados por você. Isso se aplica a tudo, desde a comunicação on-line até a forma como você gasta seu dinheiro. Suas informações não lhe pertencem e, mais do que isso, elas estão à venda.",
@@ -1040,8 +1040,8 @@
     "src": "machine"
   },
   "Learn more about our open API which allows you to integrate your wallet, exchange, or app with the xx network blockchain.": {
-    "t": "Saiba mais sobre nossa API aberta que lhe permite integrar sua carteira, troca ou aplicação com a cadeia de bloqueio xx network.",
-    "src": "trp-machine"
+    "t": "Saiba mais sobre nossa API aberta, que permite integrar sua carteira, corretora ou aplicativo à blockchain do xx network.",
+    "src": "machine"
   },
   "Libraries": {
     "t": "Bibliotecas",
@@ -1152,8 +1152,8 @@
     "src": "trp-machine"
   },
   "Node staking: node operators are highly motivated to fulfill their roles. They can stake their nodes, earn block rewards, or lose rewards in case of poor performance, which encourages efficient work in the network.": {
-    "t": "Estaqueamento de nós: os operadores de nós estão altamente motivados a cumprir suas funções. Eles podem apostar seus nós, ganhar recompensas em bloco ou perder recompensas em caso de mau desempenho, o que encoraja o trabalho eficiente na rede.",
-    "src": "trp-machine"
+    "t": "Staking de nós: os operadores de nós são altamente motivados a cumprir suas funções. Eles podem fazer staking dos seus nós, ganhar recompensas de bloco ou perder recompensas em caso de mau desempenho, o que incentiva um trabalho eficiente na rede.",
+    "src": "machine"
   },
   "Nodes": {
     "t": "Nós",
@@ -1340,8 +1340,8 @@
     "src": "machine"
   },
   "Run your own local xx network blockchain for the development and testing of our groundbreaking quantum-ready wallets in a nPoS environment.": {
-    "t": "Execute sua própria cadeia de bloqueio local xx network para o desenvolvimento e teste de nossas carteiras prontas para quantum em um ambiente nPoS.",
-    "src": "trp-machine"
+    "t": "Execute sua própria blockchain local do xx network para desenvolver e testar nossas carteiras pioneiras prontas para a computação quântica em um ambiente nPoS.",
+    "src": "machine"
   },
   "Runs a local cMix network for testing": {
     "t": "Opera uma rede local cMix para testes",
@@ -1380,8 +1380,8 @@
     "src": "machine"
   },
   "Simple Staking helps you stake your xx coins and redeem your rewards with only a handful of clicks while ensuring you retain control and custody of your coins at all times.": {
-    "t": "O Simple Staking ajuda você a apostar seus xx coins e resgatar suas recompensas com apenas alguns cliques, garantindo que você mantenha o controle e a custódia de suas moedas o tempo todo.",
-    "src": "trp-machine"
+    "t": "O Simple Staking ajuda você a fazer staking dos seus xx coins e resgatar suas recompensas com apenas alguns cliques, garantindo que você mantenha o controle e a custódia das suas moedas o tempo todo.",
+    "src": "machine"
   },
   "Since the early days of Bitcoin, many projects have attempted to develop decentralized platforms capable of providing global-scale payments systems. However, these networks are burdened by hefty fees, slow payment confirmation times, high energy consumption, and outdated cryptography. This has slowed user adoption and prevented decentralized networks from achieving global scale.": {
     "t": "Desde os primeiros dias da Bitcoin, muitos projetos têm tentado desenvolver plataformas descentralizadas capazes de fornecer sistemas de pagamento em escala global. Entretanto, estas redes são sobrecarregadas por tarifas pesadas, tempos de confirmação de pagamento lentos, alto consumo de energia e criptografia desatualizada. Isto atrasou a adoção por parte dos usuários e impediu que as redes descentralizadas alcançassem escala global.",
@@ -1500,8 +1500,8 @@
     "src": "trp-machine"
   },
   "The aim of cryptocurrencies (and blockchain more generally) is to decentralize ownership and power, so that coin holders, nodes, and users have control, rather than entrenched, centralized entities. To a large extent, the blockchain movement is a reaction to a global history of self-serving groups attaining power at the expense of the individual.": {
-    "t": "O objetivo das moedas criptográficas (e da cadeia de bloqueio em geral) é descentralizar a propriedade e o poder, de modo que os portadores de moedas, nós e usuários tenham o controle, em vez de entidades centralizadas e entrincheiradas. Em grande medida, o movimento da cadeia de bloqueio é uma reação a uma história global de grupos que se auto-servem, alcançando o poder às custas do indivíduo.",
-    "src": "trp-machine"
+    "t": "O objetivo das criptomoedas (e da blockchain de modo mais geral) é descentralizar a propriedade e o poder, para que os detentores de moedas, os nós e os usuários tenham o controle, em vez de entidades centralizadas e entrincheiradas. Em grande medida, o movimento blockchain é uma reação a uma história global de grupos que, em benefício próprio, conquistaram o poder às custas do indivíduo.",
+    "src": "machine"
   },
   "The best place for all things technical": {
     "t": "O melhor lugar para todas as coisas técnicas",
@@ -1600,8 +1600,8 @@
     "src": "trp-machine"
   },
   "The xx movement is a diverse group of individuals from around the globe that care about protecting personal data in messages and the blockchain; we invite you to join us!": {
-    "t": "O movimento xx é um grupo diversificado de indivíduos de todo o mundo que se preocupam em proteger os dados pessoais nas mensagens e na cadeia de bloqueio; convidamos você a juntar-se a nós!",
-    "src": "trp-machine"
+    "t": "O movimento xx é um grupo diversificado de pessoas de todo o mundo que se preocupam em proteger os dados pessoais nas mensagens e na blockchain; convidamos você a se juntar a nós!",
+    "src": "machine"
   },
   "The xx network is a quantum-resistant decentralized blockchain that facilitates thousands of transactions per second and protects against cryptography-breaking quantum computing.": {
     "t": "O xx network é um blockchain descentralizado e resistente a quantum que facilita milhares de transações por segundo e protege contra a computação quântica que quebra a criptografia.",
@@ -1632,8 +1632,8 @@
     "src": "trp-machine"
   },
   "The xx network’s blockchain enables digital sovereignty by putting the users in control of the messaging and payments infrastructure. The xx blockchain utilizes breakthroughs in stake-based consensus protocols to provide energy-efficient and quantum-secure transactions at a scale to meet the needs for global payments.": {
-    "t": "A cadeia de bloqueio do xx network permite a soberania digital, colocando os usuários no controle da infra-estrutura de mensagens e pagamentos. O xx blockchain utiliza avanços em protocolos de consenso baseados em estacas para fornecer transações com eficiência energética e segurança quântica em uma escala para atender às necessidades de pagamentos globais.",
-    "src": "trp-machine"
+    "t": "A blockchain do xx network possibilita a soberania digital ao colocar os usuários no controle da infraestrutura de mensagens e pagamentos. A xx blockchain utiliza avanços em protocolos de consenso baseados em stake para oferecer transações energeticamente eficientes e com segurança quântica, em uma escala capaz de atender às necessidades de pagamentos globais.",
+    "src": "machine"
   },
   "The xx network’s “mixing” process breaks the link between senders and recipients, guaranteeing total anonymity and making it impossible to track interaction patterns or identify users. Unlike traditional communication or data transfer methods that expose metadata such as IP addresses and timestamps, cMixx effectively encrypts and randomizes data traffic, preventing any form of tracing. This level of privacy is crucial for securing sensitive data.": {
     "t": "O processo de \"mistura\" do xx network rompe o vínculo entre remetentes e destinatários, garantindo total anonimato e impossibilitando o rastreamento de padrões de interação ou a identificação de usuários. Ao contrário dos métodos tradicionais de comunicação ou transferência de dados que expõem metadados como endereços IP e registros de data e hora, o cMixx criptografa e randomiza efetivamente o tráfego de dados, impedindo qualquer forma de rastreamento. Esse nível de privacidade é fundamental para a proteção de dados confidenciais.",
@@ -1700,8 +1700,8 @@
     "src": "trp-machine"
   },
   "Use the official web-based wallet app to create quantum-ready wallets, stake your xx coins, and vote on network issues.": {
-    "t": "Use o aplicativo oficial de carteiras baseado na web para criar carteiras prontas para quantum, aposte seus xx coins e vote em questões de rede.",
-    "src": "trp-machine"
+    "t": "Use o aplicativo oficial de carteira baseado na web para criar carteiras prontas para a computação quântica, fazer staking dos seus xx coins e votar em questões da rede.",
+    "src": "machine"
   },
   "Visit the Technical Forum": {
     "t": "Visite o Fórum Técnico",
@@ -1748,8 +1748,8 @@
     "src": "trp-machine"
   },
   "Want to run your own local xx network blockchain for the development and testing of our groundbreaking quantum-ready wallets in a nPoS environment?": {
-    "t": "Quer executar sua própria cadeia de bloqueio local xx network para o desenvolvimento e teste de nossas carteiras quânticas pioneiras em um ambiente nPoS?",
-    "src": "trp-machine"
+    "t": "Quer executar sua própria blockchain local do xx network para desenvolver e testar nossas carteiras pioneiras prontas para a computação quântica em um ambiente nPoS?",
+    "src": "machine"
   },
   "Want to start developing your dApp on the xx network?": {
     "t": "Deseja começar a desenvolver seu dApp no xx network?",
@@ -2128,8 +2128,8 @@
     "src": "machine"
   },
   "xx network implements blockchain technology and encryption that obscures metadata to offer a truly private and decentralized messaging and payment platform. With xx network technology, there is no way for any third party — including governments, tech companies, or even the network itself — to see information about the sender or recipient(s) of communications or payments. Plus, the xx network operates seamlessly so that users can send messages and payments just as quickly as they can with any traditional network.": {
-    "t": "O xx network implementa tecnologia de cadeia de bloqueio e criptografia que obscurece metadados para oferecer uma plataforma de mensagens e pagamento verdadeiramente privada e descentralizada. Com a tecnologia xx network, não há como terceiros - incluindo governos, empresas de tecnologia, ou mesmo a própria rede - verem informações sobre o remetente ou destinatário(s) das comunicações ou pagamentos. Além disso, o xx network opera perfeitamente para que os usuários possam enviar mensagens e pagamentos com a mesma rapidez que podem com qualquer rede tradicional.",
-    "src": "trp-machine"
+    "t": "O xx network implementa tecnologia blockchain e criptografia que oculta os metadados para oferecer uma plataforma de mensagens e pagamentos verdadeiramente privada e descentralizada. Com a tecnologia do xx network, não há como nenhum terceiro — incluindo governos, empresas de tecnologia ou até mesmo a própria rede — ver informações sobre o remetente ou o(s) destinatário(s) das comunicações ou pagamentos. Além disso, o xx network funciona de forma fluida, para que os usuários possam enviar mensagens e pagamentos com a mesma rapidez que em qualquer rede tradicional.",
+    "src": "machine"
   },
   "xx network is the first blockchain to simultaneously achieve decentralization, speed, and privacy while maintaining quantum-secure technology. Rather than using PoS or PoW, xx network uses a <1>novel quantum-resistant consensus protocol</1> that enables maximum performance. Our <2>xx cMix</2> integrates metadata shredding to ensure privacy goes above and beyond simple message encryption.": {
     "t": "O xx network é a primeira blockchain a alcançar simultaneamente descentralização, velocidade e privacidade, mantendo uma tecnologia com segurança quântica. Em vez de usar PoS ou PoW, o xx network usa um <1>novo protocolo de consenso resistente à computação quântica</1> que permite desempenho máximo. Nosso <2>xx cMix</2> integra a fragmentação de metadados para garantir uma privacidade que vai muito além da simples criptografia de mensagens.",

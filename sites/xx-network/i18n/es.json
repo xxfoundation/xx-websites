@@ -760,8 +760,8 @@
     "src": "trp-machine"
   },
   "Explorer to learn more about xx network blockchain and to inspect on-chain data, such as transfers, votes and staking activity.": {
-    "t": "Explorer para obtener más información sobre la cadena de bloques xx network e inspeccionar los datos de la cadena, como transferencias, votos y actividad de apuestas.",
-    "src": "trp-machine"
+    "t": "Explorador para obtener más información sobre la cadena de bloques de la xx network e inspeccionar los datos de la cadena, como transferencias, votos y actividad de staking.",
+    "src": "machine"
   },
   "FAQ": {
     "t": "Preguntas frecuentes",
@@ -1152,8 +1152,8 @@
     "src": "trp-machine"
   },
   "Node staking: node operators are highly motivated to fulfill their roles. They can stake their nodes, earn block rewards, or lose rewards in case of poor performance, which encourages efficient work in the network.": {
-    "t": "Apostar por los nodos: los operadores de los nodos están muy motivados para cumplir sus funciones. Pueden apostar sus nodos, ganar recompensas en bloque o perderlas en caso de mal rendimiento, lo que fomenta el trabajo eficiente en la red.",
-    "src": "trp-machine"
+    "t": "Staking de nodos: los operadores de los nodos están muy motivados para cumplir sus funciones. Pueden hacer staking de sus nodos, ganar recompensas por bloque o perderlas en caso de mal rendimiento, lo que fomenta el trabajo eficiente en la red.",
+    "src": "machine"
   },
   "Nodes": {
     "t": "Nodos",
@@ -1380,8 +1380,8 @@
     "src": "machine"
   },
   "Simple Staking helps you stake your xx coins and redeem your rewards with only a handful of clicks while ensuring you retain control and custody of your coins at all times.": {
-    "t": "Simple Staking le ayuda a apostar sus xx coin y a canjear sus recompensas con sólo un puñado de clics, al tiempo que le garantiza que mantiene el control y la custodia de sus monedas en todo momento.",
-    "src": "trp-machine"
+    "t": "Simple Staking le ayuda a hacer staking de sus xx coins y a canjear sus recompensas con sólo un puñado de clics, al tiempo que le garantiza que mantiene el control y la custodia de sus monedas en todo momento.",
+    "src": "machine"
   },
   "Since the early days of Bitcoin, many projects have attempted to develop decentralized platforms capable of providing global-scale payments systems. However, these networks are burdened by hefty fees, slow payment confirmation times, high energy consumption, and outdated cryptography. This has slowed user adoption and prevented decentralized networks from achieving global scale.": {
     "t": "Desde los primeros días de Bitcoin, muchos proyectos han intentado desarrollar plataformas descentralizadas capaces de proporcionar sistemas de pago a escala mundial. Sin embargo, estas redes se ven lastradas por las elevadas comisiones, la lentitud en la confirmación de los pagos, el elevado consumo de energía y una criptografía obsoleta. Esto ha frenado la adopción por parte de los usuarios y ha impedido que las redes descentralizadas alcancen una escala global.",
@@ -1700,8 +1700,8 @@
     "src": "trp-machine"
   },
   "Use the official web-based wallet app to create quantum-ready wallets, stake your xx coins, and vote on network issues.": {
-    "t": "Utilice la aplicación oficial de monederos basada en la web para crear monederos preparados para el quantum, apostar sus xx coin y votar sobre cuestiones de la red.",
-    "src": "trp-machine"
+    "t": "Utilice la aplicación web oficial de monederos para crear monederos preparados para la computación cuántica, hacer staking de sus xx coins y votar sobre cuestiones de la red.",
+    "src": "machine"
   },
   "Visit the Technical Forum": {
     "t": "Visite el foro técnico",

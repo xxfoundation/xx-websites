@@ -824,8 +824,8 @@
     "src": "trp-machine"
   },
   "Navigate through the block explorer to learn more about xx network blockchain and to inspect on-chain data, such as transfers, votes and staking activity.": {
-    "t": "通过区块探索器导航，了解更多关于xx network区块链的信息，并检查链上数据，如转账、投票和押注活动。",
-    "src": "trp-machine"
+    "t": "通过区块浏览器了解更多关于 xx network 区块链的信息，并检查链上数据，如转账、投票和质押活动。",
+    "src": "machine"
   },
   "New xx explorer": {
     "t": "全新 xx explorer",
@@ -1144,8 +1144,8 @@
     "src": "machine"
   },
   "The old explorer is sticking around to become the xx network wallet, and is still the tool for xx coin transfers and governance, staking, nominating, and validating transactions.": {
-    "t": "旧的探索者坚持成为xx network钱包，并且仍然是xx coin转账和治理、押注、提名和验证交易的工具。",
-    "src": "trp-machine"
+    "t": "旧版浏览器将继续保留并成为 xx network 钱包，它仍然是进行 xx coin 转账以及治理、质押、提名和验证交易的工具。",
+    "src": "machine"
   },
   "The partnership among the xx Foundation, Bulldog as the project lead and BitFashioned as the 3rd party developer, underscores the collaborative spirit that defines the xx network. This synergy is not just about technological development but also a testament to the Foundation’s commitment to nurturing and supporting talent within the blockchain community.": {
     "t": "xx Foundation、作为项目负责人的 Bulldog 以及作为第3方开发者的 BitFashioned 之间的合作，彰显了 xx network 所秉持的协作精神。这种协同不仅关乎技术开发，也印证了基金会培养和支持区块链社区人才的承诺。",

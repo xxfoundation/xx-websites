@@ -260,11 +260,11 @@
     "src": "machine"
   },
   "<1><2>Run an active node</2></1>: xx coin holders can become an xx network node operator and earn xx coins in exchange for helping secure the network. Prospective validators must stake a minimum of 1,000 xx coins and attract nominations and stakes from the community to be elected. Once elected, every validator is equal, meaning their xx coin staking rewards are not proportional to the validator’s stake, but rather determined by a point-based system that measures each validator’s relative blockchain performance (uptime, block production, etc.). Today, it takes over 100k xx in nominations to become a node on the xx network blockchain.": {
-    "t": "<1><2>Запустите активный узел</2></1>: держатели xx coin могут стать операторами узлов xx network и получать xx coin за помощь в обеспечении безопасности сети. Кандидаты в валидаторы должны внести в стейк не менее 1 000 xx coin и привлечь номинации и ставки сообщества, чтобы быть избранными. После избрания все валидаторы равны: их вознаграждения за стейкинг в xx coin не пропорциональны стейку валидатора, а определяются балльной системой, которая оценивает относительную эффективность каждого валидатора в блокчейне (время безотказной работы, производство блоков и т. д.). Сегодня, чтобы стать узлом в блокчейне xx network, требуется более 100 тыс. xx в номинациях.",
+    "t": "<1><2>Запустите активный узел</2></1>: держатели xx coin могут стать операторами узлов xx network и получать xx coin за помощь в обеспечении безопасности сети. Кандидаты в валидаторы должны внести в стейк не менее 1 000 xx coin и привлечь номинации и стейк от сообщества, чтобы быть избранными. После избрания все валидаторы равны: их вознаграждения за стейкинг в xx coin не пропорциональны стейку валидатора, а определяются балльной системой, которая оценивает относительную эффективность каждого валидатора в блокчейне (время безотказной работы, производство блоков и т. д.). Сегодня, чтобы стать узлом в блокчейне xx network, требуется более 100 тыс. xx в номинациях.",
     "src": "machine"
   },
   "<1><2>Run an active node</2></1>: xx coin holders can become an xx network node operator and earn xx coins in exchange for helping secure the network. Prospective validators must stake xx coins and attract nominations and stakes from the community to be elected. Once elected, every validator is equal, meaning their xx coin staking rewards are not proportional to the validator’s stake, but rather determined by a point-based system that measures each validator’s relative blockchain performance (uptime, block production, etc.). Today, it takes over 100k xx in nominations to become a node on the xx network blockchain.": {
-    "t": "<1><2>Запустите активный узел</2></1>: держатели xx coin могут стать операторами узлов xx network и получать xx coin за помощь в обеспечении безопасности сети. Кандидаты в валидаторы должны внести xx coin в стейк и привлечь номинации и ставки сообщества, чтобы быть избранными. После избрания все валидаторы равны: их вознаграждения за стейкинг в xx coin не пропорциональны стейку валидатора, а определяются балльной системой, которая оценивает относительную эффективность каждого валидатора в блокчейне (время безотказной работы, производство блоков и т. д.). Сегодня, чтобы стать узлом в блокчейне xx network, требуется более 100 тыс. xx в номинациях.",
+    "t": "<1><2>Запустите активный узел</2></1>: держатели xx coin могут стать операторами узлов xx network и получать xx coin за помощь в обеспечении безопасности сети. Кандидаты в валидаторы должны внести xx coin в стейк и привлечь номинации и стейк от сообщества, чтобы быть избранными. После избрания все валидаторы равны: их вознаграждения за стейкинг в xx coin не пропорциональны стейку валидатора, а определяются балльной системой, которая оценивает относительную эффективность каждого валидатора в блокчейне (время безотказной работы, производство блоков и т. д.). Сегодня, чтобы стать узлом в блокчейне xx network, требуется более 100 тыс. xx в номинациях.",
     "src": "machine"
   },
   "<1>Become a Node Runner</1><2>Develop on xx network</2>": {
@@ -760,8 +760,8 @@
     "src": "trp-machine"
   },
   "Explorer to learn more about xx network blockchain and to inspect on-chain data, such as transfers, votes and staking activity.": {
-    "t": "Explorer, чтобы узнать больше о блокчейне xx network и просмотреть данные на цепочке, такие как переводы, голосования и ставочная активность.",
-    "src": "trp-machine"
+    "t": "Обозреватель блоков, чтобы узнать больше о блокчейне xx network и просмотреть ончейн-данные, такие как переводы, голосования и активность стейкинга.",
+    "src": "machine"
   },
   "FAQ": {
     "t": "Часто задаваемые вопросы",
@@ -1104,8 +1104,8 @@
     "src": "trp-machine"
   },
   "More specifically, the xx network will use nominated staking to incentivize all coin holders to participate in node selection, operation, bonding, and governance. There are four main ways to contribute to the xx network and start earning xx coins:": {
-    "t": "Более конкретно, xx network будет использовать номинированные ставки для стимулирования всех держателей монет к участию в выборе узлов, их эксплуатации, связывании и управлении. Существует четыре основных способа внести свой вклад в xx network и начать зарабатывать xx coin:",
-    "src": "trp-machine"
+    "t": "Более конкретно, xx network будет использовать номинированный стейкинг, чтобы стимулировать всех держателей монет участвовать в выборе узлов, их эксплуатации, блокировке средств (бондинге) и управлении. Существует четыре основных способа внести свой вклад в xx network и начать зарабатывать xx coin:",
+    "src": "machine"
   },
   "National-lab-level cryptography secures the network and consensus against emerging quantum computing.": {
     "t": "Криптография национального лабораторного уровня защищает сеть и консенсус от новых квантовых вычислений.",
@@ -1152,8 +1152,8 @@
     "src": "trp-machine"
   },
   "Node staking: node operators are highly motivated to fulfill their roles. They can stake their nodes, earn block rewards, or lose rewards in case of poor performance, which encourages efficient work in the network.": {
-    "t": "Ставки на узлы: операторы узлов высоко мотивированы на выполнение своих функций. Они могут делать ставки на свои узлы, зарабатывать вознаграждение за блок или терять вознаграждение в случае плохой работы, что стимулирует эффективную работу в сети.",
-    "src": "trp-machine"
+    "t": "Стейкинг узлов: операторы узлов высоко мотивированы выполнять свои функции. Они могут размещать стейк на своих узлах, получать вознаграждение за блоки или терять вознаграждение в случае плохой работы, что стимулирует эффективную работу сети.",
+    "src": "machine"
   },
   "Nodes": {
     "t": "Узлы",
@@ -1380,8 +1380,8 @@
     "src": "machine"
   },
   "Simple Staking helps you stake your xx coins and redeem your rewards with only a handful of clicks while ensuring you retain control and custody of your coins at all times.": {
-    "t": "Simple Staking поможет вам делать ставки на xx coin и получать вознаграждения всего за несколько кликов, гарантируя при этом постоянный контроль и хранение ваших монет.",
-    "src": "trp-machine"
+    "t": "Simple Staking поможет вам вносить xx coin в стейк и получать вознаграждения всего за несколько кликов, при этом контроль над монетами и их хранение всегда остаются за вами.",
+    "src": "machine"
   },
   "Since the early days of Bitcoin, many projects have attempted to develop decentralized platforms capable of providing global-scale payments systems. However, these networks are burdened by hefty fees, slow payment confirmation times, high energy consumption, and outdated cryptography. This has slowed user adoption and prevented decentralized networks from achieving global scale.": {
     "t": "С первых дней существования биткойна многие проекты пытались разработать децентрализованные платформы, способные обеспечить платежные системы глобального масштаба. Однако эти сети отягощены высокими комиссиями, медленным временем подтверждения платежей, высоким энергопотреблением и устаревшей криптографией. Это замедлило принятие пользователями и не позволило децентрализованным сетям достичь глобального масштаба.",
@@ -1700,16 +1700,16 @@
     "src": "trp-machine"
   },
   "Use the official web-based wallet app to create quantum-ready wallets, stake your xx coins, and vote on network issues.": {
-    "t": "Используйте официальное веб-приложение для создания квантовых кошельков, делайте ставки на свои xx coin и голосуйте по вопросам сети.",
-    "src": "trp-machine"
+    "t": "Используйте официальное веб-приложение кошелька, чтобы создавать квантово-устойчивые кошельки, вносить свои xx coin в стейк и голосовать по вопросам сети.",
+    "src": "machine"
   },
   "Visit the Technical Forum": {
     "t": "Посетите технический форум",
     "src": "trp-machine"
   },
   "Visit the cMixx dashboard to see nodes processing messages in real time while checking statistics on their performance, uptime, and network throughput.": {
-    "t": "Посетите приборную панель cMixx, чтобы увидеть узлы, обрабатывающие сообщения в режиме реального времени, и проверить статистику их производительности, времени работы и пропускной способности сети.",
-    "src": "trp-machine"
+    "t": "Посетите панель мониторинга cMixx, чтобы увидеть узлы, обрабатывающие сообщения в режиме реального времени, и проверить статистику их производительности, времени безотказной работы и пропускной способности сети.",
+    "src": "machine"
   },
   "Visit the xx Hub for all of the xx network <1>exchanges</1>, <2>mobile wallets</2>, <3>partners</3> and <4>more</4>!": {
     "t": "Посетите xx Hub, где собраны все <1>биржи</1>, <2>мобильные кошельки</2>, <3>партнеры</3> xx network и <4>многое другое</4>!",
