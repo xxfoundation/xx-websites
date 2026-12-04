@@ -21,6 +21,8 @@ const isFileLike = (path: string) => /\.[A-Za-z0-9]{2,5}$/.test(path);
 export function normalizePath(p: string): string {
   let path = p.split(/[?#]/)[0].trim();
   if (!path.startsWith('/')) path = `/${path}`;
+  // "/xxcMixwhitepaper.pdf/" names a file: a folder called x.pdf is not served as a page by static file servers.
+  if (/\.[A-Za-z0-9]{2,5}\/$/.test(path)) path = path.slice(0, -1);
   if (!isFileLike(path) && !path.endsWith('/')) path = `${path}/`;
   return path.replace(/\/{2,}/g, '/');
 }

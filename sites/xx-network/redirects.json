@@ -44,8 +44,9 @@
     "to": "/nodes/"
   },
   {
-    "from": "/xxcMixwhitepaper.pdf/",
-    "to": "/wp-content/uploads/2021/10/xxcMixwhitepaper.pdf"
+    "from": "/xxcMixwhitepaper.pdf",
+    "to": "/wp-content/uploads/2021/10/xxcMixwhitepaper.pdf",
+    "note": "copy"
   },
   {
     "from": "/whitepaper/",

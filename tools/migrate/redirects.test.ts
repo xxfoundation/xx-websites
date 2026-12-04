@@ -1,4 +1,4 @@
-import { buildRedirects, droppedLanguageForwards, fileCopies, languageForwards, mergeStage1, oldSlugAliases, postAliases, publicPath, stage1LanguageForwards } from './redirects.ts';
+import { buildRedirects, normalizePath, droppedLanguageForwards, fileCopies, languageForwards, mergeStage1, oldSlugAliases, postAliases, publicPath, stage1LanguageForwards } from './redirects.ts';
 
 const r = (from: string, to: string) => ({ url: from, action_data: to, status: 'enabled', regex: '0', last_count: '10', last_access: '2025-06-01 00:00:00' });
 
@@ -138,4 +138,13 @@ test('a used rule that lands on nothing is reported, not dropped silently', () =
   const dropped: string[] = [];
   buildRedirects([r('/old/', '/gone/')], [], new Set(['/']), 'xxn', (from, to) => dropped.push(`${from} → ${to}`));
   expect(dropped).toEqual(['/old/ → /gone/']);
+});
+
+test('an old file address written with a trailing slash is the file it names', () => {
+  expect(normalizePath('/xxcMixwhitepaper.pdf/')).toBe('/xxcMixwhitepaper.pdf');
+  expect(normalizePath('/whitepapers/')).toBe('/whitepapers/');
+  expect(normalizePath('/v2.0/')).toBe('/v2.0/');
+  expect(fileCopies([{ from: normalizePath('/xxcMixwhitepaper.pdf/'), to: '/wp-content/uploads/2021/10/xxcMixwhitepaper.pdf' }])).toEqual([
+    { from: '/xxcMixwhitepaper.pdf', to: '/wp-content/uploads/2021/10/xxcMixwhitepaper.pdf' },
+  ]);
 });
