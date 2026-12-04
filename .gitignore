@@ -9,3 +9,4 @@ wp-config.php
 .env*
 .superpowers/
 .DS_Store
+.check/

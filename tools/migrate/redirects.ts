@@ -97,7 +97,7 @@ export function currentPaths(site: SiteId): string[] {
   return readInventory(site).filter((i) => i.inSitemap).map((i) => i.path);
 }
 
-function blogPaths(site: SiteId): string[] {
+export function blogPaths(site: SiteId): string[] {
   const dir = join(REPO_ROOT, SITES[site].dir, 'src/content/blog');
   if (!existsSync(dir)) return [];
   return readdirSync(dir)
