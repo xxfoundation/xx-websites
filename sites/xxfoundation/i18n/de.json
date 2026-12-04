@@ -940,7 +940,7 @@
     "src": "machine"
   },
   "Privategrity Terms of Use 1/12/22": {
-    "t": "Privategrity-Nutzungsbedingungen vom 12.1.22",
+    "t": "Privategrity-Nutzungsbedingungen 1/12/22",
     "src": "machine"
   },
   "Project Commencement and Ambitious Goals": {
@@ -1270,6 +1270,10 @@
   "This program has been released to support continued work to make blockchain technology faster, more secure, more reliable and more private.": {
     "t": "Dieses Programm wurde veröffentlicht, um die weitere Arbeit daran zu unterstützen, die Blockchain-Technologie schneller, sicherer, zuverlässiger und privater zu machen.",
     "src": "trp-machine"
+  },
+  "This translation is provided for convenience only. If it differs from the <1>English version</1>, the English version governs.": {
+    "t": "Diese Übersetzung dient nur der Orientierung. Weicht sie von der <1>englischen Fassung</1> ab, ist die englische Fassung maßgeblich.",
+    "src": "machine"
   },
   "To submit a grant application either fill out the google form, or email your completed custom application to <1>support@xx.network</1>": {
     "t": "Um einen Förderantrag einzureichen, füll entweder das Google-Formular aus oder schick deinen ausgefüllten individuellen Antrag per E-Mail an <1>support@xx.network</1>",

@@ -18,4 +18,6 @@ export interface SiteConfig {
   menus: { header: MenuItem[]; footer: MenuItem[] };
   /** The old footer template's content (legal disclaimer, links). */
   footer: Block[];
+  /** Legal pages: their translated copies say the English version governs. */
+  legal?: string[];
 }

@@ -1271,6 +1271,10 @@
     "t": "Эта программа была выпущена для поддержки продолжающейся работы по созданию более быстрой, более безопасной, более надежной и более приватной технологии блокчейн.",
     "src": "trp-machine"
   },
+  "This translation is provided for convenience only. If it differs from the <1>English version</1>, the English version governs.": {
+    "t": "Этот перевод предоставлен исключительно для удобства. В случае расхождений с <1>английской версией</1> преимущественную силу имеет английская версия.",
+    "src": "machine"
+  },
   "To submit a grant application either fill out the google form, or email your completed custom application to <1>support@xx.network</1>": {
     "t": "Чтобы подать заявку на грант, заполните Google-форму или отправьте заполненную заявку в свободной форме на <1>support@xx.network</1>",
     "src": "machine"

@@ -1271,6 +1271,10 @@
     "t": "Bu program, blok zinciri teknolojisini daha hızlı, daha güvenli, daha güvenilir ve daha özel hale getirmek için devam eden çalışmaları desteklemek amacıyla yayınlanmıştır.",
     "src": "trp-machine"
   },
+  "This translation is provided for convenience only. If it differs from the <1>English version</1>, the English version governs.": {
+    "t": "Bu çeviri yalnızca kolaylık sağlamak amacıyla sunulmaktadır. <1>İngilizce sürüm</1> ile farklılık olması durumunda İngilizce sürüm geçerlidir.",
+    "src": "machine"
+  },
   "To submit a grant application either fill out the google form, or email your completed custom application to <1>support@xx.network</1>": {
     "t": "Hibe başvurusunda bulunmak için Google Formu doldurun veya tamamladığınız özel başvurunuzu <1>support@xx.network</1> adresine e-postayla gönderin",
     "src": "machine"

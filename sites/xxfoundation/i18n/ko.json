@@ -1271,6 +1271,10 @@
     "t": "이 프로그램은 블록체인 기술을 더 빠르고, 더 안전하고, 더 신뢰할 수 있으며, 더 사적으로 만들기 위한 지속적인 작업을 지원하기 위해 마련되었습니다.",
     "src": "machine"
   },
+  "This translation is provided for convenience only. If it differs from the <1>English version</1>, the English version governs.": {
+    "t": "이 번역은 편의를 위해 제공되는 것입니다. <1>영어 원문</1>과 내용이 다를 경우 영어 원문이 우선합니다.",
+    "src": "machine"
+  },
   "To submit a grant application either fill out the google form, or email your completed custom application to <1>support@xx.network</1>": {
     "t": "지원금 신청서를 제출하려면 Google 양식을 작성하거나, 작성을 마친 자체 신청서를 <1>support@xx.network</1>로 이메일로 보내 주십시오",
     "src": "machine"

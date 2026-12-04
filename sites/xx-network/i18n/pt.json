@@ -419,10 +419,6 @@
     "t": "E não deixe de conferir os <1>subsídios para dApps de privacidade</1> da xx Foundation para saber um pouco mais sobre como você pode ajudar a construir a plataforma do xx network!",
     "src": "machine"
   },
-  "Android Source Code": {
-    "t": "Código-fonte para Android",
-    "src": "machine"
-  },
   "Anyone who has seen a police procedural or spy dramas knows the scenario: a suspect is tracked down not by the content of their messages, but by their phone activity and contacts. The information about who they called or communicated with, when they did it, and how often—that’s all metadata. What many people don’t realize is that this type of data is often much easier to access and analyze than the content of the communication itself.": {
     "t": "Qualquer pessoa que tenha assistido a um procedimento policial ou a um drama de espionagem conhece o cenário: um suspeito é rastreado não pelo conteúdo de suas mensagens, mas pela atividade e pelos contatos do telefone. As informações sobre para quem ele ligou ou com quem se comunicou, quando o fez e com que frequência - tudo isso são metadados. O que muitas pessoas não percebem é que esse tipo de dados geralmente é muito mais fácil de acessar e analisar do que o conteúdo da comunicação em si.",
     "src": "trp-machine"
@@ -1687,6 +1683,10 @@
     "t": "Essa abordagem proativa contrasta com outras cadeias de blocos que podem precisar implementar atualizações disruptivas quando as ameaças quânticas se tornam mais imediatas.",
     "src": "trp-machine"
   },
+  "This translation is provided for convenience only. If it differs from the <1>English version</1>, the English version governs.": {
+    "t": "Esta tradução é fornecida apenas para sua conveniência. Se houver diferenças em relação à <1>versão em inglês</1>, prevalece a versão em inglês.",
+    "src": "machine"
+  },
   "This “mixing” obscures the metadata associated with user activity, creating a privacy-protecting communication system. Metadata is the​ who​,what​, ​when​, ​where​, and ​how​ details associated with any message or activity.": {
     "t": "Essa \"mistura\" obscurece os metadados associados à atividade do usuário, criando um sistema de comunicação que protege a privacidade. Metadados são os detalhes de quem, o quê, quando, onde e como associados a qualquer mensagem ou atividade.",
     "src": "trp-machine"
@@ -2023,10 +2023,6 @@
     "t": "O cMixx é o protocolo avançado de privacidade do xx network, projetado para eliminar a exposição de metadados nas interações on-line entre pessoas, blockchains e empresas. Os remetentes acessam os gateways e enviam seus dados. Os gateways então agregam os dados em conjuntos de anonimato. A rede encaminha esses conjuntos de anonimato por uma equipe de nós selecionada aleatoriamente na rede descentralizada. O primeiro nó criptografa cada dado usando criptografia resistente à computação quântica e, ao mesmo tempo, altera a ordem do conjunto. Os nós seguintes da equipe repetem esse processo. O último nó envia o conjunto de anonimato, agora com os dados criptografados, para um gateway. Os destinatários então consultam os gateways xx para obter seus dados.<1/><2/>Ao contrário dos softwares de transferência de dados e de comunicação que usam criptografia tradicional, o cMixx é resistente à computação quântica e protege seus dados até mesmo contra futuras ameaças da computação quântica.<3/><4/>O processo de \"mistura\" rompe o vínculo entre remetentes e destinatários, garantindo anonimato total e tornando impossível rastrear padrões de interação ou identificar usuários. <5>Ao contrário dos métodos de comunicação tradicionais, que expõem metadados como endereços IP e registros de data e hora, o cMixx criptografa e embaralha o tráfego de dados, impedindo efetivamente qualquer forma de rastreamento. Esse nível de privacidade é essencial para proteger dados sensíveis.</5>",
     "src": "machine"
   },
-  "iOS Source Code": {
-    "t": "Código-fonte para iOS",
-    "src": "machine"
-  },
   "xx Coins Secure The Network.": {
     "t": "As xx Coins protegem a rede.",
     "src": "machine"
@@ -2040,7 +2036,7 @@
     "src": "machine"
   },
   "xx Foundation Terms of Use 6/10/2022": {
-    "t": "Termos de Uso da xx Foundation 10/6/2022",
+    "t": "Termos de Uso da xx Foundation 6/10/2022",
     "src": "machine"
   },
   "xx Foundation is focusing on supporting the venues that deliver the most value, while reducing redundant infrastructure that adds cost and complexity.": {

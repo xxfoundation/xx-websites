@@ -419,10 +419,6 @@
     "t": "Und vergiss nicht, dir die <1>Förderungen für Datenschutz-dApps</1> der xx Foundation anzusehen, um ein bisschen mehr darüber zu erfahren, wie du beim Ausbau der Plattform des xx network mithelfen kannst!",
     "src": "machine"
   },
-  "Android Source Code": {
-    "t": "Android-Quellcode",
-    "src": "machine"
-  },
   "Anyone who has seen a police procedural or spy dramas knows the scenario: a suspect is tracked down not by the content of their messages, but by their phone activity and contacts. The information about who they called or communicated with, when they did it, and how often—that’s all metadata. What many people don’t realize is that this type of data is often much easier to access and analyze than the content of the communication itself.": {
     "t": "Jeder, der schon einmal eine Polizeiserie oder einen Spionagefilm gesehen hat, kennt das Szenario: Ein Verdächtiger wird nicht durch den Inhalt seiner Nachrichten aufgespürt, sondern durch seine Telefonaktivitäten und Kontakte. Die Informationen darüber, mit wem sie telefoniert oder kommuniziert haben, wann und wie oft - das sind alles Metadaten. Was viele Menschen nicht wissen, ist, dass diese Art von Daten oft viel leichter zugänglich und analysierbar sind als der Inhalt der Kommunikation selbst.",
     "src": "trp-machine"
@@ -1687,6 +1683,10 @@
     "t": "Dieser proaktive Ansatz steht im Gegensatz zu anderen Blockchains, die möglicherweise disruptive Upgrades implementieren müssen, wenn Quantenbedrohungen unmittelbarer werden.",
     "src": "trp-machine"
   },
+  "This translation is provided for convenience only. If it differs from the <1>English version</1>, the English version governs.": {
+    "t": "Diese Übersetzung dient nur der Orientierung. Weicht sie von der <1>englischen Fassung</1> ab, ist die englische Fassung maßgeblich.",
+    "src": "machine"
+  },
   "This “mixing” obscures the metadata associated with user activity, creating a privacy-protecting communication system. Metadata is the​ who​,what​, ​when​, ​where​, and ​how​ details associated with any message or activity.": {
     "t": "Durch diese \"Vermischung\" werden die Metadaten, die mit den Nutzeraktivitäten verbunden sind, ausgeblendet und ein Kommunikationssystem geschaffen, das die Privatsphäre schützt. Metadaten sind die Angaben zum Wer, Was, Wann, Wo und Wie, die mit einer Nachricht oder Aktivität verbunden sind.",
     "src": "trp-machine"
@@ -2021,10 +2021,6 @@
   },
   "cMixx is the xx network’s advanced privacy protocol designed to eliminate metadata exposure in online interactions among people, chains, and businesses. Senders query gateways sending their data. Gateways then aggregate the data in anonymity sets. The network routes the data in anonymity sets through a randomly selected team of nodes from the decentralized network. The first node encrypts each piece of data using quantum resistant cryptography while also changing the order of the set. Successive team nodes repeat this process. The last node sends the anonymity set of, now encrypted data, out to a gateway. Recipients then query xx gateways to retrieve their data.<1/><2/>Unlike existing data transfer and communication software using legacy cryptography, cMixx is quantum-resistant, safeguarding your data even against future quantum computing threats.<3/><4/>The \"mixing\" process breaks the link between senders and recipients, guaranteeing total anonymity and making it impossible to track interaction patterns or identify users. <5>Unlike traditional communication methods that expose metadata such as IP addresses and timestamps, cMixx encrypts and randomizes data traffic, effectively preventing any form of tracing. This level of privacy is crucial for securing sensitive data.</5>": {
     "t": "cMixx ist das fortschrittliche Datenschutzprotokoll des xx network, das die Preisgabe von Metadaten bei Online-Interaktionen zwischen Menschen, Chains und Unternehmen verhindert. Sender fragen Gateways ab und senden ihre Daten. Die Gateways fassen die Daten dann in Anonymitätssets zusammen. Das Netzwerk leitet die Daten in Anonymitätssets durch ein zufällig ausgewähltes Team von Nodes aus dem dezentralen Netzwerk. Der erste Node verschlüsselt jedes Datenelement mit quantenresistenter Kryptografie und ändert zugleich die Reihenfolge innerhalb des Sets. Die nachfolgenden Nodes des Teams wiederholen diesen Vorgang. Der letzte Node sendet das Anonymitätsset mit den nun verschlüsselten Daten an ein Gateway. Die Empfänger fragen dann xx Gateways ab, um ihre Daten abzurufen.<1/><2/>Im Gegensatz zu bestehender Datenübertragungs- und Kommunikationssoftware mit herkömmlicher Kryptografie ist cMixx quantenresistent und schützt deine Daten selbst vor künftigen Bedrohungen durch Quantencomputer.<3/><4/>Der „Mixing“-Prozess trennt die Verbindung zwischen Sendern und Empfängern, garantiert vollständige Anonymität und macht es unmöglich, Interaktionsmuster nachzuverfolgen oder Nutzer zu identifizieren. <5>Anders als herkömmliche Kommunikationsmethoden, die Metadaten wie IP-Adressen und Zeitstempel preisgeben, verschlüsselt und randomisiert cMixx den Datenverkehr und verhindert so wirksam jede Form der Rückverfolgung. Dieses Maß an Privatsphäre ist entscheidend für den Schutz sensibler Daten.</5>",
-    "src": "machine"
-  },
-  "iOS Source Code": {
-    "t": "iOS-Quellcode",
     "src": "machine"
   },
   "xx Coins Secure The Network.": {

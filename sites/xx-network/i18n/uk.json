@@ -419,10 +419,6 @@
     "t": "І не забудьте ознайомитися з <1>грантами на dApps для конфіденційності</1> від xx Foundation, щоб дізнатися трохи більше про те, як ви можете допомогти розбудувати платформу xx network!",
     "src": "machine"
   },
-  "Android Source Code": {
-    "t": "Вихідний код для Android",
-    "src": "machine"
-  },
   "Anyone who has seen a police procedural or spy dramas knows the scenario: a suspect is tracked down not by the content of their messages, but by their phone activity and contacts. The information about who they called or communicated with, when they did it, and how often—that’s all metadata. What many people don’t realize is that this type of data is often much easier to access and analyze than the content of the communication itself.": {
     "t": "Кожен, хто бачив поліцейські процесуальні чи шпигунські серіали, знає сценарій: підозрюваного вистежують не за змістом його повідомлень, а за його телефонною активністю та контактами. Інформація про те, кому він дзвонив або з ким спілкувався, коли і як часто - все це метадані. Багато хто не усвідомлює, що цей тип даних часто набагато легше отримати та проаналізувати, ніж зміст самого спілкування.",
     "src": "trp-machine"
@@ -1687,6 +1683,10 @@
     "t": "Цей проактивний підхід контрастує з іншими блокчейнами, яким, можливо, доведеться впроваджувати руйнівні оновлення, коли квантові загрози стають більш нагальними.",
     "src": "trp-machine"
   },
+  "This translation is provided for convenience only. If it differs from the <1>English version</1>, the English version governs.": {
+    "t": "Цей переклад надано лише для зручності. У разі розбіжностей з <1>англійською версією</1> переважну силу має англійська версія.",
+    "src": "machine"
+  },
   "This “mixing” obscures the metadata associated with user activity, creating a privacy-protecting communication system. Metadata is the​ who​,what​, ​when​, ​where​, and ​how​ details associated with any message or activity.": {
     "t": "Таке \"змішування\" приховує метадані, пов'язані з діяльністю користувача, створюючи систему комунікації, що захищає конфіденційність. Метадані - це інформація про те, хто, що, коли, де і як пов'язані з будь-яким повідомленням або дією.",
     "src": "trp-machine"
@@ -2021,10 +2021,6 @@
   },
   "cMixx is the xx network’s advanced privacy protocol designed to eliminate metadata exposure in online interactions among people, chains, and businesses. Senders query gateways sending their data. Gateways then aggregate the data in anonymity sets. The network routes the data in anonymity sets through a randomly selected team of nodes from the decentralized network. The first node encrypts each piece of data using quantum resistant cryptography while also changing the order of the set. Successive team nodes repeat this process. The last node sends the anonymity set of, now encrypted data, out to a gateway. Recipients then query xx gateways to retrieve their data.<1/><2/>Unlike existing data transfer and communication software using legacy cryptography, cMixx is quantum-resistant, safeguarding your data even against future quantum computing threats.<3/><4/>The \"mixing\" process breaks the link between senders and recipients, guaranteeing total anonymity and making it impossible to track interaction patterns or identify users. <5>Unlike traditional communication methods that expose metadata such as IP addresses and timestamps, cMixx encrypts and randomizes data traffic, effectively preventing any form of tracing. This level of privacy is crucial for securing sensitive data.</5>": {
     "t": "cMixx — це вдосконалений протокол конфіденційності xx network, створений для того, щоб усунути розкриття метаданих під час онлайн-взаємодії між людьми, блокчейнами та компаніями. Відправники звертаються до шлюзів і надсилають свої дані. Потім шлюзи об’єднують дані в набори анонімності. Мережа спрямовує ці набори через випадково обрану команду вузлів децентралізованої мережі. Перший вузол шифрує кожен фрагмент даних за допомогою квантово-стійкої криптографії й водночас змінює порядок елементів у наборі. Наступні вузли команди повторюють цей процес. Останній вузол надсилає набір анонімності з уже зашифрованими даними до шлюзу. Після цього одержувачі звертаються до шлюзів xx, щоб отримати свої дані.<1/><2/>На відміну від наявного програмного забезпечення для передачі даних і зв’язку, що використовує застарілу криптографію, cMixx є квантово-стійким і захищає ваші дані навіть від майбутніх загроз з боку квантових обчислень.<3/><4/>Процес «змішування» розриває зв’язок між відправниками та одержувачами, гарантуючи повну анонімність і унеможливлюючи відстеження моделей взаємодії чи ідентифікацію користувачів. <5>На відміну від традиційних способів зв’язку, які розкривають такі метадані, як IP-адреси та часові позначки, cMixx шифрує трафік даних і впорядковує його випадковим чином, ефективно запобігаючи будь-яким формам відстеження. Такий рівень конфіденційності критично важливий для захисту чутливих даних.</5>",
-    "src": "machine"
-  },
-  "iOS Source Code": {
-    "t": "Вихідний код для iOS",
     "src": "machine"
   },
   "xx Coins Secure The Network.": {

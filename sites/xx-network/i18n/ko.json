@@ -419,10 +419,6 @@
     "t": "그리고 잊지 말고 xx Foundation의 <1>프라이버시 dApp 지원금</1>을 확인하여 xx network 플랫폼 구축에 어떻게 기여할 수 있는지 조금 더 알아보십시오!",
     "src": "machine"
   },
-  "Android Source Code": {
-    "t": "Android 소스 코드",
-    "src": "trp-machine"
-  },
   "Anyone who has seen a police procedural or spy dramas knows the scenario: a suspect is tracked down not by the content of their messages, but by their phone activity and contacts. The information about who they called or communicated with, when they did it, and how often—that’s all metadata. What many people don’t realize is that this type of data is often much easier to access and analyze than the content of the communication itself.": {
     "t": "경찰 수사물이나 첩보 드라마를 본 사람이라면 누구나 용의자가 메시지 내용이 아니라 전화 활동과 연락처를 통해 추적되는 시나리오를 알고 있을 것입니다. 누구와 통화하거나 연락을 했는지, 언제, 얼마나 자주 했는지에 대한 정보가 모두 메타데이터입니다. 많은 사람들이 인식하지 못하는 것은 이러한 유형의 데이터가 통신 내용 자체보다 훨씬 더 쉽게 액세스하고 분석할 수 있다는 것입니다.",
     "src": "trp-machine"
@@ -1687,6 +1683,10 @@
     "t": "이러한 사전 예방적 접근 방식은 양자 위협이 더 즉각적으로 발생했을 때 파괴적인 업그레이드를 구현해야 하는 다른 블록체인과 대조적입니다.",
     "src": "trp-machine"
   },
+  "This translation is provided for convenience only. If it differs from the <1>English version</1>, the English version governs.": {
+    "t": "이 번역은 편의를 위해 제공되는 것입니다. <1>영어 원문</1>과 내용이 다를 경우 영어 원문이 우선합니다.",
+    "src": "machine"
+  },
   "This “mixing” obscures the metadata associated with user activity, creating a privacy-protecting communication system. Metadata is the​ who​,what​, ​when​, ​where​, and ​how​ details associated with any message or activity.": {
     "t": "이러한 '혼합'은 사용자 활동과 관련된 메타데이터를 모호하게 만들어 프라이버시를 보호하는 커뮤니케이션 시스템을 만듭니다. 메타데이터는 메시지나 활동과 관련된 누가, 무엇을, 언제, 어디서, 어떻게 했는지에 대한 세부 정보를 말합니다.",
     "src": "trp-machine"
@@ -2022,10 +2022,6 @@
   "cMixx is the xx network’s advanced privacy protocol designed to eliminate metadata exposure in online interactions among people, chains, and businesses. Senders query gateways sending their data. Gateways then aggregate the data in anonymity sets. The network routes the data in anonymity sets through a randomly selected team of nodes from the decentralized network. The first node encrypts each piece of data using quantum resistant cryptography while also changing the order of the set. Successive team nodes repeat this process. The last node sends the anonymity set of, now encrypted data, out to a gateway. Recipients then query xx gateways to retrieve their data.<1/><2/>Unlike existing data transfer and communication software using legacy cryptography, cMixx is quantum-resistant, safeguarding your data even against future quantum computing threats.<3/><4/>The \"mixing\" process breaks the link between senders and recipients, guaranteeing total anonymity and making it impossible to track interaction patterns or identify users. <5>Unlike traditional communication methods that expose metadata such as IP addresses and timestamps, cMixx encrypts and randomizes data traffic, effectively preventing any form of tracing. This level of privacy is crucial for securing sensitive data.</5>": {
     "t": "cMixx는 사람, 체인, 기업 간의 온라인 상호작용에서 메타데이터 노출을 없애도록 설계된 xx network의 고급 프라이버시 프로토콜입니다. 발신자는 게이트웨이에 요청하여 데이터를 보냅니다. 그러면 게이트웨이는 데이터를 익명 집합으로 모읍니다. 네트워크는 익명 집합에 담긴 데이터를 탈중앙화 네트워크에서 무작위로 선정된 노드 팀을 거쳐 전달합니다. 첫 번째 노드는 양자 내성 암호를 사용하여 각 데이터를 암호화하는 동시에 집합의 순서를 바꿉니다. 이어지는 팀 노드들도 이 과정을 반복합니다. 마지막 노드는 이제 암호화된 데이터의 익명 집합을 게이트웨이로 내보냅니다. 그러면 수신자는 xx 게이트웨이에 요청하여 자신의 데이터를 가져옵니다.<1/><2/>기존 암호를 사용하는 기존의 데이터 전송 및 통신 소프트웨어와 달리 cMixx는 양자 내성을 갖추고 있어, 향후 양자 컴퓨팅 위협으로부터도 데이터를 보호합니다.<3/><4/>\"믹싱\" 과정은 발신자와 수신자 사이의 연결을 끊어 완전한 익명성을 보장하며, 상호작용 패턴을 추적하거나 사용자를 식별하는 것을 불가능하게 만듭니다. <5>IP 주소나 타임스탬프 같은 메타데이터를 노출하는 전통적인 통신 방식과 달리, cMixx는 데이터 트래픽을 암호화하고 무작위화하여 어떠한 형태의 추적도 효과적으로 차단합니다. 이러한 수준의 프라이버시는 민감한 데이터를 보호하는 데 매우 중요합니다.</5>",
     "src": "machine"
-  },
-  "iOS Source Code": {
-    "t": "iOS 소스 코드",
-    "src": "trp-machine"
   },
   "xx Coins Secure The Network.": {
     "t": "xx Coin이 네트워크를 보호합니다.",

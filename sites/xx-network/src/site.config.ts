@@ -23,4 +23,5 @@ export const site: SiteConfig = {
     footer: insertAt(menus.footer, '/whitepapers/', 1, blog),
   },
   footer: footer.blocks as Block[],
+  legal: ['/privacy-policy/', '/terms-of-use/'],
 };

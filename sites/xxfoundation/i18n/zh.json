@@ -1271,6 +1271,10 @@
     "t": "该计划的发布是为了支持继续开展工作，使区块链技术更快、更安全、更可靠、更私密。",
     "src": "trp-machine"
   },
+  "This translation is provided for convenience only. If it differs from the <1>English version</1>, the English version governs.": {
+    "t": "本译文仅为方便阅读而提供。如与<1>英文版本</1>有任何出入，以英文版本为准。",
+    "src": "machine"
+  },
   "To submit a grant application either fill out the google form, or email your completed custom application to <1>support@xx.network</1>": {
     "t": "如需提交资助申请，请填写 Google 表单，或将填写完整的自定义申请通过电子邮件发送至 <1>support@xx.network</1>。",
     "src": "machine"

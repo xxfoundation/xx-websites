@@ -5,10 +5,17 @@ import PageHeader from '../components/PageHeader.astro';
 import BaseLayout from './BaseLayout.astro';
 interface Props { site: SiteConfig; title: string; description: string; seoTitle?: string; path: string; body: string }
 const { site, title, description, seoTitle, path, body } = Astro.props;
+// Hidden on the English page; the localize step shows it on each translated copy.
+const legal = site.legal?.includes(path) ?? false;
 ---
 <BaseLayout site={site} title={seoTitle ?? title} path={path} description={description} fallbackText={excerptOf(body, 300)}>
   <PageHeader title={title} />
   <div class="mx-auto max-w-6xl px-4 py-12 sm:px-6 lg:px-8">
+    {legal && (
+      <p data-translation-note data-pagefind-ignore hidden class="mb-8 max-w-3xl rounded-md border border-slate-200 bg-slate-50 px-4 py-3 text-sm text-slate-600">
+        This translation is provided for convenience only. If it differs from the <a href={path} hreflang="en" class="font-medium text-cyan-ink underline underline-offset-2">English version</a>, the English version governs.
+      </p>
+    )}
     <div class="prose-xx" data-pagefind-body><slot /></div>
   </div>
 </BaseLayout>

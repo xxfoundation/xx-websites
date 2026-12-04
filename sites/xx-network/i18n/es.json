@@ -419,10 +419,6 @@
     "t": "¡Y no olvide consultar las <1>subvenciones para dApps de privacidad</1> de la xx Foundation para saber un poco más sobre cómo puede ayudar a desarrollar la plataforma de la xx network!",
     "src": "machine"
   },
-  "Android Source Code": {
-    "t": "Código fuente de Android",
-    "src": "machine"
-  },
   "Anyone who has seen a police procedural or spy dramas knows the scenario: a suspect is tracked down not by the content of their messages, but by their phone activity and contacts. The information about who they called or communicated with, when they did it, and how often—that’s all metadata. What many people don’t realize is that this type of data is often much easier to access and analyze than the content of the communication itself.": {
     "t": "Cualquiera que haya visto una serie policíaca o de espionaje conoce el escenario: se sigue la pista de un sospechoso no por el contenido de sus mensajes, sino por su actividad telefónica y sus contactos. La información sobre a quién llamó o con quién se comunicó, cuándo lo hizo y con qué frecuencia... todo eso son metadatos. Lo que mucha gente no sabe es que a menudo es mucho más fácil acceder a este tipo de datos y analizarlos que el contenido de la propia comunicación.",
     "src": "trp-machine"
@@ -1687,6 +1683,10 @@
     "t": "Este enfoque proactivo contrasta con otras blockchains que pueden necesitar implementar actualizaciones disruptivas cuando las amenazas cuánticas se vuelven más inmediatas.",
     "src": "trp-machine"
   },
+  "This translation is provided for convenience only. If it differs from the <1>English version</1>, the English version governs.": {
+    "t": "Esta traducción se ofrece únicamente para su comodidad. Si difiere de la <1>versión en inglés</1>, prevalece la versión en inglés.",
+    "src": "machine"
+  },
   "This “mixing” obscures the metadata associated with user activity, creating a privacy-protecting communication system. Metadata is the​ who​,what​, ​when​, ​where​, and ​how​ details associated with any message or activity.": {
     "t": "Esta \"mezcla\" oculta los metadatos asociados a la actividad del usuario, creando un sistema de comunicación que protege la privacidad. Los metadatos son los detalles de quién, qué, cuándo, dónde y cómo asociados a cualquier mensaje o actividad.",
     "src": "trp-machine"
@@ -2023,10 +2023,6 @@
     "t": "cMixx es el protocolo de privacidad avanzado de la xx network, diseñado para eliminar la exposición de metadatos en las interacciones en línea entre personas, cadenas y empresas. Los remitentes se dirigen a los gateways para enviar sus datos. A continuación, los gateways agrupan los datos en conjuntos de anonimato. La red encamina los datos de los conjuntos de anonimato a través de un equipo de nodos seleccionado al azar dentro de la red descentralizada. El primer nodo cifra cada dato mediante criptografía resistente a la computación cuántica y, al mismo tiempo, cambia el orden del conjunto. Los siguientes nodos del equipo repiten este proceso. El último nodo envía el conjunto de anonimato, con los datos ya cifrados, a un gateway. A continuación, los destinatarios consultan los gateways de xx para recuperar sus datos.<1/><2/>A diferencia del software de transferencia de datos y comunicación existente, que utiliza criptografía heredada, cMixx es resistente a la computación cuántica y protege sus datos incluso frente a futuras amenazas de la computación cuántica.<3/><4/>El proceso de «mezcla» rompe el vínculo entre remitentes y destinatarios, lo que garantiza un anonimato total e imposibilita rastrear los patrones de interacción o identificar a los usuarios. <5>A diferencia de los métodos de comunicación tradicionales, que exponen metadatos como las direcciones IP y las marcas de tiempo, cMixx cifra y aleatoriza el tráfico de datos, lo que impide eficazmente cualquier forma de rastreo. Este nivel de privacidad es crucial para proteger los datos sensibles.</5>",
     "src": "machine"
   },
-  "iOS Source Code": {
-    "t": "Código fuente de iOS",
-    "src": "machine"
-  },
   "xx Coins Secure The Network.": {
     "t": "Los xx coins protegen la red.",
     "src": "machine"
@@ -2040,7 +2036,7 @@
     "src": "machine"
   },
   "xx Foundation Terms of Use 6/10/2022": {
-    "t": "Condiciones de uso de xx Foundation, 10/6/2022",
+    "t": "Condiciones de uso de xx Foundation, 6/10/2022",
     "src": "machine"
   },
   "xx Foundation is focusing on supporting the venues that deliver the most value, while reducing redundant infrastructure that adds cost and complexity.": {

@@ -85,3 +85,12 @@ test('in-page anchors, query-only and relative links stay as written', () => {
   const { html } = localizePage(page('<a href="#faq">f</a><a href="#user-content-fn-1">1</a><a href="?page=2">p</a><a href="nodes/">n</a><a href="//cdn.example/x">c</a>'), '/nodes/', ctx());
   for (const href of ['#faq', '#user-content-fn-1', '?page=2', 'nodes/', '//cdn.example/x']) expect(html).toContain(`href="${href}"`);
 });
+
+test('a note shown only in translations is revealed, and its link keeps pointing at the English page', () => {
+  const note = '<p data-translation-note data-pagefind-ignore hidden class="n">This translation is provided for convenience only. If it differs from the <a href="/terms-of-use/" hreflang="en">English version</a>, the English version governs.</p>';
+  const dict = {
+    'This translation is provided for convenience only. If it differs from the <1>English version</1>, the English version governs.': { t: 'Diese Übersetzung dient nur der Orientierung. Wenn sie von der <1>englischen Fassung</1> abweicht, gilt die englische Fassung.', src: 'machine' as const },
+  };
+  const { html } = localizePage(page(note), '/terms-of-use/', ctx({ dict }));
+  expect(html).toContain('<p data-translation-note data-pagefind-ignore class="n">Diese Übersetzung dient nur der Orientierung. Wenn sie von der <a href="/terms-of-use/" hreflang="en">englischen Fassung</a> abweicht, gilt die englische Fassung.</p>');
+});

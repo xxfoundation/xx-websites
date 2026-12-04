@@ -84,6 +84,9 @@ export function localizePage(html: string, path: string, ctx: LocalizeContext): 
   const ogLocale = attr(doc, 'meta[property="og:locale"]');
   if (ogLocale) setRawAttribute(ogLocale, 'content', locale.og);
 
+  // Notes meant only for translated copies (e.g. that the English version of a legal page governs).
+  for (const note of doc.querySelectorAll('[data-translation-note]')) removeRawAttribute(note, 'hidden');
+
   for (const a of doc.querySelectorAll('a[hreflang]')) {
     if (a.getAttribute('hreflang') === locale.lang) setRawAttribute(a, 'aria-current', 'page');
     else if (a.hasAttribute('aria-current')) removeRawAttribute(a, 'aria-current');

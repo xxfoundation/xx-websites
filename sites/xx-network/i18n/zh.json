@@ -419,10 +419,6 @@
     "t": "别忘了查看 xx Foundation 的<1>隐私 dApp 资助</1>，进一步了解您可以如何帮助建设 xx network 平台！",
     "src": "machine"
   },
-  "Android Source Code": {
-    "t": "Android 源代码",
-    "src": "machine"
-  },
   "Anyone who has seen a police procedural or spy dramas knows the scenario: a suspect is tracked down not by the content of their messages, but by their phone activity and contacts. The information about who they called or communicated with, when they did it, and how often—that’s all metadata. What many people don’t realize is that this type of data is often much easier to access and analyze than the content of the communication itself.": {
     "t": "看过警匪片或谍战剧的人都知道这样的情节：追踪嫌疑人不是通过他们的信息内容，而是通过他们的电话活动和联系人。他们与谁通话或通信、何时通话、通话频率如何，这些都是元数据。很多人没有意识到的是，这类数据往往比通信内容本身更容易获取和分析。",
     "src": "trp-machine"
@@ -1687,6 +1683,10 @@
     "t": "这种积极主动的方法与其他区块链形成了鲜明对比，后者可能需要在量子威胁变得更加紧迫时实施破坏性升级。",
     "src": "trp-machine"
   },
+  "This translation is provided for convenience only. If it differs from the <1>English version</1>, the English version governs.": {
+    "t": "本译文仅为方便阅读而提供。如与<1>英文版本</1>有任何出入，以英文版本为准。",
+    "src": "machine"
+  },
   "This “mixing” obscures the metadata associated with user activity, creating a privacy-protecting communication system. Metadata is the​ who​,what​, ​when​, ​where​, and ​how​ details associated with any message or activity.": {
     "t": "这种 \"混合 \"掩盖了与用户活动相关的元数据，从而创建了一个保护隐私的通信系统。元数据是指与任何信息或活动相关的人员、内容、时间、地点和方式等详细信息。",
     "src": "trp-machine"
@@ -2021,10 +2021,6 @@
   },
   "cMixx is the xx network’s advanced privacy protocol designed to eliminate metadata exposure in online interactions among people, chains, and businesses. Senders query gateways sending their data. Gateways then aggregate the data in anonymity sets. The network routes the data in anonymity sets through a randomly selected team of nodes from the decentralized network. The first node encrypts each piece of data using quantum resistant cryptography while also changing the order of the set. Successive team nodes repeat this process. The last node sends the anonymity set of, now encrypted data, out to a gateway. Recipients then query xx gateways to retrieve their data.<1/><2/>Unlike existing data transfer and communication software using legacy cryptography, cMixx is quantum-resistant, safeguarding your data even against future quantum computing threats.<3/><4/>The \"mixing\" process breaks the link between senders and recipients, guaranteeing total anonymity and making it impossible to track interaction patterns or identify users. <5>Unlike traditional communication methods that expose metadata such as IP addresses and timestamps, cMixx encrypts and randomizes data traffic, effectively preventing any form of tracing. This level of privacy is crucial for securing sensitive data.</5>": {
     "t": "cMixx 是 xx network 的先进隐私协议，旨在消除人、链和企业之间在线交互中的元数据暴露。发送者向网关发起查询并发送数据。网关随后将数据汇聚为匿名集。网络将匿名集中的数据路由经过从去中心化网络中随机选出的一组节点。第一个节点使用抗量子密码学对每条数据进行加密，同时打乱数据集的顺序。后续的团队节点重复这一过程。最后一个节点将已加密的匿名集发送至网关。接收者随后向 xx 网关发起查询，以获取各自的数据。<1/><2/>与使用传统密码学的现有数据传输和通信软件不同，cMixx 具备抗量子能力，即使面对未来的量子计算威胁也能保护您的数据。<3/><4/>“混合”过程切断了发送者与接收者之间的关联，保证完全匿名，使交互模式无从追踪，用户身份无从识别。<5>传统通信方式会暴露 IP 地址和时间戳等元数据，而 cMixx 对数据流量进行加密和随机化处理，能够有效防止任何形式的追踪。这种级别的隐私对于保护敏感数据至关重要。</5>",
-    "src": "machine"
-  },
-  "iOS Source Code": {
-    "t": "iOS 源代码",
     "src": "machine"
   },
   "xx Coins Secure The Network.": {

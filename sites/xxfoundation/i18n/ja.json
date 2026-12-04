@@ -1271,6 +1271,10 @@
     "t": "本プログラムは、ブロックチェーン技術をより速く、より安全に、より信頼性の高い、よりプライベートなものにするための継続的な作業を支援するためにリリースされました。",
     "src": "trp-machine"
   },
+  "This translation is provided for convenience only. If it differs from the <1>English version</1>, the English version governs.": {
+    "t": "この翻訳は便宜上提供しているものです。<1>英語版</1>と内容が異なる場合は、英語版が優先されます。",
+    "src": "machine"
+  },
   "To submit a grant application either fill out the google form, or email your completed custom application to <1>support@xx.network</1>": {
     "t": "助成金を申請するには、Googleフォームに記入するか、作成した独自形式の申請書を<1>support@xx.network</1>までメールでお送りください",
     "src": "machine"

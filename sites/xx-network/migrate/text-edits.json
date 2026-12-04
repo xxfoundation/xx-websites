@@ -202,5 +202,10 @@
     "find": " <span>https://xxcollective.io</span>",
     "replace": "",
     "why": "xxcollective.io was re-registered by an unknown party; it is not one of the foundation's sites"
+  },
+  {
+    "path": "/developers-mixnet/",
+    "remove": "[elementor-template id=",
+    "why": "the Android and iOS source code disclosures held only WordPress shortcodes for live lists of posts that no longer exist, so they showed raw code"
   }
 ]

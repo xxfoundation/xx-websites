@@ -16,4 +16,5 @@ export const site: SiteConfig = {
     footer: menus.footer,
   },
   footer: footer.blocks as Block[],
+  legal: ['/privacy-policy/', '/terms-of-use/', '/privategrity-corporation-privacy-policy/', '/privategrity-corporation-terms-of-use/'],
 };

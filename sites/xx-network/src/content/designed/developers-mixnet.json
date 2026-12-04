@@ -195,19 +195,6 @@
     {
       "kind": "text",
       "html": "<p>xx Messenger is an incredibly important contribution to the xx network ecosystem and why, despite no longer being actively developed, the source code is completely open-source and available to the public.</p>"
-    },
-    {
-      "kind": "toggle",
-      "items": [
-        {
-          "title": "Android Source Code",
-          "html": "<p>[elementor-template id=\"21635\"]</p>"
-        },
-        {
-          "title": "iOS Source Code",
-          "html": "<p>[elementor-template id=\"21638\"]</p>"
-        }
-      ]
     }
   ]
 }
