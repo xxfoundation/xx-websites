@@ -76,8 +76,8 @@
     "src": "trp-machine"
   },
   "1. Quantum-Resistant Encryption": {
-    "t": "1. Cifrado resistente a la cuántica",
-    "src": "trp-machine"
+    "t": "1. Cifrado resistente a la computación cuántica",
+    "src": "machine"
   },
   "1. your physical or electronic signature;": {
     "t": "1. su firma física o electrónica;",
@@ -196,8 +196,8 @@
     "src": "trp-machine"
   },
   "4. Proactive Rather Than Reactive": {
-    "t": "4. Más proactivo que reactivo",
-    "src": "trp-machine"
+    "t": "4. Proactivo, no reactivo",
+    "src": "machine"
   },
   "4. sufficient information to permit us to locate such material;": {
     "t": "4. información suficiente que nos permita localizar dicho material;",
@@ -420,8 +420,8 @@
     "src": "machine"
   },
   "Android Source Code": {
-    "t": "Android Código fuente",
-    "src": "trp-machine"
+    "t": "Código fuente de Android",
+    "src": "machine"
   },
   "Anyone who has seen a police procedural or spy dramas knows the scenario: a suspect is tracked down not by the content of their messages, but by their phone activity and contacts. The information about who they called or communicated with, when they did it, and how often—that’s all metadata. What many people don’t realize is that this type of data is often much easier to access and analyze than the content of the communication itself.": {
     "t": "Cualquiera que haya visto una serie policíaca o de espionaje conoce el escenario: se sigue la pista de un sospechoso no por el contenido de sus mensajes, sino por su actividad telefónica y sus contactos. La información sobre a quién llamó o con quién se comunicó, cuándo lo hizo y con qué frecuencia... todo eso son metadatos. Lo que mucha gente no sabe es que a menudo es mucho más fácil acceder a este tipo de datos y analizarlos que el contenido de la propia comunicación.",
@@ -456,8 +456,8 @@
     "src": "trp-machine"
   },
   "Authenticated Connection Client": {
-    "t": "Conexión autentificada Cliente",
-    "src": "trp-machine"
+    "t": "Cliente de conexión autenticada",
+    "src": "machine"
   },
   "Authenticated Connection Server": {
     "t": "Servidor de conexión autenticada",
@@ -480,8 +480,8 @@
     "src": "trp-human"
   },
   "Become a Node Runner": {
-    "t": "Conviértete en un corredor de nodos",
-    "src": "trp-human"
+    "t": "Conviértase en operador de nodo",
+    "src": "machine"
   },
   "Blockchain": {
     "t": "Blockchain",
@@ -492,12 +492,12 @@
     "src": "trp-machine"
   },
   "Blockchain Technology FAQ": {
-    "t": "Preguntas frecuentes sobre la tecnología Blockchain",
-    "src": "trp-machine"
+    "t": "Preguntas frecuentes sobre la tecnología blockchain",
+    "src": "machine"
   },
   "Blockchain dev": {
-    "t": "Desarrollo de la cadena de bloques",
-    "src": "trp-machine"
+    "t": "Desarrollo en blockchain",
+    "src": "machine"
   },
   "Blockchain | xx network Quantum-Resistant-Decentralized-Blockchain": {
     "t": "Blockchain | xx network: blockchain descentralizada resistente a la computación cuántica",
@@ -536,8 +536,8 @@
     "src": "trp-machine"
   },
   "Check out the xx coin.": {
-    "t": "Echa un vistazo al xx coin.",
-    "src": "trp-machine"
+    "t": "Descubra el xx coin.",
+    "src": "machine"
   },
   "Code Repositories": {
     "t": "Repositorios de código",
@@ -584,8 +584,8 @@
     "src": "trp-machine"
   },
   "Connect with others in the community": {
-    "t": "Conéctate con otros en la comunidad",
-    "src": "trp-human"
+    "t": "Conéctese con otros miembros de la comunidad",
+    "src": "machine"
   },
   "Connect with others in the community on Telegram": {
     "t": "Conecta con otros miembros de la comunidad en Telegram",
@@ -600,8 +600,8 @@
     "src": "trp-machine"
   },
   "Connection Client": {
-    "t": "Conexión Cliente",
-    "src": "trp-machine"
+    "t": "Cliente de conexión",
+    "src": "machine"
   },
   "Connection Server": {
     "t": "Servidor de conexión",
@@ -616,16 +616,16 @@
     "src": "machine"
   },
   "Constant Number of Endorsers": {
-    "t": "Número constante de apoyos",
-    "src": "trp-machine"
+    "t": "Número constante de endosantes",
+    "src": "machine"
   },
   "Contact": {
-    "t": "Contacte con",
-    "src": "trp-machine"
+    "t": "Contacto",
+    "src": "machine"
   },
   "Contact Us": {
-    "t": "Contáctanos",
-    "src": "trp-human"
+    "t": "Contacto",
+    "src": "machine"
   },
   "Contact Us | xx network | Business, Technical Support & Partnerships": {
     "t": "Contacto | xx network | Negocios, soporte técnico y alianzas",
@@ -640,8 +640,8 @@
     "src": "trp-machine"
   },
   "Creation of the xx network": {
-    "t": "Creación del xx network",
-    "src": "trp-machine"
+    "t": "Creación de la xx network",
+    "src": "machine"
   },
   "Decentralized global node network": {
     "t": "Red global de nodos descentralizada",
@@ -656,16 +656,16 @@
     "src": "trp-human"
   },
   "Develop on xx blockchain": {
-    "t": "Desarrollar en xx blockchain",
-    "src": "trp-machine"
+    "t": "Desarrolle en la xx blockchain",
+    "src": "machine"
   },
   "Develop on xx network": {
-    "t": "Desarrollar en xx network",
-    "src": "trp-human"
+    "t": "Desarrolle en la xx network",
+    "src": "machine"
   },
   "Develop on xxDK": {
-    "t": "Desarrollar en xxDK",
-    "src": "trp-machine"
+    "t": "Desarrolle con xxDK",
+    "src": "machine"
   },
   "Develop your privacy dApp on the xx network - or just integrate next-generation privacy into your app.": {
     "t": "Desarrolle su dApp de privacidad en el xx network - o simplemente integre la privacidad de última generación en su app.",
@@ -676,8 +676,8 @@
     "src": "trp-machine"
   },
   "Discord: The best place for all things technical": {
-    "t": "Discordia: El mejor lugar para todo lo técnico",
-    "src": "trp-machine"
+    "t": "Discord: el mejor lugar para todo lo técnico",
+    "src": "machine"
   },
   "Discover how xx network is leading the way in quantum-resistant encryption, protecting data and blockchain security from future quantum threats.": {
     "t": "Descubra cómo xx network lidera el cifrado resistente a la cuántica, protegiendo los datos y la seguridad de blockchain frente a futuras amenazas cuánticas.",
@@ -716,8 +716,8 @@
     "src": "machine"
   },
   "Email": {
-    "t": "Envíe un correo electrónico a",
-    "src": "trp-machine"
+    "t": "Correo electrónico",
+    "src": "machine"
   },
   "Email: <1>support@xx.network</1>": {
     "t": "Correo electrónico: <1>support@xx.network</1>",
@@ -748,12 +748,12 @@
     "src": "machine"
   },
   "Explore the Blockchain": {
-    "t": "Explora Blockchain",
-    "src": "trp-human"
+    "t": "Explore la blockchain",
+    "src": "machine"
   },
   "Explore the xx network": {
-    "t": "Explorar el xx network",
-    "src": "trp-machine"
+    "t": "Explore la xx network",
+    "src": "machine"
   },
   "Explore the xx network's Quantum Resistant Decentralized Blockchain. With advanced consensus algorithms, energy efficiency, and scalability.": {
     "t": "Explora la Blockchain Descentralizada Resistente al Quantum de xx network. Con algoritmos de consenso avanzados, eficiencia energética y escalabilidad.",
@@ -984,8 +984,8 @@
     "src": "machine"
   },
   "Join Us": {
-    "t": "Únete a nosotros",
-    "src": "trp-machine"
+    "t": "Únase a nosotros",
+    "src": "machine"
   },
   "Join our communities on <1>Discord</1>, <2>Telegram</2>, the <3>Technical Forum</3>, and <4>more</4>.": {
     "t": "Únase a nuestras comunidades en <1>Discord</1>, <2>Telegram</2>, el <3>foro técnico</3> y <4>más</4>.",
@@ -996,20 +996,20 @@
     "src": "trp-machine"
   },
   "Join the xx network": {
-    "t": "Únete a xx network",
-    "src": "trp-human"
+    "t": "Únase a la xx network",
+    "src": "machine"
   },
   "Join xx": {
-    "t": "Únete xx",
-    "src": "trp-machine"
+    "t": "Únase a xx",
+    "src": "machine"
   },
   "Join xx network": {
-    "t": "Únete a xx network",
-    "src": "trp-human"
+    "t": "Únase a la xx network",
+    "src": "machine"
   },
   "Joining the MainNet": {
-    "t": "Incorporación del MainNet",
-    "src": "trp-machine"
+    "t": "Cómo unirse a la MainNet",
+    "src": "machine"
   },
   "Joining the xx network MainNet requires two computers that meet the minimum required hardware specifications a <1>cMixx node computer</1> and a <2>cMixx gateway computer</2>.": {
     "t": "Para unirse a la MainNet de la xx network se necesitan dos equipos que cumplan las especificaciones mínimas de hardware: un <1>equipo de nodo cMixx</1> y un <2>equipo gateway cMixx</2>.",
@@ -1028,8 +1028,8 @@
     "src": "trp-machine"
   },
   "Learn More": {
-    "t": "Más",
-    "src": "trp-human"
+    "t": "Más información",
+    "src": "machine"
   },
   "Learn how we protect and strengthen digital rights in communications of all kinds": {
     "t": "Conozca cómo protegemos y reforzamos los derechos digitales en las comunicaciones de todo tipo",
@@ -1048,8 +1048,8 @@
     "src": "trp-machine"
   },
   "Library for go, the underlying implementation": {
-    "t": "Biblioteca para go, la implementación subyacente",
-    "src": "trp-machine"
+    "t": "Biblioteca para Go, la implementación subyacente",
+    "src": "machine"
   },
   "Library for iOS, built on go implementation": {
     "t": "Biblioteca para el iOS, construida sobre la implementación del go",
@@ -1112,8 +1112,8 @@
     "src": "trp-human"
   },
   "Need Some Help?": {
-    "t": "¿Necesitas ayuda?",
-    "src": "trp-human"
+    "t": "¿Necesita ayuda?",
+    "src": "machine"
   },
   "Network": {
     "t": "Red",
@@ -1264,8 +1264,8 @@
     "src": "machine"
   },
   "Quantum Secure": {
-    "t": "Quantum Secure",
-    "src": "trp-machine"
+    "t": "Seguridad cuántica",
+    "src": "machine"
   },
   "Quantum computers remain limited by environmental factors and hardware restrictions. Breaking widely used cryptographic algorithms like <1><2>RSA</2></1> or <3><4>ECDSA</4></3>, which protects Bitcoin and other blockchains, would require stable, error-corrected quantum computers with estimates between <5>4100-10,000</5> stable logical qubits. We’re still years away from reaching that level of capability.": {
     "t": "Las computadoras cuánticas siguen limitadas por factores ambientales y restricciones de hardware. Romper algoritmos criptográficos de uso generalizado como <1><2>RSA</2></1> o <3><4>ECDSA</4></3>, que protege Bitcoin y otras blockchains, requeriría computadoras cuánticas estables y con corrección de errores, con estimaciones de entre <5>4100 y 10.000</5> cúbits lógicos estables. Todavía faltan años para alcanzar ese nivel de capacidad.",
@@ -1280,16 +1280,16 @@
     "src": "trp-machine"
   },
   "READ THE CONSENSUS WHITEPAPER": {
-    "t": "LEER EL LIBRO BLANCO DEL CONSENSUS",
-    "src": "trp-human"
+    "t": "LEER EL LIBRO BLANCO DEL CONSENSO",
+    "src": "machine"
   },
   "READ THE xxMPC WHITEPAPER": {
-    "t": "LEER EL LIBRO BLANCO xxMPC",
-    "src": "trp-human"
+    "t": "LEER EL LIBRO BLANCO DE xxMPC",
+    "src": "machine"
   },
   "Rather than wait until quantum computers are fully capable, the xx network is building quantum-resistant technologies today. Unlike other projects that might have to scramble to update wallet software, the xx network’s Sleeve wallet allows for a smooth transition. The integration of WOTS+ cryptography has already been prototyped and tested, providing a clear upgrade path for xx users, ensuring their assets remain secure in the face of quantum threats.": {
-    "t": "En lugar de esperar a que los ordenadores cuánticos sean totalmente capaces, el xx network está construyendo tecnologías resistentes a la cuántica hoy mismo. A diferencia de otros proyectos que podrían tener que apresurarse para actualizar el software del monedero, el monedero de manga del xx network permite una transición fluida. La integración de la criptografía WOTS+ ya ha sido prototipada y probada, proporcionando una ruta de actualización clara para los usuarios xx, garantizando que sus activos permanezcan seguros frente a las amenazas cuánticas.",
-    "src": "trp-machine"
+    "t": "En lugar de esperar a que las computadoras cuánticas alcancen todo su potencial, la xx network ya está desarrollando tecnologías resistentes a la computación cuántica. A diferencia de otros proyectos que podrían verse obligados a actualizar a toda prisa el software de sus monederos, el monedero Sleeve de la xx network permite una transición fluida. La integración de la criptografía WOTS+ ya se ha prototipado y probado, lo que ofrece una ruta de actualización clara a los usuarios de xx y garantiza que sus activos permanezcan seguros frente a las amenazas cuánticas.",
+    "src": "machine"
   },
   "Read Overview": {
     "t": "Leer el resumen",
@@ -1332,8 +1332,8 @@
     "src": "trp-machine"
   },
   "Run a Node": {
-    "t": "Ejecutar un nodo",
-    "src": "trp-machine"
+    "t": "Opere un nodo",
+    "src": "machine"
   },
   "Run a Node on the xx network": {
     "t": "Opere un nodo en la xx network",
@@ -1368,8 +1368,8 @@
     "src": "trp-machine"
   },
   "Search": {
-    "t": "Busque en",
-    "src": "trp-machine"
+    "t": "Buscar",
+    "src": "machine"
   },
   "Search the xx network website.": {
     "t": "Busque en el sitio web de la xx network.",
@@ -1378,14 +1378,6 @@
   "See the <1>existing dApps</1> on xx Hub!": {
     "t": "¡Vea las <1>dApps existentes</1> en el xx Hub!",
     "src": "machine"
-  },
-  "Shielded Help - iOS": {
-    "t": "Ayuda blindada - iOS",
-    "src": "trp-machine"
-  },
-  "Simple Staking": {
-    "t": "Estacas simples",
-    "src": "trp-machine"
   },
   "Simple Staking helps you stake your xx coins and redeem your rewards with only a handful of clicks while ensuring you retain control and custody of your coins at all times.": {
     "t": "Simple Staking le ayuda a apostar sus xx coin y a canjear sus recompensas con sólo un puñado de clics, al tiempo que le garantiza que mantiene el control y la custodia de sus monedas en todo momento.",
@@ -1416,12 +1408,12 @@
     "src": "machine"
   },
   "Start on xx blockchain": {
-    "t": "Comienza en xx blockchain",
-    "src": "trp-machine"
+    "t": "Empiece en la xx blockchain",
+    "src": "machine"
   },
   "Start on xxDK": {
-    "t": "Comienza en xxDK",
-    "src": "trp-machine"
+    "t": "Empiece con xxDK",
+    "src": "machine"
   },
   "Start using <1>Haven</1> today and take back your right to secure, private communication.": {
     "t": "Empiece a usar <1>Haven</1> hoy mismo y recupere su derecho a una comunicación segura y privada.",
@@ -1712,8 +1704,8 @@
     "src": "trp-machine"
   },
   "Visit the Technical Forum": {
-    "t": "Visite el Foro Técnico",
-    "src": "trp-machine"
+    "t": "Visite el foro técnico",
+    "src": "machine"
   },
   "Visit the cMixx dashboard to see nodes processing messages in real time while checking statistics on their performance, uptime, and network throughput.": {
     "t": "Visite el panel de control de cMixx para ver los nodos que procesan mensajes en tiempo real y comprobar las estadísticas sobre su rendimiento, tiempo de actividad y caudal de la red.",
@@ -1728,12 +1720,12 @@
     "src": "trp-machine"
   },
   "WHITEPAPER": {
-    "t": "PAPEL BLANCO",
-    "src": "trp-machine"
+    "t": "LIBRO BLANCO",
+    "src": "machine"
   },
   "Wallet Generator": {
-    "t": "Generador de carteras",
-    "src": "trp-machine"
+    "t": "Generador de monederos",
+    "src": "machine"
   },
   "Wallets, Exchanges, Etc.": {
     "t": "Monederos, exchanges, etc.",
@@ -1800,16 +1792,16 @@
     "src": "machine"
   },
   "Web Wallet": {
-    "t": "Billetera web",
-    "src": "trp-machine"
+    "t": "Monedero web",
+    "src": "machine"
   },
   "Welcome": {
-    "t": "Bienvenido",
-    "src": "trp-machine"
+    "t": "Bienvenida",
+    "src": "machine"
   },
   "Welcome to the xx network": {
-    "t": "Bienvenido al xx network",
-    "src": "trp-machine"
+    "t": "Le damos la bienvenida a la xx network",
+    "src": "machine"
   },
   "We’ll share guidance for users who need to move assets ahead of the transition.": {
     "t": "Compartiremos indicaciones para los usuarios que necesiten trasladar sus activos antes de la transición.",
@@ -1836,12 +1828,12 @@
     "src": "trp-machine"
   },
   "What are xx nodes?": {
-    "t": "¿Qué son los xx nodes?",
-    "src": "trp-human"
+    "t": "¿Qué son los nodos xx?",
+    "src": "machine"
   },
   "What do xx nodes do?": {
-    "t": "¿Qué hace xx nodes?",
-    "src": "trp-human"
+    "t": "¿Qué hacen los nodos xx?",
+    "src": "machine"
   },
   "What does decentralization mean for the xx network?": {
     "t": "¿Qué significa la descentralización para xx network?",
@@ -1936,8 +1928,8 @@
     "src": "trp-machine"
   },
   "Whitepaper: Consensus": {
-    "t": "Libro Blanco: Consenso",
-    "src": "trp-machine"
+    "t": "Libro blanco: Consenso",
+    "src": "machine"
   },
   "Whitepaper: Network": {
     "t": "Libro blanco: Red",
@@ -2008,16 +2000,16 @@
     "src": "trp-human"
   },
   "cMixx Dashboard": {
-    "t": "cMixx Panel de control",
-    "src": "trp-machine"
+    "t": "Panel de cMixx",
+    "src": "machine"
   },
   "cMixx Developers": {
     "t": "Desarrolladores de cMixx",
     "src": "machine"
   },
   "cMixx Is The Thing.": {
-    "t": "cMixx es la cosa.",
-    "src": "trp-machine"
+    "t": "cMixx es la clave.",
+    "src": "machine"
   },
   "cMixx is a very fast mixnet. More generally, mixnets, also known as mixing networks, were first described by xx network Founder David Chaum in 1979. A mixnet lays down cryptographic rules for messages or transactions to be relayed by a sequence of trusted intermediaries known as mix nodes. These mix nodes receive a batch of encrypted pieces of data from users, randomly permute or “mix” them, and then send the reordered, encrypted data forward to the next mix node.": {
     "t": "cMixx es una mixnet muy rápida. En términos más generales, las mixnets, también conocidas como redes de mezcla, fueron descritas por primera vez por David Chaum, fundador de xx network, en 1979. Una mixnet establece reglas criptográficas para que los mensajes o transacciones sean retransmitidos por una secuencia de intermediarios de confianza conocidos como nodos mixtos. Estos nodos mixtos reciben un lote de datos cifrados de los usuarios, los permutan o \"mezclan\" aleatoriamente y envían los datos reordenados y cifrados al siguiente nodo mixto.",
@@ -2032,20 +2024,20 @@
     "src": "machine"
   },
   "iOS Source Code": {
-    "t": "iOS Código fuente",
-    "src": "trp-machine"
+    "t": "Código fuente de iOS",
+    "src": "machine"
   },
   "xx Coins Secure The Network.": {
-    "t": "xx Coins asegura la red.",
-    "src": "trp-machine"
+    "t": "Los xx coins protegen la red.",
+    "src": "machine"
   },
   "xx Development": {
     "t": "Desarrollo de xx",
     "src": "machine"
   },
   "xx FAQ": {
-    "t": "xx FAQ",
-    "src": "trp-machine"
+    "t": "Preguntas frecuentes sobre xx",
+    "src": "machine"
   },
   "xx Foundation Terms of Use 6/10/2022": {
     "t": "Condiciones de uso de xx Foundation, 10/6/2022",
@@ -2060,8 +2052,8 @@
     "src": "machine"
   },
   "xx Governance & Rewards": {
-    "t": "xx Gobernanza y recompensas",
-    "src": "trp-machine"
+    "t": "Gobernanza y recompensas de xx",
+    "src": "machine"
   },
   "xx Messenger is an incredibly important contribution to the xx network ecosystem and why, despite no longer being actively developed, the source code is completely open-source and available to the public.": {
     "t": "xx Messenger es una contribución increíblemente importante al ecosistema xx network y por eso, a pesar de que ya no se desarrolla activamente, el código fuente es completamente de código abierto y está a disposición del público.",
@@ -2076,20 +2068,20 @@
     "src": "machine"
   },
   "xx cMix whitepaper": {
-    "t": "Libro Blanco xx cMix",
-    "src": "trp-human"
+    "t": "Libro blanco de xx cMix",
+    "src": "machine"
   },
   "xx coin - Ecosystem Usage": {
     "t": "xx coin - Uso del ecosistema",
     "src": "trp-machine"
   },
   "xx coin - Governance & Rewards": {
-    "t": "xx coin - Gobernanza y Recompensas",
-    "src": "trp-machine"
+    "t": "xx coin - Gobernanza y recompensas",
+    "src": "machine"
   },
   "xx coin Ecosystem Usage": {
-    "t": "xx coin Uso del ecosistema",
-    "src": "trp-machine"
+    "t": "Uso del xx coin en el ecosistema",
+    "src": "machine"
   },
   "xx coin and the Future of Privacy": {
     "t": "xx coin y el futuro de la privacidad",
@@ -2108,20 +2100,20 @@
     "src": "machine"
   },
   "xx consensus whitepaper": {
-    "t": "Libro Blanco xx consensus",
-    "src": "trp-human"
+    "t": "Libro blanco de xx consensus",
+    "src": "machine"
   },
   "xx messenger source code": {
     "t": "Código fuente de xx messenger",
     "src": "trp-machine"
   },
   "xx network Documentation": {
-    "t": "Documentación xx network",
-    "src": "trp-machine"
+    "t": "Documentación de la xx network",
+    "src": "machine"
   },
   "xx network Projects FAQ": {
-    "t": "Preguntas frecuentes sobre proyectos xx network",
-    "src": "trp-human"
+    "t": "Preguntas frecuentes sobre los proyectos de la xx network",
+    "src": "machine"
   },
   "xx network blog": {
     "t": "Blog de xx network",
@@ -2152,8 +2144,8 @@
     "src": "trp-machine"
   },
   "xx network whitepaper": {
-    "t": "Libro Blanco de xx network",
-    "src": "trp-human"
+    "t": "Libro blanco de la xx network",
+    "src": "machine"
   },
   "xx nodes also manage and execute <1>xx consensus</1>, where they can play two different roles:": {
     "t": "Los nodos xx también gestionan y ejecutan <1>xx consensus</1>, donde pueden desempeñar dos funciones distintas:",
@@ -2180,12 +2172,12 @@
     "src": "machine"
   },
   "xxChain Explorer": {
-    "t": "xxExplorador de cadenas",
-    "src": "trp-machine"
+    "t": "Explorador de xxChain",
+    "src": "machine"
   },
   "xxDK - go library": {
-    "t": "xxDK - ir a la biblioteca",
-    "src": "trp-machine"
+    "t": "xxDK - biblioteca para Go",
+    "src": "machine"
   },
   "xxMPC is our approach to multiparty computation, a form of data validation that ensures security and privacy. Unlike traditional smart contracts, xxMPC does not disclose confidential information to undesired parties. Your data has never been safer.": {
     "t": "xxMPC es nuestro enfoque para la computación de múltiples participantes, una forma de validación de datos que garantiza seguridad y privacidad. A diferencia de los contratos inteligentes tradicionales, xxMPC no divulga información confidencial a terceros no deseados. Tus datos nunca han estado más seguros.",

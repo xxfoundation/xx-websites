@@ -80,8 +80,8 @@
     "src": "trp-machine"
   },
   "+ Read More": {
-    "t": "+ Lies mehr",
-    "src": "trp-machine"
+    "t": "+ Weiterlesen",
+    "src": "machine"
   },
   "1. Accounts": {
     "t": "1. Konten",
@@ -172,16 +172,16 @@
     "src": "trp-machine"
   },
   "2024 xx Grants Applications are Live!": {
-    "t": "2024 xx Zuschussanträge sind live!",
-    "src": "trp-machine"
+    "t": "xx Förderung 2024: Anträge ab sofort möglich!",
+    "src": "machine"
   },
   "2024 xx Grants Program Reboot": {
-    "t": "2024 xx Zuschussprogramm Neustart",
-    "src": "trp-machine"
+    "t": "Neustart des xx Förderprogramms 2024",
+    "src": "machine"
   },
   "3. User Content": {
-    "t": "3. Benutzer Inhalt",
-    "src": "trp-machine"
+    "t": "3. Benutzerinhalte",
+    "src": "machine"
   },
   "3. identification of the material on our services that you claim is infringing and that you request us to remove;": {
     "t": "3. die Identifizierung des Materials auf unseren Diensten, das deiner Meinung nach rechtswidrig ist und das du von uns entfernen lassen möchtest;",
@@ -264,8 +264,8 @@
     "src": "trp-machine"
   },
   "9. Copyright Policy.": {
-    "t": "9. Urheberrechtspolitik.",
-    "src": "trp-machine"
+    "t": "9. Urheberrechtsrichtlinie.",
+    "src": "machine"
   },
   "<1>Become a Node Runner</1><2>Develop on xx network</2>": {
     "t": "<1>Werde ein Node-Betreiber</1><2>Entwickle im xx network</2>",
@@ -320,8 +320,8 @@
     "src": "trp-machine"
   },
   "A quantum leap in connection": {
-    "t": "Ein Quantensprung in der Verbindung",
-    "src": "trp-machine"
+    "t": "Ein Quantensprung für die Vernetzung",
+    "src": "machine"
   },
   "A reference CBDC implementation that features support for macroeconomic policy-making based on transaction trends combined with unprecedented privacy.": {
     "t": "Eine Referenz-CBDC-Implementierung, die Unterstützung für makroökonomische Entscheidungen auf der Grundlage von Transaktionstrends in Kombination mit einem noch nie dagewesenen Datenschutz bietet.",
@@ -384,16 +384,16 @@
     "src": "trp-machine"
   },
   "Application Details": {
-    "t": "Details zur Anwendung",
-    "src": "trp-machine"
+    "t": "Details zum Antrag",
+    "src": "machine"
   },
   "Application Review": {
-    "t": "Überprüfung der Anwendung",
-    "src": "trp-machine"
+    "t": "Prüfung des Antrags",
+    "src": "machine"
   },
   "Application Submission": {
-    "t": "Einreichung der Bewerbung",
-    "src": "trp-machine"
+    "t": "Einreichung des Antrags",
+    "src": "machine"
   },
   "Applications Process": {
     "t": "Bewerbungsprozess",
@@ -416,8 +416,8 @@
     "src": "trp-machine"
   },
   "Attention: Legal Department": {
-    "t": "Achtung! Rechtsabteilung",
-    "src": "trp-machine"
+    "t": "z. Hd. Rechtsabteilung",
+    "src": "machine"
   },
   "Be a part of building the xx network:": {
     "t": "Werde Teil des xx network:",
@@ -448,8 +448,8 @@
     "src": "trp-machine"
   },
   "Charter": {
-    "t": "Charter",
-    "src": "trp-machine"
+    "t": "Satzung",
+    "src": "machine"
   },
   "Civil Rights Defense": {
     "t": "Verteidigung der Bürgerrechte",
@@ -496,16 +496,16 @@
     "src": "trp-machine"
   },
   "Contact the Foundation": {
-    "t": "Kontakt mit der Stiftung",
-    "src": "trp-machine"
+    "t": "Kontaktiere die Stiftung",
+    "src": "machine"
   },
   "Control of the core software that is run by xx nodes and that underpins the xx network is vested in xx onchain governance that is ultimately controlled by and voted on by xx coinholders. The xx Foundation is a support organization as laid out in its charter.": {
     "t": "Die Kontrolle über die Kernsoftware, die von den xx-Knoten betrieben wird und der xx network zugrunde liegt, liegt bei der xx-Onchain-Governance, die letztlich von den xx coineilnehmern kontrolliert und abgestimmt wird. Die xx Foundation ist eine Unterstützungsorganisation, wie sie in ihrer Satzung festgelegt ist.",
     "src": "trp-machine"
   },
   "Copyright Policy.": {
-    "t": "Urheberrechtspolitik.",
-    "src": "trp-machine"
+    "t": "Urheberrechtsrichtlinie.",
+    "src": "machine"
   },
   "Current": {
     "t": "Aktuell",
@@ -516,8 +516,8 @@
     "src": "trp-machine"
   },
   "Data Retention.": {
-    "t": "Datenspeicherung.",
-    "src": "trp-machine"
+    "t": "Aufbewahrung von Daten.",
+    "src": "machine"
   },
   "DeadDrop": {
     "t": "DeadDrop",
@@ -540,8 +540,8 @@
     "src": "trp-machine"
   },
   "Doubling Down on our Grant Program": {
-    "t": "Verdoppelung unseres Zuschussprogramms",
-    "src": "trp-machine"
+    "t": "Wir verdoppeln unser Förderprogramm",
+    "src": "machine"
   },
   "Easy to use tools to access the xx network": {
     "t": "Einfach zu verwendende Werkzeuge für den Zugang zum xx network",
@@ -584,8 +584,8 @@
     "src": "machine"
   },
   "Entity": {
-    "t": "Entität",
-    "src": "trp-machine"
+    "t": "Organisation",
+    "src": "machine"
   },
   "Example Project: xxTweet Relay": {
     "t": "Beispielprojekt: xxTweet Relay",
@@ -600,8 +600,8 @@
     "src": "trp-human"
   },
   "Fax It Over": {
-    "t": "Faxen Sie es rüber",
-    "src": "trp-machine"
+    "t": "Fax It Over",
+    "src": "machine"
   },
   "Featured Projects": {
     "t": "Ausgewählte Projekte",
@@ -644,16 +644,16 @@
     "src": "machine"
   },
   "Foundation Decision": {
-    "t": "Gründungsbeschluss",
-    "src": "trp-machine"
+    "t": "Entscheidung der Stiftung",
+    "src": "machine"
   },
   "Funding breakthroughs in web3, security, privacy, and decentralization paradigms": {
     "t": "Finanzierung von Durchbrüchen in den Bereichen Web3, Sicherheit, Datenschutz und Dezentralisierungsparadigmen",
     "src": "trp-machine"
   },
   "GDPR and International Transfers.": {
-    "t": "GDPR und internationale Übertragungen.",
-    "src": "trp-machine"
+    "t": "DSGVO und internationale Datenübermittlungen.",
+    "src": "machine"
   },
   "General": {
     "t": "Allgemein",
@@ -676,8 +676,8 @@
     "src": "trp-human"
   },
   "Google form application:": {
-    "t": "Google-Formular-Anwendung:",
-    "src": "trp-machine"
+    "t": "Antrag per Google-Formular:",
+    "src": "machine"
   },
   "How We Use Your Personal Information.": {
     "t": "Wie wir deine persönlichen Daten verwenden.",
@@ -732,8 +732,8 @@
     "src": "trp-machine"
   },
   "Initial Screening": {
-    "t": "Erstes Screening",
-    "src": "trp-machine"
+    "t": "Vorprüfung",
+    "src": "machine"
   },
   "Initial xx Foundation Screening": {
     "t": "Erste Prüfung durch die xx Foundation",
@@ -760,8 +760,8 @@
     "src": "machine"
   },
   "Join the Community": {
-    "t": "Werde Mitglied der Gemeinschaft",
-    "src": "trp-machine"
+    "t": "Werde Teil der Community",
+    "src": "machine"
   },
   "Join the xx movement": {
     "t": "Schließ dich der xx-Bewegung an",
@@ -828,12 +828,12 @@
     "src": "trp-machine"
   },
   "New xx explorer": {
-    "t": "Neue xx Entdecker",
-    "src": "trp-machine"
+    "t": "Neuer xx explorer",
+    "src": "machine"
   },
   "New xx explorer released": {
-    "t": "Neuer xx-Explorer veröffentlicht",
-    "src": "trp-machine"
+    "t": "Neuer xx explorer veröffentlicht",
+    "src": "machine"
   },
   "News and announcements from the xx Foundation.": {
     "t": "Neuigkeiten und Ankündigungen der xx Foundation.",
@@ -868,8 +868,8 @@
     "src": "trp-machine"
   },
   "Our Community": {
-    "t": "Unsere Gemeinschaft",
-    "src": "trp-machine"
+    "t": "Unsere Community",
+    "src": "machine"
   },
   "Overview": {
     "t": "Übersicht",
@@ -888,8 +888,8 @@
     "src": "trp-machine"
   },
   "Per Coin Backend integration": {
-    "t": "Pro-Münze-Backend-Integration",
-    "src": "trp-machine"
+    "t": "Backend-Integration pro Coin",
+    "src": "machine"
   },
   "Personal Information We Collect.": {
     "t": "Persönliche Informationen, die wir sammeln.",
@@ -916,8 +916,8 @@
     "src": "machine"
   },
   "Private User Discovery": {
-    "t": "Entdeckung privater Nutzer",
-    "src": "trp-machine"
+    "t": "Private Nutzersuche",
+    "src": "machine"
   },
   "Privategrity Corporation": {
     "t": "Privategrity Corporation",
@@ -936,12 +936,12 @@
     "src": "machine"
   },
   "Privategrity Corporation Terms of Use": {
-    "t": "Privategrity Corporation Nutzungsbedingungen",
-    "src": "trp-machine"
+    "t": "Nutzungsbedingungen der Privategrity Corporation",
+    "src": "machine"
   },
   "Privategrity Terms of Use 1/12/22": {
-    "t": "Privategrity-Nutzungsbedingungen 1/12/22",
-    "src": "trp-machine"
+    "t": "Privategrity-Nutzungsbedingungen vom 12.1.22",
+    "src": "machine"
   },
   "Project Commencement and Ambitious Goals": {
     "t": "Projektstart und ehrgeizige Ziele",
@@ -952,8 +952,8 @@
     "src": "trp-machine"
   },
   "Public Comment": {
-    "t": "Öffentlicher Kommentar",
-    "src": "trp-machine"
+    "t": "Öffentliche Kommentierung",
+    "src": "machine"
   },
   "Public component - There is a different public component per type but in general this describes the project to the community in a simple and well laid out manner and gives an overview of the background of the development team applying for the grant.": {
     "t": "Öffentlicher Teil – Je nach Typ gibt es einen anderen öffentlichen Teil, doch im Allgemeinen beschreibt er das Projekt für die Community auf einfache und gut strukturierte Weise und gibt einen Überblick über den Hintergrund des Entwicklungsteams, das sich um die Förderung bewirbt.",
@@ -972,8 +972,8 @@
     "src": "trp-machine"
   },
   "Research Grants": {
-    "t": "Forschungsstipendien",
-    "src": "trp-machine"
+    "t": "Forschungsförderung",
+    "src": "machine"
   },
   "Research paper accepted, to be published in coordination with conference announcement.": {
     "t": "Forschungsarbeit angenommen, die in Abstimmung mit der Konferenzankündigung veröffentlicht wird.",
@@ -1303,10 +1303,6 @@
     "t": "Tweakable Sleeve [mit IOHK/Cardano]",
     "src": "machine"
   },
-  "Tweet Relay": {
-    "t": "Tweet-Relais",
-    "src": "trp-machine"
-  },
   "Unless otherwise noted, all terms not specifically defined in this Policy have the meaning assigned to them in our Terms of Use. This Policy forms part of the Terms of Use.": {
     "t": "Sofern nicht anders angegeben, haben alle Begriffe, die in dieser Richtlinie nicht ausdrücklich definiert sind, die Bedeutung, die ihnen in unseren Nutzungsbedingungen zugewiesen wird. Diese Richtlinie ist Teil der Nutzungsbedingungen.",
     "src": "trp-machine"
@@ -1316,19 +1312,15 @@
     "src": "trp-machine"
   },
   "User Content": {
-    "t": "Benutzer Inhalt",
-    "src": "trp-machine"
+    "t": "Benutzerinhalte",
+    "src": "machine"
   },
   "View on xx hub": {
-    "t": "Blick auf xx hub",
-    "src": "trp-machine"
+    "t": "Auf xx hub ansehen",
+    "src": "machine"
   },
   "Visit the cMix dashboard to see nodes processing messages in real time while checking statistics on their performance, uptime, and network throughput.": {
     "t": "Besuche das cMix-Dashboard, um zu sehen, wie die Knoten Nachrichten in Echtzeit verarbeiten und Statistiken über ihre Leistung, Betriebszeit und den Netzwerkdurchsatz zu überprüfen.",
-    "src": "trp-machine"
-  },
-  "Vote xx": {
-    "t": "Abstimmen xx",
     "src": "trp-machine"
   },
   "Votexx (Submitted, waiting for potential acceptance) [w/ many academic powerhouse names]": {
@@ -1340,12 +1332,12 @@
     "src": "machine"
   },
   "Wallet": {
-    "t": "Brieftasche",
-    "src": "trp-machine"
+    "t": "Wallet",
+    "src": "machine"
   },
   "Wallet Integration": {
-    "t": "Integration der Brieftasche",
-    "src": "trp-machine"
+    "t": "Wallet-Integration",
+    "src": "machine"
   },
   "Watch David Chaum and the team break down xx": {
     "t": "Schau dir an, wie David Chaum und das Team xx erklären",
@@ -1552,8 +1544,8 @@
     "src": "trp-machine"
   },
   "Zero Knowledge Calendar": {
-    "t": "Null Wissen Kalender",
-    "src": "trp-machine"
+    "t": "Zero-Knowledge-Kalender",
+    "src": "machine"
   },
   "a statement that the information in the notification is accurate, and under penalty of perjury, that you are either the owner of the copyright that has allegedly been infringed or that you are authorized to act on behalf of the copyright owner.": {
     "t": "eine Erklärung, dass die Informationen in der Meldung richtig sind und dass du unter Androhung von Strafe an Eides statt entweder der Inhaber des Urheberrechts bist, das angeblich verletzt wurde, oder dass du befugt bist, im Namen des Urheberrechtsinhabers zu handeln.",
@@ -1572,8 +1564,8 @@
     "src": "trp-machine"
   },
   "dApp Grants": {
-    "t": "dApp Zuschüsse",
-    "src": "trp-machine"
+    "t": "dApp-Förderung",
+    "src": "machine"
   },
   "identification of the copyrighted work(s) that you claim to have been infringed;": {
     "t": "Identifizierung des/der urheberrechtlich geschützten Werks/Werke, das/die deiner Meinung nach verletzt wurde(n);",
@@ -1620,20 +1612,12 @@
     "src": "trp-machine"
   },
   "xx Grant Program": {
-    "t": "xx Zuschussprogramm",
-    "src": "trp-machine"
+    "t": "xx Förderprogramm",
+    "src": "machine"
   },
   "xx Grants Applications are Live": {
-    "t": "xx Zuschussanträge sind live",
-    "src": "trp-machine"
-  },
-  "xx on ABC": {
-    "t": "xx auf ABC",
-    "src": "trp-machine"
-  },
-  "xxQuery": {
-    "t": "xxQuery",
-    "src": "trp-machine"
+    "t": "xx Förderung: Anträge ab sofort möglich",
+    "src": "machine"
   },
   "your address, telephone number, and e-mail address;": {
     "t": "deine Adresse, Telefonnummer und E-Mail Adresse;",

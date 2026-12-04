@@ -72,12 +72,12 @@
     "src": "trp-machine"
   },
   "1. Accounts": {
-    "t": "1.決算情報",
-    "src": "trp-machine"
+    "t": "1.アカウント",
+    "src": "machine"
   },
   "1. Quantum-Resistant Encryption": {
-    "t": "1.量子抵抗暗号",
-    "src": "trp-machine"
+    "t": "1.耐量子暗号",
+    "src": "machine"
   },
   "1. your physical or electronic signature;": {
     "t": "1. お客様の物理的または電子的な署名。",
@@ -92,8 +92,8 @@
     "src": "trp-machine"
   },
   "10. General": {
-    "t": "10.一般",
-    "src": "trp-machine"
+    "t": "10.一般条項",
+    "src": "machine"
   },
   "10.1 Changes. These Terms are subject to occasional revision, and if we make any substantial changes, we may notify you by sending you an e-mail to the last e-mail address you provided to us (if any), and/or by prominently posting notice of the changes on our Site or in the App. You are responsible for providing us with your most current e-mail address. In the event that the last e-mail address that you have provided us is not valid, or for any reason is not capable of delivering to you the notice described above, our dispatch of the e-mail containing such notice will nonetheless constitute effective notice of the changes described in the notice. Any changes to these Terms will be effective upon the earlier of (i) your acceptance of such Terms by providing your consent or continuing to use the Services, (ii) thirty (30) calendar days following our dispatch of an e-mail notice to you (if applicable) or (iii) thirty (30) calendar days following our posting of notice of the changes on our Site or the App. These changes will be effective immediately for new users of our Services. Continued use of our Services following notice of such changes shall indicate your acknowledgement of such changes and agreement to be bound by the terms and conditions of such changes.": {
     "t": "10.1 変更。本規約は不定期に改訂されることがあります。当社が実質的な変更を行う場合、当社は、お客様が当社に提供した最後の電子メールアドレス（もしあれば）に電子メールを送信することにより、および/または当社のサイトもしくはAppに変更に関する通知を目立つように掲載することにより、お客様に通知することができます。お客様は、ご自身の最新の電子メールアドレスを当社に提供する責任を負うものとします。お客様が当社に提供した最後の電子メールアドレスが有効でない場合、または何らかの理由で上記の通知をお客様に配信することができない場合であっても、当社が当該通知を含む電子メールを送信したことにより、当該通知に記載された変更の有効な通知となります。本規約の変更は、(i)お客様が本サービスに同意し、または本サービスの使用を継続することにより本規約を受諾した時点、(ii)当社がお客様に対する通知を電子メールで送信してから30暦日後（該当する場合）、または(iii)当社が変更に関する通知を当サイトまたはAppに掲載してから30暦日後のいずれか早い時点から有効となるものとします。これらの変更は、当社サービスの新規ユーザーには直ちに有効となります。このような変更の通知後に当社サービスの使用を継続することは、お客様が当該変更を認め、当該変更の諸条件に拘束されることに同意したことを意味します。",
@@ -196,8 +196,8 @@
     "src": "trp-machine"
   },
   "4. Proactive Rather Than Reactive": {
-    "t": "4.反応的ではなく積極的",
-    "src": "trp-machine"
+    "t": "4.後手ではなく先手の対策",
+    "src": "machine"
   },
   "4. sufficient information to permit us to locate such material;": {
     "t": "4. 当社が当該素材を特定することを可能にする十分な情報。",
@@ -244,8 +244,8 @@
     "src": "trp-machine"
   },
   "9. Copyright Policy.": {
-    "t": "9.著作権について",
-    "src": "trp-machine"
+    "t": "9.著作権ポリシー",
+    "src": "machine"
   },
   "<1><2>Build an xx app</2></1>: The xx Foundation has launched a special grant initiative to jumpstart the development and deployment of privacy preserving dApps using the xxDK. The program will award individual grants of up to 1,000,000 xx coins for each successful submission, from an initial pool of 10,000,000 xx coins, and the <3>xx Foundation</3> will also be involved as advisors for every grant project accepted at this stage.": {
     "t": "<1><2>xxアプリを開発する</2></1>：xx Foundationは、xxDKを使用したプライバシー保護型dAppの開発と展開を促進するため、特別な助成金イニシアチブを開始しました。このプログラムでは、当初の10,000,000 xx coinのプールから、採択された提案ごとに最大1,000,000 xx coinの個別助成金を授与します。また、この段階で採択されたすべての助成金プロジェクトに、<3>xx Foundation</3>がアドバイザーとして関与します。",
@@ -268,7 +268,7 @@
     "src": "machine"
   },
   "<1>Become a Node Runner</1><2>Develop on xx network</2>": {
-    "t": "<1>ノードランナーになる</1><2>xx networkで開発する</2>",
+    "t": "<1>ノードオペレーターになる</1><2>xx networkで開発する</2>",
     "src": "machine"
   },
   "<1>Break current cryptographic standards</1>: Quantum computers could bypass encryption used to secure emails, private messages, and cryptocurrency wallets.": {
@@ -296,7 +296,7 @@
     "src": "machine"
   },
   "<1>Explore Our Node Network</1><2>Become a Node Runner</2>": {
-    "t": "<1>ノードネットワークを見る</1><2>ノードランナーになる</2>",
+    "t": "<1>ノードネットワークを見る</1><2>ノードオペレーターになる</2>",
     "src": "machine"
   },
   "<1>Get Nominated</1><2/>Get <3>nominated</3>, which helps maintain the status of an Active Node. Find nominators through the various xx community channels such as our <4>Telegram</4> and <5>Discord</5> channels and the <6>xx network Forum</6>.": {
@@ -372,8 +372,8 @@
     "src": "trp-machine"
   },
   "A quantum leap in connection": {
-    "t": "飛躍的に向上した接続性",
-    "src": "trp-machine"
+    "t": "つながりの飛躍的な進化",
+    "src": "machine"
   },
   "A share of the fees paid into the network in xx coins plus an inflationary reward of newly minted xx coins are used to reward the xx nodes which are essential to the security and core operations of the xx network. Running a full node requires expertise, time, and money to acquire and maintain the requisite computing hardware, bandwidth allocation, and minimum bond amount.": {
     "t": "xx coinでネットワークに支払われる料金のシェアと、新しく鋳造されたxx coinのインフレ報酬は、xx networkのセキュリティとコアオペレーションに不可欠なxxノードへの報酬に使用されます。フルノードの運営には、必要なコンピューティングハードウェア、帯域幅の割り当て、最低保証金額を取得し維持するための専門知識、時間、資金が必要です。",
@@ -392,12 +392,12 @@
     "src": "machine"
   },
   "Address:": {
-    "t": "住所",
-    "src": "trp-machine"
+    "t": "住所：",
+    "src": "machine"
   },
   "Advanced Computational Approach": {
-    "t": "高度な計算機によるアプローチ",
-    "src": "trp-machine"
+    "t": "高度な計算アプローチ",
+    "src": "machine"
   },
   "After completing the precomputation, each team advertises their availability to users so that each user can connect with a team. These mixing teams then process user data in real time. Each user’s data is included in an “anonymity set” consisting of 1,000 pieces of data from other users that includes messages, payment instructions, and/or smart contract information.": {
     "t": "事前計算が終了すると、各チームはユーザーに自分の利用可能時間を告知し、各ユーザーはチームと接続できるようになる。 そして、これらの混成チームがユーザーのデータをリアルタイムで処理する。各ユーザーのデータは、メッセージ、支払い指示、スマートコントラクト情報など、他のユーザーからの1,000個のデータからなる「匿名セット」に含まれます。",
@@ -428,7 +428,7 @@
     "src": "trp-machine"
   },
   "April 2025 — The XX Network is proud to announce the release of its <1>2025 Roadmap</1>, highlighting a series of key advancements aimed at accelerating the development of quantum-secure, privacy-respecting technologies for the decentralized web.": {
-    "t": "2025年四月 — XX Networkは、<1>2025年ロードマップ</1>の公開を発表いたします。本ロードマップでは、分散型ウェブのための量子セキュアでプライバシーを尊重する技術の開発を加速させることを目指した、一連の重要な進展を紹介しています。",
+    "t": "2025年4月 — XX Networkは、<1>2025年ロードマップ</1>の公開を発表いたします。本ロードマップでは、分散型ウェブのための量子セキュアでプライバシーを尊重する技術の開発を加速させることを目指した、一連の重要な進展を紹介しています。",
     "src": "machine"
   },
   "As a result of the precomputation phase, the real-time phase of the system is very fast. There is very little latency, two to three seconds at most, in cMixx’s ultimate processing of messages, transactions and data.": {
@@ -452,16 +452,16 @@
     "src": "machine"
   },
   "Attention: Legal Department": {
-    "t": "法務部法務部",
-    "src": "trp-machine"
+    "t": "宛先：法務部",
+    "src": "machine"
   },
   "Authenticated Connection Client": {
-    "t": "認証された接続クライアント",
-    "src": "trp-machine"
+    "t": "認証付き接続クライアント",
+    "src": "machine"
   },
   "Authenticated Connection Server": {
-    "t": "認証型接続サーバー",
-    "src": "trp-machine"
+    "t": "認証付き接続サーバー",
+    "src": "machine"
   },
   "BLOCKCHAIN Substrate Fork": {
     "t": "ブロックチェーン Substrateフォーク",
@@ -480,8 +480,8 @@
     "src": "trp-machine"
   },
   "Become a Node Runner": {
-    "t": "ノードランナーになる",
-    "src": "trp-machine"
+    "t": "ノードオペレーターになる",
+    "src": "machine"
   },
   "Blockchain": {
     "t": "ブロックチェーン",
@@ -496,8 +496,8 @@
     "src": "trp-machine"
   },
   "Blockchain dev": {
-    "t": "ブロックチェーンデバイス",
-    "src": "trp-machine"
+    "t": "ブロックチェーン開発",
+    "src": "machine"
   },
   "Blockchain | xx network Quantum-Resistant-Decentralized-Blockchain": {
     "t": "ブロックチェーン | xx network 耐量子分散型ブロックチェーン",
@@ -528,16 +528,16 @@
     "src": "machine"
   },
   "Changes": {
-    "t": "変更点",
-    "src": "trp-machine"
+    "t": "本ポリシーの変更",
+    "src": "machine"
   },
   "Channels GUI Example": {
     "t": "チャンネルGUIの例",
     "src": "trp-machine"
   },
   "Check out the xx coin.": {
-    "t": "xx coinをチェック。",
-    "src": "trp-machine"
+    "t": "xx coinをご覧ください。",
+    "src": "machine"
   },
   "Code Repositories": {
     "t": "コードリポジトリ",
@@ -568,8 +568,8 @@
     "src": "trp-machine"
   },
   "Compact Signatures": {
-    "t": "コンパクトシグネチャー",
-    "src": "trp-machine"
+    "t": "コンパクトな署名",
+    "src": "machine"
   },
   "Company respects the intellectual property of others and asks that users of our Services do the same. In connection with our Services, we have adopted and implemented a policy respecting copyright law that provides for the removal of any infringing materials and for the termination, in appropriate circumstances, of users of our online Services who are repeat infringers of intellectual property rights, including copyrights. If you believe that one of our users is, through the use of our Services, unlawfully infringing the copyright(s) in a work, and wish to have the allegedly infringing material removed, the following information in the form of a written notification (pursuant to 17 U.S.C. § 512(c)) must be provided to our designated Copyright Agent:": {
     "t": "当社は、他者の知的財産を尊重し、当社のサービスのユーザーにも同様のことを求めます。当社のサービスに関連して、当社は、著作権を含む知的財産権の侵害を繰り返す当社のオンラインサービスのユーザーに対して、適切な状況において、侵害するあらゆる素材の削除および解雇を規定する著作権法を尊重する方針を採用し、実施しています。あなたが、当社のユーザーの一人が、当社のサービスの使用を通じて、ある作品の著作権を違法に侵害していると確信し、侵害とされる素材を削除することを希望する場合、書面による通知（17 U.S.C. § 512（c）に準拠）の形で次の情報を当社の指定著作権エージェントに提供する必要があります。",
@@ -584,8 +584,8 @@
     "src": "trp-machine"
   },
   "Connect with others in the community": {
-    "t": "地域の人々とつながる",
-    "src": "trp-machine"
+    "t": "コミュニティの仲間とつながる",
+    "src": "machine"
   },
   "Connect with others in the community on Telegram": {
     "t": "Telegramでコミュニティのみんなとつながる",
@@ -604,8 +604,8 @@
     "src": "trp-machine"
   },
   "Connection Server": {
-    "t": "コネクションサーバー",
-    "src": "trp-machine"
+    "t": "接続サーバー",
+    "src": "machine"
   },
   "Consensus": {
     "t": "コンセンサス",
@@ -616,8 +616,8 @@
     "src": "machine"
   },
   "Constant Number of Endorsers": {
-    "t": "賛同者数（一定数",
-    "src": "trp-machine"
+    "t": "一定数の賛同者（エンドーサー）",
+    "src": "machine"
   },
   "Contact": {
     "t": "お問い合わせ先",
@@ -640,8 +640,8 @@
     "src": "trp-machine"
   },
   "Creation of the xx network": {
-    "t": "xx networkの作成",
-    "src": "trp-machine"
+    "t": "xx networkの誕生",
+    "src": "machine"
   },
   "Decentralized global node network": {
     "t": "分散型グローバルノードネットワーク",
@@ -656,16 +656,16 @@
     "src": "trp-machine"
   },
   "Develop on xx blockchain": {
-    "t": "xx blockchainで展開",
-    "src": "trp-machine"
+    "t": "xx blockchainで開発",
+    "src": "machine"
   },
   "Develop on xx network": {
     "t": "xx networkで開発する",
     "src": "machine"
   },
   "Develop on xxDK": {
-    "t": "xxDKで展開",
-    "src": "trp-machine"
+    "t": "xxDKで開発",
+    "src": "machine"
   },
   "Develop your privacy dApp on the xx network - or just integrate next-generation privacy into your app.": {
     "t": "xx networkでプライバシーdAppを開発する - あるいは、あなたのアプリに次世代プライバシーを統合する。",
@@ -676,8 +676,8 @@
     "src": "trp-machine"
   },
   "Discord: The best place for all things technical": {
-    "t": "ディスコード技術的なことなら何でもありの最高の場所",
-    "src": "trp-machine"
+    "t": "Discord：技術に関するあらゆることを網羅する最高の場所",
+    "src": "machine"
   },
   "Discover how xx network is leading the way in quantum-resistant encryption, protecting data and blockchain security from future quantum threats.": {
     "t": "xx networkがどのように耐量子暗号化をリードし、将来の量子の脅威からデータとブロックチェーンのセキュリティを保護しているかをご覧ください。",
@@ -696,15 +696,15 @@
     "src": "trp-machine"
   },
   "Economics": {
-    "t": "経済学",
-    "src": "trp-machine"
+    "t": "経済モデル",
+    "src": "machine"
   },
   "Effective December 2026. This policy covers xx.network and xxfoundation.org, which the xx Foundation operates.": {
-    "t": "2026年十二月施行。本ポリシーは、xx Foundationが運営するxx.networkおよびxxfoundation.orgに適用されます。",
+    "t": "2026年12月施行。本ポリシーは、xx Foundationが運営するxx.networkおよびxxfoundation.orgに適用されます。",
     "src": "machine"
   },
   "Effective December 2026. This policy covers xx.network and xxfoundation.org, which the xx Foundation operates. What these sites collect Nothing about you…": {
-    "t": "2026年十二月施行。本ポリシーは、xx Foundationが運営するxx.networkおよびxxfoundation.orgに適用されます。これらのサイトが収集する情報 利用者に関する情報は一切…",
+    "t": "2026年12月施行。本ポリシーは、xx Foundationが運営するxx.networkおよびxxfoundation.orgに適用されます。これらのサイトが収集する情報 利用者に関する情報は一切…",
     "src": "machine"
   },
   "Efficiency shouldn’t come at the cost of security. Using quantum cryptography and scalable consensus to provide an efficient decentralized network for developers.": {
@@ -736,8 +736,8 @@
     "src": "trp-machine"
   },
   "Examples": {
-    "t": "事例紹介",
-    "src": "trp-machine"
+    "t": "サンプルコード",
+    "src": "machine"
   },
   "Existing social media and payment platforms have built their businesses on the monetization of your data, leading to negative outcomes like election manipulation and the selling and leaking of personal data that we regularly see in news headlines. The xx network transforms this narrative by taking away the incentive and ability for centralized organizations to abuse your data.": {
     "t": "既存のソーシャルメディアや決済プラットフォームは、あなたのデータの収益化でビジネスを構築し、私たちが定期的にニュースの見出しで目にする選挙操作や個人データの販売や漏洩のような否定的な結果につながっています。xx networkは、中央集権的な組織があなたのデータを悪用するインセンティブと能力を奪うことで、この物語を一変させます。",
@@ -748,8 +748,8 @@
     "src": "machine"
   },
   "Explore the Blockchain": {
-    "t": "ブロックチェーンについて",
-    "src": "trp-machine"
+    "t": "ブロックチェーンを探索",
+    "src": "machine"
   },
   "Explore the xx network": {
     "t": "xx networkを探る",
@@ -776,8 +776,8 @@
     "src": "trp-machine"
   },
   "Follow @xx_network on Twitter for the latest news": {
-    "t": "最新情報はツイッターで@xx_networkをフォローしてください。",
-    "src": "trp-machine"
+    "t": "最新情報はTwitterで@xx_networkをフォローしてください。",
+    "src": "machine"
   },
   "For all inquiries, please email <1>support@xx.network</1>.": {
     "t": "お問い合わせは、<1>support@xx.network</1>までメールでお願いいたします。",
@@ -864,8 +864,8 @@
     "src": "trp-machine"
   },
   "How is the network secured?": {
-    "t": "ネットワークのセキュリティはどうなっていますか？",
-    "src": "trp-machine"
+    "t": "ネットワークの安全性はどのように確保されていますか？",
+    "src": "machine"
   },
   "How is xx network better than other blockchains?": {
     "t": "xx networkは他のブロックチェーンと比較して、どのように優れているのですか？",
@@ -916,7 +916,7 @@
     "src": "trp-machine"
   },
   "In August 2017, under Chaum’s leadership, a development group began creating a decentralized, secure and scalable implementation called cMixx. The team included pioneers who developed early practical, anonymous, and verifiable cryptographic systems. Its members were among the first to propose and deploy digital currencies, mix networks, un-permissioned cryptography, verifiable voting systems, and many other advances in cryptography.": {
-    "t": "2017年八月、Chaumの指揮のもと、ある開発グループがcMixxと呼ばれる、分散型で安全かつスケーラブルな実装の開発を開始しました。チームには、初期の実用的で匿名性を備えた検証可能な暗号システムを開発した先駆者たちが含まれていました。そのメンバーは、デジタル通貨、ミックスネットワーク、許可を必要としない暗号技術、検証可能な投票システムをはじめ、暗号技術における数多くの進歩をいち早く提案し、導入した人々でした。",
+    "t": "2017年8月、Chaumの指揮のもと、ある開発グループがcMixxと呼ばれる、分散型で安全かつスケーラブルな実装の開発を開始しました。チームには、初期の実用的で匿名性を備えた検証可能な暗号システムを開発した先駆者たちが含まれていました。そのメンバーは、デジタル通貨、ミックスネットワーク、許可を必要としない暗号技術、検証可能な投票システムをはじめ、暗号技術における数多くの進歩をいち早く提案し、導入した人々でした。",
     "src": "machine"
   },
   "In discussions around quantum security, experts emphasize the critical role of <1><2>WOTS+</2></1> (Winternitz One-Time Signature) cryptography, which is integrated into the xx network’s <3><4>Sleeve</4></3> wallet generation system. This ensures that users have a clear path to upgrade to quantum-resistant wallets. Unlike other blockchain projects that might implement quantum-safe algorithms reactively, xx network’s Sleeve system allows seamless upgrades, enabling users to transition to quantum-safe wallets without the need for manual asset migration.": {
@@ -940,8 +940,8 @@
     "src": "trp-machine"
   },
   "In recent discussions, experts within the quantum security community have pointed out that many blockchains, such as Bitcoin, still rely on ECDSA, which could be vulnerable to quantum attacks in the future. However, wallets using WOTS+ would provide significantly stronger protection against quantum threats. While integrating quantum-safe signatures into existing blockchains is challenging, the xx network's Sleeve system provides a key advantage by embedding quantum-safe wallets from the start, allowing for seamless upgrades without overhauling the entire infrastructure.": {
-    "t": "最近の議論では、量子セキュリティ・コミュニティの専門家が、ビットコインのような多くのブロックチェーンがいまだにECDSAに依存しており、将来的に量子攻撃に対して脆弱になる可能性があると指摘している。しかし、WOTS+を使用するウォレットは、量子の脅威に対して著しく強力な保護を提供するだろう。既存のブロックチェーンに量子安全署名を組み込むことは困難ですが、xx networkのスリーブシステムは、量子安全ウォレットを最初から組み込むことで、インフラ全体をオーバーホールすることなく、シームレスなアップグレードを可能にするという重要な利点を提供します。",
-    "src": "trp-machine"
+    "t": "最近の議論の中で、量子セキュリティ・コミュニティの専門家は、ビットコインをはじめとする多くのブロックチェーンがいまだにECDSAに依存しており、将来的に量子攻撃に対して脆弱になる可能性があると指摘しています。一方、WOTS+を使用するウォレットであれば、量子の脅威に対して格段に強力な保護を実現できます。既存のブロックチェーンに量子安全な署名を組み込むことは容易ではありませんが、xx networkのSleeveシステムは量子安全なウォレットを最初から組み込んでいるため、インフラ全体を刷新することなくシームレスにアップグレードできるという大きな利点があります。",
+    "src": "machine"
   },
   "In some cases, this can be especially problematic. For example, during protests or in politically sensitive situations, metadata can reveal not just who is communicating, but also where they are, thanks to the geographic information linked to IP addresses. Turning on airplane mode or using privacy-focused messaging apps that collect less metadata can help reduce exposure, but these steps only go so far.": {
     "t": "場合によっては、これは特に問題となりうる。例えば、抗議活動中や政治的に敏感な状況では、IPアドレスにリンクされた地理的情報のおかげで、誰が通信しているかだけでなく、どこにいるかもメタデータによって明らかになる可能性がある。機内モードをオンにしたり、より少ないメタデータを収集するプライバシー重視のメッセージングアプリを使用したりすることで、露出を減らすことができますが、これらの措置はそこまでしか行きません。",
@@ -964,8 +964,8 @@
     "src": "machine"
   },
   "Integration": {
-    "t": "統合化",
-    "src": "trp-machine"
+    "t": "統合テスト",
+    "src": "machine"
   },
   "Introducing The xx Coin.": {
     "t": "xx Coinのご紹介",
@@ -976,8 +976,8 @@
     "src": "trp-machine"
   },
   "Is there a bounty program?": {
-    "t": "懸賞金制度はありますか？",
-    "src": "trp-machine"
+    "t": "バグ報奨金プログラムはありますか？",
+    "src": "machine"
   },
   "Join The Conversation": {
     "t": "会話に参加しましょう",
@@ -1008,8 +1008,8 @@
     "src": "trp-machine"
   },
   "Joining the MainNet": {
-    "t": "MainNetに参加する",
-    "src": "trp-machine"
+    "t": "MainNetへの参加",
+    "src": "machine"
   },
   "Joining the xx network MainNet requires two computers that meet the minimum required hardware specifications a <1>cMixx node computer</1> and a <2>cMixx gateway computer</2>.": {
     "t": "xx network MainNetに参加するには、最低限必要なハードウェア仕様を満たす二台のコンピューター、すなわち<1>cMixxノードコンピューター</1>と<2>cMixxゲートウェイコンピューター</2>が必要です。",
@@ -1032,8 +1032,8 @@
     "src": "trp-machine"
   },
   "Learn how we protect and strengthen digital rights in communications of all kinds": {
-    "t": "あらゆる種類のコミュニケーションにおけるデジタル著作権を保護・強化する方法をご紹介します。",
-    "src": "trp-machine"
+    "t": "あらゆる種類のコミュニケーションにおけるデジタル権利を保護・強化する取り組みをご紹介します。",
+    "src": "machine"
   },
   "Learn more": {
     "t": "詳しく見る",
@@ -1044,12 +1044,12 @@
     "src": "trp-machine"
   },
   "Libraries": {
-    "t": "図書館",
-    "src": "trp-machine"
+    "t": "ライブラリ",
+    "src": "machine"
   },
   "Library for go, the underlying implementation": {
-    "t": "基本的な実装であるgoのためのライブラリ",
-    "src": "trp-machine"
+    "t": "Go用ライブラリ（基盤となる実装）",
+    "src": "machine"
   },
   "Library for iOS, built on go implementation": {
     "t": "iOS用ライブラリ、go実装をベースに作成",
@@ -1140,12 +1140,12 @@
     "src": "trp-machine"
   },
   "Node Operator FAQ": {
-    "t": "ノードオペレータFAQ",
-    "src": "trp-machine"
+    "t": "ノードオペレーター向けFAQ",
+    "src": "machine"
   },
   "Node and Gateway Tarballs": {
-    "t": "ノードとゲートウェイのTarballs",
-    "src": "trp-machine"
+    "t": "ノードとゲートウェイのtarball",
+    "src": "machine"
   },
   "Node operators are a valuable part of the xx ecosystem. Nodes receive a share of the reward generated for each block. Assuming that each node performs well in every role it plays, then, over time, the network will allocate the same amount of block rewards to each node. This is due to the random selection of nodes participating in mixing, endorser, and block producer teams.": {
     "t": "ノードオペレータは、xxのエコシステムの貴重な一部です。ノードは各ブロックで発生する報酬の分け前を受け取ります。各ノードが果たすすべての役割で優れたパフォーマンスを発揮すると仮定すると、時間の経過とともに、ネットワークは各ノードに同じ量のブロック報酬を割り当てることになります。これは、ミキシングチーム、エンドーサーチーム、ブロックプロデューサーチームに参加するノードがランダムに選択されるためです。",
@@ -1180,8 +1180,8 @@
     "src": "machine"
   },
   "Onwards!": {
-    "t": "前進だ！",
-    "src": "trp-machine"
+    "t": "さあ、前へ進みましょう！",
+    "src": "machine"
   },
   "Or": {
     "t": "または",
@@ -1196,7 +1196,7 @@
     "src": "machine"
   },
   "Over the next five years, the essential elements were developed in stealth. In November of 2021, xx Mainnet launched merging these innovations to form the xx network.": {
-    "t": "その後の五年間で、核となる要素が非公開で開発されました。2021年十一月には、これらのイノベーションを統合したxx Mainnetがローンチし、xx networkが誕生しました。",
+    "t": "その後の5年間で、核となる要素が非公開で開発されました。2021年11月には、これらのイノベーションを統合したxx Mainnetがローンチし、xx networkが誕生しました。",
     "src": "machine"
   },
   "Part of the initial research project was an academic reference implementation that served as a proof of concept for cmix; it included a backend team of mix nodes and a rudimentary smartphone client.": {
@@ -1208,11 +1208,11 @@
     "src": "machine"
   },
   "Pioneering Quantum Secure Infrastructure, Privacy Tools, and Cross Chain Innovation April 2025 — The XX Network is proud to announce the release of its 2025 Roadmap , highlighting a series of key advancements aimed at…": {
-    "t": "量子セキュアなインフラ、プライバシーツール、クロスチェーンのイノベーションを切り拓く。2025年四月 — XX Networkは、2025年ロードマップの公開を発表いたします。本ロードマップでは、…を目指した一連の重要な進展を紹介しています…",
+    "t": "量子セキュアなインフラ、プライバシーツール、クロスチェーンのイノベーションを切り拓く。2025年4月 — XX Networkは、2025年ロードマップの公開を発表いたします。本ロードマップでは、…を目指した一連の重要な進展を紹介しています…",
     "src": "machine"
   },
   "Pioneering Quantum Secure Infrastructure, Privacy Tools, and Cross Chain Innovation April 2025 — The XX Network is proud to announce the release of its…": {
-    "t": "量子セキュアなインフラ、プライバシーツール、クロスチェーンのイノベーションを切り拓く。2025年四月 — XX Networkは、…の公開を発表いたします…",
+    "t": "量子セキュアなインフラ、プライバシーツール、クロスチェーンのイノベーションを切り拓く。2025年4月 — XX Networkは、…の公開を発表いたします…",
     "src": "machine"
   },
   "Pioneering Quantum-Secure Infrastructure, Privacy Tools, and Cross-Chain Innovation": {
@@ -1288,8 +1288,8 @@
     "src": "trp-machine"
   },
   "Rather than wait until quantum computers are fully capable, the xx network is building quantum-resistant technologies today. Unlike other projects that might have to scramble to update wallet software, the xx network’s Sleeve wallet allows for a smooth transition. The integration of WOTS+ cryptography has already been prototyped and tested, providing a clear upgrade path for xx users, ensuring their assets remain secure in the face of quantum threats.": {
-    "t": "xx networkは、量子コンピューターが完全に使えるようになるまで待つのではなく、今日、量子に強い技術を構築している。ウォレットソフトウェアのアップデートに奔走しなければならないかもしれない他のプロジェクトとは異なり、xx networkのスリーブウォレットはスムーズな移行を可能にしている。WOTS+暗号の統合はすでにプロトタイプ化され、テストされており、XXユーザーに明確なアップグレードパスを提供し、彼らの資産が量子の脅威に直面しても安全であることを保証する。",
-    "src": "trp-machine"
+    "t": "xx networkは、量子コンピューターが本格的に実用化されるのを待つのではなく、今まさに耐量子技術を構築しています。ウォレットソフトウェアの更新に追われる可能性がある他のプロジェクトとは異なり、xx networkのSleeveウォレットならスムーズに移行できます。WOTS+暗号の統合はすでにプロトタイプの作成とテストを終えており、xxユーザーに明確なアップグレードパスを提供することで、量子の脅威に直面しても資産の安全が保たれるようにしています。",
+    "src": "machine"
   },
   "Read Overview": {
     "t": "概要を読む",
@@ -1312,28 +1312,28 @@
     "src": "trp-machine"
   },
   "Resources for Node Operators": {
-    "t": "ノードオペレータのためのリソース",
-    "src": "trp-machine"
+    "t": "ノードオペレーター向けリソース",
+    "src": "machine"
   },
   "Restlike Connection Client": {
-    "t": "レストライク接続クライアント",
-    "src": "trp-machine"
+    "t": "Restlike接続クライアント",
+    "src": "machine"
   },
   "Restlike Connection Server": {
-    "t": "レストライクコネクションサーバー",
-    "src": "trp-machine"
+    "t": "Restlike接続サーバー",
+    "src": "machine"
   },
   "Restlike Single-Use Client": {
-    "t": "レストライク・シングルユースクライアント",
-    "src": "trp-machine"
+    "t": "Restlikeシングルユースクライアント",
+    "src": "machine"
   },
   "Restlike Single-Use Server": {
-    "t": "レストライク・シングルユースサーバー",
-    "src": "trp-machine"
+    "t": "Restlikeシングルユースサーバー",
+    "src": "machine"
   },
   "Run a Node": {
-    "t": "ノードの実行",
-    "src": "trp-machine"
+    "t": "ノードを運用する",
+    "src": "machine"
   },
   "Run a Node on the xx network": {
     "t": "xx networkでノードを運用する",
@@ -1379,17 +1379,9 @@
     "t": "xx Hubで<1>既存のdApp</1>をご覧ください！",
     "src": "machine"
   },
-  "Shielded Help - iOS": {
-    "t": "シールド付きヘルプ - iOS",
-    "src": "trp-machine"
-  },
-  "Simple Staking": {
-    "t": "シンプルなステーキング",
-    "src": "trp-machine"
-  },
   "Simple Staking helps you stake your xx coins and redeem your rewards with only a handful of clicks while ensuring you retain control and custody of your coins at all times.": {
-    "t": "シンプルステーキングでは、xx coinをステーキングし、わずかなクリックでリワードを交換することができます。",
-    "src": "trp-machine"
+    "t": "Simple Staking を使えば、わずか数クリックで xx coin をステーキングして報酬を受け取ることができ、コインの管理と保管は常にお客様自身が行えます。",
+    "src": "machine"
   },
   "Since the early days of Bitcoin, many projects have attempted to develop decentralized platforms capable of providing global-scale payments systems. However, these networks are burdened by hefty fees, slow payment confirmation times, high energy consumption, and outdated cryptography. This has slowed user adoption and prevented decentralized networks from achieving global scale.": {
     "t": "ビットコインの誕生以来、多くのプロジェクトが世界規模の決済システムを提供できる分散型プラットフォームの開発を試みてきました。しかし、これらのネットワークは、高額な手数料、支払い確認時間の遅さ、高いエネルギー消費、時代遅れの暗号などが負担になっています。このため、ユーザーの導入が遅れ、分散型ネットワークが世界的な規模を達成することができないでいます。",
@@ -1416,12 +1408,12 @@
     "src": "machine"
   },
   "Start on xx blockchain": {
-    "t": "xx blockchainでスタート",
-    "src": "trp-machine"
+    "t": "xx blockchainで開発を始める",
+    "src": "machine"
   },
   "Start on xxDK": {
-    "t": "xxDKで開始",
-    "src": "trp-machine"
+    "t": "xxDKで開発を始める",
+    "src": "machine"
   },
   "Start using <1>Haven</1> today and take back your right to secure, private communication.": {
     "t": "今すぐ<1>Haven</1>を使い始めて、安全でプライベートなコミュニケーションの権利を取り戻しましょう。",
@@ -1456,8 +1448,8 @@
     "src": "machine"
   },
   "Technical Forum": {
-    "t": "サポートのフォーラム",
-    "src": "trp-human"
+    "t": "技術フォーラム",
+    "src": "machine"
   },
   "Terms of Use": {
     "t": "利用規約",
@@ -1504,8 +1496,8 @@
     "src": "trp-machine"
   },
   "The Solution: Metadata Shredding": {
-    "t": "ソリューションメタデータのシュレッダー",
-    "src": "trp-machine"
+    "t": "解決策：メタデータシュレッディング",
+    "src": "machine"
   },
   "The aim of cryptocurrencies (and blockchain more generally) is to decentralize ownership and power, so that coin holders, nodes, and users have control, rather than entrenched, centralized entities. To a large extent, the blockchain movement is a reaction to a global history of self-serving groups attaining power at the expense of the individual.": {
     "t": "暗号通貨（およびブロックチェーン全般）の目的は、所有権と権力を分散化し、凝り固まった中央集権的な組織ではなく、コイン所有者、ノード、ユーザーがコントロールできるようにすることである。ブロックチェーン運動は、個人を犠牲にして利己的な集団が権力を獲得してきた世界的な歴史に対する反動であると言えます。",
@@ -1580,7 +1572,7 @@
     "src": "machine"
   },
   "The xx Coin": {
-    "t": "xx Coinについて",
+    "t": "xx Coin",
     "src": "machine"
   },
   "The xx blockchain uses a Nominated Proof of Stake (NPoS) protocol to secure the network economically. The network’s decentralized governance mechanisms allow every xx coin holder to propose, second, and vote in the referendums that shape the network. These referendums may modify the code of the network, add new features, change economic structures, and control just about every aspect of the platform.": {
@@ -1828,8 +1820,8 @@
     "src": "trp-machine"
   },
   "What are all the _test.go files?": {
-    "t": "_test.goのファイルはすべて何ですか？",
-    "src": "trp-machine"
+    "t": "数多くある_test.goファイルは何ですか？",
+    "src": "machine"
   },
   "What are dApps?": {
     "t": "dAppsとは？",
@@ -1840,8 +1832,8 @@
     "src": "trp-machine"
   },
   "What do xx nodes do?": {
-    "t": "xxノードは何をしているのか？",
-    "src": "trp-machine"
+    "t": "xxノードは何をするのですか？",
+    "src": "machine"
   },
   "What does decentralization mean for the xx network?": {
     "t": "xx networkにとって地方分権とは何でしょうか？",
@@ -1856,8 +1848,8 @@
     "src": "trp-machine"
   },
   "What if I find a bug?": {
-    "t": "バグを見つけたらどうする？",
-    "src": "trp-machine"
+    "t": "バグを見つけた場合はどうすればよいですか？",
+    "src": "machine"
   },
   "What is Metadata?": {
     "t": "メタデータとは何か？",
@@ -1884,8 +1876,8 @@
     "src": "trp-machine"
   },
   "What is xx?": {
-    "t": "XXとは？",
-    "src": "trp-machine"
+    "t": "xxとは？",
+    "src": "machine"
   },
   "What language is the code written in?": {
     "t": "コードは何語で書かれているのですか？",
@@ -1936,20 +1928,20 @@
     "src": "trp-machine"
   },
   "Whitepaper: Consensus": {
-    "t": "ホワイトペーパーコンセンサス",
-    "src": "trp-machine"
+    "t": "ホワイトペーパー：コンセンサス",
+    "src": "machine"
   },
   "Whitepaper: Network": {
-    "t": "ホワイトペーパーネットワーク",
-    "src": "trp-machine"
+    "t": "ホワイトペーパー：ネットワーク",
+    "src": "machine"
   },
   "Whitepaper: cMix": {
-    "t": "ホワイトペーパーcMix",
-    "src": "trp-machine"
+    "t": "ホワイトペーパー：cMix",
+    "src": "machine"
   },
   "Whitepaper: xxMPC": {
-    "t": "ホワイトペーパー： xxMPC",
-    "src": "trp-machine"
+    "t": "ホワイトペーパー：xxMPC",
+    "src": "machine"
   },
   "Whitepapers": {
     "t": "ホワイトペーパー",
@@ -1960,8 +1952,8 @@
     "src": "trp-machine"
   },
   "Why is cMixx so fast?": {
-    "t": "cMixxはなぜ速いのか？",
-    "src": "trp-machine"
+    "t": "cMixxはなぜこれほど高速なのですか？",
+    "src": "machine"
   },
   "Why the xx Network's Approach Matters": {
     "t": "xx Networkのアプローチが重要な理由",
@@ -2016,8 +2008,8 @@
     "src": "machine"
   },
   "cMixx Is The Thing.": {
-    "t": "cMixxがそれだ。",
-    "src": "trp-machine"
+    "t": "その答えがcMixxです。",
+    "src": "machine"
   },
   "cMixx is a very fast mixnet. More generally, mixnets, also known as mixing networks, were first described by xx network Founder David Chaum in 1979. A mixnet lays down cryptographic rules for messages or transactions to be relayed by a sequence of trusted intermediaries known as mix nodes. These mix nodes receive a batch of encrypted pieces of data from users, randomly permute or “mix” them, and then send the reordered, encrypted data forward to the next mix node.": {
     "t": "cMixxは非常に高速なミックスネットです。 より一般的には、ミキシングネットワークとしても知られるミックスネットは、1979年にxx networkの創設者であるDavid Chaumによって初めて説明されました。ミックスネットは、ミックスノードと呼ばれる一連の信頼できる仲介者によって中継されるメッセージやトランザクションの暗号化ルールを定めています。これらのミックスノードは、ユーザーから暗号化されたデータのバッチを受信し、それらをランダムに並べ替えたり「ミックス」したりした後、並べ替えられた暗号化されたデータを次のミックスノードに送信する。",
@@ -2060,8 +2052,8 @@
     "src": "machine"
   },
   "xx Governance & Rewards": {
-    "t": "xx ガバナンス＆リワード",
-    "src": "trp-machine"
+    "t": "xxのガバナンスと報酬",
+    "src": "machine"
   },
   "xx Messenger is an incredibly important contribution to the xx network ecosystem and why, despite no longer being actively developed, the source code is completely open-source and available to the public.": {
     "t": "xx Messengerはxx networkのエコシステムにとって非常に重要な貢献であり、積極的な開発は行われていないにもかかわらず、ソースコードが完全にオープンソースで公開されているのはそのためです。",
@@ -2088,8 +2080,8 @@
     "src": "trp-machine"
   },
   "xx coin Ecosystem Usage": {
-    "t": "xx coin エコシステム使用状況",
-    "src": "trp-machine"
+    "t": "エコシステムにおけるxx coinの用途",
+    "src": "machine"
   },
   "xx coin and the Future of Privacy": {
     "t": "xx coinとプライバシーの未来",
@@ -2108,8 +2100,8 @@
     "src": "machine"
   },
   "xx consensus whitepaper": {
-    "t": "xx コンセンサス ホワイトペーパー",
-    "src": "trp-machine"
+    "t": "xxコンセンサスのホワイトペーパー",
+    "src": "machine"
   },
   "xx messenger source code": {
     "t": "xx messengerのソースコード",
@@ -2152,8 +2144,8 @@
     "src": "trp-machine"
   },
   "xx network whitepaper": {
-    "t": "xx network ホワイトペーパー",
-    "src": "trp-machine"
+    "t": "xx networkのホワイトペーパー",
+    "src": "machine"
   },
   "xx nodes also manage and execute <1>xx consensus</1>, where they can play two different roles:": {
     "t": "xxノードは<1>xxコンセンサス</1>の管理と実行も担い、そこでは二つの異なる役割を果たすことができます：",

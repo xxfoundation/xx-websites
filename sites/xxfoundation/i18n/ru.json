@@ -84,8 +84,8 @@
     "src": "trp-machine"
   },
   "1. Accounts": {
-    "t": "1. Счета",
-    "src": "trp-machine"
+    "t": "1. Учетные записи",
+    "src": "machine"
   },
   "1. your physical or electronic signature;": {
     "t": "1. ваша физическая или электронная подпись;",
@@ -100,8 +100,8 @@
     "src": "trp-machine"
   },
   "10. General": {
-    "t": "10. Общие сведения",
-    "src": "trp-machine"
+    "t": "10. Общие положения",
+    "src": "machine"
   },
   "10.1 Changes. These Terms are subject to occasional revision, and if we make any substantial changes, we may notify you by sending you an e-mail to the last e-mail address you provided to us (if any), and/or by prominently posting notice of the changes on our Site or in the App. You are responsible for providing us with your most current e-mail address. In the event that the last e-mail address that you have provided us is not valid, or for any reason is not capable of delivering to you the notice described above, our dispatch of the e-mail containing such notice will nonetheless constitute effective notice of the changes described in the notice. Any changes to these Terms will be effective upon the earlier of (i) your acceptance of such Terms by providing your consent or continuing to use the Services, (ii) thirty (30) calendar days following our dispatch of an e-mail notice to you (if applicable) or (iii) thirty (30) calendar days following our posting of notice of the changes on our Site or the App. These changes will be effective immediately for new users of our Services. Continued use of our Services following notice of such changes shall indicate your acknowledgement of such changes and agreement to be bound by the terms and conditions of such changes.": {
     "t": "10.1 Изменения. Настоящие Условия могут периодически пересматриваться, и если мы вносим какие-либо существенные изменения, мы можем уведомить вас, отправив вам электронное сообщение на последний адрес электронной почты, который вы нам предоставили (если таковой имеется), и/или разместив уведомление об изменениях на видном месте на нашем Сайте или в Приложении. Вы несете ответственность за предоставление нам своего актуального адреса электронной почты. В случае если последний адрес электронной почты, который вы нам предоставили, недействителен или по какой-либо причине не может доставить вам вышеуказанное уведомление, отправка нами электронного письма, содержащего такое уведомление, будет, тем не менее, считаться действительным уведомлением об изменениях, описанных в уведомлении. Любые изменения в настоящих Условиях вступают в силу после того, как (i) вы примете такие Условия, дав свое согласие или продолжив пользоваться Услугами, (ii) через тридцать (30) календарных дней после отправки нами вам уведомления по электронной почте (если применимо) или (iii) через тридцать (30) календарных дней после размещения нами уведомления об изменениях на нашем Сайте или в Приложении. Эти изменения вступят в силу немедленно для новых пользователей наших Услуг. Продолжение использования наших Услуг после уведомления о таких изменениях будет означать ваше согласие с такими изменениями и согласие быть связанным положениями и условиями таких изменений.",
@@ -172,12 +172,12 @@
     "src": "trp-machine"
   },
   "2024 xx Grants Applications are Live!": {
-    "t": "Заявки на гранты 2024 xx уже в продаже!",
-    "src": "trp-machine"
+    "t": "Прием заявок на гранты xx 2024 открыт!",
+    "src": "machine"
   },
   "2024 xx Grants Program Reboot": {
-    "t": "2024 xx Перезагрузка программы грантов",
-    "src": "trp-machine"
+    "t": "Перезапуск программы грантов xx в 2024 году",
+    "src": "machine"
   },
   "3. User Content": {
     "t": "3. Пользовательский контент",
@@ -320,8 +320,8 @@
     "src": "trp-machine"
   },
   "A quantum leap in connection": {
-    "t": "Квантовый скачок в соединении",
-    "src": "trp-machine"
+    "t": "Квантовый скачок в общении",
+    "src": "machine"
   },
   "A reference CBDC implementation that features support for macroeconomic policy-making based on transaction trends combined with unprecedented privacy.": {
     "t": "Эталонная реализация CBDC с поддержкой разработки макроэкономической политики на основе тенденций транзакций в сочетании с беспрецедентной конфиденциальностью.",
@@ -336,8 +336,8 @@
     "src": "trp-machine"
   },
   "Accounts": {
-    "t": "Счета",
-    "src": "trp-machine"
+    "t": "Учетные записи",
+    "src": "machine"
   },
   "Address:": {
     "t": "Адрес:",
@@ -384,24 +384,24 @@
     "src": "trp-machine"
   },
   "Application Details": {
-    "t": "Детали приложения",
-    "src": "trp-machine"
+    "t": "Подробнее о подаче заявок",
+    "src": "machine"
   },
   "Application Review": {
-    "t": "Обзор приложений",
-    "src": "trp-machine"
+    "t": "Рассмотрение заявок",
+    "src": "machine"
   },
   "Application Submission": {
-    "t": "Подача заявления",
-    "src": "trp-machine"
+    "t": "Подача заявки",
+    "src": "machine"
   },
   "Applications Process": {
     "t": "Процесс подачи заявок",
     "src": "trp-machine"
   },
   "Apply Here": {
-    "t": "Применить здесь",
-    "src": "trp-machine"
+    "t": "Подать заявку",
+    "src": "machine"
   },
   "Apps built on the xx network, such as Haven, keep conversations private. Imagine a world where no one – no one – can read your messages and sell your data.": {
     "t": "Приложения на базе xx network, такие как Haven, сохраняют конфиденциальность разговоров. Представьте мир, в котором никто — абсолютно никто — не может читать ваши сообщения и продавать ваши данные.",
@@ -416,8 +416,8 @@
     "src": "trp-machine"
   },
   "Attention: Legal Department": {
-    "t": "Внимание: Юридический отдел",
-    "src": "trp-machine"
+    "t": "Вниманию юридического отдела",
+    "src": "machine"
   },
   "Be a part of building the xx network:": {
     "t": "Примите участие в создании xx network:",
@@ -436,8 +436,8 @@
     "src": "trp-machine"
   },
   "Board": {
-    "t": "Правление",
-    "src": "trp-machine"
+    "t": "Совет директоров",
+    "src": "machine"
   },
   "Changes": {
     "t": "Изменения",
@@ -448,8 +448,8 @@
     "src": "trp-machine"
   },
   "Charter": {
-    "t": "Хартия",
-    "src": "trp-machine"
+    "t": "Устав",
+    "src": "machine"
   },
   "Civil Rights Defense": {
     "t": "Защита гражданских прав",
@@ -480,8 +480,8 @@
     "src": "trp-machine"
   },
   "Contact": {
-    "t": "Связаться с",
-    "src": "trp-machine"
+    "t": "Контакты",
+    "src": "machine"
   },
   "Contact Us": {
     "t": "Связаться с нами",
@@ -508,12 +508,12 @@
     "src": "trp-machine"
   },
   "Current": {
-    "t": "Текущий",
-    "src": "trp-machine"
+    "t": "Текущие исследования",
+    "src": "machine"
   },
   "Dashboard": {
-    "t": "Приборная панель",
-    "src": "trp-machine"
+    "t": "Панель мониторинга",
+    "src": "machine"
   },
   "Data Retention.": {
     "t": "Сохранение данных.",
@@ -524,8 +524,8 @@
     "src": "trp-machine"
   },
   "Developers are encouraged to put forth their own ideas for dApps that leverage the xx network’s unique technology. We’ve also outlined a number of initial concepts that fit well into the platform and are available for developers to apply for. Examples include a decentralized town square with twitter like functionality, a pirate radio app which allows users to privately broadcast to a subscribed audience, and a tunneling feature which allows any blockchain wallet and user to add metadata protection to their transactions by routing through the xx cMix layer, the most private and decentralized communications network in the world.": {
-    "t": "Разработчикам предлагается выдвигать собственные идеи dApps, использующих уникальную технологию xx network. Мы также наметили ряд первоначальных концепций, которые хорошо вписываются в платформу и доступны для разработчиков. В качестве примера можно привести децентрализованную городскую площадь с функциями, подобными Твиттеру, приложение для пиратского радио, позволяющее пользователям вести частное вещание для подписной аудитории, и функцию туннелирования, которая позволяет любому блокчейн-кошельку и пользователю добавить защиту метаданных к своим транзакциям путем маршрутизации через слой xx cMix, самую частную и децентрализованную коммуникационную сеть в мире.",
-    "src": "trp-machine"
+    "t": "Разработчикам предлагается выдвигать собственные идеи dApp, использующих уникальную технологию xx network. Мы также наметили ряд первоначальных концепций, которые хорошо вписываются в платформу и на реализацию которых разработчики могут подать заявку. В качестве примеров можно привести децентрализованную городскую площадь с функциями наподобие Twitter, приложение «пиратского радио», позволяющее пользователям приватно вести вещание для аудитории подписчиков, и функцию туннелирования, которая позволяет любому блокчейн-кошельку и пользователю добавить защиту метаданных к своим транзакциям путем маршрутизации через слой xx cMix — самую конфиденциальную и децентрализованную коммуникационную сеть в мире.",
+    "src": "machine"
   },
   "Development for the XX EVM Bridge is set to begin immediately, with an ambitious target for completion in April Q2 of this year. This project, representing innovation and technical prowess, aims to create a seamless bridge from the xx network blockchain to EVM-enabled blockchains, starting with the Ethereum blockchain. We purposefully launched with the native xxcoin at MainNet in November 2021 to assure the security of the network through staking of the native coin. That said, since MainNet, an EVM Bridge had been hoped for by the Foundation.": {
     "t": "Разработка XX EVM Bridge начнется немедленно; амбициозная цель — завершить ее в апреле, во 2-м квартале этого года. Этот проект, воплощающий инновации и техническое мастерство, призван создать бесшовный мост из блокчейна xx network в блокчейны с поддержкой EVM, начиная с блокчейна Ethereum. Мы намеренно запустили MainNet в ноябре 2021 года с нативной монетой xxcoin, чтобы обеспечить безопасность сети за счет стейкинга нативной монеты. Тем не менее с момента запуска MainNet Фонд надеялся на появление моста EVM.",
@@ -560,8 +560,8 @@
     "src": "trp-machine"
   },
   "Efficient, Continuous Queryable Re-encrypted Codes": {
-    "t": "Эффективные перешифрованные коды с непрерывным запросом",
-    "src": "trp-machine"
+    "t": "Эффективные, непрерывно запрашиваемые перешифрованные коды",
+    "src": "machine"
   },
   "Email": {
     "t": "Электронная почта",
@@ -584,8 +584,8 @@
     "src": "machine"
   },
   "Entity": {
-    "t": "Сущность",
-    "src": "trp-machine"
+    "t": "Организация",
+    "src": "machine"
   },
   "Example Project: xxTweet Relay": {
     "t": "Пример проекта: xxTweet Relay",
@@ -596,16 +596,16 @@
     "src": "trp-machine"
   },
   "Explorer": {
-    "t": "Explorer",
-    "src": "trp-machine"
+    "t": "Обозреватель блоков",
+    "src": "machine"
   },
   "Fax It Over": {
     "t": "Передать по факсу",
     "src": "trp-machine"
   },
   "Featured Projects": {
-    "t": "Проекты",
-    "src": "trp-machine"
+    "t": "Избранные проекты",
+    "src": "machine"
   },
   "Find it here: <1>explorer.xx.network</1>": {
     "t": "Он доступен здесь: <1>explorer.xx.network</1>",
@@ -644,28 +644,28 @@
     "src": "machine"
   },
   "Foundation Decision": {
-    "t": "Решение о создании",
-    "src": "trp-machine"
+    "t": "Решение Фонда",
+    "src": "machine"
   },
   "Funding breakthroughs in web3, security, privacy, and decentralization paradigms": {
     "t": "Финансирование прорывов в парадигмах web3, безопасности, конфиденциальности и децентрализации",
     "src": "trp-machine"
   },
   "GDPR and International Transfers.": {
-    "t": "GDPR и международные переводы.",
-    "src": "trp-machine"
+    "t": "GDPR и международная передача данных.",
+    "src": "machine"
   },
   "General": {
-    "t": "Общие сведения",
-    "src": "trp-machine"
+    "t": "Общие положения",
+    "src": "machine"
   },
   "General RFP": {
     "t": "Общий запрос предложений",
     "src": "trp-machine"
   },
   "Get Involved": {
-    "t": "Свяжитесь с нами",
-    "src": "trp-human"
+    "t": "Примите участие",
+    "src": "machine"
   },
   "Get funding for your world-changing idea. The Foundation is proud to offer grant funding for community members to develop their own dApps using xx network technology, especially related to promoting social good principles such as transparency, sustainability, access to information, open communication, and individual privacy. Be a part of our world-changing mission": {
     "t": "Получите финансирование для своей идеи, меняющей мир. Фонд с гордостью предлагает грантовое финансирование для членов сообщества на разработку собственных dApps с использованием технологии xx network, особенно связанных с продвижением принципов социального блага, таких как прозрачность, устойчивость, доступ к информации, открытое общение и индивидуальная конфиденциальность. Станьте частью нашей миссии по изменению мира",
@@ -676,8 +676,8 @@
     "src": "trp-machine"
   },
   "Google form application:": {
-    "t": "Приложение в форме Google:",
-    "src": "trp-machine"
+    "t": "Заявка через форму Google:",
+    "src": "machine"
   },
   "How We Use Your Personal Information.": {
     "t": "Как мы используем вашу личную информацию.",
@@ -704,8 +704,8 @@
     "src": "machine"
   },
   "Improved version of original Sleeve (a mechanism to integrate a quantum-secure fallback into existing cryptocurrency wallets). This work provides a cleaner and more modular construction.": {
-    "t": "Улучшенная версия оригинального Рукава (механизм для интеграции квантово-безопасного отката в существующие криптовалютные кошельки). Эта работа обеспечивает более чистую и модульную конструкцию.",
-    "src": "trp-machine"
+    "t": "Улучшенная версия исходного Sleeve (механизма, позволяющего встроить квантово-безопасный запасной вариант в существующие криптовалютные кошельки). Эта работа предлагает более четкую и модульную конструкцию.",
+    "src": "machine"
   },
   "In certain situations, for example when the information we hold about you is no longer relevant or is incorrect, you can request that we erase your data.": {
     "t": "В определенных ситуациях, например, когда информация, которую мы храним о вас, больше не актуальна или неверна, вы можете потребовать, чтобы мы удалили ваши данные.",
@@ -732,8 +732,8 @@
     "src": "trp-machine"
   },
   "Initial Screening": {
-    "t": "Первичный скрининг",
-    "src": "trp-machine"
+    "t": "Первичный отбор",
+    "src": "machine"
   },
   "Initial xx Foundation Screening": {
     "t": "Предварительный отбор в xx Foundation",
@@ -748,8 +748,8 @@
     "src": "machine"
   },
   "Intimate Partner": {
-    "t": "Интимный партнер",
-    "src": "trp-machine"
+    "t": "Помощь при насилии со стороны партнера",
+    "src": "machine"
   },
   "Join Today": {
     "t": "Присоединяйтесь сегодня",
@@ -832,8 +832,8 @@
     "src": "trp-machine"
   },
   "New xx explorer released": {
-    "t": "Выпущен новый проводник xx",
-    "src": "trp-machine"
+    "t": "Выпущен новый xx explorer",
+    "src": "machine"
   },
   "News and announcements from the xx Foundation.": {
     "t": "Новости и объявления xx Foundation.",
@@ -864,8 +864,8 @@
     "src": "trp-machine"
   },
   "Our Commitment to Transparency": {
-    "t": "Наше обязательство по обеспечению прозрачности",
-    "src": "trp-machine"
+    "t": "Наша приверженность прозрачности",
+    "src": "machine"
   },
   "Our Community": {
     "t": "Наше сообщество",
@@ -888,8 +888,8 @@
     "src": "trp-machine"
   },
   "Per Coin Backend integration": {
-    "t": "Интеграция с бэкендом за монету",
-    "src": "trp-machine"
+    "t": "Интеграция бэкенда для каждой монеты",
+    "src": "machine"
   },
   "Personal Information We Collect.": {
     "t": "Личная информация, которую мы собираем.",
@@ -908,20 +908,20 @@
     "src": "trp-machine"
   },
   "Privacy Policy": {
-    "t": "Политикой конфиденциальности",
-    "src": "trp-human"
+    "t": "Политика конфиденциальности",
+    "src": "machine"
   },
   "Private Applicant information - Applicants will fill out detailed information about themselves and their team. This will only be shared with the Foundation and its advisors.": {
     "t": "Закрытая информация о заявителе — заявители предоставляют подробные сведения о себе и своей команде. Эта информация будет доступна только Фонду и его консультантам.",
     "src": "machine"
   },
   "Private User Discovery": {
-    "t": "Обнаружение частного пользователя",
-    "src": "trp-machine"
+    "t": "Приватное обнаружение пользователей",
+    "src": "machine"
   },
   "Privategrity Corporation": {
-    "t": "Корпорация \"Приватегрити",
-    "src": "trp-machine"
+    "t": "Privategrity Corporation",
+    "src": "machine"
   },
   "Privategrity Corporation Privacy Policy": {
     "t": "Политика конфиденциальности корпорации Privategrity",
@@ -952,24 +952,24 @@
     "src": "trp-machine"
   },
   "Public Comment": {
-    "t": "Комментарий общественности",
-    "src": "trp-machine"
+    "t": "Публичное обсуждение",
+    "src": "machine"
   },
   "Public component - There is a different public component per type but in general this describes the project to the community in a simple and well laid out manner and gives an overview of the background of the development team applying for the grant.": {
     "t": "Публичная часть — для каждого типа она своя, но в целом в ней просто и четко описывается проект для сообщества и дается обзор опыта команды разработчиков, подающей заявку на грант.",
     "src": "machine"
   },
   "RFPs": {
-    "t": "RFPs",
-    "src": "trp-machine"
+    "t": "Запросы предложений",
+    "src": "machine"
   },
   "Reproductive Health Advice": {
     "t": "Консультации по репродуктивному здоровью",
     "src": "trp-machine"
   },
   "Research": {
-    "t": "Исследование",
-    "src": "trp-machine"
+    "t": "Исследования",
+    "src": "machine"
   },
   "Research Grants": {
     "t": "Гранты на исследования",
@@ -980,8 +980,8 @@
     "src": "trp-machine"
   },
   "Review guidelines HERE": {
-    "t": "Обзор руководящих принципов ЗДЕСЬ",
-    "src": "trp-machine"
+    "t": "Ознакомьтесь с правилами ЗДЕСЬ",
+    "src": "machine"
   },
   "SOME JURISDICTIONS DO NOT ALLOW THE EXCLUSION OF IMPLIED WARRANTIES, SO THE ABOVE EXCLUSION MAY NOT APPLY TO YOU. SOME JURISDICTIONS DO NOT ALLOW LIMITATIONS ON HOW LONG AN IMPLIED WARRANTY LASTS, SO THE ABOVE LIMITATION MAY NOT APPLY TO YOU.": {
     "t": "В НЕКОТОРЫХ ЮРИСДИКЦИЯХ НЕ ДОПУСКАЕТСЯ ИСКЛЮЧЕНИЕ ПОДРАЗУМЕВАЕМЫХ ГАРАНТИЙ, ПОЭТОМУ ВЫШЕУКАЗАННОЕ ИСКЛЮЧЕНИЕ МОЖЕТ НЕ РАСПРОСТРАНЯТЬСЯ НА ВАС. В НЕКОТОРЫХ ЮРИСДИКЦИЯХ НЕ ДОПУСКАЕТСЯ ОГРАНИЧЕНИЕ СРОКА ДЕЙСТВИЯ ПОДРАЗУМЕВАЕМОЙ ГАРАНТИИ, ПОЭТОМУ ВЫШЕУКАЗАННОЕ ОГРАНИЧЕНИЕ МОЖЕТ НЕ РАСПРОСТРАНЯТЬСЯ НА ВАС.",
@@ -1000,8 +1000,8 @@
     "src": "machine"
   },
   "Sharing Your Personal Information.": {
-    "t": "Обмен вашей личной информацией.",
-    "src": "trp-machine"
+    "t": "Совместное использование вашей личной информации.",
+    "src": "machine"
   },
   "Some pages show YouTube videos in YouTube's privacy-enhanced mode, which YouTube says stores no information about you unless you play the video. Once you play one, YouTube's privacy policy applies.": {
     "t": "На некоторых страницах видео YouTube показываются в режиме повышенной конфиденциальности, в котором, по заявлению YouTube, никакая информация о вас не сохраняется, пока вы не запустите видео. Как только вы запустите видео, начинает действовать политика конфиденциальности YouTube.",
@@ -1148,7 +1148,7 @@
     "src": "trp-machine"
   },
   "The partnership among the xx Foundation, Bulldog as the project lead and BitFashioned as the 3rd party developer, underscores the collaborative spirit that defines the xx network. This synergy is not just about technological development but also a testament to the Foundation’s commitment to nurturing and supporting talent within the blockchain community.": {
-    "t": "Партнерство между xx Foundation, Bulldog в роли руководителя проекта и BitFashioned в роли внешнего разработчика (3-я сторона) подчеркивает дух сотрудничества, присущий xx network. Эта синергия — не только технологическое развитие, но и свидетельство стремления Фонда развивать и поддерживать таланты в блокчейн-сообществе.",
+    "t": "Партнерство между xx Foundation, Bulldog в роли руководителя проекта и BitFashioned в роли стороннего разработчика подчеркивает дух сотрудничества, присущий xx network. Эта синергия — не только технологическое развитие, но и свидетельство стремления Фонда развивать и поддерживать таланты в блокчейн-сообществе.",
     "src": "machine"
   },
   "The program will award individual grants of up to <1>1,000,000 xx coins each from an initial pool of 10,000,000xx</1>. The Foundation is looking for both experienced and new developers to build out the unique platform offered by the xx network.": {
@@ -1168,7 +1168,7 @@
     "src": "machine"
   },
   "The xx Foundation": {
-    "t": "Фонд xx Foundation",
+    "t": "xx Foundation",
     "src": "machine"
   },
   "The xx Foundation board is currently made up of 4 directors. One is an original node runner and community leader who joined the Foundation. One is an expert in DAO and crypto legal compliance. One is a core software developer for the xx network and one is an expert in corporate structuring and management.": {
@@ -1300,12 +1300,8 @@
     "src": "trp-machine"
   },
   "Tweakable Sleeve [w/ IOHK/Cardano]": {
-    "t": "Настраиваемый рукав [w/ IOHK/Cardano]",
-    "src": "trp-machine"
-  },
-  "Tweet Relay": {
-    "t": "Tweet Эстафета",
-    "src": "trp-machine"
+    "t": "Tweakable Sleeve [совместно с IOHK/Cardano]",
+    "src": "machine"
   },
   "Unless otherwise noted, all terms not specifically defined in this Policy have the meaning assigned to them in our Terms of Use. This Policy forms part of the Terms of Use.": {
     "t": "Если не указано иное, все термины, не определенные в настоящей Политике, имеют значение, присвоенное им в Условиях использования. Настоящая Политика является частью Условий использования.",
@@ -1320,15 +1316,11 @@
     "src": "trp-machine"
   },
   "View on xx hub": {
-    "t": "Просмотр на сайте xx hub",
-    "src": "trp-machine"
+    "t": "Открыть в xx hub",
+    "src": "machine"
   },
   "Visit the cMix dashboard to see nodes processing messages in real time while checking statistics on their performance, uptime, and network throughput.": {
     "t": "Посетите приборную панель cMix, чтобы увидеть узлы, обрабатывающие сообщения в режиме реального времени, и проверить статистику их производительности, времени безотказной работы и пропускной способности сети.",
-    "src": "trp-machine"
-  },
-  "Vote xx": {
-    "t": "Голосуйте xx",
     "src": "trp-machine"
   },
   "Votexx (Submitted, waiting for potential acceptance) [w/ many academic powerhouse names]": {
@@ -1552,8 +1544,8 @@
     "src": "trp-machine"
   },
   "Zero Knowledge Calendar": {
-    "t": "Календарь нулевого знания",
-    "src": "trp-machine"
+    "t": "Календарь с нулевым разглашением",
+    "src": "machine"
   },
   "a statement that the information in the notification is accurate, and under penalty of perjury, that you are either the owner of the copyright that has allegedly been infringed or that you are authorized to act on behalf of the copyright owner.": {
     "t": "заявление о том, что информация в уведомлении является точной, и под страхом наказания за лжесвидетельство, что вы являетесь владельцем авторских прав, которые предположительно были нарушены, или что вы уполномочены действовать от имени владельца авторских прав.",
@@ -1616,24 +1608,16 @@
     "src": "machine"
   },
   "xx Governance": {
-    "t": "xx Управление",
-    "src": "trp-machine"
+    "t": "Управление xx",
+    "src": "machine"
   },
   "xx Grant Program": {
-    "t": "Программа грантов хх",
-    "src": "trp-machine"
+    "t": "Программа грантов xx",
+    "src": "machine"
   },
   "xx Grants Applications are Live": {
-    "t": "Заявки на гранты xx уже поступили",
-    "src": "trp-machine"
-  },
-  "xx on ABC": {
-    "t": "xx на канале ABC",
-    "src": "trp-machine"
-  },
-  "xxQuery": {
-    "t": "xxQuery",
-    "src": "trp-machine"
+    "t": "Прием заявок на гранты xx открыт",
+    "src": "machine"
   },
   "your address, telephone number, and e-mail address;": {
     "t": "ваш адрес, номер телефона и адрес электронной почты;",

@@ -76,8 +76,8 @@
     "src": "trp-machine"
   },
   "1. Quantum-Resistant Encryption": {
-    "t": "1. Kuantum Dirençli Şifreleme",
-    "src": "trp-machine"
+    "t": "1. Kuantuma Dayanıklı Şifreleme",
+    "src": "machine"
   },
   "1. your physical or electronic signature;": {
     "t": "1. fiziksel veya elektronik imzanız;",
@@ -224,8 +224,8 @@
     "src": "trp-machine"
   },
   "6. Disclaimers": {
-    "t": "6. Yasal Uyarılar",
-    "src": "trp-machine"
+    "t": "6. Sorumluluk Reddi",
+    "src": "machine"
   },
   "6. a statement that you have a good faith belief that use of the objectionable material is not authorized by the copyright owner, its agent, or under the law; and": {
     "t": "6. Sakıncalı materyalin kullanımına telif hakkı sahibi, temsilcisi veya yasalar tarafından izin verilmediğine dair iyi niyetli bir inancınız olduğuna dair bir beyan; ve",
@@ -396,8 +396,8 @@
     "src": "trp-machine"
   },
   "Advanced Computational Approach": {
-    "t": "Gelişmiş Sayısal Yaklaşım",
-    "src": "trp-human"
+    "t": "Gelişmiş Hesaplamalı Yaklaşım",
+    "src": "machine"
   },
   "After completing the precomputation, each team advertises their availability to users so that each user can connect with a team. These mixing teams then process user data in real time. Each user’s data is included in an “anonymity set” consisting of 1,000 pieces of data from other users that includes messages, payment instructions, and/or smart contract information.": {
     "t": "Ön hesaplama tamamlandıktan sonra her ekip, her kullanıcının bir ekiple bağlantı kurabilmesi için kullanıcılara uygunluklarını duyurur. Bu karıştırma ekipleri daha sonra kullanıcı verilerini gerçek zamanlı olarak işler. Her kullanıcının verileri, diğer kullanıcılardan gelen mesajlar, ödeme talimatları ve/veya akıllı sözleşme bilgilerini içeren 1.000 adet veriden oluşan bir \"anonimlik setine\" dahil edilir.",
@@ -452,8 +452,8 @@
     "src": "machine"
   },
   "Attention: Legal Department": {
-    "t": "Dikkatinize: Hukuk Departmanı",
-    "src": "trp-machine"
+    "t": "Dikkatine: Hukuk Departmanı",
+    "src": "machine"
   },
   "Authenticated Connection Client": {
     "t": "Kimliği Doğrulanmış Bağlantı İstemcisi",
@@ -480,8 +480,8 @@
     "src": "trp-machine"
   },
   "Become a Node Runner": {
-    "t": "Node Runner olun",
-    "src": "trp-human"
+    "t": "Düğüm Operatörü Olun",
+    "src": "machine"
   },
   "Blockchain": {
     "t": "Blok Zinciri",
@@ -536,8 +536,8 @@
     "src": "trp-machine"
   },
   "Check out the xx coin.": {
-    "t": "xx coin'ye göz atın.",
-    "src": "trp-machine"
+    "t": "xx coin'e göz atın.",
+    "src": "machine"
   },
   "Code Repositories": {
     "t": "Kod Depoları",
@@ -580,12 +580,12 @@
     "src": "trp-machine"
   },
   "Connect With Us": {
-    "t": "Bizimle İletişime Geçin",
-    "src": "trp-machine"
+    "t": "Bizimle Bağlantıda Kalın",
+    "src": "machine"
   },
   "Connect with others in the community": {
-    "t": "Toplumdaki diğer kişilerle bağlantı kurun",
-    "src": "trp-machine"
+    "t": "Topluluktaki diğer kişilerle bağlantı kurun",
+    "src": "machine"
   },
   "Connect with others in the community on Telegram": {
     "t": "Telegram'da topluluktaki diğer kişilerle bağlantı kurun",
@@ -616,8 +616,8 @@
     "src": "machine"
   },
   "Constant Number of Endorsers": {
-    "t": "Sabit Onaylayan Sayısı",
-    "src": "trp-human"
+    "t": "Sabit Sayıda Onaylayıcı",
+    "src": "machine"
   },
   "Contact": {
     "t": "İletişim",
@@ -640,12 +640,12 @@
     "src": "trp-machine"
   },
   "Creation of the xx network": {
-    "t": "xx network'ün yaratılışı",
-    "src": "trp-human"
+    "t": "xx network'ün doğuşu",
+    "src": "machine"
   },
   "Decentralized global node network": {
-    "t": "Merkezsizleşmiş global düğüm ağı",
-    "src": "trp-human"
+    "t": "Merkeziyetsiz küresel düğüm ağı",
+    "src": "machine"
   },
   "Designed by leading experts in cryptography, blockchain technology, and privacy. Read more in our whitepapers.": {
     "t": "Şifreleme, gizlilik, blok zinciri teknolojisinde önde gelen uzmanların önlüğü ile tasarlandı. Daha fazlasını resmi raporlarımızdan okuyun.",
@@ -1000,16 +1000,16 @@
     "src": "trp-human"
   },
   "Join xx": {
-    "t": "Katıl xx",
-    "src": "trp-machine"
+    "t": "xx'e Katılın",
+    "src": "machine"
   },
   "Join xx network": {
     "t": "xx network’e katılın",
     "src": "trp-human"
   },
   "Joining the MainNet": {
-    "t": "MainNet'ye katılma",
-    "src": "trp-machine"
+    "t": "MainNet'e katılma",
+    "src": "machine"
   },
   "Joining the xx network MainNet requires two computers that meet the minimum required hardware specifications a <1>cMixx node computer</1> and a <2>cMixx gateway computer</2>.": {
     "t": "xx network MainNet'e katılmak için minimum donanım gereksinimlerini karşılayan iki bilgisayar gerekir: bir <1>cMixx düğüm bilgisayarı</1> ve bir <2>cMixx ağ geçidi bilgisayarı</2>.",
@@ -1048,8 +1048,8 @@
     "src": "trp-machine"
   },
   "Library for go, the underlying implementation": {
-    "t": "Temel uygulama olan go için kütüphane",
-    "src": "trp-machine"
+    "t": "Go için kütüphane; temel implementasyon",
+    "src": "machine"
   },
   "Library for iOS, built on go implementation": {
     "t": "iOS için kütüphane, go uygulaması üzerine inşa edilmiştir",
@@ -1100,8 +1100,8 @@
     "src": "trp-machine"
   },
   "Mission": {
-    "t": "Görev",
-    "src": "trp-machine"
+    "t": "Misyon",
+    "src": "machine"
   },
   "More specifically, the xx network will use nominated staking to incentivize all coin holders to participate in node selection, operation, bonding, and governance. There are four main ways to contribute to the xx network and start earning xx coins:": {
     "t": "Daha spesifik olarak, xx network, tüm coin sahiplerini node seçimi, işletimi, bağlanması ve yönetişimine katılmaya teşvik etmek için aday gösterilmiş staking kullanacaktır. xx network'ye katkıda bulunmanın ve xx coin kazanmaya başlamanın dört ana yolu vardır:",
@@ -1116,8 +1116,8 @@
     "src": "trp-human"
   },
   "Network": {
-    "t": "Şebeke",
-    "src": "trp-machine"
+    "t": "Ağ",
+    "src": "machine"
   },
   "Network security is guaranteed across three areas:": {
     "t": "Ağ güvenliği üç alanda garanti altına alınmıştır:",
@@ -1144,8 +1144,8 @@
     "src": "trp-machine"
   },
   "Node and Gateway Tarballs": {
-    "t": "Node ve Gateway (ağ geçidi) Tarballs’ları",
-    "src": "trp-human"
+    "t": "Düğüm ve Ağ Geçidi Tarball Dosyaları",
+    "src": "machine"
   },
   "Node operators are a valuable part of the xx ecosystem. Nodes receive a share of the reward generated for each block. Assuming that each node performs well in every role it plays, then, over time, the network will allocate the same amount of block rewards to each node. This is due to the random selection of nodes participating in mixing, endorser, and block producer teams.": {
     "t": "Node operatörleri xx ekosisteminin değerli bir parçasıdır. Düğümler, her blok için üretilen ödülden bir pay alır. Her düğümün oynadığı her rolde iyi performans gösterdiğini varsayarsak, zaman içinde ağ her düğüme aynı miktarda blok ödülü tahsis edecektir. Bunun nedeni, karıştırma, onaylayıcı ve blok üreticisi ekiplerine katılan düğümlerin rastgele seçilmesidir.",
@@ -1180,8 +1180,8 @@
     "src": "machine"
   },
   "Onwards!": {
-    "t": "İleri!",
-    "src": "trp-machine"
+    "t": "Hep ileri!",
+    "src": "machine"
   },
   "Or": {
     "t": "Ya da",
@@ -1264,8 +1264,8 @@
     "src": "machine"
   },
   "Quantum Secure": {
-    "t": "Kuantum Bilgisayarlara Karşı Korumalı",
-    "src": "trp-human"
+    "t": "Kuantuma Karşı Güvenli",
+    "src": "machine"
   },
   "Quantum computers remain limited by environmental factors and hardware restrictions. Breaking widely used cryptographic algorithms like <1><2>RSA</2></1> or <3><4>ECDSA</4></3>, which protects Bitcoin and other blockchains, would require stable, error-corrected quantum computers with estimates between <5>4100-10,000</5> stable logical qubits. We’re still years away from reaching that level of capability.": {
     "t": "Kuantum bilgisayarları hâlâ çevresel faktörler ve donanım kısıtlamalarıyla sınırlıdır. <1><2>RSA</2></1> veya Bitcoin'i ve diğer blok zincirlerini koruyan <3><4>ECDSA</4></3> gibi yaygın olarak kullanılan kriptografik algoritmaları kırmak için, tahminlere göre <5>4100-10.000</5> kararlı mantıksal kübite sahip, kararlı ve hata düzeltmeli kuantum bilgisayarları gerekir. Bu düzeyde bir yeteneğe ulaşmaktan hâlâ yıllarca uzağız.",
@@ -1280,20 +1280,20 @@
     "src": "trp-machine"
   },
   "READ THE CONSENSUS WHITEPAPER": {
-    "t": "KONSENSUS TEKNİK RAPORLARINI OKUYUN",
-    "src": "trp-human"
+    "t": "KONSENSÜS TEKNİK DOKÜMANINI OKUYUN",
+    "src": "machine"
   },
   "READ THE xxMPC WHITEPAPER": {
-    "t": "xxMPC TEKBİK RAPOLARINI OKUYUN",
-    "src": "trp-human"
+    "t": "xxMPC TEKNİK DOKÜMANINI OKUYUN",
+    "src": "machine"
   },
   "Rather than wait until quantum computers are fully capable, the xx network is building quantum-resistant technologies today. Unlike other projects that might have to scramble to update wallet software, the xx network’s Sleeve wallet allows for a smooth transition. The integration of WOTS+ cryptography has already been prototyped and tested, providing a clear upgrade path for xx users, ensuring their assets remain secure in the face of quantum threats.": {
     "t": "xx network, kuantum bilgisayarların tam kapasiteye ulaşmasını beklemek yerine, kuantuma dayanıklı teknolojileri bugünden inşa ediyor. Cüzdan yazılımını güncellemek için uğraşmak zorunda kalabilecek diğer projelerin aksine, xx network'nin Sleeve cüzdanı sorunsuz bir geçiş sağlar. WOTS+ kriptografisinin entegrasyonu halihazırda prototip haline getirilmiş ve test edilmiş olup xx kullanıcıları için net bir yükseltme yolu sunarak varlıklarının kuantum tehditleri karşısında güvende kalmasını sağlamaktadır.",
     "src": "trp-machine"
   },
   "Read Overview": {
-    "t": "Genel Bakış",
-    "src": "trp-machine"
+    "t": "Genel Bakışı Okuyun",
+    "src": "machine"
   },
   "Read the Guide": {
     "t": "Kılavuzu Okuyun",
@@ -1378,14 +1378,6 @@
   "See the <1>existing dApps</1> on xx Hub!": {
     "t": "xx Hub'daki <1>mevcut dApp'lere</1> göz atın!",
     "src": "machine"
-  },
-  "Shielded Help - iOS": {
-    "t": "Korumalı Yardım - iOS",
-    "src": "trp-machine"
-  },
-  "Simple Staking": {
-    "t": "Basit Staking",
-    "src": "trp-machine"
   },
   "Simple Staking helps you stake your xx coins and redeem your rewards with only a handful of clicks while ensuring you retain control and custody of your coins at all times.": {
     "t": "Simple Staking, xx coin'lerinizi stake etmenize ve ödüllerinizi yalnızca birkaç tıklama ile kullanmanıza yardımcı olurken, madeni paralarınızın kontrolünü ve velayetini her zaman elinizde tutmanızı sağlar.",
@@ -1488,20 +1480,20 @@
     "src": "trp-machine"
   },
   "The Haven Solution: Privacy Beyond Control": {
-    "t": "The Haven Çözümü: Kontrolün Ötesinde Gizlilik",
-    "src": "trp-machine"
+    "t": "Haven Çözümü: Kontrolün Ötesinde Gizlilik",
+    "src": "machine"
   },
   "The Reality": {
-    "t": "Gerçek",
-    "src": "trp-human"
+    "t": "Gerçekler",
+    "src": "machine"
   },
   "The Reality of Quantum Computing: Real Progress, But Far From a Crisis": {
     "t": "Kuantum Bilişimin Gerçekliği: Gerçek İlerleme, Ancak Krizden Çok Uzak",
     "src": "trp-machine"
   },
   "The Risks of Metadata Exposure": {
-    "t": "Meta Verilere Maruz Kalmanın Riskleri",
-    "src": "trp-machine"
+    "t": "Meta Verilerin Açığa Çıkmasının Riskleri",
+    "src": "machine"
   },
   "The Solution: Metadata Shredding": {
     "t": "Çözüm: Meta Veri Parçalama",
@@ -1580,8 +1572,8 @@
     "src": "machine"
   },
   "The xx Coin": {
-    "t": "The xx Coin",
-    "src": "trp-machine"
+    "t": "xx coin",
+    "src": "machine"
   },
   "The xx blockchain uses a Nominated Proof of Stake (NPoS) protocol to secure the network economically. The network’s decentralized governance mechanisms allow every xx coin holder to propose, second, and vote in the referendums that shape the network. These referendums may modify the code of the network, add new features, change economic structures, and control just about every aspect of the platform.": {
     "t": "xx blockchain, ağı ekonomik olarak güvence altına almak için Aday Gösterilmiş Hisse İspatı (Nominated Proof of Stake, NPoS) protokolünü kullanır. Ağın merkeziyetsiz yönetişim mekanizmaları, her xx coin sahibinin ağı şekillendiren referandumlarda öneri sunmasına, önerileri desteklemesine ve oy kullanmasına olanak tanır. Bu referandumlar ağın kodunu değiştirebilir, yeni özellikler ekleyebilir, ekonomik yapıları değiştirebilir ve platformun neredeyse her yönünü kontrol edebilir.",
@@ -1604,8 +1596,8 @@
     "src": "machine"
   },
   "The xx coin: What Is It?": {
-    "t": "xx coin: Nedir Bu?",
-    "src": "trp-machine"
+    "t": "xx coin: Nedir?",
+    "src": "machine"
   },
   "The xx movement is a diverse group of individuals from around the globe that care about protecting personal data in messages and the blockchain; we invite you to join us!": {
     "t": "xx hareketi, mesajlarda ve blok zincirinde kişisel verilerin korunmasını önemseyen, dünyanın dört bir yanından gelen çeşitli bireylerden oluşan bir gruptur; sizi de bize katılmaya davet ediyoruz!",
@@ -1728,8 +1720,8 @@
     "src": "trp-machine"
   },
   "WHITEPAPER": {
-    "t": "WHITEPAPER",
-    "src": "trp-machine"
+    "t": "TEKNİK DOKÜMAN",
+    "src": "machine"
   },
   "Wallet Generator": {
     "t": "Cüzdan Oluşturucu",
@@ -1804,8 +1796,8 @@
     "src": "trp-machine"
   },
   "Welcome": {
-    "t": "Hoş",
-    "src": "trp-human"
+    "t": "Hoş Geldiniz",
+    "src": "machine"
   },
   "Welcome to the xx network": {
     "t": "xx network'e hoş geldiniz",
@@ -1936,24 +1928,24 @@
     "src": "trp-machine"
   },
   "Whitepaper: Consensus": {
-    "t": "Teknik Rapor: Konsensüs",
-    "src": "trp-human"
+    "t": "Teknik Doküman: Konsensüs",
+    "src": "machine"
   },
   "Whitepaper: Network": {
-    "t": "Teknik Rapor: Ağ",
-    "src": "trp-human"
+    "t": "Teknik Doküman: Ağ",
+    "src": "machine"
   },
   "Whitepaper: cMix": {
-    "t": "Teknik Rapor: cMix",
-    "src": "trp-human"
+    "t": "Teknik Doküman: cMix",
+    "src": "machine"
   },
   "Whitepaper: xxMPC": {
-    "t": "Teknik Rapor: xxMPC",
-    "src": "trp-human"
+    "t": "Teknik Doküman: xxMPC",
+    "src": "machine"
   },
   "Whitepapers": {
-    "t": "Beyaz Bültenler",
-    "src": "trp-machine"
+    "t": "Teknik Dokümanlar",
+    "src": "machine"
   },
   "Why Blockchain? Why are blockchain-based services better than Venmo, Facebook, Paypal, WhatsApp, etc.?": {
     "t": "Neden Blockchain? Blok zinciri tabanlı hizmetler neden Venmo, Facebook, Paypal, WhatsApp vb. hizmetlerden daha iyidir?",
@@ -1964,8 +1956,8 @@
     "src": "trp-machine"
   },
   "Why the xx Network's Approach Matters": {
-    "t": "xx Network'ün Yaklaşımı Neden Önemlidir?",
-    "src": "trp-machine"
+    "t": "xx network'ün Yaklaşımı Neden Önemlidir?",
+    "src": "machine"
   },
   "With our <1>Examples</1> repo, you can find examples and documentation of more than a dozen of the countless ways the xxDK can be used for development in the real world. We’ve selected some highlights included below:": {
     "t": "<1>Examples</1> depomuzda, xxDK'nın gerçek dünyada geliştirme için kullanılabileceği sayısız yoldan bir düzineden fazlasına ait örnekleri ve belgeleri bulabilirsiniz. Öne çıkanlardan bazılarını aşağıda derledik:",
@@ -2008,16 +2000,16 @@
     "src": "trp-machine"
   },
   "cMixx Dashboard": {
-    "t": "cMixx Gösterge Tablosu",
-    "src": "trp-machine"
+    "t": "cMixx Kontrol Paneli",
+    "src": "machine"
   },
   "cMixx Developers": {
     "t": "cMixx Geliştiricileri",
     "src": "machine"
   },
   "cMixx Is The Thing.": {
-    "t": "Olay cMixx.",
-    "src": "trp-machine"
+    "t": "İşin Özü cMixx.",
+    "src": "machine"
   },
   "cMixx is a very fast mixnet. More generally, mixnets, also known as mixing networks, were first described by xx network Founder David Chaum in 1979. A mixnet lays down cryptographic rules for messages or transactions to be relayed by a sequence of trusted intermediaries known as mix nodes. These mix nodes receive a batch of encrypted pieces of data from users, randomly permute or “mix” them, and then send the reordered, encrypted data forward to the next mix node.": {
     "t": "cMixx çok hızlı bir mixnet'tir. Daha genel olarak, miks ağlar olarak da bilinen miks ağlar ilk olarak 1979 yılında xx network Kurucusu David Chaum tarafından tanımlanmıştır. Bir mixnet, mix düğümleri olarak bilinen bir dizi güvenilir aracı tarafından iletilecek mesajlar veya işlemler için kriptografik kurallar belirler. Bu karışım düğümleri kullanıcılardan bir grup şifrelenmiş veri alır, bunları rastgele permute eder veya \"karıştırır\" ve ardından yeniden sıralanmış, şifrelenmiş verileri bir sonraki karışım düğümüne gönderir.",
@@ -2060,8 +2052,8 @@
     "src": "machine"
   },
   "xx Governance & Rewards": {
-    "t": "xx Yönetişim ve Ödüller",
-    "src": "trp-machine"
+    "t": "xx Yönetişimi ve Ödülleri",
+    "src": "machine"
   },
   "xx Messenger is an incredibly important contribution to the xx network ecosystem and why, despite no longer being actively developed, the source code is completely open-source and available to the public.": {
     "t": "xx Messenger, xx network ekosistemine inanılmaz derecede önemli bir katkıdır ve bu nedenle artık aktif olarak geliştirilmemesine rağmen kaynak kodu tamamen açık kaynak kodludur ve halka açıktır.",
@@ -2088,8 +2080,8 @@
     "src": "trp-machine"
   },
   "xx coin Ecosystem Usage": {
-    "t": "xx coin Ekosistem Kullanımı",
-    "src": "trp-machine"
+    "t": "xx coin'in Ekosistemdeki Kullanımı",
+    "src": "machine"
   },
   "xx coin and the Future of Privacy": {
     "t": "xx coin ve Gizliliğin Geleceği",
@@ -2108,16 +2100,16 @@
     "src": "machine"
   },
   "xx consensus whitepaper": {
-    "t": "xx konsensüs teknik raporu",
-    "src": "trp-machine"
+    "t": "xx consensus teknik dokümanı",
+    "src": "machine"
   },
   "xx messenger source code": {
     "t": "xx messenger kaynak kodu",
     "src": "trp-machine"
   },
   "xx network Documentation": {
-    "t": "xx network Dokümantasyon",
-    "src": "trp-machine"
+    "t": "xx network Dokümantasyonu",
+    "src": "machine"
   },
   "xx network Projects FAQ": {
     "t": "xx network Projeleri SSS",
@@ -2152,8 +2144,8 @@
     "src": "trp-machine"
   },
   "xx network whitepaper": {
-    "t": "xx network teknik incelemesi",
-    "src": "trp-machine"
+    "t": "xx network teknik dokümanı",
+    "src": "machine"
   },
   "xx nodes also manage and execute <1>xx consensus</1>, where they can play two different roles:": {
     "t": "xx düğümleri ayrıca <1>xx consensus</1> sürecini yönetir ve yürütür; bu süreçte iki farklı rol üstlenebilirler:",
@@ -2184,8 +2176,8 @@
     "src": "trp-machine"
   },
   "xxDK - go library": {
-    "t": "xxDK - kütüphaneye git",
-    "src": "trp-machine"
+    "t": "xxDK - Go kütüphanesi",
+    "src": "machine"
   },
   "xxMPC is our approach to multiparty computation, a form of data validation that ensures security and privacy. Unlike traditional smart contracts, xxMPC does not disclose confidential information to undesired parties. Your data has never been safer.": {
     "t": "xxMPC gizliliği ve güvenliği sağlama alan veri doğrulama biçimi olan çoklu hesaplama yaklaşımımızdır. Geleneksel akıllı sözleşmelerin aksine xxMPC istenmeyen taraflara karşı özel bilgileri açığa vurmaz. Verileriniz hiç bu kadar güvende olmamıştı.",

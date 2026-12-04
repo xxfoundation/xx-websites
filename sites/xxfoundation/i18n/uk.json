@@ -84,8 +84,8 @@
     "src": "trp-machine"
   },
   "1. Accounts": {
-    "t": "1. Рахунки",
-    "src": "trp-machine"
+    "t": "1. Облікові записи",
+    "src": "machine"
   },
   "1. your physical or electronic signature;": {
     "t": "1. ваш фізичний або електронний підпис;",
@@ -100,8 +100,8 @@
     "src": "trp-machine"
   },
   "10. General": {
-    "t": "10. Загальний",
-    "src": "trp-machine"
+    "t": "10. Загальні положення",
+    "src": "machine"
   },
   "10.1 Changes. These Terms are subject to occasional revision, and if we make any substantial changes, we may notify you by sending you an e-mail to the last e-mail address you provided to us (if any), and/or by prominently posting notice of the changes on our Site or in the App. You are responsible for providing us with your most current e-mail address. In the event that the last e-mail address that you have provided us is not valid, or for any reason is not capable of delivering to you the notice described above, our dispatch of the e-mail containing such notice will nonetheless constitute effective notice of the changes described in the notice. Any changes to these Terms will be effective upon the earlier of (i) your acceptance of such Terms by providing your consent or continuing to use the Services, (ii) thirty (30) calendar days following our dispatch of an e-mail notice to you (if applicable) or (iii) thirty (30) calendar days following our posting of notice of the changes on our Site or the App. These changes will be effective immediately for new users of our Services. Continued use of our Services following notice of such changes shall indicate your acknowledgement of such changes and agreement to be bound by the terms and conditions of such changes.": {
     "t": "10.1 Зміни. Ці Умови можуть періодично переглядатися, і якщо ми вносимо будь-які суттєві зміни, ми можемо повідомити вас про це, надіславши вам електронного листа на останню надану вами адресу електронної пошти (якщо така є) та/або розмістивши повідомлення про зміни на нашому Сайті або в Додатку на видному місці. Ви несете відповідальність за надання нам своєї останньої адреси електронної пошти. У випадку, якщо остання адреса електронної пошти, яку Ви нам надали, є недійсною або з будь-якої причини не здатна доставити Вам повідомлення, описане вище, наша відправка електронного листа, що містить таке повідомлення, тим не менш, буде вважатися ефективним повідомленням про зміни, описані в повідомленні. Будь-які зміни до цих Умов набувають чинності з моменту (i) прийняття вами таких Умов шляхом надання згоди або продовження користування Послугами, (ii) через тридцять (30) календарних днів після відправлення вам повідомлення по електронній пошті (якщо застосовується) або (iii) через тридцять (30) календарних днів після розміщення нами повідомлення про зміни на нашому Сайті або в Додатку. Ці зміни набудуть чинності негайно для нових користувачів наших Послуг. Продовження використання наших Послуг після повідомлення про такі зміни буде означати Ваше визнання таких змін і згоду дотримуватися умов і положень таких змін.",
@@ -140,8 +140,8 @@
     "src": "trp-machine"
   },
   "2. Access to the Services": {
-    "t": "2. Доступ до Сервісів",
-    "src": "trp-machine"
+    "t": "2. Доступ до Послуг",
+    "src": "machine"
   },
   "2. identification of the copyrighted work(s) that you claim to have been infringed;": {
     "t": "2. ідентифікація твору (творів), на який (які), за Вашою заявою, порушено авторське право;",
@@ -172,12 +172,12 @@
     "src": "trp-machine"
   },
   "2024 xx Grants Applications are Live!": {
-    "t": "2024 xx Грантові заявки приймаються!",
-    "src": "trp-machine"
+    "t": "Розпочато прийом заявок на гранти xx 2024 року!",
+    "src": "machine"
   },
   "2024 xx Grants Program Reboot": {
-    "t": "2024 xx Перезавантаження грантової програми",
-    "src": "trp-machine"
+    "t": "Перезапуск грантової програми xx 2024 року",
+    "src": "machine"
   },
   "3. User Content": {
     "t": "3. Вміст користувача",
@@ -336,8 +336,8 @@
     "src": "trp-machine"
   },
   "Accounts": {
-    "t": "Рахунки",
-    "src": "trp-machine"
+    "t": "Облікові записи",
+    "src": "machine"
   },
   "Address:": {
     "t": "Адреса:",
@@ -416,8 +416,8 @@
     "src": "trp-machine"
   },
   "Attention: Legal Department": {
-    "t": "До уваги! Юридичний відділ",
-    "src": "trp-machine"
+    "t": "До уваги юридичного відділу",
+    "src": "machine"
   },
   "Be a part of building the xx network:": {
     "t": "Долучайтесь до побудови xx network:",
@@ -464,8 +464,8 @@
     "src": "trp-machine"
   },
   "Compliance": {
-    "t": "Відповідність",
-    "src": "trp-machine"
+    "t": "Дотримання вимог",
+    "src": "machine"
   },
   "Connect With Us": {
     "t": "Зв'яжіться з нами",
@@ -476,8 +476,8 @@
     "src": "trp-machine"
   },
   "Connect with the xx community": {
-    "t": "Зв'яжіться зі спільнотою xx",
-    "src": "trp-machine"
+    "t": "Спілкуйтеся зі спільнотою xx",
+    "src": "machine"
   },
   "Contact": {
     "t": "Контакти",
@@ -508,12 +508,12 @@
     "src": "trp-machine"
   },
   "Current": {
-    "t": "Поточний",
-    "src": "trp-machine"
+    "t": "Поточні",
+    "src": "machine"
   },
   "Dashboard": {
-    "t": "Приладова панель",
-    "src": "trp-machine"
+    "t": "Панель моніторингу",
+    "src": "machine"
   },
   "Data Retention.": {
     "t": "Зберігання даних.",
@@ -560,8 +560,8 @@
     "src": "trp-human"
   },
   "Efficient, Continuous Queryable Re-encrypted Codes": {
-    "t": "Ефективні перешифровані коди з безперервним запитом",
-    "src": "trp-machine"
+    "t": "Ефективні перешифровані коди з можливістю безперервних запитів",
+    "src": "machine"
   },
   "Email": {
     "t": "Електронна пошта",
@@ -584,28 +584,28 @@
     "src": "machine"
   },
   "Entity": {
-    "t": "Суб'єкт господарювання",
-    "src": "trp-machine"
+    "t": "Організація",
+    "src": "machine"
   },
   "Example Project: xxTweet Relay": {
-    "t": "Приклад проекту: xxTweet Relay",
-    "src": "trp-machine"
+    "t": "Приклад проєкту: xxTweet Relay",
+    "src": "machine"
   },
   "Explore the xx network": {
     "t": "Дослідіть xx network",
     "src": "trp-machine"
   },
   "Explorer": {
-    "t": "Explorer",
-    "src": "trp-machine"
+    "t": "Оглядач блоків",
+    "src": "machine"
   },
   "Fax It Over": {
     "t": "Надішліть факсом",
     "src": "trp-machine"
   },
   "Featured Projects": {
-    "t": "Вибрані проекти",
-    "src": "trp-machine"
+    "t": "Вибрані проєкти",
+    "src": "machine"
   },
   "Find it here: <1>explorer.xx.network</1>": {
     "t": "Знайдіть його тут: <1>explorer.xx.network</1>",
@@ -652,20 +652,20 @@
     "src": "trp-machine"
   },
   "GDPR and International Transfers.": {
-    "t": "GDPR та міжнародні перекази.",
-    "src": "trp-machine"
+    "t": "GDPR та міжнародна передача даних.",
+    "src": "machine"
   },
   "General": {
-    "t": "Генеральний",
-    "src": "trp-machine"
+    "t": "Загальні положення",
+    "src": "machine"
   },
   "General RFP": {
-    "t": "Загальний запит на участь у тендері",
-    "src": "trp-machine"
+    "t": "Загальний запит пропозицій",
+    "src": "machine"
   },
   "Get Involved": {
-    "t": "Взяти участь",
-    "src": "trp-human"
+    "t": "Долучайтеся",
+    "src": "machine"
   },
   "Get funding for your world-changing idea. The Foundation is proud to offer grant funding for community members to develop their own dApps using xx network technology, especially related to promoting social good principles such as transparency, sustainability, access to information, open communication, and individual privacy. Be a part of our world-changing mission": {
     "t": "Отримайте фінансування для своєї ідеї, що змінює світ. Фонд з гордістю пропонує грантове фінансування для членів спільноти на розробку власних мобільних додатків з використанням технології xx network, особливо пов'язаних з просуванням принципів соціального блага, таких як прозорість, стійкість, доступ до інформації, відкрита комунікація та індивідуальна конфіденційність. Станьте частиною нашої місії, що змінює світ",
@@ -676,12 +676,12 @@
     "src": "trp-machine"
   },
   "Google form application:": {
-    "t": "Заявка через гугл-форму:",
-    "src": "trp-machine"
+    "t": "Заявка через форму Google:",
+    "src": "machine"
   },
   "How We Use Your Personal Information.": {
-    "t": "Як ми використовуємо Вашу особисту інформацію.",
-    "src": "trp-machine"
+    "t": "Як ми використовуємо вашу особисту інформацію.",
+    "src": "machine"
   },
   "If the Foundation rejects an application, it may provide feedback as to how it can be resubmitted at a later date with a higher chance of success.": {
     "t": "Якщо Фонд відхиляє заявку, він може надати зворотній зв'язок щодо того, як її можна подати пізніше з більшими шансами на успіх.",
@@ -732,8 +732,8 @@
     "src": "trp-machine"
   },
   "Initial Screening": {
-    "t": "Первинний скринінг",
-    "src": "trp-machine"
+    "t": "Первинний відбір",
+    "src": "machine"
   },
   "Initial xx Foundation Screening": {
     "t": "Первинний скринінг у xx Foundation",
@@ -748,8 +748,8 @@
     "src": "machine"
   },
   "Intimate Partner": {
-    "t": "Інтимний партнер",
-    "src": "trp-machine"
+    "t": "Насильство з боку інтимного партнера",
+    "src": "machine"
   },
   "Join Today": {
     "t": "Приєднуйтесь сьогодні",
@@ -764,8 +764,8 @@
     "src": "trp-machine"
   },
   "Join the xx movement": {
-    "t": "Приєднуйтесь до хх руху",
-    "src": "trp-human"
+    "t": "Приєднуйтесь до руху xx",
+    "src": "machine"
   },
   "Join the xx network today to help support our work.": {
     "t": "Приєднуйтесь до xx network сьогодні, щоб підтримати нашу роботу.",
@@ -804,8 +804,8 @@
     "src": "machine"
   },
   "Looking Forward": {
-    "t": "З нетерпінням чекаємо",
-    "src": "trp-machine"
+    "t": "Погляд у майбутнє",
+    "src": "machine"
   },
   "Main": {
     "t": "Основне меню",
@@ -864,8 +864,8 @@
     "src": "trp-machine"
   },
   "Our Commitment to Transparency": {
-    "t": "Наша прихильність до прозорості",
-    "src": "trp-machine"
+    "t": "Наше зобов'язання щодо прозорості",
+    "src": "machine"
   },
   "Our Community": {
     "t": "Наша спільнота",
@@ -888,8 +888,8 @@
     "src": "trp-machine"
   },
   "Per Coin Backend integration": {
-    "t": "Інтеграція з бекендом Per Coin",
-    "src": "trp-machine"
+    "t": "Інтеграція бекенду для кожної криптовалюти",
+    "src": "machine"
   },
   "Personal Information We Collect.": {
     "t": "Особиста інформація, яку ми збираємо.",
@@ -916,16 +916,16 @@
     "src": "machine"
   },
   "Private User Discovery": {
-    "t": "Виявлення приватних користувачів",
-    "src": "trp-machine"
+    "t": "Приватне виявлення користувачів",
+    "src": "machine"
   },
   "Privategrity Corporation": {
-    "t": "Корпорація \"Privategrity",
-    "src": "trp-machine"
+    "t": "Privategrity Corporation",
+    "src": "machine"
   },
   "Privategrity Corporation Privacy Policy": {
-    "t": "Політика конфіденційності корпорації \"Privategrity",
-    "src": "trp-machine"
+    "t": "Політика конфіденційності Privategrity Corporation",
+    "src": "machine"
   },
   "Privategrity Corporation Privacy Policy for xx messenger": {
     "t": "Політика конфіденційності корпорації Privategrity для xx messenger",
@@ -940,28 +940,28 @@
     "src": "trp-machine"
   },
   "Privategrity Terms of Use 1/12/22": {
-    "t": "Умови використання привілеїв 1/12/22",
-    "src": "trp-machine"
+    "t": "Умови використання Privategrity 1/12/22",
+    "src": "machine"
   },
   "Project Commencement and Ambitious Goals": {
-    "t": "Початок проекту та амбітні цілі",
-    "src": "trp-machine"
+    "t": "Початок проєкту та амбітні цілі",
+    "src": "machine"
   },
   "Public Application Review": {
-    "t": "Громадська експертиза заявок",
-    "src": "trp-machine"
+    "t": "Публічний розгляд заявок",
+    "src": "machine"
   },
   "Public Comment": {
-    "t": "Коментар громадськості",
-    "src": "trp-machine"
+    "t": "Публічне обговорення",
+    "src": "machine"
   },
   "Public component - There is a different public component per type but in general this describes the project to the community in a simple and well laid out manner and gives an overview of the background of the development team applying for the grant.": {
     "t": "Публічна частина — для кожного типу вона різна, але загалом у ній проєкт просто й чітко описується для спільноти, а також подається огляд досвіду команди розробників, яка подає заявку на грант.",
     "src": "machine"
   },
   "RFPs": {
-    "t": "Запити на участь у тендерах",
-    "src": "trp-machine"
+    "t": "Запити пропозицій (RFP)",
+    "src": "machine"
   },
   "Reproductive Health Advice": {
     "t": "Консультації з питань репродуктивного здоров'я",
@@ -1000,8 +1000,8 @@
     "src": "machine"
   },
   "Sharing Your Personal Information.": {
-    "t": "Надання Вашої особистої інформації.",
-    "src": "trp-machine"
+    "t": "Передача вашої особистої інформації.",
+    "src": "machine"
   },
   "Some pages show YouTube videos in YouTube's privacy-enhanced mode, which YouTube says stores no information about you unless you play the video. Once you play one, YouTube's privacy policy applies.": {
     "t": "Деякі сторінки показують відео YouTube у режимі розширеної конфіденційності, у якому, за словами YouTube, жодна інформація про вас не зберігається, доки ви не відтворите відео. Щойно ви відтворите відео, діє політика конфіденційності YouTube.",
@@ -1168,7 +1168,7 @@
     "src": "machine"
   },
   "The xx Foundation": {
-    "t": "Фонд xx Foundation",
+    "t": "xx Foundation",
     "src": "machine"
   },
   "The xx Foundation board is currently made up of 4 directors. One is an original node runner and community leader who joined the Foundation. One is an expert in DAO and crypto legal compliance. One is a core software developer for the xx network and one is an expert in corporate structuring and management.": {
@@ -1296,16 +1296,12 @@
     "src": "machine"
   },
   "Truly private and secure messaging": {
-    "t": "Дійсно приватні та безпечні повідомлення",
-    "src": "trp-human"
+    "t": "Справді приватний і безпечний обмін повідомленнями",
+    "src": "machine"
   },
   "Tweakable Sleeve [w/ IOHK/Cardano]": {
-    "t": "Регульований рукав [w/ IOHK/Cardano]",
-    "src": "trp-machine"
-  },
-  "Tweet Relay": {
-    "t": "Tweet Естафета",
-    "src": "trp-machine"
+    "t": "Tweakable Sleeve [спільно з IOHK/Cardano]",
+    "src": "machine"
   },
   "Unless otherwise noted, all terms not specifically defined in this Policy have the meaning assigned to them in our Terms of Use. This Policy forms part of the Terms of Use.": {
     "t": "Якщо не зазначено інше, всі терміни, спеціально не визначені в цій Політиці, мають значення, закріплене за ними в наших Умовах використання. Ця Політика є частиною Умов використання.",
@@ -1327,17 +1323,13 @@
     "t": "Відвідайте інформаційну панель cMix, щоб побачити вузли, які обробляють повідомлення в режимі реального часу, а також перевірити статистику їх продуктивності, часу безвідмовної роботи та пропускної здатності мережі.",
     "src": "trp-machine"
   },
-  "Vote xx": {
-    "t": "Голосуйте xx",
-    "src": "trp-machine"
-  },
   "Votexx (Submitted, waiting for potential acceptance) [w/ many academic powerhouse names]": {
     "t": "Votexx (подано, очікується потенційне прийняття) [з багатьма академічними лідерами].",
     "src": "trp-machine"
   },
   "W-OTS(+) Up my Sleeve [w/ IOHK/Cardano]": {
-    "t": "W-OTS(+) в моєму рукаві [w/ IOHK/Cardano]",
-    "src": "trp-machine"
+    "t": "W-OTS(+) Up my Sleeve [спільно з IOHK/Cardano]",
+    "src": "machine"
   },
   "Wallet": {
     "t": "Гаманець",
@@ -1552,8 +1544,8 @@
     "src": "trp-machine"
   },
   "Zero Knowledge Calendar": {
-    "t": "Календар нульових знань",
-    "src": "trp-machine"
+    "t": "Календар із нульовим розголошенням",
+    "src": "machine"
   },
   "a statement that the information in the notification is accurate, and under penalty of perjury, that you are either the owner of the copyright that has allegedly been infringed or that you are authorized to act on behalf of the copyright owner.": {
     "t": "заяву про те, що інформація в повідомленні є достовірною, і, під страхом покарання за неправдиві свідчення, що ви є власником авторського права, яке нібито було порушено, або що ви уповноважені діяти від імені власника авторського права.",
@@ -1572,8 +1564,8 @@
     "src": "trp-machine"
   },
   "dApp Grants": {
-    "t": "Гранти dApp",
-    "src": "trp-machine"
+    "t": "Гранти для dApps",
+    "src": "machine"
   },
   "identification of the copyrighted work(s) that you claim to have been infringed;": {
     "t": "ідентифікація об'єкта (об'єктів) авторського права, щодо якого (яких) Ви стверджуєте, що він (вони) порушений(і);",
@@ -1616,24 +1608,16 @@
     "src": "machine"
   },
   "xx Governance": {
-    "t": "xx Управління",
-    "src": "trp-machine"
+    "t": "Управління xx",
+    "src": "machine"
   },
   "xx Grant Program": {
-    "t": "xx Грантова програма",
-    "src": "trp-machine"
+    "t": "Грантова програма xx",
+    "src": "machine"
   },
   "xx Grants Applications are Live": {
-    "t": "xx Грантові заявки на участь у конкурсі відкриті",
-    "src": "trp-machine"
-  },
-  "xx on ABC": {
-    "t": "xx на ABC",
-    "src": "trp-machine"
-  },
-  "xxQuery": {
-    "t": "xxQuery",
-    "src": "trp-machine"
+    "t": "Розпочато прийом заявок на гранти xx",
+    "src": "machine"
   },
   "your address, telephone number, and e-mail address;": {
     "t": "Вашу адресу, номер телефону та адресу електронної пошти;",

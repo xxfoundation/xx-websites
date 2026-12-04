@@ -80,8 +80,8 @@
     "src": "trp-machine"
   },
   "1. your physical or electronic signature;": {
-    "t": "1. 귀하의 물리적 또는 전자 서명",
-    "src": "trp-machine"
+    "t": "1. 귀하의 자필 서명 또는 전자 서명",
+    "src": "machine"
   },
   "1.1 Account Creation. In order to use certain features of the Services, you must register for an account (“Account”) and provide certain information about yourself as prompted by the account registration form. You represent and warrant that: (a) all required registration information you submit is truthful and accurate; and that (b) you will maintain the accuracy of such information. You may delete your Account at any time, for any reason, by following the instructions on the Site or App. We may suspend or terminate your Account in accordance with Section 8.": {
     "t": "1.1 계정 생성. 서비스의 특정 기능을 사용하려면 계정(\"계정\")에 등록하고 계정 등록 양식에 표시된 대로 자신에 대한 특정 정보를 제공해야 합니다. 귀하는 다음을 진술하고 보증합니다. (a) 귀하가 제출하는 모든 필수 등록 정보는 진실하고 정확합니다. (b) 귀하는 그러한 정보의 정확성을 유지할 것입니다. 귀하는 사이트 또는 앱의 지침에 따라 이유를 불문하고 언제든지 귀하의 계정을 삭제할 수 있습니다. 당사는 섹션 8에 따라 귀하의 계정을 정지 또는 해지할 수 있습니다.",
@@ -92,8 +92,8 @@
     "src": "trp-machine"
   },
   "10. General": {
-    "t": "10. 일반",
-    "src": "trp-machine"
+    "t": "10. 일반 조항",
+    "src": "machine"
   },
   "10.1 Changes. These Terms are subject to occasional revision, and if we make any substantial changes, we may notify you by sending you an e-mail to the last e-mail address you provided to us (if any), and/or by prominently posting notice of the changes on our Site or in the App. You are responsible for providing us with your most current e-mail address. In the event that the last e-mail address that you have provided us is not valid, or for any reason is not capable of delivering to you the notice described above, our dispatch of the e-mail containing such notice will nonetheless constitute effective notice of the changes described in the notice. Any changes to these Terms will be effective upon the earlier of (i) your acceptance of such Terms by providing your consent or continuing to use the Services, (ii) thirty (30) calendar days following our dispatch of an e-mail notice to you (if applicable) or (iii) thirty (30) calendar days following our posting of notice of the changes on our Site or the App. These changes will be effective immediately for new users of our Services. Continued use of our Services following notice of such changes shall indicate your acknowledgement of such changes and agreement to be bound by the terms and conditions of such changes.": {
     "t": "10.1 변경. 본 약관은 수시로 개정될 수 있으며, 당사가 중대한 변경을 하는 경우 귀하가 당사에 마지막으로 제공한 이메일 주소(있는 경우)로 이메일을 보내거나 사이트 또는 앱에 변경 사항에 대한 공지를 눈에 띄게 게시하는 방법으로 귀하에게 알릴 수 있습니다. 귀하는 당사에 최신 이메일 주소를 제공할 책임이 있습니다. 귀하가 당사에 마지막으로 제공한 이메일 주소가 유효하지 않거나 어떤 이유로든 위에 설명된 통지를 귀하에게 전달할 수 없는 경우에도, 해당 통지가 포함된 이메일을 당사가 발송한 것은 통지에 설명된 변경 사항에 대한 유효한 통지가 됩니다. 본 약관의 모든 변경 사항은 (i) 귀하가 동의를 제공하거나 서비스를 계속 사용함으로써 해당 약관을 수락한 때, (ii) 당사가 귀하에게 이메일 통지를 발송한 후 삼십(30) 역일이 지난 때(해당하는 경우), 또는 (iii) 당사가 사이트 또는 앱에 변경 사항에 대한 공지를 게시한 후 삼십(30) 역일이 지난 때 중 가장 이른 시점에 효력이 발생합니다. 이러한 변경 사항은 서비스의 신규 사용자에게는 즉시 효력이 발생합니다. 그러한 변경 사항의 통지 후에도 서비스를 계속 사용하는 것은 귀하가 해당 변경 사항을 인지하고 그 약관에 구속되는 데 동의함을 나타냅니다.",
@@ -372,8 +372,8 @@
     "src": "trp-machine"
   },
   "A quantum leap in connection": {
-    "t": "연결의 비약적 도약",
-    "src": "trp-machine"
+    "t": "연결의 퀀텀 점프",
+    "src": "machine"
   },
   "A share of the fees paid into the network in xx coins plus an inflationary reward of newly minted xx coins are used to reward the xx nodes which are essential to the security and core operations of the xx network. Running a full node requires expertise, time, and money to acquire and maintain the requisite computing hardware, bandwidth allocation, and minimum bond amount.": {
     "t": "xx coin로 네트워크에 지불된 수수료의 일부와 새로 발행되는 xx coin의 인플레이션 보상은 xx network의 보안과 핵심 운영에 필수적인 xx개의 노드에 보상을 제공하는 데 사용됩니다. 전체 노드를 운영하려면 필요한 컴퓨팅 하드웨어, 대역폭 할당, 최소 채권 금액을 확보하고 유지하기 위한 전문 지식, 시간, 비용이 필요합니다.",
@@ -428,7 +428,7 @@
     "src": "trp-machine"
   },
   "April 2025 — The XX Network is proud to announce the release of its <1>2025 Roadmap</1>, highlighting a series of key advancements aimed at accelerating the development of quantum-secure, privacy-respecting technologies for the decentralized web.": {
-    "t": "2025년 사월 — XX Network가 <1>2025 로드맵</1> 공개를 자랑스럽게 발표합니다. 이번 로드맵은 탈중앙화 웹을 위한 양자 보안 및 프라이버시 존중 기술의 개발을 가속화하기 위한 일련의 핵심 진전을 중점적으로 소개합니다.",
+    "t": "2025년 4월 — XX Network가 <1>2025 로드맵</1> 공개를 자랑스럽게 발표합니다. 이번 로드맵은 탈중앙화 웹을 위한 양자 보안 및 프라이버시 존중 기술의 개발을 가속화하기 위한 일련의 핵심 진전을 중점적으로 소개합니다.",
     "src": "machine"
   },
   "As a result of the precomputation phase, the real-time phase of the system is very fast. There is very little latency, two to three seconds at most, in cMixx’s ultimate processing of messages, transactions and data.": {
@@ -452,8 +452,8 @@
     "src": "machine"
   },
   "Attention: Legal Department": {
-    "t": "주의: 법무 부서",
-    "src": "trp-machine"
+    "t": "수신: 법무팀",
+    "src": "machine"
   },
   "Authenticated Connection Client": {
     "t": "인증된 연결 클라이언트",
@@ -480,8 +480,8 @@
     "src": "trp-machine"
   },
   "Become a Node Runner": {
-    "t": "노드 러너 되기",
-    "src": "trp-machine"
+    "t": "노드 운영자 되기",
+    "src": "machine"
   },
   "Blockchain": {
     "t": "블록체인",
@@ -532,12 +532,12 @@
     "src": "trp-machine"
   },
   "Channels GUI Example": {
-    "t": "채널 GUI 예",
-    "src": "trp-machine"
+    "t": "채널 GUI 예제",
+    "src": "machine"
   },
   "Check out the xx coin.": {
-    "t": "xx coin를 확인하세요.",
-    "src": "trp-machine"
+    "t": "xx coin을 살펴보십시오.",
+    "src": "machine"
   },
   "Code Repositories": {
     "t": "코드 저장소",
@@ -564,8 +564,8 @@
     "src": "machine"
   },
   "Community": {
-    "t": "지역 사회",
-    "src": "trp-machine"
+    "t": "커뮤니티",
+    "src": "machine"
   },
   "Compact Signatures": {
     "t": "컴팩트 서명",
@@ -580,12 +580,12 @@
     "src": "trp-machine"
   },
   "Connect With Us": {
-    "t": "우리와 접촉",
-    "src": "trp-machine"
+    "t": "소통 채널",
+    "src": "machine"
   },
   "Connect with others in the community": {
-    "t": "커뮤니티의 다른 사람들과 연결",
-    "src": "trp-machine"
+    "t": "커뮤니티의 다른 사람들과 소통하기",
+    "src": "machine"
   },
   "Connect with others in the community on Telegram": {
     "t": "Telegram에서 커뮤니티의 다른 사람들과 연결",
@@ -596,8 +596,8 @@
     "src": "machine"
   },
   "Connect with xx": {
-    "t": "xx와 연결",
-    "src": "trp-machine"
+    "t": "xx와 소통하기",
+    "src": "machine"
   },
   "Connection Client": {
     "t": "연결 클라이언트",
@@ -608,20 +608,20 @@
     "src": "trp-machine"
   },
   "Consensus": {
-    "t": "의견 일치",
-    "src": "trp-machine"
+    "t": "합의",
+    "src": "machine"
   },
   "Consistently low organic activity on Biconomy relative to our primary venues": {
     "t": "주요 거래 시장에 비해 지속적으로 낮은 Biconomy의 자연 거래 활동",
     "src": "machine"
   },
   "Constant Number of Endorsers": {
-    "t": "일정한 수의 지지자",
-    "src": "trp-machine"
+    "t": "일정한 수의 보증자",
+    "src": "machine"
   },
   "Contact": {
-    "t": "연락하다",
-    "src": "trp-machine"
+    "t": "문의",
+    "src": "machine"
   },
   "Contact Us": {
     "t": "문의하기",
@@ -632,12 +632,12 @@
     "src": "machine"
   },
   "Contact Us!": {
-    "t": "문의하기!",
-    "src": "trp-machine"
+    "t": "문의하기",
+    "src": "machine"
   },
   "Contact xx network for general inquiries, technical support, or partnership opportunities. We're on Twitter, Discord, Telegram & Email": {
-    "t": "일반적인 문의, 기술 지원 또는 파트너십 기회는 xx network로 문의하세요. 트위터, 디스코드, 텔레그램, 이메일을 통해 문의하세요.",
-    "src": "trp-machine"
+    "t": "일반 문의, 기술 지원, 파트너십 기회에 관해서는 xx network에 문의하십시오. Twitter, Discord, Telegram, 이메일로 연락하실 수 있습니다.",
+    "src": "machine"
   },
   "Creation of the xx network": {
     "t": "xx network의 탄생",
@@ -656,16 +656,16 @@
     "src": "trp-machine"
   },
   "Develop on xx blockchain": {
-    "t": "xx blockchain에서 개발",
-    "src": "trp-machine"
+    "t": "xx blockchain에서 개발하기",
+    "src": "machine"
   },
   "Develop on xx network": {
     "t": "xx network에서 개발하기",
     "src": "machine"
   },
   "Develop on xxDK": {
-    "t": "xxDK에서 개발",
-    "src": "trp-machine"
+    "t": "xxDK로 개발하기",
+    "src": "machine"
   },
   "Develop your privacy dApp on the xx network - or just integrate next-generation privacy into your app.": {
     "t": "xx network에서 프라이버시 디앱을 개발하거나 차세대 프라이버시 기능을 앱에 통합하세요.",
@@ -684,8 +684,8 @@
     "src": "trp-machine"
   },
   "Documentation": {
-    "t": "선적 서류 비치",
-    "src": "trp-machine"
+    "t": "문서",
+    "src": "machine"
   },
   "Download Media Kit": {
     "t": "미디어 키트 다운로드",
@@ -700,11 +700,11 @@
     "src": "trp-machine"
   },
   "Effective December 2026. This policy covers xx.network and xxfoundation.org, which the xx Foundation operates.": {
-    "t": "2026년 십이월부터 시행됩니다. 본 방침은 xx Foundation이 운영하는 xx.network와 xxfoundation.org에 적용됩니다.",
+    "t": "2026년 12월부터 시행됩니다. 본 방침은 xx Foundation이 운영하는 xx.network와 xxfoundation.org에 적용됩니다.",
     "src": "machine"
   },
   "Effective December 2026. This policy covers xx.network and xxfoundation.org, which the xx Foundation operates. What these sites collect Nothing about you…": {
-    "t": "2026년 십이월부터 시행됩니다. 본 방침은 xx Foundation이 운영하는 xx.network와 xxfoundation.org에 적용됩니다. 이 사이트가 수집하는 정보 귀하에 관한 정보는 아무것도…",
+    "t": "2026년 12월부터 시행됩니다. 본 방침은 xx Foundation이 운영하는 xx.network와 xxfoundation.org에 적용됩니다. 이 사이트가 수집하는 정보 귀하에 관한 정보는 아무것도…",
     "src": "machine"
   },
   "Efficiency shouldn’t come at the cost of security. Using quantum cryptography and scalable consensus to provide an efficient decentralized network for developers.": {
@@ -736,8 +736,8 @@
     "src": "trp-machine"
   },
   "Examples": {
-    "t": "예",
-    "src": "trp-machine"
+    "t": "예제",
+    "src": "machine"
   },
   "Existing social media and payment platforms have built their businesses on the monetization of your data, leading to negative outcomes like election manipulation and the selling and leaking of personal data that we regularly see in news headlines. The xx network transforms this narrative by taking away the incentive and ability for centralized organizations to abuse your data.": {
     "t": "기존 소셜 미디어 및 결제 플랫폼은 데이터의 수익화를 기반으로 비즈니스를 구축하여 뉴스 헤드라인에서 정기적으로 볼 수 있는 선거 조작 및 개인 데이터 판매 및 유출과 같은 부정적인 결과를 초래했습니다. xx network는 중앙 집중식 조직이 데이터를 남용할 수 있는 인센티브와 능력을 제거하여 이 이야기를 변화시킵니다.",
@@ -764,8 +764,8 @@
     "src": "trp-machine"
   },
   "FAQ": {
-    "t": "자주하는 질문",
-    "src": "trp-machine"
+    "t": "자주 묻는 질문",
+    "src": "machine"
   },
   "File Transfer Client": {
     "t": "파일 전송 클라이언트",
@@ -792,8 +792,8 @@
     "src": "machine"
   },
   "Forum": {
-    "t": "법정",
-    "src": "trp-machine"
+    "t": "포럼",
+    "src": "machine"
   },
   "Frequently asked questions about the xx network.": {
     "t": "xx network에 대해 자주 묻는 질문입니다.",
@@ -820,8 +820,8 @@
     "src": "trp-machine"
   },
   "Grants": {
-    "t": "보조금",
-    "src": "trp-machine"
+    "t": "지원금",
+    "src": "machine"
   },
   "Grants & Bounties": {
     "t": "지원금 및 바운티",
@@ -836,12 +836,12 @@
     "src": "trp-machine"
   },
   "Home": {
-    "t": "집",
-    "src": "trp-machine"
+    "t": "홈",
+    "src": "machine"
   },
   "How Can We Protect Our Metadata?": {
-    "t": "메타데이터를 어떻게 보호할 수 있을까요?",
-    "src": "trp-machine"
+    "t": "메타데이터를 어떻게 보호할 수 있습니까?",
+    "src": "machine"
   },
   "How are nodes rewarded for running the network?": {
     "t": "네트워크 실행에 대한 노드 보상은 어떻게 됩니까?",
@@ -860,8 +860,8 @@
     "src": "trp-machine"
   },
   "How is Metadata Collected?": {
-    "t": "메타데이터는 어떻게 수집되나요?",
-    "src": "trp-machine"
+    "t": "메타데이터는 어떻게 수집됩니까?",
+    "src": "machine"
   },
   "How is the network secured?": {
     "t": "네트워크는 어떻게 보호됩니까?",
@@ -916,7 +916,7 @@
     "src": "trp-machine"
   },
   "In August 2017, under Chaum’s leadership, a development group began creating a decentralized, secure and scalable implementation called cMixx. The team included pioneers who developed early practical, anonymous, and verifiable cryptographic systems. Its members were among the first to propose and deploy digital currencies, mix networks, un-permissioned cryptography, verifiable voting systems, and many other advances in cryptography.": {
-    "t": "2017년 팔월, 차움의 주도 아래 한 개발 그룹이 cMixx라는 탈중앙화되고 안전하며 확장 가능한 구현을 만들기 시작했습니다. 이 팀에는 초기의 실용적이고 익명적이며 검증 가능한 암호 시스템을 개발한 선구자들이 포함되어 있었습니다. 팀원들은 디지털 화폐, 믹스 네트워크, 무허가형 암호, 검증 가능한 투표 시스템을 비롯한 수많은 암호학적 진보를 가장 먼저 제안하고 구현한 이들이었습니다.",
+    "t": "2017년 8월, 차움의 주도 아래 한 개발 그룹이 cMixx라는 탈중앙화되고 안전하며 확장 가능한 구현을 만들기 시작했습니다. 이 팀에는 초기의 실용적이고 익명적이며 검증 가능한 암호 시스템을 개발한 선구자들이 포함되어 있었습니다. 팀원들은 디지털 화폐, 믹스 네트워크, 무허가형 암호, 검증 가능한 투표 시스템을 비롯한 수많은 암호학적 진보를 가장 먼저 제안하고 구현한 이들이었습니다.",
     "src": "machine"
   },
   "In discussions around quantum security, experts emphasize the critical role of <1><2>WOTS+</2></1> (Winternitz One-Time Signature) cryptography, which is integrated into the xx network’s <3><4>Sleeve</4></3> wallet generation system. This ensures that users have a clear path to upgrade to quantum-resistant wallets. Unlike other blockchain projects that might implement quantum-safe algorithms reactively, xx network’s Sleeve system allows seamless upgrades, enabling users to transition to quantum-safe wallets without the need for manual asset migration.": {
@@ -940,8 +940,8 @@
     "src": "trp-machine"
   },
   "In recent discussions, experts within the quantum security community have pointed out that many blockchains, such as Bitcoin, still rely on ECDSA, which could be vulnerable to quantum attacks in the future. However, wallets using WOTS+ would provide significantly stronger protection against quantum threats. While integrating quantum-safe signatures into existing blockchains is challenging, the xx network's Sleeve system provides a key advantage by embedding quantum-safe wallets from the start, allowing for seamless upgrades without overhauling the entire infrastructure.": {
-    "t": "최근 논의에서 양자 보안 커뮤니티의 전문가들은 비트코인과 같은 많은 블록체인이 여전히 ECDSA에 의존하고 있으며, 이는 향후 양자 공격에 취약할 수 있다고 지적했습니다. 하지만 WOTS+를 사용하는 지갑은 양자 위협에 대해 훨씬 더 강력한 보호 기능을 제공할 것입니다. 양자 안전 서명을 기존 블록체인에 통합하는 것은 어려운 일이지만, xx network의 슬리브 시스템은 처음부터 양자 안전 지갑을 내장하여 전체 인프라를 점검하지 않고도 원활하게 업그레이드할 수 있는 핵심적인 이점을 제공합니다.",
-    "src": "trp-machine"
+    "t": "최근 논의에서 양자 보안 커뮤니티의 전문가들은 비트코인을 비롯한 많은 블록체인이 여전히 ECDSA에 의존하고 있으며, 이는 향후 양자 공격에 취약할 수 있다고 지적했습니다. 반면 WOTS+를 사용하는 지갑은 양자 위협에 대해 훨씬 더 강력한 보호를 제공합니다. 기존 블록체인에 양자 안전 서명을 통합하는 일은 쉽지 않지만, xx network의 Sleeve 시스템은 처음부터 양자 안전 지갑을 내장하여 전체 인프라를 전면 개편하지 않고도 원활하게 업그레이드할 수 있다는 핵심적인 이점을 제공합니다.",
+    "src": "machine"
   },
   "In some cases, this can be especially problematic. For example, during protests or in politically sensitive situations, metadata can reveal not just who is communicating, but also where they are, thanks to the geographic information linked to IP addresses. Turning on airplane mode or using privacy-focused messaging apps that collect less metadata can help reduce exposure, but these steps only go so far.": {
     "t": "경우에 따라 이는 특히 문제가 될 수 있습니다. 예를 들어, 시위 중이거나 정치적으로 민감한 상황에서는 IP 주소에 연결된 지리 정보 덕분에 메타데이터를 통해 누가 대화하고 있는지뿐만 아니라 현재 위치도 알 수 있습니다. 비행기 모드를 켜거나 메타데이터를 덜 수집하는 개인정보 보호 중심의 메시징 앱을 사용하면 노출을 줄이는 데 도움이 될 수 있지만, 이러한 단계는 어디까지만 가능합니다.",
@@ -964,8 +964,8 @@
     "src": "machine"
   },
   "Integration": {
-    "t": "완성",
-    "src": "trp-machine"
+    "t": "통합",
+    "src": "machine"
   },
   "Introducing The xx Coin.": {
     "t": "xx Coin을 소개합니다.",
@@ -976,16 +976,16 @@
     "src": "machine"
   },
   "Is there a bounty program?": {
-    "t": "현상금 프로그램이 있습니까?",
-    "src": "trp-machine"
+    "t": "바운티 프로그램이 있습니까?",
+    "src": "machine"
   },
   "Join The Conversation": {
     "t": "대화에 참여하기",
     "src": "machine"
   },
   "Join Us": {
-    "t": "가입하기",
-    "src": "trp-machine"
+    "t": "참여하기",
+    "src": "machine"
   },
   "Join our communities on <1>Discord</1>, <2>Telegram</2>, the <3>Technical Forum</3>, and <4>more</4>.": {
     "t": "<1>Discord</1>, <2>Telegram</2>, <3>기술 포럼</3>, <4>그 밖의 채널</4>에서 커뮤니티에 참여하십시오.",
@@ -1000,8 +1000,8 @@
     "src": "machine"
   },
   "Join xx": {
-    "t": "xx 가입",
-    "src": "trp-machine"
+    "t": "xx에 참여하기",
+    "src": "machine"
   },
   "Join xx network": {
     "t": "xx network에 참여하기",
@@ -1044,8 +1044,8 @@
     "src": "trp-machine"
   },
   "Libraries": {
-    "t": "도서관",
-    "src": "trp-machine"
+    "t": "라이브러리",
+    "src": "machine"
   },
   "Library for go, the underlying implementation": {
     "t": "기본 구현인 go용 라이브러리",
@@ -1100,8 +1100,8 @@
     "src": "trp-machine"
   },
   "Mission": {
-    "t": "사명",
-    "src": "trp-machine"
+    "t": "미션",
+    "src": "machine"
   },
   "More specifically, the xx network will use nominated staking to incentivize all coin holders to participate in node selection, operation, bonding, and governance. There are four main ways to contribute to the xx network and start earning xx coins:": {
     "t": "보다 구체적으로, xx network는 지명된 스테이킹을 사용하여 모든 코인 보유자가 노드 선택, 운영, 본딩 및 거버넌스에 참여하도록 장려합니다. xx network에 기여하고 xx coin를 벌기 시작하는 네 가지 주요 방법이 있습니다.",
@@ -1112,12 +1112,12 @@
     "src": "trp-machine"
   },
   "Need Some Help?": {
-    "t": "도움이 필요해?",
-    "src": "trp-machine"
+    "t": "도움이 필요하십니까?",
+    "src": "machine"
   },
   "Network": {
-    "t": "회로망",
-    "src": "trp-machine"
+    "t": "네트워크",
+    "src": "machine"
   },
   "Network security is guaranteed across three areas:": {
     "t": "네트워크 보안은 다음 세 가지 영역에서 보장됩니다.",
@@ -1196,7 +1196,7 @@
     "src": "machine"
   },
   "Over the next five years, the essential elements were developed in stealth. In November of 2021, xx Mainnet launched merging these innovations to form the xx network.": {
-    "t": "이후 다섯 해 동안 핵심 요소들이 비공개로 개발되었습니다. 2021년 십일월, 이러한 혁신을 결합한 xx Mainnet이 출범하면서 xx network가 탄생했습니다.",
+    "t": "이후 5년 동안 핵심 요소들이 비공개로 개발되었습니다. 2021년 11월, 이러한 혁신을 결합한 xx Mainnet이 출범하면서 xx network가 탄생했습니다.",
     "src": "machine"
   },
   "Part of the initial research project was an academic reference implementation that served as a proof of concept for cmix; it included a backend team of mix nodes and a rudimentary smartphone client.": {
@@ -1208,11 +1208,11 @@
     "src": "machine"
   },
   "Pioneering Quantum Secure Infrastructure, Privacy Tools, and Cross Chain Innovation April 2025 — The XX Network is proud to announce the release of its 2025 Roadmap , highlighting a series of key advancements aimed at…": {
-    "t": "양자 보안 인프라, 프라이버시 도구, 크로스체인 혁신의 개척 2025년 사월 — XX Network가 2025 로드맵 공개를 자랑스럽게 발표합니다. 이번 로드맵은 다음을 목표로 한 일련의 핵심 진전을 중점적으로 소개합니다…",
+    "t": "양자 보안 인프라, 프라이버시 도구, 크로스체인 혁신의 개척 2025년 4월 — XX Network가 2025 로드맵 공개를 자랑스럽게 발표합니다. 이번 로드맵은 일련의 핵심 진전을 중점적으로 소개하며, 이는…",
     "src": "machine"
   },
   "Pioneering Quantum Secure Infrastructure, Privacy Tools, and Cross Chain Innovation April 2025 — The XX Network is proud to announce the release of its…": {
-    "t": "양자 보안 인프라, 프라이버시 도구, 크로스체인 혁신의 개척 2025년 사월 — XX Network가 자랑스럽게 공개하는…",
+    "t": "양자 보안 인프라, 프라이버시 도구, 크로스체인 혁신의 개척 2025년 4월 — XX Network가 자랑스럽게 공개하는…",
     "src": "machine"
   },
   "Pioneering Quantum-Secure Infrastructure, Privacy Tools, and Cross-Chain Innovation": {
@@ -1244,8 +1244,8 @@
     "src": "trp-machine"
   },
   "Privacy Policy": {
-    "t": "개인 정보 정책",
-    "src": "trp-machine"
+    "t": "개인정보 처리방침",
+    "src": "machine"
   },
   "Private communication is not a luxury; it is a cornerstone of human freedom, enabling creativity, innovation, and social growth. Without it, individuals risk losing their voice, becoming passive recipients of government-controlled narratives. As the world becomes increasingly interconnected, the need for private, secure communication has only grown, not diminished. The rapid exchange of information is essential for both personal development and societal progress.": {
     "t": "사적인 의사소통은 사치가 아니라 창의성, 혁신, 사회 성장을 가능하게 하는 인간 자유의 초석입니다. 사적 커뮤니케이션이 없다면 개인은 자신의 목소리를 잃고 정부가 통제하는 이야기의 수동적인 수용자가 될 위험이 있습니다. 전 세계가 점점 더 서로 연결됨에 따라 개인적이고 안전한 커뮤니케이션의 필요성은 줄어들지 않고 더욱 커지고 있습니다. 신속한 정보 교환은 개인의 발전과 사회 발전 모두에 필수적입니다.",
@@ -1264,8 +1264,8 @@
     "src": "machine"
   },
   "Quantum Secure": {
-    "t": "퀀텀 시큐어",
-    "src": "trp-machine"
+    "t": "양자 보안",
+    "src": "machine"
   },
   "Quantum computers remain limited by environmental factors and hardware restrictions. Breaking widely used cryptographic algorithms like <1><2>RSA</2></1> or <3><4>ECDSA</4></3>, which protects Bitcoin and other blockchains, would require stable, error-corrected quantum computers with estimates between <5>4100-10,000</5> stable logical qubits. We’re still years away from reaching that level of capability.": {
     "t": "양자 컴퓨터는 여전히 환경 요인과 하드웨어 제약에 묶여 있습니다. <1><2>RSA</2></1>나 비트코인 및 기타 블록체인을 보호하는 <3><4>ECDSA</4></3>처럼 널리 쓰이는 암호 알고리즘을 깨려면, 추정치로 <5>4100~10,000</5>개의 안정적인 논리 큐비트를 갖춘, 안정적이고 오류가 정정된 양자 컴퓨터가 필요합니다. 그 수준의 능력에 도달하기까지는 아직 수년이 남아 있습니다.",
@@ -1288,8 +1288,8 @@
     "src": "trp-machine"
   },
   "Rather than wait until quantum computers are fully capable, the xx network is building quantum-resistant technologies today. Unlike other projects that might have to scramble to update wallet software, the xx network’s Sleeve wallet allows for a smooth transition. The integration of WOTS+ cryptography has already been prototyped and tested, providing a clear upgrade path for xx users, ensuring their assets remain secure in the face of quantum threats.": {
-    "t": "xx network는 양자 컴퓨터가 완전히 구현될 때까지 기다리지 않고 지금 바로 양자 저항 기술을 구축하고 있습니다. 지갑 소프트웨어를 업데이트해야 하는 다른 프로젝트와 달리 xx network의 슬리브 지갑은 순조롭게 전환할 수 있습니다. WOTS+ 암호화 통합은 이미 프로토타입과 테스트를 마쳤으며, xx명의 사용자에게 명확한 업그레이드 경로를 제공하여 양자 위협에도 자산이 안전하게 유지되도록 보장합니다.",
-    "src": "trp-machine"
+    "t": "xx network는 양자 컴퓨터가 완전한 성능을 갖출 때까지 기다리지 않고 지금 바로 양자 내성 기술을 구축하고 있습니다. 지갑 소프트웨어를 서둘러 업데이트해야 할 수도 있는 다른 프로젝트와 달리, xx network의 Sleeve 지갑은 순조로운 전환을 가능하게 합니다. WOTS+ 암호의 통합은 이미 프로토타입 제작과 테스트를 마쳤으며, xx 사용자에게 명확한 업그레이드 경로를 제공하여 양자 위협 앞에서도 자산이 안전하게 유지되도록 보장합니다.",
+    "src": "machine"
   },
   "Read Overview": {
     "t": "개요 읽기",
@@ -1300,8 +1300,8 @@
     "src": "trp-machine"
   },
   "Recent announcements by governments in Russia and Turkey to ban communication platforms like Discord underscore a troubling trend: the use of legitimate challenges such as crime, cyberbullying, and wartime security concerns to justify stripping everyday citizens of their fundamental right to private communication. These decisions, often framed as necessary for national security or social protection, ultimately punish ordinary citizens by curtailing their ability to freely communicate, share ideas, and build communities.": {
-    "t": "최근 러시아와 터키 정부가 디스코드와 같은 커뮤니케이션 플랫폼을 금지하겠다고 발표한 것은 범죄, 사이버 괴롭힘, 전시 안보 문제와 같은 정당한 문제를 이용해 일반 시민의 사적 커뮤니케이션에 대한 기본권을 박탈하는 것을 정당화하는 문제적인 추세를 보여줍니다. 국가 안보나 사회 보호를 위해 필요한 것처럼 포장되는 이러한 결정은 궁극적으로 일반 시민들이 자유롭게 소통하고, 아이디어를 공유하고, 커뮤니티를 구축하는 능력을 위축시킴으로써 불이익을 줍니다.",
-    "src": "trp-machine"
+    "t": "최근 러시아와 터키 정부가 Discord와 같은 커뮤니케이션 플랫폼을 금지하겠다고 발표한 것은 범죄, 사이버 괴롭힘, 전시 안보 우려와 같은 정당한 과제를 내세워 일반 시민에게서 사적인 소통에 대한 기본권을 박탈하는 것을 정당화하는 우려스러운 추세를 보여 줍니다. 흔히 국가 안보나 사회 보호를 위해 필요한 것처럼 포장되는 이러한 결정은 결국 일반 시민들이 자유롭게 소통하고, 아이디어를 공유하고, 커뮤니티를 구축하는 능력을 위축시킴으로써 그들에게 불이익을 줍니다.",
+    "src": "machine"
   },
   "Recently, there's been significant buzz about quantum computing potentially breaching cryptographic algorithms, causing concerns about the security of everything from banking to cryptocurrencies. While these developments are noteworthy, the situation is not as immediate or dire as some headlines suggest. Quantum computing is advancing, but it's not yet ready to pose a real threat to modern cryptographic systems. However, <1>the threat is growing</1>, and it's essential to start planning for the post-quantum future.": {
     "t": "최근 양자 컴퓨팅이 암호 알고리즘을 뚫을 수 있다는 이야기가 크게 화제가 되면서, 은행 업무부터 암호화폐에 이르기까지 모든 것의 보안에 대한 우려가 커지고 있습니다. 이러한 발전은 주목할 만하지만, 상황은 일부 헤드라인이 암시하는 것만큼 임박하거나 심각하지 않습니다. 양자 컴퓨팅은 발전하고 있지만 아직 현대 암호 시스템에 실질적인 위협을 가할 수준은 아닙니다. 그러나 <1>위협은 커지고 있으며</1>, 포스트 양자 시대를 대비한 계획을 지금 시작하는 것이 중요합니다.",
@@ -1332,8 +1332,8 @@
     "src": "trp-machine"
   },
   "Run a Node": {
-    "t": "노드 실행",
-    "src": "trp-machine"
+    "t": "노드 운영",
+    "src": "machine"
   },
   "Run a Node on the xx network": {
     "t": "xx network에서 노드 운영하기",
@@ -1368,8 +1368,8 @@
     "src": "trp-machine"
   },
   "Search": {
-    "t": "찾다",
-    "src": "trp-machine"
+    "t": "검색",
+    "src": "machine"
   },
   "Search the xx network website.": {
     "t": "xx network 웹사이트를 검색합니다.",
@@ -1379,17 +1379,9 @@
     "t": "xx Hub에서 <1>기존 dApp</1>을 확인하십시오!",
     "src": "machine"
   },
-  "Shielded Help - iOS": {
-    "t": "차폐 도움말 - iOS",
-    "src": "trp-machine"
-  },
-  "Simple Staking": {
-    "t": "간편 스테이킹",
-    "src": "trp-machine"
-  },
   "Simple Staking helps you stake your xx coins and redeem your rewards with only a handful of clicks while ensuring you retain control and custody of your coins at all times.": {
-    "t": "간편 스테이킹을 사용하면 몇 번의 클릭만으로 xx coin를 스테이킹하고 보상을 받을 수 있으며, 코인을 항상 통제하고 보관할 수 있습니다.",
-    "src": "trp-machine"
+    "t": "Simple Staking을 사용하면 몇 번의 클릭만으로 xx coin을 스테이킹하고 보상을 받을 수 있으며, 코인에 대한 통제권과 보관 권한은 항상 직접 유지됩니다.",
+    "src": "machine"
   },
   "Since the early days of Bitcoin, many projects have attempted to develop decentralized platforms capable of providing global-scale payments systems. However, these networks are burdened by hefty fees, slow payment confirmation times, high energy consumption, and outdated cryptography. This has slowed user adoption and prevented decentralized networks from achieving global scale.": {
     "t": "비트코인 초기부터 많은 프로젝트가 글로벌 규모의 지불 시스템을 제공할 수 있는 분산 플랫폼을 개발하려고 시도했습니다. 그러나 이러한 네트워크는 높은 수수료, 느린 지불 확인 시간, 높은 에너지 소비 및 구식 암호화로 인해 부담이 됩니다. 이로 인해 사용자 채택이 느려지고 분산 네트워크가 글로벌 규모를 달성하는 데 방해가 되었습니다.",
@@ -1416,12 +1408,12 @@
     "src": "machine"
   },
   "Start on xx blockchain": {
-    "t": "xx blockchain에서 시작",
-    "src": "trp-machine"
+    "t": "xx blockchain에서 시작하기",
+    "src": "machine"
   },
   "Start on xxDK": {
-    "t": "xxDK에서 시작",
-    "src": "trp-machine"
+    "t": "xxDK로 시작하기",
+    "src": "machine"
   },
   "Start using <1>Haven</1> today and take back your right to secure, private communication.": {
     "t": "지금 바로 <1>Haven</1>을 사용하여 안전한 프라이빗 통신에 대한 권리를 되찾으십시오.",
@@ -1504,8 +1496,8 @@
     "src": "trp-machine"
   },
   "The Solution: Metadata Shredding": {
-    "t": "솔루션: 메타데이터 파쇄",
-    "src": "trp-machine"
+    "t": "해법: 메타데이터 파쇄",
+    "src": "machine"
   },
   "The aim of cryptocurrencies (and blockchain more generally) is to decentralize ownership and power, so that coin holders, nodes, and users have control, rather than entrenched, centralized entities. To a large extent, the blockchain movement is a reaction to a global history of self-serving groups attaining power at the expense of the individual.": {
     "t": "암호 화폐(및 보다 일반적으로 블록체인)의 목표는 소유권과 권력을 분산시켜 코인 소유자, 노드 및 사용자가 확고한 중앙 집중식 개체가 아니라 제어할 수 있도록 하는 것입니다. 대체로 블록체인 운동은 개인을 희생하여 권력을 획득한 이기적인 그룹의 글로벌 역사에 대한 반작용입니다.",
@@ -1580,7 +1572,7 @@
     "src": "machine"
   },
   "The xx Coin": {
-    "t": "xx Coin 소개",
+    "t": "xx Coin",
     "src": "machine"
   },
   "The xx blockchain uses a Nominated Proof of Stake (NPoS) protocol to secure the network economically. The network’s decentralized governance mechanisms allow every xx coin holder to propose, second, and vote in the referendums that shape the network. These referendums may modify the code of the network, add new features, change economic structures, and control just about every aspect of the platform.": {
@@ -1604,8 +1596,8 @@
     "src": "machine"
   },
   "The xx coin: What Is It?": {
-    "t": "xx coin: 무엇인가요?",
-    "src": "trp-machine"
+    "t": "xx coin이란 무엇입니까?",
+    "src": "machine"
   },
   "The xx movement is a diverse group of individuals from around the globe that care about protecting personal data in messages and the blockchain; we invite you to join us!": {
     "t": "xx 운동은 메시지와 블록체인에서 개인 데이터를 보호하는 데 관심을 갖고 있는 전 세계의 다양한 개인 그룹입니다. 우리는 당신을 우리와 함께 초대합니다!",
@@ -1728,8 +1720,8 @@
     "src": "machine"
   },
   "WHITEPAPER": {
-    "t": "백지",
-    "src": "trp-machine"
+    "t": "백서",
+    "src": "machine"
   },
   "Wallet Generator": {
     "t": "지갑 생성기",
@@ -1764,8 +1756,8 @@
     "src": "machine"
   },
   "Watch David Chaum and the team break down xx": {
-    "t": "David Chaum과 팀이 무너지는 것을 지켜보십시오.",
-    "src": "trp-machine"
+    "t": "David Chaum과 팀이 xx를 자세히 설명하는 영상을 시청하십시오.",
+    "src": "machine"
   },
   "Watch: the xx network supports decentralized messaging, payments, and dApps, designed in response to metadata harvesting and the threat of quantum computing.": {
     "t": "영상: 메타데이터 수집과 양자 컴퓨팅의 위협에 대응하여 설계된 xx network는 탈중앙화 메시징, 결제, dApp을 지원합니다.",
@@ -1804,8 +1796,8 @@
     "src": "trp-machine"
   },
   "Welcome": {
-    "t": "어서 오십시오",
-    "src": "trp-machine"
+    "t": "환영합니다",
+    "src": "machine"
   },
   "Welcome to the xx network": {
     "t": "xx network에 오신 것을 환영합니다",
@@ -1824,20 +1816,20 @@
     "src": "machine"
   },
   "What Is xx coin?": {
-    "t": "xx coin란 무엇인가요?",
-    "src": "trp-machine"
+    "t": "xx coin이란 무엇입니까?",
+    "src": "machine"
   },
   "What are all the _test.go files?": {
-    "t": "모든 _test.go 파일은 무엇입니까?",
-    "src": "trp-machine"
+    "t": "그 많은 _test.go 파일은 무엇입니까?",
+    "src": "machine"
   },
   "What are dApps?": {
     "t": "dApp이란 무엇입니까?",
     "src": "trp-machine"
   },
   "What are xx nodes?": {
-    "t": "xx 노드는 무엇입니까?",
-    "src": "trp-machine"
+    "t": "xx 노드란 무엇입니까?",
+    "src": "machine"
   },
   "What do xx nodes do?": {
     "t": "xx 노드는 무엇을 합니까?",
@@ -1856,36 +1848,36 @@
     "src": "trp-machine"
   },
   "What if I find a bug?": {
-    "t": "버그를 찾으면 어떻게 합니까?",
-    "src": "trp-machine"
+    "t": "버그를 발견하면 어떻게 해야 합니까?",
+    "src": "machine"
   },
   "What is Metadata?": {
-    "t": "메타데이터란 무엇인가요?",
-    "src": "trp-machine"
+    "t": "메타데이터란 무엇입니까?",
+    "src": "machine"
   },
   "What is a \"Mixnet\"?": {
     "t": "\"믹스넷\"이란 무엇입니까?",
     "src": "machine"
   },
   "What is cMixx?": {
-    "t": "cMixx란 무엇인가요?",
-    "src": "trp-machine"
+    "t": "cMixx란 무엇입니까?",
+    "src": "machine"
   },
   "What is xx cMixx?": {
-    "t": "xx cMixx란 무엇인가요?",
-    "src": "trp-machine"
+    "t": "xx cMixx란 무엇입니까?",
+    "src": "machine"
   },
   "What is xx coin?": {
     "t": "xx coin이란 무엇입니까?",
     "src": "machine"
   },
   "What is xx consensus?": {
-    "t": "xx 합의란 무엇입니까?",
-    "src": "trp-machine"
+    "t": "xx consensus란 무엇입니까?",
+    "src": "machine"
   },
   "What is xx?": {
-    "t": "XX란 무엇인가요?",
-    "src": "trp-machine"
+    "t": "xx란 무엇입니까?",
+    "src": "machine"
   },
   "What language is the code written in?": {
     "t": "코드는 어떤 언어로 작성되었습니까?",
@@ -1920,8 +1912,8 @@
     "src": "trp-machine"
   },
   "While Russia and Turkey point to the dangers posed by illegal activities—whether in the context of war, terrorism, or child exploitation—it is misguided to punish millions of law-abiding users for the actions of relatively few individuals. Blocking platforms like Discord not only disrupts social connections and collaborative efforts but also stifles the very creativity that fuels innovation and social progress. By focusing on banning the platform itself, these governments are avoiding the real issue: the need for stronger enforcement and smarter regulation that targets the perpetrators of harmful behavior without infringing on the rights of citizens.": {
-    "t": "러시아와 터키는 전쟁, 테러, 아동 착취 등 불법 활동으로 인한 위험성을 지적하지만, 상대적으로 소수의 행동을 이유로 법을 준수하는 수백만 명의 사용자를 처벌하는 것은 잘못된 방향입니다. 디스코드와 같은 플랫폼을 차단하는 것은 사회적 연결과 협업 노력을 방해할 뿐만 아니라 혁신과 사회 발전을 촉진하는 창의성을 억압하는 행위입니다. 각국 정부는 플랫폼 자체를 금지하는 데 집중함으로써 시민의 권리를 침해하지 않으면서도 유해한 행동의 가해자를 겨냥한 더 강력한 집행과 더 스마트한 규제의 필요성이라는 진짜 문제를 회피하고 있습니다.",
-    "src": "trp-machine"
+    "t": "러시아와 터키는 전쟁, 테러, 아동 착취 등 불법 활동으로 인한 위험성을 지적하지만, 상대적으로 소수의 행동을 이유로 법을 준수하는 수백만 명의 사용자를 처벌하는 것은 잘못된 방향입니다. Discord와 같은 플랫폼을 차단하는 것은 사회적 연결과 협업 노력을 방해할 뿐만 아니라 혁신과 사회 발전을 이끄는 창의성 자체를 억압합니다. 각국 정부는 플랫폼 자체를 금지하는 데 집중함으로써 진짜 문제를 회피하고 있습니다. 진짜 문제는 시민의 권리를 침해하지 않으면서 유해한 행동의 가해자를 겨냥하는 더 강력한 법 집행과 더 현명한 규제가 필요하다는 것입니다.",
+    "src": "machine"
   },
   "While quantum computers are not yet ready to break modern cryptography, the day is coming when they will pose a serious threat. Thankfully, the xx network is positioning itself as a leader in quantum-resistant technologies. With solutions like Sleeve, cMixx, and quantum-safe wallet migrations, the xx network is ready to protect your data and communications in a post-quantum world. As the quantum threat grows, the <1><2>xx network</2></1> offers the proactive, robust security that the next era of the internet will demand.": {
     "t": "양자 컴퓨터가 아직 현대 암호를 깰 준비가 되지는 않았지만, 양자 컴퓨터가 심각한 위협이 될 날은 다가오고 있습니다. 다행히 xx network는 양자 내성 기술의 선도자로 자리매김하고 있습니다. Sleeve, cMixx, 양자 안전 지갑 이전과 같은 솔루션을 통해 xx network는 포스트 양자 세계에서 여러분의 데이터와 통신을 보호할 준비가 되어 있습니다. 양자 위협이 커지는 가운데 <1><2>xx network</2></1>는 차세대 인터넷이 요구할 선제적이고 강력한 보안을 제공합니다.",
@@ -1952,16 +1944,16 @@
     "src": "trp-machine"
   },
   "Whitepapers": {
-    "t": "하얀 종이",
-    "src": "trp-machine"
+    "t": "백서",
+    "src": "machine"
   },
   "Why Blockchain? Why are blockchain-based services better than Venmo, Facebook, Paypal, WhatsApp, etc.?": {
     "t": "왜 블록체인인가? Venmo, Facebook, Paypal, WhatsApp 등보다 블록체인 기반 서비스가 더 나은 이유는 무엇입니까?",
     "src": "trp-machine"
   },
   "Why is cMixx so fast?": {
-    "t": "cMixx가 왜 그렇게 빠른가요?",
-    "src": "trp-machine"
+    "t": "cMixx는 왜 그렇게 빠릅니까?",
+    "src": "machine"
   },
   "Why the xx Network's Approach Matters": {
     "t": "xx Network의 접근 방식이 중요한 이유",
@@ -2016,8 +2008,8 @@
     "src": "machine"
   },
   "cMixx Is The Thing.": {
-    "t": "cMixx가 바로 그것입니다.",
-    "src": "trp-machine"
+    "t": "cMixx가 바로 핵심입니다.",
+    "src": "machine"
   },
   "cMixx is a very fast mixnet. More generally, mixnets, also known as mixing networks, were first described by xx network Founder David Chaum in 1979. A mixnet lays down cryptographic rules for messages or transactions to be relayed by a sequence of trusted intermediaries known as mix nodes. These mix nodes receive a batch of encrypted pieces of data from users, randomly permute or “mix” them, and then send the reordered, encrypted data forward to the next mix node.": {
     "t": "cMixx는 매우 빠른 믹스넷입니다. 일반적으로 믹스넷은 믹싱 네트워크라고도 하며, 1979년 xx network의 설립자 데이비드 차움이 처음 설명했습니다. 믹스넷은 믹스 노드라고 하는 일련의 신뢰할 수 있는 중개자가 메시지 또는 트랜잭션을 중계하기 위한 암호화 규칙을 규정합니다. 이러한 믹스 노드는 사용자로부터 암호화된 데이터 조각을 일괄적으로 받아 무작위로 순열하거나 '믹스'한 다음, 다시 정렬된 암호화된 데이터를 다음 믹스 노드로 전송합니다.",
@@ -2080,16 +2072,16 @@
     "src": "trp-machine"
   },
   "xx coin - Ecosystem Usage": {
-    "t": "xx coin - 에코시스템 사용",
-    "src": "trp-machine"
+    "t": "xx coin - 생태계 활용",
+    "src": "machine"
   },
   "xx coin - Governance & Rewards": {
     "t": "xx coin - 거버넌스 및 보상",
     "src": "trp-machine"
   },
   "xx coin Ecosystem Usage": {
-    "t": "xx coin 생태계 사용",
-    "src": "trp-machine"
+    "t": "xx coin 생태계 활용",
+    "src": "machine"
   },
   "xx coin and the Future of Privacy": {
     "t": "xx coin와 프라이버시의 미래",
@@ -2108,8 +2100,8 @@
     "src": "machine"
   },
   "xx consensus whitepaper": {
-    "t": "xx 합의 백서",
-    "src": "trp-machine"
+    "t": "xx consensus 백서",
+    "src": "machine"
   },
   "xx messenger source code": {
     "t": "xx messenger 소스 코드",
@@ -2180,12 +2172,12 @@
     "src": "machine"
   },
   "xxChain Explorer": {
-    "t": "xx체인 탐색기",
-    "src": "trp-machine"
+    "t": "xxChain 탐색기",
+    "src": "machine"
   },
   "xxDK - go library": {
-    "t": "xxDK - 라이브러리 이동",
-    "src": "trp-machine"
+    "t": "xxDK - go 라이브러리",
+    "src": "machine"
   },
   "xxMPC is our approach to multiparty computation, a form of data validation that ensures security and privacy. Unlike traditional smart contracts, xxMPC does not disclose confidential information to undesired parties. Your data has never been safer.": {
     "t": "xxMPC는 보안 및 개인 정보 보호를 보장하는 데이터 유효성 검사의 한 형태인 다자간 계산에 대한 당사의 접근 방식입니다. 전통적인 스마트 계약과 달리 xxMPC는 원치 않는 당사자에게 기밀 정보를 공개하지 않습니다. 데이터가 그 어느 때보다 안전합니다.",

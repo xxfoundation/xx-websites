@@ -88,8 +88,8 @@
     "src": "trp-machine"
   },
   "1. your physical or electronic signature;": {
-    "t": "1. 귀하의 물리적 또는 전자 서명",
-    "src": "trp-machine"
+    "t": "1. 귀하의 자필 서명 또는 전자 서명",
+    "src": "machine"
   },
   "1.1 Account Creation. In order to use certain features of the Services, you must register for an account (“Account”) and provide certain information about yourself as prompted by the account registration form. You represent and warrant that: (a) all required registration information you submit is truthful and accurate; and that (b) you will maintain the accuracy of such information. You may delete your Account at any time, for any reason, by following the instructions on the Site or App. We may suspend or terminate your Account in accordance with Section 8.": {
     "t": "1.1 계정 생성. 서비스의 특정 기능을 사용하려면 계정(\"계정\")에 등록하고 계정 등록 양식에 표시된 대로 자신에 대한 특정 정보를 제공해야 합니다. 귀하는 다음을 진술하고 보증합니다. (a) 귀하가 제출하는 모든 필수 등록 정보는 진실하고 정확합니다. (b) 귀하는 그러한 정보의 정확성을 유지할 것입니다. 귀하는 사이트 또는 앱의 지침에 따라 이유를 불문하고 언제든지 귀하의 계정을 삭제할 수 있습니다. 당사는 섹션 8에 따라 귀하의 계정을 정지 또는 해지할 수 있습니다.",
@@ -100,8 +100,8 @@
     "src": "trp-machine"
   },
   "10. General": {
-    "t": "10. 일반",
-    "src": "trp-machine"
+    "t": "10. 일반 조항",
+    "src": "machine"
   },
   "10.1 Changes. These Terms are subject to occasional revision, and if we make any substantial changes, we may notify you by sending you an e-mail to the last e-mail address you provided to us (if any), and/or by prominently posting notice of the changes on our Site or in the App. You are responsible for providing us with your most current e-mail address. In the event that the last e-mail address that you have provided us is not valid, or for any reason is not capable of delivering to you the notice described above, our dispatch of the e-mail containing such notice will nonetheless constitute effective notice of the changes described in the notice. Any changes to these Terms will be effective upon the earlier of (i) your acceptance of such Terms by providing your consent or continuing to use the Services, (ii) thirty (30) calendar days following our dispatch of an e-mail notice to you (if applicable) or (iii) thirty (30) calendar days following our posting of notice of the changes on our Site or the App. These changes will be effective immediately for new users of our Services. Continued use of our Services following notice of such changes shall indicate your acknowledgement of such changes and agreement to be bound by the terms and conditions of such changes.": {
     "t": "10.1 변경. 본 약관은 수시로 개정될 수 있으며, 당사가 중대한 변경을 하는 경우 귀하가 당사에 마지막으로 제공한 이메일 주소(있는 경우)로 이메일을 보내거나 사이트 또는 앱에 변경 사항에 대한 공지를 눈에 띄게 게시하는 방법으로 귀하에게 알릴 수 있습니다. 귀하는 당사에 최신 이메일 주소를 제공할 책임이 있습니다. 귀하가 당사에 마지막으로 제공한 이메일 주소가 유효하지 않거나 어떤 이유로든 위에 설명된 통지를 귀하에게 전달할 수 없는 경우에도, 해당 통지가 포함된 이메일을 당사가 발송한 것은 통지에 설명된 변경 사항에 대한 유효한 통지가 됩니다. 본 약관의 모든 변경 사항은 (i) 귀하가 동의를 제공하거나 서비스를 계속 사용함으로써 해당 약관을 수락한 때, (ii) 당사가 귀하에게 이메일 통지를 발송한 후 삼십(30) 역일이 지난 때(해당하는 경우), 또는 (iii) 당사가 사이트 또는 앱에 변경 사항에 대한 공지를 게시한 후 삼십(30) 역일이 지난 때 중 가장 이른 시점에 효력이 발생합니다. 이러한 변경 사항은 서비스의 신규 사용자에게는 즉시 효력이 발생합니다. 그러한 변경 사항의 통지 후에도 서비스를 계속 사용하는 것은 귀하가 해당 변경 사항을 인지하고 그 약관에 구속되는 데 동의함을 나타냅니다.",
@@ -320,16 +320,16 @@
     "src": "trp-machine"
   },
   "A quantum leap in connection": {
-    "t": "연결의 비약적 도약",
-    "src": "trp-machine"
+    "t": "연결의 퀀텀 점프",
+    "src": "machine"
   },
   "A reference CBDC implementation that features support for macroeconomic policy-making based on transaction trends combined with unprecedented privacy.": {
     "t": "전례 없는 개인 정보 보호와 결합된 거래 추세를 기반으로 거시 경제 정책 결정을 지원하는 참조 CBDC 구현입니다.",
     "src": "trp-machine"
   },
   "Acceptance of the Privacy Policy.": {
-    "t": "개인 정보 보호 정책의 수락.",
-    "src": "trp-machine"
+    "t": "개인정보 처리방침의 수락.",
+    "src": "machine"
   },
   "Access to the Services": {
     "t": "서비스에 대한 액세스",
@@ -356,7 +356,7 @@
     "src": "machine"
   },
   "All collection, processing and storing of personal data is performed in accordance with the Regulations (EU) 2016/679 of the European Parliament and of the Council of 27th April 2016 on the protection of natural persons with regard to the processing of personal data and on the free movement of such data, known as the General Data Protection Regulation (“GDPR”), and the Company’s processing will take place in accordance with the GDPR. You can exercise your right to complain to a data protection authority by using the contact info found here.": {
-    "t": "개인 데이터의 모든 수집, 처리 및 저장은 일반 데이터 보호 규정(“GDPR”)으로 알려진, 개인 데이터 처리와 관련한 자연인 보호 및 해당 데이터의 자유로운 이동에 관한 2016년 사월 27일 유럽 의회 및 이사회 규정 (EU) 2016/679에 따라 수행되며, 회사의 처리는 GDPR에 따라 이루어집니다. 귀하는 여기에 있는 연락처 정보를 이용하여 데이터 보호 기관에 불만을 제기할 권리를 행사할 수 있습니다.",
+    "t": "개인 데이터의 모든 수집, 처리 및 저장은 일반 데이터 보호 규정(“GDPR”)으로 알려진, 개인 데이터 처리와 관련한 자연인 보호 및 해당 데이터의 자유로운 이동에 관한 2016년 4월 27일 유럽 의회 및 이사회 규정 (EU) 2016/679에 따라 수행되며, 회사의 처리는 GDPR에 따라 이루어집니다. 귀하는 여기에 있는 연락처 정보를 이용하여 데이터 보호 기관에 불만을 제기할 권리를 행사할 수 있습니다.",
     "src": "machine"
   },
   "All interested developers are welcome to apply for one of these grants.": {
@@ -416,8 +416,8 @@
     "src": "machine"
   },
   "Attention: Legal Department": {
-    "t": "주의: 법무 부서",
-    "src": "trp-machine"
+    "t": "수신: 법무팀",
+    "src": "machine"
   },
   "Be a part of building the xx network:": {
     "t": "xx network 구축에 함께하십시오:",
@@ -436,8 +436,8 @@
     "src": "trp-machine"
   },
   "Board": {
-    "t": "판자",
-    "src": "trp-machine"
+    "t": "이사회",
+    "src": "machine"
   },
   "Changes": {
     "t": "변경 사항",
@@ -448,16 +448,16 @@
     "src": "trp-machine"
   },
   "Charter": {
-    "t": "전세",
-    "src": "trp-machine"
+    "t": "헌장",
+    "src": "machine"
   },
   "Civil Rights Defense": {
-    "t": "민권 변호",
-    "src": "trp-machine"
+    "t": "시민권 보호",
+    "src": "machine"
   },
   "Community": {
-    "t": "지역 사회",
-    "src": "trp-machine"
+    "t": "커뮤니티",
+    "src": "machine"
   },
   "Company respects the intellectual property of others and asks that users of our Services do the same. In connection with our Services, we have adopted and implemented a policy respecting copyright law that provides for the removal of any infringing materials and for the termination, in appropriate circumstances, of users of our online Services who are repeat infringers of intellectual property rights, including copyrights. If you believe that one of our users is, through the use of our Services, unlawfully infringing the copyright(s) in a work, and wish to have the allegedly infringing material removed, the following information in the form of a written notification (pursuant to 17 U.S.C. § 512(c)) must be provided to our designated Copyright Agent:": {
     "t": "회사는 타인의 지적 재산을 존중하며 당사 서비스 사용자도 그렇게 하도록 요청합니다. 당사 서비스와 관련하여 당사는 저작권법에 관한 정책을 채택하고 시행하여 저작권 침해 자료를 제거하고 다음을 포함하여 지적 재산권을 반복적으로 침해하는 당사 온라인 서비스 사용자를 적절한 상황에서 종료하도록 규정하고 있습니다. 저작권. 당사 사용자 중 한 명이 당사 서비스를 사용하여 저작물의 저작권을 불법적으로 침해하고 있다고 생각하고 침해 혐의가 있는 자료를 제거하기를 원하는 경우 다음 정보를 서면 통지 형식으로(에 따라 to 17 USC § 512(c))는 지정된 저작권 대리인에게 제공해야 합니다.",
@@ -468,20 +468,20 @@
     "src": "trp-machine"
   },
   "Connect With Us": {
-    "t": "우리와 접촉",
-    "src": "trp-machine"
+    "t": "소통 채널",
+    "src": "machine"
   },
   "Connect with others in the community on Telegram": {
     "t": "Telegram에서 커뮤니티의 다른 사람들과 연결",
     "src": "trp-machine"
   },
   "Connect with the xx community": {
-    "t": "xx 커뮤니티와 연결",
-    "src": "trp-machine"
+    "t": "xx 커뮤니티와 소통하기",
+    "src": "machine"
   },
   "Contact": {
-    "t": "연락하다",
-    "src": "trp-machine"
+    "t": "문의",
+    "src": "machine"
   },
   "Contact Us": {
     "t": "문의하기",
@@ -508,12 +508,12 @@
     "src": "trp-machine"
   },
   "Current": {
-    "t": "현재의",
-    "src": "trp-machine"
+    "t": "진행 중",
+    "src": "machine"
   },
   "Dashboard": {
-    "t": "계기반",
-    "src": "trp-machine"
+    "t": "대시보드",
+    "src": "machine"
   },
   "Data Retention.": {
     "t": "데이터 보유.",
@@ -524,11 +524,11 @@
     "src": "trp-machine"
   },
   "Developers are encouraged to put forth their own ideas for dApps that leverage the xx network’s unique technology. We’ve also outlined a number of initial concepts that fit well into the platform and are available for developers to apply for. Examples include a decentralized town square with twitter like functionality, a pirate radio app which allows users to privately broadcast to a subscribed audience, and a tunneling feature which allows any blockchain wallet and user to add metadata protection to their transactions by routing through the xx cMix layer, the most private and decentralized communications network in the world.": {
-    "t": "개발자는 xx network의 고유한 기술을 활용하는 dApp에 대한 자신의 아이디어를 제시하는 것이 좋습니다. 또한 플랫폼에 잘 맞고 개발자가 신청할 수 있는 여러 초기 개념을 간략하게 설명했습니다. 예를 들어 트위터와 같은 기능을 갖춘 분산형 타운 스퀘어, 사용자가 구독한 청중에게 비공개로 방송할 수 있는 해적 라디오 앱, 모든 블록체인 지갑과 사용자가 xx cMix를 통해 라우팅하여 트랜잭션에 메타데이터 보호를 추가할 수 있는 터널링 기능이 있습니다. 레이어는 세계에서 가장 사적이고 분산된 통신 네트워크입니다.",
-    "src": "trp-machine"
+    "t": "개발자 여러분은 xx network의 고유한 기술을 활용하는 dApp에 대해 자신만의 아이디어를 자유롭게 제안해 주십시오. 또한 플랫폼에 잘 맞고 개발자가 신청할 수 있는 여러 초기 개념도 정리해 두었습니다. 예를 들어 Twitter와 비슷한 기능을 갖춘 탈중앙화 타운 스퀘어, 사용자가 구독자에게 비공개로 방송할 수 있는 해적 라디오 앱, 그리고 세계에서 가장 프라이빗하고 탈중앙화된 통신 네트워크인 xx cMix 계층을 거쳐 라우팅함으로써 모든 블록체인 지갑과 사용자가 거래에 메타데이터 보호를 추가할 수 있게 하는 터널링 기능이 있습니다.",
+    "src": "machine"
   },
   "Development for the XX EVM Bridge is set to begin immediately, with an ambitious target for completion in April Q2 of this year. This project, representing innovation and technical prowess, aims to create a seamless bridge from the xx network blockchain to EVM-enabled blockchains, starting with the Ethereum blockchain. We purposefully launched with the native xxcoin at MainNet in November 2021 to assure the security of the network through staking of the native coin. That said, since MainNet, an EVM Bridge had been hoped for by the Foundation.": {
-    "t": "XX EVM Bridge 개발은 즉시 시작될 예정이며, 올해 2분기인 사월 완료를 야심 찬 목표로 삼고 있습니다. 혁신과 기술력을 대표하는 이 프로젝트는 이더리움 블록체인을 시작으로 xx network 블록체인과 EVM 지원 블록체인을 잇는 원활한 브리지를 만드는 것을 목표로 합니다. 우리는 네이티브 코인의 스테이킹을 통해 네트워크의 보안을 보장하기 위해 의도적으로 2021년 십일월 MainNet에서 네이티브 xxcoin으로 출범했습니다. 그렇지만 MainNet 출범 이후 재단은 줄곧 EVM 브리지를 기대해 왔습니다.",
+    "t": "XX EVM Bridge 개발은 즉시 시작될 예정이며, 올해 2분기인 4월 완료를 야심 찬 목표로 삼고 있습니다. 혁신과 기술력을 대표하는 이 프로젝트는 이더리움 블록체인을 시작으로 xx network 블록체인과 EVM 지원 블록체인을 잇는 원활한 브리지를 만드는 것을 목표로 합니다. 우리는 네이티브 코인의 스테이킹을 통해 네트워크의 보안을 보장하기 위해 의도적으로 2021년 11월 MainNet에서 네이티브 xxcoin으로 출범했습니다. 그렇지만 MainNet 출범 이후 재단은 줄곧 EVM 브리지를 기대해 왔습니다.",
     "src": "machine"
   },
   "Disclaimers": {
@@ -548,11 +548,11 @@
     "src": "trp-machine"
   },
   "Effective December 2026. This policy covers xx.network and xxfoundation.org, which the xx Foundation operates.": {
-    "t": "2026년 십이월부터 시행됩니다. 본 방침은 xx Foundation이 운영하는 xx.network와 xxfoundation.org에 적용됩니다.",
+    "t": "2026년 12월부터 시행됩니다. 본 방침은 xx Foundation이 운영하는 xx.network와 xxfoundation.org에 적용됩니다.",
     "src": "machine"
   },
   "Effective December 2026. This policy covers xx.network and xxfoundation.org, which the xx Foundation operates. What these sites collect Nothing about you…": {
-    "t": "2026년 십이월부터 시행됩니다. 본 방침은 xx Foundation이 운영하는 xx.network와 xxfoundation.org에 적용됩니다. 이 사이트가 수집하는 정보 귀하에 관한 정보는 아무것도…",
+    "t": "2026년 12월부터 시행됩니다. 본 방침은 xx Foundation이 운영하는 xx.network와 xxfoundation.org에 적용됩니다. 이 사이트가 수집하는 정보 귀하에 관한 정보는 아무것도…",
     "src": "machine"
   },
   "Efficiency shouldn’t come at the cost of security. Using quantum cryptography and scalable consensus to provide an efficient decentralized network for developers.": {
@@ -576,16 +576,16 @@
     "src": "machine"
   },
   "End-to-end verifiable coercion-resistant remote election system": {
-    "t": "엔드 투 엔드 검증 가능한 강제 방지 원격 선거 시스템",
-    "src": "trp-machine"
+    "t": "종단 간 검증이 가능하고 강압에 강한 원격 선거 시스템",
+    "src": "machine"
   },
   "Enhancing the XX Network Ecosystem": {
     "t": "XX Network 생태계 강화",
     "src": "machine"
   },
   "Entity": {
-    "t": "실재",
-    "src": "trp-machine"
+    "t": "법인",
+    "src": "machine"
   },
   "Example Project: xxTweet Relay": {
     "t": "예시 프로젝트: xxTweet Relay",
@@ -596,12 +596,12 @@
     "src": "machine"
   },
   "Explorer": {
-    "t": "탐침",
-    "src": "trp-machine"
+    "t": "탐색기",
+    "src": "machine"
   },
   "Fax It Over": {
-    "t": "팩스로 보내",
-    "src": "trp-machine"
+    "t": "팩스로 보내기",
+    "src": "machine"
   },
   "Featured Projects": {
     "t": "주요 프로젝트",
@@ -652,20 +652,20 @@
     "src": "machine"
   },
   "GDPR and International Transfers.": {
-    "t": "GDPR 및 국제 전송.",
-    "src": "trp-machine"
+    "t": "GDPR 및 국외 이전.",
+    "src": "machine"
   },
   "General": {
-    "t": "일반적인",
-    "src": "trp-machine"
+    "t": "일반 조항",
+    "src": "machine"
   },
   "General RFP": {
     "t": "일반 RFP",
     "src": "trp-machine"
   },
   "Get Involved": {
-    "t": "참여하다",
-    "src": "trp-machine"
+    "t": "참여하기",
+    "src": "machine"
   },
   "Get funding for your world-changing idea. The Foundation is proud to offer grant funding for community members to develop their own dApps using xx network technology, especially related to promoting social good principles such as transparency, sustainability, access to information, open communication, and individual privacy. Be a part of our world-changing mission": {
     "t": "세상을 바꾸는 아이디어를 위한 자금을 확보하세요. 재단은 특히 투명성, 지속 가능성, 정보에 대한 액세스, 열린 의사 소통 및 개인 정보 보호와 같은 사회적 선 원칙을 촉진하는 것과 관련하여 xx network 기술을 사용하여 자체 dApp을 개발할 수 있도록 커뮤니티 구성원에게 보조금을 제공하게 된 것을 자랑스럽게 생각합니다. 우리의 세계를 변화시키는 사명의 일원이 되십시오",
@@ -680,8 +680,8 @@
     "src": "machine"
   },
   "How We Use Your Personal Information.": {
-    "t": "당사가 귀하의 개인 정보를 사용하는 방법.",
-    "src": "trp-machine"
+    "t": "당사의 개인정보 이용 방법.",
+    "src": "machine"
   },
   "If the Foundation rejects an application, it may provide feedback as to how it can be resubmitted at a later date with a higher chance of success.": {
     "t": "재단이 지원을 거부하는 경우 나중에 더 높은 성공 확률로 어떻게 다시 제출할 수 있는지에 대한 피드백을 제공할 수 있습니다.",
@@ -704,8 +704,8 @@
     "src": "machine"
   },
   "Improved version of original Sleeve (a mechanism to integrate a quantum-secure fallback into existing cryptocurrency wallets). This work provides a cleaner and more modular construction.": {
-    "t": "기존 슬리브의 개선된 버전(양자 보안 폴백을 기존 암호화폐 지갑에 통합하는 메커니즘). 이 작업은 더 깨끗하고 모듈식 구조를 제공합니다.",
-    "src": "trp-machine"
+    "t": "기존 Sleeve(기존 암호화폐 지갑에 양자 보안 폴백을 통합하는 메커니즘)를 개선한 버전입니다. 이 연구는 더 깔끔하고 모듈화된 구성을 제공합니다.",
+    "src": "machine"
   },
   "In certain situations, for example when the information we hold about you is no longer relevant or is incorrect, you can request that we erase your data.": {
     "t": "예를 들어 당사가 귀하에 대해 보유한 정보가 더 이상 관련이 없거나 부정확한 경우와 같은 특정 상황에서 귀하는 데이터 삭제를 요청할 수 있습니다.",
@@ -752,20 +752,20 @@
     "src": "trp-machine"
   },
   "Join Today": {
-    "t": "지금 가입하세요",
-    "src": "trp-machine"
+    "t": "지금 참여하기",
+    "src": "machine"
   },
   "Join our communities on <1>Discord</1>, <2>Telegram</2>, the <3>Technical Forum</3>, and <4>more</4>.": {
     "t": "<1>Discord</1>, <2>Telegram</2>, <3>기술 포럼</3>, <4>그 밖의 채널</4>에서 커뮤니티에 참여하십시오.",
     "src": "machine"
   },
   "Join the Community": {
-    "t": "커뮤니티 가입",
-    "src": "trp-machine"
+    "t": "커뮤니티 참여하기",
+    "src": "machine"
   },
   "Join the xx movement": {
-    "t": "xx 운동에 참여하세요",
-    "src": "trp-machine"
+    "t": "xx 운동에 참여하기",
+    "src": "machine"
   },
   "Join the xx network today to help support our work.": {
     "t": "지금 xx network에 참여하여 우리의 활동을 지원해 주십시오.",
@@ -816,8 +816,8 @@
     "src": "trp-machine"
   },
   "Milestones and Disbursement schedule": {
-    "t": "이정표 및 지출 일정",
-    "src": "trp-machine"
+    "t": "마일스톤 및 지급 일정",
+    "src": "machine"
   },
   "Minors.": {
     "t": "미성년자.",
@@ -828,12 +828,12 @@
     "src": "trp-machine"
   },
   "New xx explorer": {
-    "t": "새로운 xx 익스플로러",
-    "src": "trp-machine"
+    "t": "새 xx explorer",
+    "src": "machine"
   },
   "New xx explorer released": {
-    "t": "새로운 xx 익스플로러 출시",
-    "src": "trp-machine"
+    "t": "새 xx explorer 출시",
+    "src": "machine"
   },
   "News and announcements from the xx Foundation.": {
     "t": "xx Foundation의 뉴스와 공지 사항입니다.",
@@ -888,12 +888,12 @@
     "src": "machine"
   },
   "Per Coin Backend integration": {
-    "t": "코인 백엔드 통합당",
-    "src": "trp-machine"
+    "t": "코인별 백엔드 통합",
+    "src": "machine"
   },
   "Personal Information We Collect.": {
-    "t": "우리가 수집하는 개인 정보.",
-    "src": "trp-machine"
+    "t": "당사가 수집하는 개인정보.",
+    "src": "machine"
   },
   "Pirate Radio": {
     "t": "해적 라디오",
@@ -908,24 +908,24 @@
     "src": "trp-machine"
   },
   "Privacy Policy": {
-    "t": "개인 정보 정책",
-    "src": "trp-machine"
+    "t": "개인정보 처리방침",
+    "src": "machine"
   },
   "Private Applicant information - Applicants will fill out detailed information about themselves and their team. This will only be shared with the Foundation and its advisors.": {
     "t": "비공개 신청자 정보 - 신청자는 자신과 팀에 관한 상세 정보를 작성합니다. 이 정보는 재단 및 재단의 자문단과만 공유됩니다.",
     "src": "machine"
   },
   "Private User Discovery": {
-    "t": "개인 사용자 검색",
-    "src": "trp-machine"
+    "t": "프라이빗 사용자 탐색",
+    "src": "machine"
   },
   "Privategrity Corporation": {
-    "t": "프라이빗그리티 코퍼레이션",
-    "src": "trp-machine"
+    "t": "Privategrity Corporation",
+    "src": "machine"
   },
   "Privategrity Corporation Privacy Policy": {
-    "t": "Privategrity Corporation 개인 정보 보호 정책",
-    "src": "trp-machine"
+    "t": "Privategrity Corporation 개인정보 처리방침",
+    "src": "machine"
   },
   "Privategrity Corporation Privacy Policy for xx messenger": {
     "t": "xx messenger에 대한 Privategrity Corporation 개인 정보 보호 정책",
@@ -940,20 +940,20 @@
     "src": "trp-machine"
   },
   "Privategrity Terms of Use 1/12/22": {
-    "t": "Privategrity 이용 약관 1/12/22",
-    "src": "trp-machine"
+    "t": "Privategrity 이용약관 1/12/22",
+    "src": "machine"
   },
   "Project Commencement and Ambitious Goals": {
     "t": "프로젝트 착수와 야심 찬 목표",
     "src": "machine"
   },
   "Public Application Review": {
-    "t": "공개 지원 검토",
-    "src": "trp-machine"
+    "t": "지원서 공개 검토",
+    "src": "machine"
   },
   "Public Comment": {
-    "t": "공개 댓글",
-    "src": "trp-machine"
+    "t": "공개 의견 수렴",
+    "src": "machine"
   },
   "Public component - There is a different public component per type but in general this describes the project to the community in a simple and well laid out manner and gives an overview of the background of the development team applying for the grant.": {
     "t": "공개 부분 - 유형마다 공개 부분이 다르지만, 일반적으로 커뮤니티에 프로젝트를 간단하고 체계적으로 설명하며 지원금을 신청하는 개발팀의 배경을 개략적으로 소개합니다.",
@@ -972,8 +972,8 @@
     "src": "trp-machine"
   },
   "Research Grants": {
-    "t": "연구 보조금",
-    "src": "trp-machine"
+    "t": "연구 지원금",
+    "src": "machine"
   },
   "Research paper accepted, to be published in coordination with conference announcement.": {
     "t": "학술대회 발표와 함께 발표할 연구 논문이 승인되었습니다.",
@@ -992,16 +992,16 @@
     "src": "trp-machine"
   },
   "Search": {
-    "t": "찾다",
-    "src": "trp-machine"
+    "t": "검색",
+    "src": "machine"
   },
   "Search the xx Foundation website.": {
     "t": "xx Foundation 웹사이트를 검색합니다.",
     "src": "machine"
   },
   "Sharing Your Personal Information.": {
-    "t": "개인 정보 공유.",
-    "src": "trp-machine"
+    "t": "개인정보의 공유.",
+    "src": "machine"
   },
   "Some pages show YouTube videos in YouTube's privacy-enhanced mode, which YouTube says stores no information about you unless you play the video. Once you play one, YouTube's privacy policy applies.": {
     "t": "일부 페이지는 YouTube의 개인정보 보호 강화 모드로 YouTube 동영상을 보여 줍니다. YouTube에 따르면 이 모드에서는 귀하가 동영상을 재생하지 않는 한 귀하에 관한 정보를 저장하지 않습니다. 동영상을 재생하면 YouTube의 개인정보 처리방침이 적용됩니다.",
@@ -1048,8 +1048,8 @@
     "src": "trp-machine"
   },
   "Template": {
-    "t": "주형",
-    "src": "trp-machine"
+    "t": "템플릿",
+    "src": "machine"
   },
   "Term and Termination. Subject to this Section, these Terms will remain in full force and effect while you use the Services. We may suspend or terminate your rights to use the Services (including your Account) at any time for any reason at our sole discretion, including for any use of the Services in violation of these Terms. Upon termination of your rights under these Terms, your Account and right to access and use the Services will terminate immediately. You understand that any termination of your Account may involve deletion of your User Content associated with your Account from our live databases. Company will not have any liability whatsoever to you for any termination of your rights under these Terms, including for termination of your Account or deletion of your User Content. Even after your rights under these Terms are terminated, the following provisions of these Terms will remain in effect: Sections 2.2 through 2.5, Section 3 and Sections 4 through 10.": {
     "t": "기간 및 종료. 이 섹션에 따라 본 약관은 귀하가 서비스를 사용하는 동안 완전한 효력을 유지합니다. 당사는 본 약관을 위반하는 서비스 사용을 포함하여 당사의 단독 재량에 따라 언제든지 서비스(귀하의 계정 포함)를 사용할 수 있는 귀하의 권리를 일시 중지하거나 종료할 수 있습니다. 본 약관에 따른 귀하의 권리가 종료되면 귀하의 계정과 서비스 액세스 및 사용 권한이 즉시 종료됩니다. 귀하는 귀하의 계정이 해지되면 당사의 라이브 데이터베이스에서 귀하의 계정과 관련된 사용자 콘텐츠가 삭제될 수 있음을 이해합니다. 회사는 귀하의 계정 종료 또는 사용자 콘텐츠 삭제를 포함하여 본 약관에 따른 귀하의 권리 종료에 대해 귀하에게 어떠한 책임도 지지 않습니다. 본 약관에 따른 귀하의 권리가 종료된 후에도 본 약관의 다음 조항은 유효합니다: 섹션 2.2 ~ 2.5, 섹션 3 및 섹션 4 ~ 10.",
@@ -1112,7 +1112,7 @@
     "src": "trp-machine"
   },
   "The Grants Program is live as of Jan 1, 2024 and grants are ready to be awarded upon.": {
-    "t": "지원금 프로그램은 2024년 일월 1일부터 시행되며, 지원금을 지급할 준비가 되어 있습니다.",
+    "t": "지원금 프로그램은 2024년 1월 1일부터 시행되며, 지원금을 지급할 준비가 되어 있습니다.",
     "src": "machine"
   },
   "The XX EVM Bridge is more than just a technical endeavor; it’s a step towards enhancing the overall xx network ecosystem. By enabling a bridge to Ethereum and other EVM-compatible blockchains, the project aims to significantly increase the utility and reach of the xx network. The Bridge paves the way for a myriad of privacy-focused applications and services, while also making it easier to hold and trade the xx coin.": {
@@ -1144,8 +1144,8 @@
     "src": "machine"
   },
   "The old explorer is sticking around to become the xx network wallet, and is still the tool for xx coin transfers and governance, staking, nominating, and validating transactions.": {
-    "t": "오래된 익스플로러는 xx network 지갑이 되기 위해 계속 노력하고 있으며 여전히 xx coin 전송 및 거버넌스, 스테이킹, 지명 및 거래 검증을 위한 도구입니다.",
-    "src": "trp-machine"
+    "t": "기존 탐색기는 xx network 지갑으로 계속 남아 있으며, 여전히 xx coin 전송과 거버넌스, 스테이킹, 지명 및 거래 검증을 위한 도구입니다.",
+    "src": "machine"
   },
   "The partnership among the xx Foundation, Bulldog as the project lead and BitFashioned as the 3rd party developer, underscores the collaborative spirit that defines the xx network. This synergy is not just about technological development but also a testament to the Foundation’s commitment to nurturing and supporting talent within the blockchain community.": {
     "t": "xx Foundation, 프로젝트 리더인 Bulldog, 제3자 개발사인 BitFashioned 간의 파트너십은 xx network를 규정하는 협력 정신을 잘 보여 줍니다. 이러한 시너지는 단순한 기술 개발에 그치지 않고, 블록체인 커뮤니티 내 인재를 육성하고 지원하려는 재단의 의지를 입증합니다.",
@@ -1168,7 +1168,7 @@
     "src": "machine"
   },
   "The xx Foundation": {
-    "t": "xx Foundation 소개",
+    "t": "xx Foundation",
     "src": "machine"
   },
   "The xx Foundation board is currently made up of 4 directors. One is an original node runner and community leader who joined the Foundation. One is an expert in DAO and crypto legal compliance. One is a core software developer for the xx network and one is an expert in corporate structuring and management.": {
@@ -1212,11 +1212,11 @@
     "src": "machine"
   },
   "The xx Foundation is pleased to announce a new grant program focused on building out digital communications for Web3. The first grant was to CO2 labs in March 2022 to build an ESG reporting platform in partnership with major mineral mines around the world as part of the Foundation's support for projects that promote social good. Now additional grant monies have been allocated for continued work on xx network infrastructure as well as development of user-facing tools and dApps including the upcoming <1>block explorer</1>. The Foundation is also committed to supporting fundamental cryptographic research.": {
-    "t": "xx Foundation은 Web3를 위한 디지털 통신 구축에 초점을 맞춘 새로운 지원금 프로그램을 발표하게 되어 기쁩니다. 첫 번째 지원금은 사회적 공익을 증진하는 프로젝트에 대한 재단 지원의 일환으로, 전 세계 주요 광산과 협력하여 ESG 보고 플랫폼을 구축하기 위해 2022년 삼월 CO2 labs에 지급되었습니다. 이제 xx network 인프라에 대한 지속적인 작업과, 곧 출시될 <1>블록 탐색기</1>를 비롯한 사용자용 도구 및 dApp 개발을 위해 추가 지원금이 배정되었습니다. 재단은 또한 기초 암호학 연구를 지원하는 데 전념하고 있습니다.",
+    "t": "xx Foundation은 Web3를 위한 디지털 통신 구축에 초점을 맞춘 새로운 지원금 프로그램을 발표하게 되어 기쁩니다. 첫 번째 지원금은 사회적 공익을 증진하는 프로젝트에 대한 재단 지원의 일환으로, 전 세계 주요 광산과 협력하여 ESG 보고 플랫폼을 구축하기 위해 2022년 3월 CO2 labs에 지급되었습니다. 이제 xx network 인프라에 대한 지속적인 작업과, 곧 출시될 <1>블록 탐색기</1>를 비롯한 사용자용 도구 및 dApp 개발을 위해 추가 지원금이 배정되었습니다. 재단은 또한 기초 암호학 연구를 지원하는 데 전념하고 있습니다.",
     "src": "machine"
   },
   "The xx Foundation is pleased to announce a new grant program focused on building out digital communications for Web3. The first grant was to CO2 labs in March 2022 to build an ESG reporting platform in partnership with…": {
-    "t": "xx Foundation은 Web3를 위한 디지털 통신 구축에 초점을 맞춘 새로운 지원금 프로그램을 발표하게 되어 기쁩니다. 첫 번째 지원금은 2022년 삼월, 전 세계 주요 광산과 협력하여 ESG 보고 플랫폼을 구축하기 위해 CO2 labs에 지급되었습니다…",
+    "t": "xx Foundation은 Web3를 위한 디지털 통신 구축에 초점을 맞춘 새로운 지원금 프로그램을 발표하게 되어 기쁩니다. 첫 번째 지원금은 2022년 3월, 전 세계 주요 광산과 협력하여 ESG 보고 플랫폼을 구축하기 위해 CO2 labs에 지급되었습니다…",
     "src": "machine"
   },
   "The xx Foundation is pleased to announce a new grant program focused on building out digital communications for Web3. The first grant was to CO2 labs in…": {
@@ -1296,16 +1296,12 @@
     "src": "machine"
   },
   "Truly private and secure messaging": {
-    "t": "진정한 개인 및 보안 메시징",
-    "src": "trp-machine"
+    "t": "진정으로 프라이빗하고 안전한 메시징",
+    "src": "machine"
   },
   "Tweakable Sleeve [w/ IOHK/Cardano]": {
-    "t": "조정 가능한 슬리브 [IOHK/Cardano 포함]",
-    "src": "trp-machine"
-  },
-  "Tweet Relay": {
-    "t": "트윗 릴레이",
-    "src": "trp-machine"
+    "t": "Tweakable Sleeve [IOHK/Cardano 공동 연구]",
+    "src": "machine"
   },
   "Unless otherwise noted, all terms not specifically defined in this Policy have the meaning assigned to them in our Terms of Use. This Policy forms part of the Terms of Use.": {
     "t": "달리 명시되지 않는 한, 이 정책에 구체적으로 정의되지 않은 모든 용어는 사용 약관에서 할당된 의미를 가집니다. 이 정책은 사용 약관의 일부를 구성합니다.",
@@ -1327,17 +1323,13 @@
     "t": "cMix 대시보드를 방문하여 노드의 성능, 가동 시간 및 네트워크 처리량에 대한 통계를 확인하면서 실시간으로 메시지를 처리하는 노드를 확인하십시오.",
     "src": "trp-machine"
   },
-  "Vote xx": {
-    "t": "투표 xx",
-    "src": "trp-machine"
-  },
   "Votexx (Submitted, waiting for potential acceptance) [w/ many academic powerhouse names]": {
     "t": "Votexx(제출됨, 잠재적 승인 대기 중) [많은 학문적 권위자 이름 포함]",
     "src": "trp-machine"
   },
   "W-OTS(+) Up my Sleeve [w/ IOHK/Cardano]": {
-    "t": "W-OTS(+) 업 마이 슬리브 [w/ IOHK/Cardano]",
-    "src": "trp-machine"
+    "t": "W-OTS(+) Up my Sleeve [IOHK/Cardano 공동 연구]",
+    "src": "machine"
   },
   "Wallet": {
     "t": "지갑",
@@ -1348,8 +1340,8 @@
     "src": "trp-machine"
   },
   "Watch David Chaum and the team break down xx": {
-    "t": "David Chaum과 팀이 무너지는 것을 지켜보십시오.",
-    "src": "trp-machine"
+    "t": "David Chaum과 팀이 xx를 자세히 설명하는 영상을 시청하십시오.",
+    "src": "machine"
   },
   "We are on a mission to protect and strengthen digital rights in communications of all kinds.": {
     "t": "우리는 모든 종류의 커뮤니케이션에서 디지털 권리를 보호하고 강화하는 사명을 띠고 있습니다.",
@@ -1464,8 +1456,8 @@
     "src": "machine"
   },
   "Welcome": {
-    "t": "어서 오십시오",
-    "src": "trp-machine"
+    "t": "환영합니다",
+    "src": "machine"
   },
   "Welcome to the Community": {
     "t": "커뮤니티에 오신 것을 환영합니다",
@@ -1552,8 +1544,8 @@
     "src": "machine"
   },
   "Zero Knowledge Calendar": {
-    "t": "제로 지식 캘린더",
-    "src": "trp-machine"
+    "t": "영지식 캘린더",
+    "src": "machine"
   },
   "a statement that the information in the notification is accurate, and under penalty of perjury, that you are either the owner of the copyright that has allegedly been infringed or that you are authorized to act on behalf of the copyright owner.": {
     "t": "통지서의 정보가 정확하고 위증 시 처벌을 받는다는 조건 하에 귀하가 침해된 것으로 의심되는 저작권의 소유자이거나 귀하가 저작권 소유자를 대리할 권한이 있다는 진술.",
@@ -1564,7 +1556,7 @@
     "src": "trp-machine"
   },
   "cMixx Plus Efficient, Continuous Queryable Re-encrypted codes": {
-    "t": "cMixx 플러스 효율적이고 지속적으로 조회 가능한 재암호화 코드",
+    "t": "cMixx Plus 효율적이고 지속적으로 조회 가능한 재암호화 코드",
     "src": "machine"
   },
   "cMixx+ is an advanced digital privacy tool that uses a unique re-encryption method to continuously & anonymously \"mix\" and query distinctive codes, enhancing security in applications such as digital currency transactions and identity authentication in a fast and efficient way.": {
@@ -1572,8 +1564,8 @@
     "src": "machine"
   },
   "dApp Grants": {
-    "t": "dApp 보조금",
-    "src": "trp-machine"
+    "t": "dApp 지원금",
+    "src": "machine"
   },
   "identification of the copyrighted work(s) that you claim to have been infringed;": {
     "t": "귀하가 침해되었다고 주장하는 저작물 식별,",
@@ -1584,7 +1576,7 @@
     "src": "trp-machine"
   },
   "is a registered Cayman foundation company formed in April 2022.": {
-    "t": "2022년 사월에 설립되어 케이맨 제도에 등록된 재단 회사입니다.",
+    "t": "2022년 4월에 설립되어 케이맨 제도에 등록된 재단 회사입니다.",
     "src": "machine"
   },
   "sufficient information to permit us to locate such material;": {
@@ -1620,28 +1612,20 @@
     "src": "trp-machine"
   },
   "xx Grant Program": {
-    "t": "xx 보조금 프로그램",
-    "src": "trp-machine"
+    "t": "xx 지원금 프로그램",
+    "src": "machine"
   },
   "xx Grants Applications are Live": {
     "t": "xx 지원금 신청 접수 시작",
     "src": "machine"
-  },
-  "xx on ABC": {
-    "t": "ABC의 xx",
-    "src": "trp-machine"
-  },
-  "xxQuery": {
-    "t": "xxQuery",
-    "src": "trp-machine"
   },
   "your address, telephone number, and e-mail address;": {
     "t": "귀하의 주소, 전화번호 및 이메일 주소",
     "src": "trp-machine"
   },
   "your physical or electronic signature;": {
-    "t": "귀하의 물리적 또는 전자 서명",
-    "src": "trp-machine"
+    "t": "귀하의 자필 서명 또는 전자 서명",
+    "src": "machine"
   },
   "← Blog": {
     "t": "← 블로그",

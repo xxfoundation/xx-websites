@@ -83,3 +83,12 @@ describe('mergeEntries', () => {
     expect(replaced).toMatchObject({ added: 0, replaced: 1, skipped: 1 });
   });
 });
+
+test('a name must stay a whole word: a longer word that contains it does not count', () => {
+  expect(check('Discord: The best place for all things technical', 'Discordia: el mejor lugar para todo lo técnico', 'es')).toContain('keeps "Discord"');
+  expect(check('Discord: The best place for all things technical', 'Discord: el mejor lugar para todo lo técnico', 'es')).toEqual([]);
+  expect(check('Build on the xx network today', 'Bugün xx network\'ün üzerine inşa edin', 'tr')).toEqual([]);
+  expect(check('Develop on the xx network', 'xx networkで開発する', 'ja')).toEqual([]);
+  expect(check('cMixx is the mixnet', 'cMixx ist das Mixnet')).toEqual([]);
+  expect(check('xx coin holders can stake', 'Inhaber von xx coins können staken')).toEqual([]);
+});

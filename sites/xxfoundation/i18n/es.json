@@ -172,12 +172,12 @@
     "src": "trp-machine"
   },
   "2024 xx Grants Applications are Live!": {
-    "t": "2024 xx ¡Las solicitudes de subvención están abiertas!",
-    "src": "trp-machine"
+    "t": "¡Ya están abiertas las solicitudes de subvenciones xx 2024!",
+    "src": "machine"
   },
   "2024 xx Grants Program Reboot": {
-    "t": "2024 xx Reactivación del Programa de Subvenciones",
-    "src": "trp-machine"
+    "t": "Relanzamiento del programa de subvenciones xx 2024",
+    "src": "machine"
   },
   "3. User Content": {
     "t": "3. Contenido del usuario",
@@ -436,8 +436,8 @@
     "src": "trp-machine"
   },
   "Board": {
-    "t": "Junta",
-    "src": "trp-machine"
+    "t": "Junta directiva",
+    "src": "machine"
   },
   "Changes": {
     "t": "Cambios",
@@ -448,8 +448,8 @@
     "src": "trp-machine"
   },
   "Charter": {
-    "t": "Carta",
-    "src": "trp-machine"
+    "t": "Estatutos",
+    "src": "machine"
   },
   "Civil Rights Defense": {
     "t": "Defensa de los derechos civiles",
@@ -476,16 +476,16 @@
     "src": "trp-machine"
   },
   "Connect with the xx community": {
-    "t": "Conéctate con la comunidad xx",
-    "src": "trp-human"
+    "t": "Conéctese con la comunidad xx",
+    "src": "machine"
   },
   "Contact": {
-    "t": "Contacte con",
-    "src": "trp-machine"
+    "t": "Contacto",
+    "src": "machine"
   },
   "Contact Us": {
-    "t": "Contáctanos",
-    "src": "trp-human"
+    "t": "Contacto",
+    "src": "machine"
   },
   "Contact Us.": {
     "t": "Póngase en contacto con nosotros.",
@@ -508,12 +508,12 @@
     "src": "trp-machine"
   },
   "Current": {
-    "t": "Actual",
-    "src": "trp-machine"
+    "t": "En curso",
+    "src": "machine"
   },
   "Dashboard": {
-    "t": "Tablero de mandos",
-    "src": "trp-machine"
+    "t": "Panel de control",
+    "src": "machine"
   },
   "Data Retention.": {
     "t": "Retención de datos.",
@@ -536,12 +536,12 @@
     "src": "trp-machine"
   },
   "Discord: The best place for all things technical": {
-    "t": "Discordia: El mejor lugar para todo lo técnico",
-    "src": "trp-machine"
+    "t": "Discord: el mejor lugar para todo lo técnico",
+    "src": "machine"
   },
   "Doubling Down on our Grant Program": {
-    "t": "Duplicar nuestro programa de subvenciones",
-    "src": "trp-machine"
+    "t": "Redoblamos la apuesta por nuestro programa de subvenciones",
+    "src": "machine"
   },
   "Easy to use tools to access the xx network": {
     "t": "Herramientas fáciles de usar para acceder al xx network",
@@ -560,12 +560,12 @@
     "src": "trp-human"
   },
   "Efficient, Continuous Queryable Re-encrypted Codes": {
-    "t": "Códigos recodificables, eficientes y de consulta continua",
-    "src": "trp-machine"
+    "t": "Códigos recifrados eficientes y de consulta continua",
+    "src": "machine"
   },
   "Email": {
-    "t": "Envíe un correo electrónico a",
-    "src": "trp-machine"
+    "t": "Correo electrónico",
+    "src": "machine"
   },
   "Email: <1>support@xx.network</1>": {
     "t": "Correo electrónico: <1>support@xx.network</1>",
@@ -592,16 +592,16 @@
     "src": "trp-machine"
   },
   "Explore the xx network": {
-    "t": "Explorar el xx network",
-    "src": "trp-machine"
+    "t": "Explore la xx network",
+    "src": "machine"
   },
   "Explorer": {
     "t": "Explorador",
     "src": "trp-machine"
   },
   "Fax It Over": {
-    "t": "Envíalo por fax",
-    "src": "trp-machine"
+    "t": "Envíelo por fax",
+    "src": "machine"
   },
   "Featured Projects": {
     "t": "Proyectos destacados",
@@ -660,12 +660,12 @@
     "src": "trp-machine"
   },
   "General RFP": {
-    "t": "Solicitud de ofertas generales",
-    "src": "trp-machine"
+    "t": "Solicitud de propuestas general",
+    "src": "machine"
   },
   "Get Involved": {
-    "t": "Súmate",
-    "src": "trp-human"
+    "t": "Participe",
+    "src": "machine"
   },
   "Get funding for your world-changing idea. The Foundation is proud to offer grant funding for community members to develop their own dApps using xx network technology, especially related to promoting social good principles such as transparency, sustainability, access to information, open communication, and individual privacy. Be a part of our world-changing mission": {
     "t": "Consigue financiación para tu idea que cambia el mundo. La Fundación se enorgullece de ofrecer financiación para que los miembros de la comunidad desarrollen sus propias dApps utilizando la tecnología xx network, especialmente relacionadas con la promoción de principios de bien social como la transparencia, la sostenibilidad, el acceso a la información, la comunicación abierta y la privacidad individual. Forma parte de nuestra misión para cambiar el mundo",
@@ -676,8 +676,8 @@
     "src": "trp-human"
   },
   "Google form application:": {
-    "t": "Aplicación Google Form:",
-    "src": "trp-machine"
+    "t": "Solicitud mediante formulario de Google:",
+    "src": "machine"
   },
   "How We Use Your Personal Information.": {
     "t": "Cómo utilizamos su información personal.",
@@ -704,8 +704,8 @@
     "src": "machine"
   },
   "Improved version of original Sleeve (a mechanism to integrate a quantum-secure fallback into existing cryptocurrency wallets). This work provides a cleaner and more modular construction.": {
-    "t": "Versión mejorada de la manga original (un mecanismo para integrar una reserva de seguridad cuántica en las carteras de criptomonedas existentes). Este trabajo proporciona una construcción más limpia y modular.",
-    "src": "trp-machine"
+    "t": "Versión mejorada del Sleeve original (un mecanismo para integrar una alternativa de reserva con seguridad cuántica en los monederos de criptomonedas existentes). Este trabajo ofrece una construcción más limpia y modular.",
+    "src": "machine"
   },
   "In certain situations, for example when the information we hold about you is no longer relevant or is incorrect, you can request that we erase your data.": {
     "t": "En determinadas situaciones, por ejemplo cuando la información que tenemos sobre usted ya no es pertinente o es incorrecta, puede solicitar que borremos sus datos.",
@@ -732,12 +732,12 @@
     "src": "trp-machine"
   },
   "Initial Screening": {
-    "t": "Examen inicial",
-    "src": "trp-machine"
+    "t": "Evaluación inicial",
+    "src": "machine"
   },
   "Initial xx Foundation Screening": {
-    "t": "Examen inicial xx Foundation",
-    "src": "trp-machine"
+    "t": "Evaluación inicial de la xx Foundation",
+    "src": "machine"
   },
   "Integration of quantum-resistant signatures into existing cryptocurrency wallets which creates a fallback mechanism in the event of an attack on legacy signatures.": {
     "t": "Integración de firmas resistentes al quantum en los monederos de criptomonedas existentes, lo que crea un mecanismo de reserva en caso de ataque a las firmas heredadas.",
@@ -748,8 +748,8 @@
     "src": "machine"
   },
   "Intimate Partner": {
-    "t": "Pareja íntima",
-    "src": "trp-machine"
+    "t": "Violencia de pareja",
+    "src": "machine"
   },
   "Join Today": {
     "t": "Únase hoy mismo",
@@ -760,12 +760,12 @@
     "src": "machine"
   },
   "Join the Community": {
-    "t": "Únase a la Comunidad",
-    "src": "trp-machine"
+    "t": "Únase a la comunidad",
+    "src": "machine"
   },
   "Join the xx movement": {
-    "t": "Únete al movimiento xx",
-    "src": "trp-machine"
+    "t": "Únase al movimiento xx",
+    "src": "machine"
   },
   "Join the xx network today to help support our work.": {
     "t": "Únete a xx network hoy para ayudar a respaldar nuestro trabajo.",
@@ -776,8 +776,8 @@
     "src": "machine"
   },
   "Learn More": {
-    "t": "Más",
-    "src": "trp-human"
+    "t": "Más información",
+    "src": "machine"
   },
   "Learn more about the technology of the xx network and how it supports a more private and protected world.": {
     "t": "Obtén más información sobre la tecnología de xx network y cómo respalda un mundo más privado y protegido.",
@@ -828,12 +828,12 @@
     "src": "trp-machine"
   },
   "New xx explorer": {
-    "t": "Nuevo explorador xx",
-    "src": "trp-machine"
+    "t": "Nuevo xx explorer",
+    "src": "machine"
   },
   "New xx explorer released": {
-    "t": "Lanzamiento del nuevo explorador xx",
-    "src": "trp-machine"
+    "t": "Lanzamiento del nuevo xx explorer",
+    "src": "machine"
   },
   "News and announcements from the xx Foundation.": {
     "t": "Noticias y anuncios de la xx Foundation.",
@@ -868,8 +868,8 @@
     "src": "trp-machine"
   },
   "Our Community": {
-    "t": "Nuestra Comunidad",
-    "src": "trp-machine"
+    "t": "Nuestra comunidad",
+    "src": "machine"
   },
   "Overview": {
     "t": "Resumen",
@@ -916,12 +916,12 @@
     "src": "machine"
   },
   "Private User Discovery": {
-    "t": "Descubrimiento de usuarios privados",
-    "src": "trp-machine"
+    "t": "Descubrimiento privado de usuarios",
+    "src": "machine"
   },
   "Privategrity Corporation": {
-    "t": "Corporación Privategrity",
-    "src": "trp-machine"
+    "t": "Privategrity Corporation",
+    "src": "machine"
   },
   "Privategrity Corporation Privacy Policy": {
     "t": "Política de privacidad de Privategrity Corporation",
@@ -940,8 +940,8 @@
     "src": "trp-machine"
   },
   "Privategrity Terms of Use 1/12/22": {
-    "t": "Condiciones de uso de Privategrity 1/12/22",
-    "src": "trp-machine"
+    "t": "Condiciones de uso de Privategrity 12/1/22",
+    "src": "machine"
   },
   "Project Commencement and Ambitious Goals": {
     "t": "Comienzo del proyecto y objetivos ambiciosos",
@@ -992,8 +992,8 @@
     "src": "trp-machine"
   },
   "Search": {
-    "t": "Busque en",
-    "src": "trp-machine"
+    "t": "Buscar",
+    "src": "machine"
   },
   "Search the xx Foundation website.": {
     "t": "Busque en el sitio web de la xx Foundation.",
@@ -1008,8 +1008,8 @@
     "src": "machine"
   },
   "Status": {
-    "t": "Estatus",
-    "src": "trp-machine"
+    "t": "Estado",
+    "src": "machine"
   },
   "Stay in touch with other xx network enthusiasts on our platforms across the web. Connect with the xx community to ensure you never miss exciting announcements, network updates, bug fixes and more.": {
     "t": "Manténte en contacto con otros entusiastas de xx network en nuestras plataformas en la web. Conéctate con la comunidad xx para asegurarte de que nunca te pierdas anuncios interesantes, actualizaciones de red, correcciones de errores y más.",
@@ -1148,7 +1148,7 @@
     "src": "trp-machine"
   },
   "The partnership among the xx Foundation, Bulldog as the project lead and BitFashioned as the 3rd party developer, underscores the collaborative spirit that defines the xx network. This synergy is not just about technological development but also a testament to the Foundation’s commitment to nurturing and supporting talent within the blockchain community.": {
-    "t": "La colaboración entre la xx Foundation, Bulldog como responsable del proyecto y BitFashioned como desarrollador externo (3.ª parte) pone de relieve el espíritu de colaboración que define a la xx network. Esta sinergia no solo tiene que ver con el desarrollo tecnológico, sino que también demuestra el compromiso de la Fundación con el fomento y el apoyo del talento dentro de la comunidad blockchain.",
+    "t": "La asociación entre la xx Foundation, Bulldog como responsable del proyecto y BitFashioned como desarrollador externo pone de relieve el espíritu de colaboración que define a la xx network. Esta sinergia no solo tiene que ver con el desarrollo tecnológico, sino que también demuestra el compromiso de la Fundación con el fomento y el apoyo del talento dentro de la comunidad blockchain.",
     "src": "machine"
   },
   "The program will award individual grants of up to <1>1,000,000 xx coins each from an initial pool of 10,000,000xx</1>. The Foundation is looking for both experienced and new developers to build out the unique platform offered by the xx network.": {
@@ -1300,12 +1300,8 @@
     "src": "trp-machine"
   },
   "Tweakable Sleeve [w/ IOHK/Cardano]": {
-    "t": "Manguito ajustable [con IOHK/Cardano]",
-    "src": "trp-machine"
-  },
-  "Tweet Relay": {
-    "t": "Relé de Tweets",
-    "src": "trp-machine"
+    "t": "Tweakable Sleeve [con IOHK/Cardano]",
+    "src": "machine"
   },
   "Unless otherwise noted, all terms not specifically defined in this Policy have the meaning assigned to them in our Terms of Use. This Policy forms part of the Terms of Use.": {
     "t": "A menos que se indique lo contrario, todos los términos no definidos específicamente en esta Política tienen el significado que se les asigna en nuestras Condiciones de Uso. Esta Política forma parte de las Condiciones de Uso.",
@@ -1327,10 +1323,6 @@
     "t": "Visite el panel de control de cMix para ver los nodos que procesan los mensajes en tiempo real y comprobar las estadísticas sobre su rendimiento, tiempo de actividad y rendimiento de la red.",
     "src": "trp-machine"
   },
-  "Vote xx": {
-    "t": "Votar xx",
-    "src": "trp-machine"
-  },
   "Votexx (Submitted, waiting for potential acceptance) [w/ many academic powerhouse names]": {
     "t": "Votexx (Presentado, a la espera de una posible aceptación) [con muchos nombres de potencias académicas]",
     "src": "trp-machine"
@@ -1340,12 +1332,12 @@
     "src": "trp-machine"
   },
   "Wallet": {
-    "t": "Cartera",
-    "src": "trp-machine"
+    "t": "Monedero",
+    "src": "machine"
   },
   "Wallet Integration": {
-    "t": "Integración de la cartera",
-    "src": "trp-machine"
+    "t": "Integración de monederos",
+    "src": "machine"
   },
   "Watch David Chaum and the team break down xx": {
     "t": "Mira cómo David Chaum y el equipo desglozan xx",
@@ -1464,8 +1456,8 @@
     "src": "machine"
   },
   "Welcome": {
-    "t": "Bienvenido",
-    "src": "trp-machine"
+    "t": "Bienvenida",
+    "src": "machine"
   },
   "Welcome to the Community": {
     "t": "Le damos la bienvenida a la comunidad",
@@ -1552,8 +1544,8 @@
     "src": "trp-machine"
   },
   "Zero Knowledge Calendar": {
-    "t": "Calendario de Conocimiento Cero",
-    "src": "trp-machine"
+    "t": "Calendario de conocimiento cero",
+    "src": "machine"
   },
   "a statement that the information in the notification is accurate, and under penalty of perjury, that you are either the owner of the copyright that has allegedly been infringed or that you are authorized to act on behalf of the copyright owner.": {
     "t": "una declaración de que la información contenida en la notificación es exacta y, bajo pena de perjurio, que usted es el propietario de los derechos de autor que supuestamente se han infringido o que está autorizado a actuar en nombre del propietario de los derechos de autor.",
@@ -1572,8 +1564,8 @@
     "src": "trp-machine"
   },
   "dApp Grants": {
-    "t": "Subvenciones de la dApp",
-    "src": "trp-machine"
+    "t": "Subvenciones para dApps",
+    "src": "machine"
   },
   "identification of the copyrighted work(s) that you claim to have been infringed;": {
     "t": "identificación de la(s) obra(s) protegida(s) por los derechos de autor que usted alega que se ha(n) infringido;",
@@ -1616,24 +1608,16 @@
     "src": "machine"
   },
   "xx Governance": {
-    "t": "xx Gobernanza",
-    "src": "trp-machine"
+    "t": "Gobernanza de xx",
+    "src": "machine"
   },
   "xx Grant Program": {
     "t": "Programa de subvenciones xx",
     "src": "trp-machine"
   },
   "xx Grants Applications are Live": {
-    "t": "xx Ya están disponibles las solicitudes de subvención",
-    "src": "trp-machine"
-  },
-  "xx on ABC": {
-    "t": "xx en ABC",
-    "src": "trp-machine"
-  },
-  "xxQuery": {
-    "t": "xxQuery",
-    "src": "trp-machine"
+    "t": "Ya están abiertas las solicitudes de subvenciones xx",
+    "src": "machine"
   },
   "your address, telephone number, and e-mail address;": {
     "t": "su dirección, número de teléfono y dirección de correo electrónico;",

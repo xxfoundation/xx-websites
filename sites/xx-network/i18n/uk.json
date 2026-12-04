@@ -72,8 +72,8 @@
     "src": "trp-machine"
   },
   "1. Accounts": {
-    "t": "1. Рахунки",
-    "src": "trp-machine"
+    "t": "1. Облікові записи",
+    "src": "machine"
   },
   "1. Quantum-Resistant Encryption": {
     "t": "1. Квантово-стійке шифрування",
@@ -92,8 +92,8 @@
     "src": "trp-machine"
   },
   "10. General": {
-    "t": "10. Загальний",
-    "src": "trp-machine"
+    "t": "10. Загальні положення",
+    "src": "machine"
   },
   "10.1 Changes. These Terms are subject to occasional revision, and if we make any substantial changes, we may notify you by sending you an e-mail to the last e-mail address you provided to us (if any), and/or by prominently posting notice of the changes on our Site or in the App. You are responsible for providing us with your most current e-mail address. In the event that the last e-mail address that you have provided us is not valid, or for any reason is not capable of delivering to you the notice described above, our dispatch of the e-mail containing such notice will nonetheless constitute effective notice of the changes described in the notice. Any changes to these Terms will be effective upon the earlier of (i) your acceptance of such Terms by providing your consent or continuing to use the Services, (ii) thirty (30) calendar days following our dispatch of an e-mail notice to you (if applicable) or (iii) thirty (30) calendar days following our posting of notice of the changes on our Site or the App. These changes will be effective immediately for new users of our Services. Continued use of our Services following notice of such changes shall indicate your acknowledgement of such changes and agreement to be bound by the terms and conditions of such changes.": {
     "t": "10.1 Зміни. Ці Умови можуть періодично переглядатися, і якщо ми вносимо будь-які суттєві зміни, ми можемо повідомити вас про це, надіславши вам електронного листа на останню надану вами адресу електронної пошти (якщо така є) та/або розмістивши повідомлення про зміни на нашому Сайті або в Додатку на видному місці. Ви несете відповідальність за надання нам своєї останньої адреси електронної пошти. У випадку, якщо остання адреса електронної пошти, яку Ви нам надали, є недійсною або з будь-якої причини не здатна доставити Вам повідомлення, описане вище, наша відправка електронного листа, що містить таке повідомлення, тим не менш, буде вважатися ефективним повідомленням про зміни, описані в повідомленні. Будь-які зміни до цих Умов набувають чинності з моменту (i) прийняття вами таких Умов шляхом надання згоди або продовження користування Послугами, (ii) через тридцять (30) календарних днів після відправлення вам повідомлення по електронній пошті (якщо застосовується) або (iii) через тридцять (30) календарних днів після розміщення нами повідомлення про зміни на нашому Сайті або в Додатку. Ці зміни набудуть чинності негайно для нових користувачів наших Послуг. Продовження використання наших Послуг після повідомлення про такі зміни буде означати Ваше визнання таких змін і згоду дотримуватися умов і положень таких змін.",
@@ -128,8 +128,8 @@
     "src": "trp-machine"
   },
   "2. Access to the Services": {
-    "t": "2. Доступ до Сервісів",
-    "src": "trp-machine"
+    "t": "2. Доступ до Послуг",
+    "src": "machine"
   },
   "2. cMixx Technology for Privacy": {
     "t": "2. Технологія cMixx для забезпечення конфіденційності",
@@ -196,8 +196,8 @@
     "src": "trp-machine"
   },
   "4. Proactive Rather Than Reactive": {
-    "t": "4. Проактивний, а не реактивний",
-    "src": "trp-machine"
+    "t": "4. Проактивний, а не реактивний підхід",
+    "src": "machine"
   },
   "4. sufficient information to permit us to locate such material;": {
     "t": "4. достатню інформацію, яка дозволить нам визначити місцезнаходження таких матеріалів;",
@@ -396,8 +396,8 @@
     "src": "trp-machine"
   },
   "Advanced Computational Approach": {
-    "t": "Розширений обчислювальний підхід",
-    "src": "trp-machine"
+    "t": "Передовий обчислювальний підхід",
+    "src": "machine"
   },
   "After completing the precomputation, each team advertises their availability to users so that each user can connect with a team. These mixing teams then process user data in real time. Each user’s data is included in an “anonymity set” consisting of 1,000 pieces of data from other users that includes messages, payment instructions, and/or smart contract information.": {
     "t": "Після завершення попередніх обчислень кожна команда оголошує про свою доступність користувачам, щоб кожен користувач міг зв'язатися з командою. Ці команди змішування потім обробляють дані користувачів в режимі реального часу. Дані кожного користувача включаються в \"набір анонімності\", що складається з 1 000 частин даних інших користувачів, які включають повідомлення, платіжні інструкції та/або інформацію про смарт-контракти.",
@@ -420,8 +420,8 @@
     "src": "machine"
   },
   "Android Source Code": {
-    "t": "Android Вихідний код",
-    "src": "trp-machine"
+    "t": "Вихідний код для Android",
+    "src": "machine"
   },
   "Anyone who has seen a police procedural or spy dramas knows the scenario: a suspect is tracked down not by the content of their messages, but by their phone activity and contacts. The information about who they called or communicated with, when they did it, and how often—that’s all metadata. What many people don’t realize is that this type of data is often much easier to access and analyze than the content of the communication itself.": {
     "t": "Кожен, хто бачив поліцейські процесуальні чи шпигунські серіали, знає сценарій: підозрюваного вистежують не за змістом його повідомлень, а за його телефонною активністю та контактами. Інформація про те, кому він дзвонив або з ким спілкувався, коли і як часто - все це метадані. Багато хто не усвідомлює, що цей тип даних часто набагато легше отримати та проаналізувати, ніж зміст самого спілкування.",
@@ -452,16 +452,16 @@
     "src": "machine"
   },
   "Attention: Legal Department": {
-    "t": "До уваги! Юридичний відділ",
-    "src": "trp-machine"
+    "t": "До уваги юридичного відділу",
+    "src": "machine"
   },
   "Authenticated Connection Client": {
-    "t": "Клієнт з аутентифікованим підключенням",
-    "src": "trp-machine"
+    "t": "Клієнт автентифікованого підключення",
+    "src": "machine"
   },
   "Authenticated Connection Server": {
-    "t": "Сервер аутентифікованих підключень",
-    "src": "trp-machine"
+    "t": "Сервер автентифікованого підключення",
+    "src": "machine"
   },
   "BLOCKCHAIN Substrate Fork": {
     "t": "БЛОКЧЕЙН Форк Substrate",
@@ -480,20 +480,20 @@
     "src": "trp-machine"
   },
   "Become a Node Runner": {
-    "t": "Стати виконавцем вузлів",
-    "src": "trp-human"
+    "t": "Стати оператором вузла",
+    "src": "machine"
   },
   "Blockchain": {
-    "t": "Blockchain",
-    "src": "trp-machine"
+    "t": "Блокчейн",
+    "src": "machine"
   },
   "Blockchain API": {
     "t": "API блокчейну",
     "src": "machine"
   },
   "Blockchain Technology FAQ": {
-    "t": "FAQ по технології блокчейн",
-    "src": "trp-machine"
+    "t": "Поширені запитання про технологію блокчейн",
+    "src": "machine"
   },
   "Blockchain dev": {
     "t": "Розробка блокчейну",
@@ -512,8 +512,8 @@
     "src": "trp-human"
   },
   "Breakthrough consensus algorithm​": {
-    "t": "Алгоритм проривного консенсусу",
-    "src": "trp-machine"
+    "t": "Проривний алгоритм консенсусу",
+    "src": "machine"
   },
   "Building on our founders' involvement in several successful and cutting-edge crypto projects, in 2016 we began designing a new protocol that would maintain the technology’s critical elements of decentralization and speed with even better user privacy and protection from hackers and data miners.": {
     "t": "Спираючись на участь наших засновників у кількох успішних і передових крипто-проектах, у 2016 році ми почали розробку нового протоколу, який би підтримував такі важливі елементи технології, як децентралізація і швидкість, з ще кращим захистом конфіденційності користувачів і захисту від хакерів і майнерів даних.",
@@ -536,8 +536,8 @@
     "src": "trp-machine"
   },
   "Check out the xx coin.": {
-    "t": "Зверніть увагу на xx coin.",
-    "src": "trp-machine"
+    "t": "Ознайомтеся з xx coin.",
+    "src": "machine"
   },
   "Code Repositories": {
     "t": "Репозиторії коду",
@@ -596,8 +596,8 @@
     "src": "machine"
   },
   "Connect with xx": {
-    "t": "Зв'яжіться з xx",
-    "src": "trp-machine"
+    "t": "Будьте на зв'язку з xx",
+    "src": "machine"
   },
   "Connection Client": {
     "t": "Клієнт підключення",
@@ -644,8 +644,8 @@
     "src": "trp-human"
   },
   "Decentralized global node network": {
-    "t": "Децентралізована глобальна вузлова мережа",
-    "src": "trp-machine"
+    "t": "Децентралізована глобальна мережа вузлів",
+    "src": "machine"
   },
   "Designed by leading experts in cryptography, blockchain technology, and privacy. Read more in our whitepapers.": {
     "t": "Розроблено провідними експертами з криптографії, технології блокчейн та конфіденційності. Детальніше читайте в наших whitepapers.",
@@ -656,8 +656,8 @@
     "src": "trp-machine"
   },
   "Develop on xx blockchain": {
-    "t": "Розвивайтеся на xx blockchain",
-    "src": "trp-machine"
+    "t": "Розробка на xx blockchain",
+    "src": "machine"
   },
   "Develop on xx network": {
     "t": "Розробка на xx network",
@@ -768,8 +768,8 @@
     "src": "trp-human"
   },
   "File Transfer Client": {
-    "t": "Клієнт для передачі файлів",
-    "src": "trp-machine"
+    "t": "Клієнт передачі файлів",
+    "src": "machine"
   },
   "File Transfer Server": {
     "t": "Сервер передачі файлів",
@@ -840,8 +840,8 @@
     "src": "trp-human"
   },
   "How Can We Protect Our Metadata?": {
-    "t": "Як ми можемо захистити наші метадані?",
-    "src": "trp-machine"
+    "t": "Як ми можемо захистити свої метадані?",
+    "src": "machine"
   },
   "How are nodes rewarded for running the network?": {
     "t": "Як вузли отримують винагороду за роботу в мережі?",
@@ -864,8 +864,8 @@
     "src": "trp-machine"
   },
   "How is the network secured?": {
-    "t": "Як захищена мережа?",
-    "src": "trp-machine"
+    "t": "Як забезпечується безпека мережі?",
+    "src": "machine"
   },
   "How is xx network better than other blockchains?": {
     "t": "Чим xx network краща за інші блокчейни?",
@@ -976,8 +976,8 @@
     "src": "trp-machine"
   },
   "Is there a bounty program?": {
-    "t": "Чи існує програма винагороди?",
-    "src": "trp-machine"
+    "t": "Чи є програма винагород за виявлені помилки?",
+    "src": "machine"
   },
   "Join The Conversation": {
     "t": "Долучайтеся до обговорення",
@@ -1048,8 +1048,8 @@
     "src": "trp-machine"
   },
   "Library for go, the underlying implementation": {
-    "t": "Бібліотека для go, що лежить в основі реалізації",
-    "src": "trp-machine"
+    "t": "Бібліотека для Go — базова реалізація",
+    "src": "machine"
   },
   "Library for iOS, built on go implementation": {
     "t": "Бібліотека для iOS, побудована на основі реалізації на go",
@@ -1136,16 +1136,16 @@
     "src": "trp-machine"
   },
   "No future updates from PrivaTegrity Corporation to the mobile applications published in the Google Play or Apple App store are expected.": {
-    "t": "У майбутньому не очікується жодних оновлень від корпорації \"ПриваТегріті\" для мобільних додатків, опублікованих в Google Play або Apple App Store.",
-    "src": "trp-machine"
+    "t": "Жодних подальших оновлень від PrivaTegrity Corporation для мобільних застосунків, опублікованих у Google Play або Apple App Store, не очікується.",
+    "src": "machine"
   },
   "Node Operator FAQ": {
-    "t": "FAQ для операторів вузлів",
-    "src": "trp-machine"
+    "t": "Поширені запитання для операторів вузлів",
+    "src": "machine"
   },
   "Node and Gateway Tarballs": {
-    "t": "Архіви вузлів і шлюзів",
-    "src": "trp-human"
+    "t": "Tar-архіви вузла та шлюзу",
+    "src": "machine"
   },
   "Node operators are a valuable part of the xx ecosystem. Nodes receive a share of the reward generated for each block. Assuming that each node performs well in every role it plays, then, over time, the network will allocate the same amount of block rewards to each node. This is due to the random selection of nodes participating in mixing, endorser, and block producer teams.": {
     "t": "Оператори вузлів є цінною частиною екосистеми xx. Вузли отримують частку винагороди, згенерованої за кожен блок. Якщо припустити, що кожен вузол добре виконує всі ролі, які він відіграє, то з часом мережа буде розподіляти однакову кількість винагороди за блок кожному вузлу. Це відбувається за рахунок випадкового вибору вузлів, які беруть участь в командах змішувачів, індорсерів і виробників блоків.",
@@ -1280,12 +1280,12 @@
     "src": "trp-human"
   },
   "READ THE CONSENSUS WHITEPAPER": {
-    "t": "ПРОЧИТАЙТЕ ТЕХНІЧНУ ДОКУМЕНТАЦІЮ ПРО КОНСЕНСУС",
-    "src": "trp-human"
+    "t": "ПРОЧИТАЙТЕ БІЛУ КНИГУ ПРО КОНСЕНСУС",
+    "src": "machine"
   },
   "READ THE xxMPC WHITEPAPER": {
-    "t": "ПРОЧИТАЙТЕ ТЕХНІЧНУ ДОКУМЕНТАЦІЮ xxMPC",
-    "src": "trp-human"
+    "t": "ПРОЧИТАЙТЕ БІЛУ КНИГУ xxMPC",
+    "src": "machine"
   },
   "Rather than wait until quantum computers are fully capable, the xx network is building quantum-resistant technologies today. Unlike other projects that might have to scramble to update wallet software, the xx network’s Sleeve wallet allows for a smooth transition. The integration of WOTS+ cryptography has already been prototyped and tested, providing a clear upgrade path for xx users, ensuring their assets remain secure in the face of quantum threats.": {
     "t": "Замість того, щоб чекати, поки квантові комп'ютери стануть повністю спроможними, xx network створює квантово-стійкі технології вже сьогодні. На відміну від інших проектів, яким, можливо, доведеться поспішати з оновленням програмного забезпечення гаманців, гаманець Sleeve від xx network забезпечує плавний перехід. Інтеграція криптографії WOTS+ вже була протестована і протестована, забезпечуючи чіткий шлях оновлення для xx користувачів, гарантуючи, що їхні активи залишаться в безпеці перед обличчям квантових загроз.",
@@ -1296,8 +1296,8 @@
     "src": "trp-machine"
   },
   "Read the Guide": {
-    "t": "Ознайомтеся з Посібником",
-    "src": "trp-machine"
+    "t": "Ознайомтеся з посібником",
+    "src": "machine"
   },
   "Recent announcements by governments in Russia and Turkey to ban communication platforms like Discord underscore a troubling trend: the use of legitimate challenges such as crime, cyberbullying, and wartime security concerns to justify stripping everyday citizens of their fundamental right to private communication. These decisions, often framed as necessary for national security or social protection, ultimately punish ordinary citizens by curtailing their ability to freely communicate, share ideas, and build communities.": {
     "t": "Нещодавні заяви урядів Росії та Туреччини про заборону таких комунікаційних платформ, як Discord, підкреслюють тривожну тенденцію: використання легітимних викликів, таких як злочинність, кібербулінг і проблеми безпеки у воєнний час, для виправдання позбавлення пересічних громадян їхнього фундаментального права на приватне спілкування. Ці рішення, які часто формулюються як необхідні для національної безпеки або соціального захисту, в кінцевому підсумку карають пересічних громадян, обмежуючи їхню здатність вільно спілкуватися, ділитися ідеями та будувати спільноти.",
@@ -1328,8 +1328,8 @@
     "src": "trp-machine"
   },
   "Restlike Single-Use Server": {
-    "t": "Однокористувацький сервер типу Restlike",
-    "src": "trp-machine"
+    "t": "Одноразовий сервер типу Restlike",
+    "src": "machine"
   },
   "Run a Node": {
     "t": "Запуск вузла",
@@ -1379,17 +1379,9 @@
     "t": "Перегляньте <1>наявні dApps</1> на xx Hub!",
     "src": "machine"
   },
-  "Shielded Help - iOS": {
-    "t": "Екранована довідка - iOS",
-    "src": "trp-machine"
-  },
-  "Simple Staking": {
-    "t": "Простий стейкінг",
-    "src": "trp-machine"
-  },
   "Simple Staking helps you stake your xx coins and redeem your rewards with only a handful of clicks while ensuring you retain control and custody of your coins at all times.": {
-    "t": "Простий стейкінг допоможе вам зробити ставку на xx coins і отримати винагороду лише кількома кліками, гарантуючи при цьому, що ви завжди будете контролювати і зберігати свої монети.",
-    "src": "trp-machine"
+    "t": "Simple Staking дає змогу застейкати ваші xx coins і отримати винагороди лише кількома кліками, водночас ви завжди зберігаєте контроль над своїми монетами та самостійно їх зберігаєте.",
+    "src": "machine"
   },
   "Since the early days of Bitcoin, many projects have attempted to develop decentralized platforms capable of providing global-scale payments systems. However, these networks are burdened by hefty fees, slow payment confirmation times, high energy consumption, and outdated cryptography. This has slowed user adoption and prevented decentralized networks from achieving global scale.": {
     "t": "З перших днів існування біткойна багато проектів намагалися розробити децентралізовані платформи, які були б здатні стати платіжними системами глобального рівня. Однак ці мережі обтяжені великими комісіями, повільним часом підтвердження платежів, великим споживанням енергії та застарілою криптографією. Це сповільнило процес впроваждення і не дало децентралізованим мережам досягти глобального масштабу.",
@@ -1416,8 +1408,8 @@
     "src": "machine"
   },
   "Start on xx blockchain": {
-    "t": "Старт на xx blockchain",
-    "src": "trp-machine"
+    "t": "Почніть з xx blockchain",
+    "src": "machine"
   },
   "Start on xxDK": {
     "t": "Почніть з xxDK",
@@ -1432,8 +1424,8 @@
     "src": "trp-machine"
   },
   "Sustainable & equitable blockchain governance": {
-    "t": "Стабільне та рівноправне управління блокчейном",
-    "src": "trp-human"
+    "t": "Стале та справедливе управління блокчейном",
+    "src": "machine"
   },
   "THE SERVICES ARE PROVIDED ON AN “AS-IS” AND “AS AVAILABLE” BASIS, AND COMPANY (AND OUR SUPPLIERS) EXPRESSLY DISCLAIMS ANY AND ALL WARRANTIES AND CONDITIONS OF ANY KIND, WHETHER EXPRESS, IMPLIED, OR STATUTORY, INCLUDING ALL WARRANTIES OR CONDITIONS OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, TITLE, QUIET ENJOYMENT, ACCURACY, OR NON-INFRINGEMENT. WE (AND OUR SUPPLIERS) MAKE NO WARRANTY THAT THE SERVICES WILL MEET YOUR REQUIREMENTS, WILL BE AVAILABLE ON AN UNINTERRUPTED, TIMELY, SECURE, OR ERROR-FREE BASIS, OR WILL BE ACCURATE, RELIABLE, FREE OF VIRUSES OR OTHER HARMFUL CODE, COMPLETE, LEGAL, OR SAFE. IF APPLICABLE LAW REQUIRES ANY WARRANTIES WITH RESPECT TO THE SERVICES, ALL SUCH WARRANTIES ARE LIMITED IN DURATION TO NINETY (90) DAYS FROM THE DATE OF FIRST USE.": {
     "t": "ПОСЛУГИ НАДАЮТЬСЯ НА УМОВАХ \"ЯК Є\" І \"ЗА МІРОЮ ДОСТУПНОСТІ\", І КОМПАНІЯ (І НАШІ ПОСТАЧАЛЬНИКИ) ПРЯМО ВІДМОВЛЯЄТЬСЯ ВІД БУДЬ-ЯКИХ ГАРАНТІЙ І УМОВ БУДЬ-ЯКОГО ВИДУ, ЯВНИХ, НЕЯВНИХ АБО ВСТАНОВЛЕНИХ ЗАКОНОМ, ВКЛЮЧАЮЧИ ВСІ ГАРАНТІЇ АБО УМОВИ ТОВАРНОСТІ, ПРИДАТНОСТІ ДЛЯ ПЕВНОЇ МЕТИ, ПРАВА ВЛАСНОСТІ, СПОКІЙНОГО КОРИСТУВАННЯ, ТОЧНОСТІ АБО НЕПОРУШЕННЯ ПРАВ ІНШИХ ОСІБ. МИ (І НАШІ ПОСТАЧАЛЬНИКИ) НЕ НАДАЄМО ЖОДНИХ ГАРАНТІЙ ТОГО, ЩО ПОСЛУГИ БУДУТЬ ВІДПОВІДАТИ ВАШИМ ВИМОГАМ, БУДУТЬ ДОСТУПНІ НА БЕЗПЕРЕРВНІЙ, СВОЄЧАСНІЙ, БЕЗПЕЧНІЙ АБО БЕЗПОМИЛКОВІЙ ОСНОВІ, АБО БУДУТЬ ТОЧНИМИ, НАДІЙНИМИ, ВІЛЬНИМИ ВІД ВІРУСІВ АБО ІНШОГО ШКІДЛИВОГО КОДУ, ПОВНИМИ, ЗАКОННИМИ АБО БЕЗПЕЧНИМИ. ЯКЩО ЧИННЕ ЗАКОНОДАВСТВО ВИМАГАЄ НАДАННЯ БУДЬ-ЯКИХ ГАРАНТІЙ ЩОДО ПОСЛУГ, ВСІ ТАКІ ГАРАНТІЇ ОБМЕЖУЮТЬСЯ ТЕРМІНОМ ДІЇ ДО ДЕВ'ЯНОСТА (90) ДНІВ З ДАТИ ПЕРШОГО ВИКОРИСТАННЯ.",
@@ -1488,8 +1480,8 @@
     "src": "trp-machine"
   },
   "The Haven Solution: Privacy Beyond Control": {
-    "t": "Рішення Haven: Конфіденційність поза контролем",
-    "src": "trp-machine"
+    "t": "Рішення Haven: конфіденційність, непідвладна контролю",
+    "src": "machine"
   },
   "The Reality": {
     "t": "Сьогодення",
@@ -1504,8 +1496,8 @@
     "src": "trp-machine"
   },
   "The Solution: Metadata Shredding": {
-    "t": "Рішення: Подрібнення метаданих",
-    "src": "trp-machine"
+    "t": "Рішення: подрібнення метаданих",
+    "src": "machine"
   },
   "The aim of cryptocurrencies (and blockchain more generally) is to decentralize ownership and power, so that coin holders, nodes, and users have control, rather than entrenched, centralized entities. To a large extent, the blockchain movement is a reaction to a global history of self-serving groups attaining power at the expense of the individual.": {
     "t": "Метою криптовалют (і блокчейну в цілому) є децентралізація власності та влади, щоб власники монет, вузли та користувачі мали контроль, а не вкорінені централізовані структури. Значною мірою рух блокчейну є реакцією на глобальну історію, коли корисливі групи досягали влади за рахунок індивіда.",
@@ -1580,7 +1572,7 @@
     "src": "machine"
   },
   "The xx Coin": {
-    "t": "Монета xx Coin",
+    "t": "xx Coin",
     "src": "machine"
   },
   "The xx blockchain uses a Nominated Proof of Stake (NPoS) protocol to secure the network economically. The network’s decentralized governance mechanisms allow every xx coin holder to propose, second, and vote in the referendums that shape the network. These referendums may modify the code of the network, add new features, change economic structures, and control just about every aspect of the platform.": {
@@ -1712,8 +1704,8 @@
     "src": "trp-machine"
   },
   "Visit the Technical Forum": {
-    "t": "Відвідайте Технічний форум",
-    "src": "trp-machine"
+    "t": "Відвідайте технічний форум",
+    "src": "machine"
   },
   "Visit the cMixx dashboard to see nodes processing messages in real time while checking statistics on their performance, uptime, and network throughput.": {
     "t": "Відвідайте інформаційну панель cMixx, щоб побачити вузли, які обробляють повідомлення в режимі реального часу, а також переглянути статистику їх продуктивності, часу безвідмовної роботи та пропускної здатності мережі.",
@@ -1836,12 +1828,12 @@
     "src": "trp-machine"
   },
   "What are xx nodes?": {
-    "t": "Що таке xx вузли?",
-    "src": "trp-machine"
+    "t": "Що таке вузли xx?",
+    "src": "machine"
   },
   "What do xx nodes do?": {
-    "t": "Що роблять xx вузли?",
-    "src": "trp-machine"
+    "t": "Що роблять вузли xx?",
+    "src": "machine"
   },
   "What does decentralization mean for the xx network?": {
     "t": "Що означає децентралізація для xx network?",
@@ -1856,8 +1848,8 @@
     "src": "trp-machine"
   },
   "What if I find a bug?": {
-    "t": "Що робити, якщо я знайшов помилку?",
-    "src": "trp-machine"
+    "t": "Що робити, якщо я знайду помилку?",
+    "src": "machine"
   },
   "What is Metadata?": {
     "t": "Що таке метадані?",
@@ -1912,8 +1904,8 @@
     "src": "trp-machine"
   },
   "Where is the source code?": {
-    "t": "Де вихідний код?",
-    "src": "trp-machine"
+    "t": "Де знайти вихідний код?",
+    "src": "machine"
   },
   "Where’s the best place to discuss the source code?": {
     "t": "Де найкраще обговорювати вихідний код?",
@@ -1936,24 +1928,24 @@
     "src": "trp-machine"
   },
   "Whitepaper: Consensus": {
-    "t": "Whitepaper: Консенсус",
-    "src": "trp-human"
+    "t": "Біла книга: консенсус",
+    "src": "machine"
   },
   "Whitepaper: Network": {
-    "t": "Whitepaper: Мережа",
-    "src": "trp-human"
+    "t": "Біла книга: мережа",
+    "src": "machine"
   },
   "Whitepaper: cMix": {
-    "t": "Whitepaper: протокол cMix",
+    "t": "Біла книга: cMix",
     "src": "machine"
   },
   "Whitepaper: xxMPC": {
-    "t": "Whitepaper: протокол xxMPC",
+    "t": "Біла книга: xxMPC",
     "src": "machine"
   },
   "Whitepapers": {
-    "t": "Аналітичні записки",
-    "src": "trp-machine"
+    "t": "Білі книги",
+    "src": "machine"
   },
   "Why Blockchain? Why are blockchain-based services better than Venmo, Facebook, Paypal, WhatsApp, etc.?": {
     "t": "Чому блокчейн? Чому сервіси на блокчейні кращі за Venmo, Facebook, Paypal, WhatsApp тощо?",
@@ -2008,16 +2000,16 @@
     "src": "trp-machine"
   },
   "cMixx Dashboard": {
-    "t": "cMixx Панель приладів",
-    "src": "trp-machine"
+    "t": "Панель моніторингу cMixx",
+    "src": "machine"
   },
   "cMixx Developers": {
     "t": "Розробникам cMixx",
     "src": "machine"
   },
   "cMixx Is The Thing.": {
-    "t": "cMixx - це те, що треба.",
-    "src": "trp-machine"
+    "t": "cMixx — саме те, що потрібно.",
+    "src": "machine"
   },
   "cMixx is a very fast mixnet. More generally, mixnets, also known as mixing networks, were first described by xx network Founder David Chaum in 1979. A mixnet lays down cryptographic rules for messages or transactions to be relayed by a sequence of trusted intermediaries known as mix nodes. These mix nodes receive a batch of encrypted pieces of data from users, randomly permute or “mix” them, and then send the reordered, encrypted data forward to the next mix node.": {
     "t": "cMixx - це дуже швидка мікснет-мережа. Загалом, мікснети, також відомі як змішані мережі, були вперше описані засновником xx network Девідом Чаумом у 1979 році. Мікснет встановлює криптографічні правила для повідомлень або транзакцій, які передаються послідовністю довірених посередників, відомих як мікс-вузли. Ці мікс-вузли отримують пакет зашифрованих даних від користувачів, випадковим чином переставляють або \"змішують\" їх, а потім надсилають перевпорядковані зашифровані дані наступному мікс-вузлу.",
@@ -2032,8 +2024,8 @@
     "src": "machine"
   },
   "iOS Source Code": {
-    "t": "iOS Вихідний код",
-    "src": "trp-machine"
+    "t": "Вихідний код для iOS",
+    "src": "machine"
   },
   "xx Coins Secure The Network.": {
     "t": "xx Coin захищає мережу.",
@@ -2060,8 +2052,8 @@
     "src": "machine"
   },
   "xx Governance & Rewards": {
-    "t": "xx Управління та винагороди",
-    "src": "trp-machine"
+    "t": "Управління та винагороди в xx",
+    "src": "machine"
   },
   "xx Messenger is an incredibly important contribution to the xx network ecosystem and why, despite no longer being actively developed, the source code is completely open-source and available to the public.": {
     "t": "xx Messenger є неймовірно важливим внеском в екосистему xx network, і саме тому, незважаючи на те, що він більше не активно розробляється, його вихідний код повністю відкритий і доступний для громадськості.",
@@ -2080,16 +2072,16 @@
     "src": "machine"
   },
   "xx coin - Ecosystem Usage": {
-    "t": "xx coin - Використання екосистем",
-    "src": "trp-machine"
+    "t": "xx coin — використання в екосистемі",
+    "src": "machine"
   },
   "xx coin - Governance & Rewards": {
-    "t": "xx coin - Управління та винагороди",
-    "src": "trp-machine"
+    "t": "xx coin — управління та винагороди",
+    "src": "machine"
   },
   "xx coin Ecosystem Usage": {
-    "t": "xx coin Використання екосистем",
-    "src": "trp-machine"
+    "t": "Використання xx coin в екосистемі",
+    "src": "machine"
   },
   "xx coin and the Future of Privacy": {
     "t": "xx coin і майбутнє конфіденційності",
@@ -2120,8 +2112,8 @@
     "src": "trp-machine"
   },
   "xx network Projects FAQ": {
-    "t": "Поширені запитання про проекти xx network",
-    "src": "trp-human"
+    "t": "Поширені запитання про проєкти xx network",
+    "src": "machine"
   },
   "xx network blog": {
     "t": "Блог xx network",

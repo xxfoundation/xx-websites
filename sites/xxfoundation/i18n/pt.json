@@ -172,12 +172,12 @@
     "src": "trp-machine"
   },
   "2024 xx Grants Applications are Live!": {
-    "t": "As inscrições para os Subsídios 2024 xx estão abertas!",
-    "src": "trp-machine"
+    "t": "As inscrições para os xx Grants 2024 estão abertas!",
+    "src": "machine"
   },
   "2024 xx Grants Program Reboot": {
-    "t": "Reinicialização do Programa de Subsídios 2024 xx",
-    "src": "trp-machine"
+    "t": "Relançamento do programa xx Grants 2024",
+    "src": "machine"
   },
   "3. User Content": {
     "t": "3. Conteúdo do usuário",
@@ -320,8 +320,8 @@
     "src": "trp-machine"
   },
   "A quantum leap in connection": {
-    "t": "Um salto quântico em conexão",
-    "src": "trp-machine"
+    "t": "Um salto quântico na conexão",
+    "src": "machine"
   },
   "A reference CBDC implementation that features support for macroeconomic policy-making based on transaction trends combined with unprecedented privacy.": {
     "t": "Uma implementação de referência do CBDC que apresenta suporte para a elaboração de políticas macroeconômicas baseadas em tendências de transações combinadas com privacidade sem precedentes.",
@@ -384,24 +384,24 @@
     "src": "trp-machine"
   },
   "Application Details": {
-    "t": "Detalhes do aplicativo",
-    "src": "trp-machine"
+    "t": "Detalhes da inscrição",
+    "src": "machine"
   },
   "Application Review": {
-    "t": "Análise do aplicativo",
-    "src": "trp-machine"
+    "t": "Análise da inscrição",
+    "src": "machine"
   },
   "Application Submission": {
-    "t": "Submissão do pedido",
-    "src": "trp-machine"
+    "t": "Envio da inscrição",
+    "src": "machine"
   },
   "Applications Process": {
-    "t": "Processo de aplicação",
-    "src": "trp-machine"
+    "t": "Processo de inscrição",
+    "src": "machine"
   },
   "Apply Here": {
-    "t": "Aplicar aqui",
-    "src": "trp-machine"
+    "t": "Inscreva-se aqui",
+    "src": "machine"
   },
   "Apps built on the xx network, such as Haven, keep conversations private. Imagine a world where no one – no one – can read your messages and sell your data.": {
     "t": "Aplicativos criados no xx network, como o Haven, mantêm as conversas privadas. Imagine um mundo em que ninguém – ninguém mesmo – pode ler suas mensagens e vender seus dados.",
@@ -440,16 +440,16 @@
     "src": "trp-machine"
   },
   "Changes": {
-    "t": "Mudanças",
-    "src": "trp-machine"
+    "t": "Alterações",
+    "src": "machine"
   },
   "Changes.": {
-    "t": "Mudanças.",
-    "src": "trp-machine"
+    "t": "Alterações.",
+    "src": "machine"
   },
   "Charter": {
-    "t": "Carta",
-    "src": "trp-machine"
+    "t": "Estatuto",
+    "src": "machine"
   },
   "Civil Rights Defense": {
     "t": "Defesa dos direitos civis",
@@ -468,12 +468,12 @@
     "src": "trp-machine"
   },
   "Connect With Us": {
-    "t": "Conecte-se a nós",
-    "src": "trp-machine"
+    "t": "Conecte-se conosco",
+    "src": "machine"
   },
   "Connect with others in the community on Telegram": {
-    "t": "Conecte-se com outras pessoas da comunidade em Telegrama",
-    "src": "trp-machine"
+    "t": "Conecte-se com outras pessoas da comunidade no Telegram",
+    "src": "machine"
   },
   "Connect with the xx community": {
     "t": "Conecte-se com a comunidade xx",
@@ -484,8 +484,8 @@
     "src": "trp-machine"
   },
   "Contact Us": {
-    "t": "Contate-nos",
-    "src": "trp-machine"
+    "t": "Fale conosco",
+    "src": "machine"
   },
   "Contact Us.": {
     "t": "Entre em contato conosco.",
@@ -496,8 +496,8 @@
     "src": "trp-machine"
   },
   "Contact the Foundation": {
-    "t": "Contate a Fundação",
-    "src": "trp-machine"
+    "t": "Fale com a Fundação",
+    "src": "machine"
   },
   "Control of the core software that is run by xx nodes and that underpins the xx network is vested in xx onchain governance that is ultimately controlled by and voted on by xx coinholders. The xx Foundation is a support organization as laid out in its charter.": {
     "t": "O controle do software central executado pelos nós xx, que sustenta o xx network, cabe à governança on-chain do xx, que é, em última instância, controlada e votada pelos detentores de xx coins. A xx Foundation é uma organização de apoio, conforme estabelecido em seu estatuto.",
@@ -536,12 +536,12 @@
     "src": "trp-machine"
   },
   "Discord: The best place for all things technical": {
-    "t": "Discórdia: O melhor lugar para todas as coisas técnicas",
-    "src": "trp-machine"
+    "t": "Discord: o melhor lugar para todos os assuntos técnicos",
+    "src": "machine"
   },
   "Doubling Down on our Grant Program": {
-    "t": "Dobrando nosso programa de subsídios",
-    "src": "trp-machine"
+    "t": "Redobrando a aposta em nosso programa de subsídios",
+    "src": "machine"
   },
   "Easy to use tools to access the xx network": {
     "t": "Ferramentas fáceis de usar para acessar o xx network",
@@ -564,8 +564,8 @@
     "src": "trp-machine"
   },
   "Email": {
-    "t": "Email",
-    "src": "trp-machine"
+    "t": "E-mail",
+    "src": "machine"
   },
   "Email: <1>support@xx.network</1>": {
     "t": "E-mail: <1>support@xx.network</1>",
@@ -652,8 +652,8 @@
     "src": "trp-machine"
   },
   "GDPR and International Transfers.": {
-    "t": "GDPR e Transferências Internacionais.",
-    "src": "trp-machine"
+    "t": "GDPR e transferências internacionais.",
+    "src": "machine"
   },
   "General": {
     "t": "Geral",
@@ -676,8 +676,8 @@
     "src": "trp-machine"
   },
   "Google form application:": {
-    "t": "Aplicativo de formulário do Google:",
-    "src": "trp-machine"
+    "t": "Formulário de inscrição do Google:",
+    "src": "machine"
   },
   "How We Use Your Personal Information.": {
     "t": "Como usamos suas informações pessoais.",
@@ -724,8 +724,8 @@
     "src": "trp-machine"
   },
   "Information Security.": {
-    "t": "Segurança da Informação.",
-    "src": "trp-machine"
+    "t": "Segurança da informação.",
+    "src": "machine"
   },
   "Information You Give Us. We collect your‎ email address, phone, username and password, as well as other information you directly give us on our App. The information we collect is validated and then stored as salted hashes with the plain text discarded. In most cases, we will need to know your plain text information to verify that it is stored in our records.": {
     "t": "Informações que você nos dá. Nós coletamos seu endereço de e-mail, telefone, nome de usuário e senha, assim como outras informações que você nos fornece diretamente em nossa aplicação. As informações que coletamos são validadas e depois armazenadas como hashes salgados com o texto simples descartado. Na maioria dos casos, precisaremos conhecer suas informações em texto puro para verificar se elas estão armazenadas em nossos registros.",
@@ -736,8 +736,8 @@
     "src": "trp-machine"
   },
   "Initial xx Foundation Screening": {
-    "t": "Triagem inicial do xx Foundation",
-    "src": "trp-machine"
+    "t": "Triagem inicial da xx Foundation",
+    "src": "machine"
   },
   "Integration of quantum-resistant signatures into existing cryptocurrency wallets which creates a fallback mechanism in the event of an attack on legacy signatures.": {
     "t": "Integração de assinaturas quantum-resistentes em carteiras de moedas criptográficas existentes, o que cria um mecanismo de recurso no caso de um ataque a assinaturas legadas.",
@@ -748,8 +748,8 @@
     "src": "machine"
   },
   "Intimate Partner": {
-    "t": "Parceiro Íntimo",
-    "src": "trp-machine"
+    "t": "Parceiro íntimo",
+    "src": "machine"
   },
   "Join Today": {
     "t": "Junte-se hoje",
@@ -760,8 +760,8 @@
     "src": "machine"
   },
   "Join the Community": {
-    "t": "Junte-se à Comunidade",
-    "src": "trp-machine"
+    "t": "Junte-se à comunidade",
+    "src": "machine"
   },
   "Join the xx movement": {
     "t": "Junte-se ao movimento xx",
@@ -828,12 +828,12 @@
     "src": "trp-machine"
   },
   "New xx explorer": {
-    "t": "Novo xx explorador",
-    "src": "trp-machine"
+    "t": "Novo xx explorer",
+    "src": "machine"
   },
   "New xx explorer released": {
-    "t": "Lançado o novo xx explorador",
-    "src": "trp-machine"
+    "t": "Lançado o novo xx explorer",
+    "src": "machine"
   },
   "News and announcements from the xx Foundation.": {
     "t": "Notícias e comunicados da xx Foundation.",
@@ -864,12 +864,12 @@
     "src": "trp-machine"
   },
   "Our Commitment to Transparency": {
-    "t": "Nosso Compromisso com a Transparência",
-    "src": "trp-machine"
+    "t": "Nosso compromisso com a transparência",
+    "src": "machine"
   },
   "Our Community": {
-    "t": "Nossa Comunidade",
-    "src": "trp-machine"
+    "t": "Nossa comunidade",
+    "src": "machine"
   },
   "Overview": {
     "t": "Visão geral",
@@ -892,8 +892,8 @@
     "src": "trp-machine"
   },
   "Personal Information We Collect.": {
-    "t": "Informações Pessoais que Coletamos.",
-    "src": "trp-machine"
+    "t": "Informações pessoais que coletamos.",
+    "src": "machine"
   },
   "Pirate Radio": {
     "t": "Rádio Pirata",
@@ -916,12 +916,12 @@
     "src": "machine"
   },
   "Private User Discovery": {
-    "t": "Descoberta do usuário particular",
-    "src": "trp-machine"
+    "t": "Descoberta privada de usuários",
+    "src": "machine"
   },
   "Privategrity Corporation": {
-    "t": "Corporação Privategrity",
-    "src": "trp-machine"
+    "t": "Privategrity Corporation",
+    "src": "machine"
   },
   "Privategrity Corporation Privacy Policy": {
     "t": "Política de Privacidade da Privategrity Corporation",
@@ -940,20 +940,20 @@
     "src": "trp-machine"
   },
   "Privategrity Terms of Use 1/12/22": {
-    "t": "Termos de uso de privategrity 1/12/22",
-    "src": "trp-machine"
+    "t": "Termos de uso da Privategrity 12/1/22",
+    "src": "machine"
   },
   "Project Commencement and Ambitious Goals": {
     "t": "Início do projeto e metas ambiciosas",
     "src": "trp-machine"
   },
   "Public Application Review": {
-    "t": "Revisão da Aplicação Pública",
-    "src": "trp-machine"
+    "t": "Análise pública das inscrições",
+    "src": "machine"
   },
   "Public Comment": {
-    "t": "Comentário Público",
-    "src": "trp-machine"
+    "t": "Comentários públicos",
+    "src": "machine"
   },
   "Public component - There is a different public component per type but in general this describes the project to the community in a simple and well laid out manner and gives an overview of the background of the development team applying for the grant.": {
     "t": "Componente público - Há um componente público diferente para cada tipo, mas, em geral, ele descreve o projeto para a comunidade de forma simples e bem organizada e apresenta um panorama da trajetória da equipe de desenvolvimento que se candidata ao subsídio.",
@@ -964,24 +964,24 @@
     "src": "trp-machine"
   },
   "Reproductive Health Advice": {
-    "t": "Conselhos em Saúde Reprodutiva",
-    "src": "trp-machine"
+    "t": "Aconselhamento em saúde reprodutiva",
+    "src": "machine"
   },
   "Research": {
     "t": "Pesquisa",
     "src": "trp-machine"
   },
   "Research Grants": {
-    "t": "Bolsas de Pesquisa",
-    "src": "trp-machine"
+    "t": "Subsídios para pesquisa",
+    "src": "machine"
   },
   "Research paper accepted, to be published in coordination with conference announcement.": {
     "t": "Trabalho de pesquisa aceito, a ser publicado em coordenação com o anúncio da conferência.",
     "src": "trp-machine"
   },
   "Review guidelines HERE": {
-    "t": "Revise as diretrizes AQUI",
-    "src": "trp-machine"
+    "t": "Consulte as diretrizes AQUI",
+    "src": "machine"
   },
   "SOME JURISDICTIONS DO NOT ALLOW THE EXCLUSION OF IMPLIED WARRANTIES, SO THE ABOVE EXCLUSION MAY NOT APPLY TO YOU. SOME JURISDICTIONS DO NOT ALLOW LIMITATIONS ON HOW LONG AN IMPLIED WARRANTY LASTS, SO THE ABOVE LIMITATION MAY NOT APPLY TO YOU.": {
     "t": "ALGUMAS JURISDIÇÕES NÃO PERMITEM A EXCLUSÃO DE GARANTIAS IMPLÍCITAS, PORTANTO, A EXCLUSÃO ACIMA PODE NÃO SE APLICAR A VOCÊ. ALGUMAS JURISDIÇÕES NÃO PERMITEM LIMITAÇÕES QUANTO À DURAÇÃO DE UMA GARANTIA IMPLÍCITA, PORTANTO, A LIMITAÇÃO ACIMA PODE NÃO SE APLICAR A VOCÊ.",
@@ -1148,7 +1148,7 @@
     "src": "trp-machine"
   },
   "The partnership among the xx Foundation, Bulldog as the project lead and BitFashioned as the 3rd party developer, underscores the collaborative spirit that defines the xx network. This synergy is not just about technological development but also a testament to the Foundation’s commitment to nurturing and supporting talent within the blockchain community.": {
-    "t": "A parceria entre a xx Foundation, Bulldog como líder do projeto e a BitFashioned como desenvolvedora contratada (3ª parte) reforça o espírito colaborativo que define o xx network. Essa sinergia não se resume ao desenvolvimento tecnológico: ela também demonstra o compromisso da Fundação de cultivar e apoiar talentos na comunidade blockchain.",
+    "t": "A parceria entre a xx Foundation, Bulldog como líder do projeto e a BitFashioned como desenvolvedora terceirizada reforça o espírito colaborativo que define o xx network. Essa sinergia não se resume ao desenvolvimento tecnológico: ela também demonstra o compromisso da Fundação de cultivar e apoiar talentos na comunidade blockchain.",
     "src": "machine"
   },
   "The program will award individual grants of up to <1>1,000,000 xx coins each from an initial pool of 10,000,000xx</1>. The Foundation is looking for both experienced and new developers to build out the unique platform offered by the xx network.": {
@@ -1256,8 +1256,8 @@
     "src": "trp-machine"
   },
   "Third-Party Links & Ads; Other Users": {
-    "t": "Links e Anúncios de Terceiros; Outros Usuários",
-    "src": "trp-machine"
+    "t": "Links e anúncios de terceiros; outros usuários",
+    "src": "machine"
   },
   "This Privacy Policy (this “Policy”) describes how Privategrity Corporation and its related companies and affiliates (collectively, the “Company”, “Privategrity”, “us”, “our” and “we”) collect, use, and share your personal information when you visit or interact with the xx messenger app or any other websites, content, APIs, or mobile applications we own or operate (collectively, the “App”). This Policy also applies to any of our other websites that post this Policy. By using the App including by submitting personal information to us through our App, you agree that you have read, understood, and accept all of the terms of this Policy.": {
     "t": "Esta Política de Privacidade (esta \"Política\") descreve como a Privategrity Corporation e suas empresas e afiliadas relacionadas (coletivamente, a \"Empresa\", \"Privategrity\", \"nós\", \"nosso\" e \"nós\") coletam, usam e compartilham suas informações pessoais quando você visita ou interage com o aplicativo xx messenger ou quaisquer outros websites, conteúdo, APIs ou aplicativos móveis que possuímos ou operamos (coletivamente, o \"Aplicativo\"). Esta Política também se aplica a qualquer um de nossos outros websites que publicam esta Política. Ao utilizar o aplicativo, incluindo o envio de informações pessoais para nós através de nosso aplicativo, você concorda que leu, entendeu e aceitou todos os termos desta Política.",
@@ -1300,12 +1300,8 @@
     "src": "trp-machine"
   },
   "Tweakable Sleeve [w/ IOHK/Cardano]": {
-    "t": "Manga ajustável [c/ IOHK/Cardano]",
-    "src": "trp-machine"
-  },
-  "Tweet Relay": {
-    "t": "Tweet Relay",
-    "src": "trp-machine"
+    "t": "Sleeve ajustável [com IOHK/Cardano]",
+    "src": "machine"
   },
   "Unless otherwise noted, all terms not specifically defined in this Policy have the meaning assigned to them in our Terms of Use. This Policy forms part of the Terms of Use.": {
     "t": "A menos que seja observado o contrário, todos os termos não especificamente definidos nesta Política têm o significado atribuído a eles em nossos Termos de Uso. Esta Política faz parte dos Termos de Uso.",
@@ -1320,15 +1316,11 @@
     "src": "trp-machine"
   },
   "View on xx hub": {
-    "t": "Vista em xx hub",
-    "src": "trp-machine"
+    "t": "Ver no xx hub",
+    "src": "machine"
   },
   "Visit the cMix dashboard to see nodes processing messages in real time while checking statistics on their performance, uptime, and network throughput.": {
     "t": "Visite o painel do cMix para ver os nós que processam mensagens em tempo real enquanto verifica estatísticas sobre seu desempenho, tempo de funcionamento e rendimento da rede.",
-    "src": "trp-machine"
-  },
-  "Vote xx": {
-    "t": "Votação xx",
     "src": "trp-machine"
   },
   "Votexx (Submitted, waiting for potential acceptance) [w/ many academic powerhouse names]": {
@@ -1336,8 +1328,8 @@
     "src": "trp-machine"
   },
   "W-OTS(+) Up my Sleeve [w/ IOHK/Cardano]": {
-    "t": "W-OTS(+) Na minha manga [c/ IOHK/Cardano]",
-    "src": "trp-machine"
+    "t": "W-OTS(+) Up my Sleeve [com IOHK/Cardano]",
+    "src": "machine"
   },
   "Wallet": {
     "t": "Carteira",
@@ -1572,8 +1564,8 @@
     "src": "trp-machine"
   },
   "dApp Grants": {
-    "t": "dApp Subsídios",
-    "src": "trp-machine"
+    "t": "Subsídios para dApps",
+    "src": "machine"
   },
   "identification of the copyrighted work(s) that you claim to have been infringed;": {
     "t": "identificação do(s) trabalho(s) protegido(s) por direitos autorais que você alega ter sido violado(s);",
@@ -1616,23 +1608,15 @@
     "src": "machine"
   },
   "xx Governance": {
-    "t": "xx Governança",
-    "src": "trp-machine"
+    "t": "Governança do xx",
+    "src": "machine"
   },
   "xx Grant Program": {
-    "t": "xx Programa de subsídios",
-    "src": "trp-machine"
+    "t": "Programa de subsídios do xx",
+    "src": "machine"
   },
   "xx Grants Applications are Live": {
     "t": "As inscrições para os xx Grants estão abertas",
-    "src": "trp-machine"
-  },
-  "xx on ABC": {
-    "t": "xx no ABC",
-    "src": "trp-machine"
-  },
-  "xxQuery": {
-    "t": "xxQuery",
     "src": "trp-machine"
   },
   "your address, telephone number, and e-mail address;": {
