@@ -1,7 +1,7 @@
 ---
 import '../styles/theme.css';
 import type { SiteConfig } from '../config.ts';
-import { canonical, metaDescription, pageTitle } from '../seo.ts';
+import { alternates, canonical, metaDescription, pageTitle } from '../seo.ts';
 import Footer from '../components/Footer.astro';
 import Header from '../components/Header.astro';
 interface Props {
@@ -29,11 +29,13 @@ const ogImage = canonical(image && image.startsWith('/') ? image : '/android-chr
     <meta name="description" content={desc} />
     <link rel="canonical" href={url} />
     {noindex && <meta name="robots" content="noindex" />}
+    {!noindex && alternates(path, site).map((a) => <link rel="alternate" hreflang={a.hreflang} href={a.href} />)}
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content={site.name} />
     <meta property="og:title" content={fullTitle} />
     <meta property="og:description" content={desc} />
     <meta property="og:url" content={url} />
+    {!noindex && <meta property="og:locale" content="en_US" />}
     <meta property="og:image" content={ogImage} />
     <meta name="twitter:card" content="summary" />
     <link rel="icon" href="/favicon.ico" sizes="any" />
@@ -46,7 +48,7 @@ const ogImage = canonical(image && image.startsWith('/') ? image : '/android-chr
     <meta name="generator" content={Astro.generator} />
   </head>
   <body class="flex min-h-screen flex-col">
-    <Header site={site} path={path} />
+    <Header site={site} path={path} localized={!noindex} />
     <main class="flex-1"><slot /></main>
     <Footer site={site} />
   </body>

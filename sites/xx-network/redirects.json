@@ -78,39 +78,39 @@
   },
   {
     "from": "/de/coin/",
-    "to": "/"
+    "to": "/de/"
   },
   {
     "from": "/es/coin/",
-    "to": "/"
+    "to": "/es/"
   },
   {
     "from": "/ja/coin/",
-    "to": "/"
+    "to": "/ja/"
   },
   {
     "from": "/ru/coin/",
-    "to": "/"
+    "to": "/ru/"
   },
   {
     "from": "/pt/coin/",
-    "to": "/"
+    "to": "/pt/"
   },
   {
     "from": "/zh/coin/",
-    "to": "/"
+    "to": "/zh/"
   },
   {
     "from": "/ko/coin/",
-    "to": "/"
+    "to": "/ko/"
   },
   {
     "from": "/uk/coin/",
-    "to": "/"
+    "to": "/uk/"
   },
   {
     "from": "/tr/coin/",
-    "to": "/"
+    "to": "/tr/"
   },
   {
     "from": "/latest/",
@@ -146,75 +146,75 @@
   },
   {
     "from": "/de/resources/",
-    "to": "/blog/"
+    "to": "/de/blog/"
   },
   {
     "from": "/es/resources/",
-    "to": "/blog/"
+    "to": "/es/blog/"
   },
   {
     "from": "/ja/resources/",
-    "to": "/blog/"
+    "to": "/ja/blog/"
   },
   {
     "from": "/ru/resources/",
-    "to": "/blog/"
+    "to": "/ru/blog/"
   },
   {
     "from": "/pt/resources/",
-    "to": "/blog/"
+    "to": "/pt/blog/"
   },
   {
     "from": "/zh/resources/",
-    "to": "/blog/"
+    "to": "/zh/blog/"
   },
   {
     "from": "/ko/resources/",
-    "to": "/blog/"
+    "to": "/ko/blog/"
   },
   {
     "from": "/uk/resources/",
-    "to": "/blog/"
+    "to": "/uk/blog/"
   },
   {
     "from": "/tr/resources/",
-    "to": "/blog/"
+    "to": "/tr/blog/"
   },
   {
     "from": "/de/developers/",
-    "to": "/developers-mixnet/"
+    "to": "/de/developers-mixnet/"
   },
   {
     "from": "/es/developers/",
-    "to": "/developers-mixnet/"
+    "to": "/es/developers-mixnet/"
   },
   {
     "from": "/ja/developers/",
-    "to": "/developers-mixnet/"
+    "to": "/ja/developers-mixnet/"
   },
   {
     "from": "/ru/developers/",
-    "to": "/developers-mixnet/"
+    "to": "/ru/developers-mixnet/"
   },
   {
     "from": "/pt/developers/",
-    "to": "/developers-mixnet/"
+    "to": "/pt/developers-mixnet/"
   },
   {
     "from": "/zh/developers/",
-    "to": "/developers-mixnet/"
+    "to": "/zh/developers-mixnet/"
   },
   {
     "from": "/ko/developers/",
-    "to": "/developers-mixnet/"
+    "to": "/ko/developers-mixnet/"
   },
   {
     "from": "/uk/developers/",
-    "to": "/developers-mixnet/"
+    "to": "/uk/developers-mixnet/"
   },
   {
     "from": "/tr/developers/",
-    "to": "/developers-mixnet/"
+    "to": "/tr/developers-mixnet/"
   },
   {
     "from": "/cryptowaley24/",

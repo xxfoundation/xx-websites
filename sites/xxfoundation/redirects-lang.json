@@ -1,0 +1,227 @@
+[
+  {
+    "from": "/de/latest/",
+    "to": "/de/blog/",
+    "note": "lang"
+  },
+  {
+    "from": "/es/latest/",
+    "to": "/es/blog/",
+    "note": "lang"
+  },
+  {
+    "from": "/ja/latest/",
+    "to": "/ja/blog/",
+    "note": "lang"
+  },
+  {
+    "from": "/ko/latest/",
+    "to": "/ko/blog/",
+    "note": "lang"
+  },
+  {
+    "from": "/pt/latest/",
+    "to": "/pt/blog/",
+    "note": "lang"
+  },
+  {
+    "from": "/ru/latest/",
+    "to": "/ru/blog/",
+    "note": "lang"
+  },
+  {
+    "from": "/tr/latest/",
+    "to": "/tr/blog/",
+    "note": "lang"
+  },
+  {
+    "from": "/uk/latest/",
+    "to": "/uk/blog/",
+    "note": "lang"
+  },
+  {
+    "from": "/zh/latest/",
+    "to": "/zh/blog/",
+    "note": "lang"
+  },
+  {
+    "from": "/de/mission/",
+    "to": "https://xx.network/de/#our-mission",
+    "note": "lang"
+  },
+  {
+    "from": "/es/mission/",
+    "to": "https://xx.network/es/#our-mission",
+    "note": "lang"
+  },
+  {
+    "from": "/ja/mission/",
+    "to": "https://xx.network/ja/#our-mission",
+    "note": "lang"
+  },
+  {
+    "from": "/ko/mission/",
+    "to": "https://xx.network/ko/#our-mission",
+    "note": "lang"
+  },
+  {
+    "from": "/pt/mission/",
+    "to": "https://xx.network/pt/#our-mission",
+    "note": "lang"
+  },
+  {
+    "from": "/ru/mission/",
+    "to": "https://xx.network/ru/#our-mission",
+    "note": "lang"
+  },
+  {
+    "from": "/tr/mission/",
+    "to": "https://xx.network/tr/#our-mission",
+    "note": "lang"
+  },
+  {
+    "from": "/uk/mission/",
+    "to": "https://xx.network/uk/#our-mission",
+    "note": "lang"
+  },
+  {
+    "from": "/zh/mission/",
+    "to": "https://xx.network/zh/#our-mission",
+    "note": "lang"
+  },
+  {
+    "from": "/de/nodes-developers/",
+    "to": "https://xx.network/de/developers-mixnet/",
+    "note": "lang"
+  },
+  {
+    "from": "/es/nodes-developers/",
+    "to": "https://xx.network/es/developers-mixnet/",
+    "note": "lang"
+  },
+  {
+    "from": "/ja/nodes-developers/",
+    "to": "https://xx.network/ja/developers-mixnet/",
+    "note": "lang"
+  },
+  {
+    "from": "/ko/nodes-developers/",
+    "to": "https://xx.network/ko/developers-mixnet/",
+    "note": "lang"
+  },
+  {
+    "from": "/pt/nodes-developers/",
+    "to": "https://xx.network/pt/developers-mixnet/",
+    "note": "lang"
+  },
+  {
+    "from": "/ru/nodes-developers/",
+    "to": "https://xx.network/ru/developers-mixnet/",
+    "note": "lang"
+  },
+  {
+    "from": "/tr/nodes-developers/",
+    "to": "https://xx.network/tr/developers-mixnet/",
+    "note": "lang"
+  },
+  {
+    "from": "/uk/nodes-developers/",
+    "to": "https://xx.network/uk/developers-mixnet/",
+    "note": "lang"
+  },
+  {
+    "from": "/zh/nodes-developers/",
+    "to": "https://xx.network/zh/developers-mixnet/",
+    "note": "lang"
+  },
+  {
+    "from": "/de/nodes/",
+    "to": "https://xx.network/de/nodes/",
+    "note": "lang"
+  },
+  {
+    "from": "/es/nodes/",
+    "to": "https://xx.network/es/nodes/",
+    "note": "lang"
+  },
+  {
+    "from": "/ja/nodes/",
+    "to": "https://xx.network/ja/nodes/",
+    "note": "lang"
+  },
+  {
+    "from": "/ko/nodes/",
+    "to": "https://xx.network/ko/nodes/",
+    "note": "lang"
+  },
+  {
+    "from": "/pt/nodes/",
+    "to": "https://xx.network/pt/nodes/",
+    "note": "lang"
+  },
+  {
+    "from": "/ru/nodes/",
+    "to": "https://xx.network/ru/nodes/",
+    "note": "lang"
+  },
+  {
+    "from": "/tr/nodes/",
+    "to": "https://xx.network/tr/nodes/",
+    "note": "lang"
+  },
+  {
+    "from": "/uk/nodes/",
+    "to": "https://xx.network/uk/nodes/",
+    "note": "lang"
+  },
+  {
+    "from": "/zh/nodes/",
+    "to": "https://xx.network/zh/nodes/",
+    "note": "lang"
+  },
+  {
+    "from": "/de/resources/",
+    "to": "/de/blog/",
+    "note": "lang"
+  },
+  {
+    "from": "/es/resources/",
+    "to": "/es/blog/",
+    "note": "lang"
+  },
+  {
+    "from": "/ja/resources/",
+    "to": "/ja/blog/",
+    "note": "lang"
+  },
+  {
+    "from": "/ko/resources/",
+    "to": "/ko/blog/",
+    "note": "lang"
+  },
+  {
+    "from": "/pt/resources/",
+    "to": "/pt/blog/",
+    "note": "lang"
+  },
+  {
+    "from": "/ru/resources/",
+    "to": "/ru/blog/",
+    "note": "lang"
+  },
+  {
+    "from": "/tr/resources/",
+    "to": "/tr/blog/",
+    "note": "lang"
+  },
+  {
+    "from": "/uk/resources/",
+    "to": "/uk/blog/",
+    "note": "lang"
+  },
+  {
+    "from": "/zh/resources/",
+    "to": "/zh/blog/",
+    "note": "lang"
+  }
+]

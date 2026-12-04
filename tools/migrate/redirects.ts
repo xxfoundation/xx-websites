@@ -1,10 +1,11 @@
-import { copyFileSync, existsSync, readdirSync, readFileSync, writeFileSync } from 'node:fs';
+import { copyFileSync, existsSync, readdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { join, resolve as resolvePath, sep } from 'node:path';
 import { pathToFileURL } from 'node:url';
 import { readCache } from './cache.ts';
 import { readInventory } from './inventory.ts';
 import { rewriteHref } from './links.ts';
-import { blogPaths, currentPaths, droppedPaths, LANGS } from './paths.ts';
+import { splitLocale } from '../../packages/design/src/i18n.ts';
+import { blogPaths, currentPaths, droppedPaths, LANGS, localizedPaths } from './paths.ts';
 import { REPO_ROOT, SITES, siteArg } from './sites.ts';
 import type { Row, SiteId } from './types.ts';
 
@@ -138,38 +139,49 @@ export function fileCopies(redirects: Redirect[]): { from: string; to: string }[
   return redirects.filter((r) => isFileLike(r.from) && r.to.startsWith('/wp-content/uploads/')).map(({ from, to }) => ({ from, to }));
 }
 
-/**
- * Stage 1: an old rule for a translated address wins over the generic language forward, and a rule that
- * lands on a translated address is pointed straight at the forward's English page (one hop, not two).
- */
-export function mergeStage1(built: Redirect[], lang: Redirect[]): { redirects: Redirect[]; lang: Redirect[] } {
-  const forward = new Map(lang.map((r) => [r.from, r.to]));
-  const taken = new Set(built.map((r) => r.from));
-  return {
-    redirects: built.map((r) => (forward.has(r.to) ? { ...r, to: forward.get(r.to)! } : r)),
-    lang: lang.filter((r) => !taken.has(r.from)),
-  };
-}
-
-export function languageForwards(paths: string[]): Redirect[] {
-  return paths.flatMap((path) => LANGS.map((lang) => ({ from: `/${lang}${path}`, to: path, note: 'stage1-lang' })));
-}
+type Pages = { domain: string; paths: Set<string> };
 
 /**
- * A page dropped in favour of another (the redundancy pass) had language versions too: they follow its forward.
- * Stage 2 points these at the target's translation.
+ * A redirect target in a language: a page with a translation (on this site, or on the sister site by its full
+ * address) moves to the language's folder, keeping its #section. Anything else stays as it is.
  */
-export function droppedLanguageForwards(built: Redirect[], dropped: string[]): Redirect[] {
+export function localizeTarget(to: string, code: string, own: Set<string>, sister: Pages): string {
+  const full = /^https?:\/\/([^/?#]+)(\/[^?#]*)?(.*)$/i.exec(to);
+  if (full) {
+    const [, host, path = '/', rest = ''] = full;
+    if (host!.replace(/^www\./, '') !== sister.domain || splitLocale(path).code || !sister.paths.has(path)) return to;
+    return `https://${host}/${code}${path}${rest}`;
+  }
+  const local = /^(\/[^?#]*)(.*)$/.exec(to);
+  if (!local || splitLocale(local[1]!).code || !own.has(local[1]!)) return to;
+  return `/${code}${local[1]}${local[2]}`;
+}
+
+/** A dropped page's language addresses go to the translation of wherever the page went. */
+export function languageRedirects(built: Redirect[], dropped: string[], own: Set<string>, sister: Pages): Redirect[] {
   const to = new Map(built.map((r) => [r.from, r.to]));
-  return dropped.filter((p) => to.has(p)).flatMap((p) => LANGS.map((lang) => ({ from: `/${lang}${p}`, to: to.get(p)!, note: 'stage1-lang' })));
+  return dropped
+    .filter((p) => to.has(p))
+    .flatMap((p) => LANGS.map((code) => ({ from: `/${code}${p}`, to: localizeTarget(to.get(p)!, code, own, sister), note: 'lang' })));
 }
 
 /**
- * Every translated address forwards to its English page until stage 2: pages, blog posts, and the
- * pages dropped (which follow their own forward).
+ * Old rules for language addresses keep their own source but go to the translation of their target; a rule whose
+ * source is now a translated page is dropped (the page wins), and so is a generated language redirect a rule claims.
  */
-export function stage1LanguageForwards(pages: string[], posts: string[], built: Redirect[], dropped: string[]): Redirect[] {
-  return [...languageForwards([...pages, ...posts]), ...droppedLanguageForwards(built, dropped)];
+export function mergeLang(built: Redirect[], lang: Redirect[], own: Set<string>, sister: Pages): { redirects: Redirect[]; lang: Redirect[] } {
+  const translated = (from: string) => {
+    const { code, path } = splitLocale(from);
+    return code !== null && own.has(path);
+  };
+  const redirects = built
+    .filter((r) => !translated(r.from))
+    .map((r) => {
+      const { code } = splitLocale(r.from);
+      return code ? { ...r, to: localizeTarget(r.to, code, own, sister) } : r;
+    });
+  const taken = new Set(redirects.map((r) => r.from));
+  return { redirects, lang: lang.filter((r) => !taken.has(r.from) && !translated(r.from)) };
 }
 
 function uploadPaths(site: SiteId): string[] {
@@ -200,18 +212,22 @@ if (import.meta.url === pathToFileURL(process.argv[1] ?? '').href) {
   console.log(`${site}: ${dropped.length} rules used in 2025 land on nothing and are dropped`);
   for (const d of dropped) console.log(d);
   const taken = new Set([...built.map((r) => r.from), ...pages]);
-  const lang = stage1LanguageForwards(pages, blogPaths(site), built, droppedPaths(site));
+  const sisterSite: SiteId = site === 'xxn' ? 'xxf' : 'xxn';
+  const own = new Set(localizedPaths(site));
+  const sister = { domain: SITES[sisterSite].domain, paths: new Set(localizedPaths(sisterSite)) };
+  const lang = languageRedirects(built, droppedPaths(site), own, sister);
   const posts = readInventory(site).filter((i) => i.type === 'post');
   const oldSlugs = readCache(site, 'postmeta', (r) => r.meta_key === '_wp_old_slug');
   const aliases = [...postAliases(site, blogPaths(site)), ...oldSlugAliases(site, posts, oldSlugs, new Set(blogPaths(site)))];
-  const merged = mergeStage1([...built, ...aliases.filter((a, i) => !taken.has(a.from) && aliases.findIndex((b) => b.from === a.from) === i)], lang);
+  const merged = mergeLang([...built, ...aliases.filter((a, i) => !taken.has(a.from) && aliases.findIndex((b) => b.from === a.from) === i)], lang, own, sister);
   const redirects = merged.redirects;
   for (const c of fileCopies(redirects)) {
     copyFileSync(publicPath(join(dir, 'public'), c.to), publicPath(join(dir, 'public'), c.from));
     redirects.find((r) => r.from === c.from)!.note = 'copy';
   }
   writeFileSync(join(dir, 'redirects.json'), JSON.stringify(redirects, null, 2) + '\n');
-  writeFileSync(join(dir, 'redirects-stage1-lang.json'), JSON.stringify(merged.lang, null, 2) + '\n');
-  console.log(`${site}: ${redirects.length} redirects (+ ${merged.lang.length} temporary language forwards)`);
+  writeFileSync(join(dir, 'redirects-lang.json'), JSON.stringify(merged.lang, null, 2) + '\n');
+  rmSync(join(dir, 'redirects-stage1-lang.json'), { force: true });
+  console.log(`${site}: ${redirects.length} redirects (+ ${merged.lang.length} language addresses of dropped pages)`);
   for (const r of redirects) console.log(`  ${r.from} → ${r.to}`);
 }

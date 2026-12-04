@@ -13,7 +13,7 @@ export const siteDir = (site: SiteId) => join(REPO_ROOT, SITES[site].dir);
 
 export function redirectLists(site: SiteId): Redirect[] {
   const read = (f: string): Redirect[] => (existsSync(join(siteDir(site), f)) ? JSON.parse(readFileSync(join(siteDir(site), f), 'utf8')) : []);
-  return [...read('redirects.json'), ...read('redirects-stage1-lang.json')];
+  return [...read('redirects.json'), ...read('redirects-lang.json')];
 }
 
 /** Run async jobs with a small concurrency limit. */

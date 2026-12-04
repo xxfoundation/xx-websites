@@ -1,4 +1,8 @@
-import { buildRedirects, normalizePath, droppedLanguageForwards, fileCopies, languageForwards, mergeStage1, oldSlugAliases, postAliases, publicPath, stage1LanguageForwards } from './redirects.ts';
+import { existsSync, readFileSync } from 'node:fs';
+import { join } from 'node:path';
+import { localizedPaths } from './paths.ts';
+import { buildRedirects, normalizePath, fileCopies, languageRedirects, localizeTarget, mergeLang, oldSlugAliases, postAliases, publicPath } from './redirects.ts';
+import { REPO_ROOT, SITES } from './sites.ts';
 
 const r = (from: string, to: string) => ({ url: from, action_data: to, status: 'enabled', regex: '0', last_count: '10', last_access: '2025-06-01 00:00:00' });
 
@@ -33,19 +37,33 @@ test('sources and targets are normalized; file-like sources keep their form', ()
   ]);
 });
 
-test('stage 1 forwards every language prefix to the English page', () => {
-  expect(languageForwards(['/', '/nodes/'])).toContainEqual({ from: '/de/nodes/', to: '/nodes/', note: 'stage1-lang' });
-  expect(languageForwards(['/'])).toHaveLength(9);
+const own = new Set(['/', '/nodes/', '/xx-coin/', '/blog/', '/developers-mixnet/']);
+const sister = { domain: 'xx.network', paths: new Set(['/', '/nodes/', '/developers-mixnet/']) };
+
+test('a target moves to the language only when it is a translated page, here or on the sister site', () => {
+  expect(localizeTarget('/#our-mission', 'de', own, sister)).toBe('/de/#our-mission');
+  expect(localizeTarget('/blog/', 'ja', own, sister)).toBe('/ja/blog/');
+  expect(localizeTarget('https://xx.network/nodes/', 'de', own, sister)).toBe('https://xx.network/de/nodes/');
+  expect(localizeTarget('https://xx.network/#our-mission', 'zh', own, sister)).toBe('https://xx.network/zh/#our-mission');
+  expect(localizeTarget('https://hub.xx.network/exchanges', 'de', own, sister)).toBe('https://hub.xx.network/exchanges');
+  expect(localizeTarget('/wp-content/uploads/a.pdf', 'de', own, sister)).toBe('/wp-content/uploads/a.pdf');
+  expect(localizeTarget('/de/developers-mixnet/', 'de', own, sister)).toBe('/de/developers-mixnet/');
 });
 
-test("a dropped page's language addresses follow its forward", () => {
-  const built = [{ from: '/the-xx-coin/', to: '/xx-coin/' }, { from: '/mission/', to: 'https://xx.network/mission/' }, { from: '/coin/', to: '/' }];
-  const out = droppedLanguageForwards(built, ['/the-xx-coin/', '/mission/', '/latest/']);
-  expect(out).toContainEqual({ from: '/de/the-xx-coin/', to: '/xx-coin/', note: 'stage1-lang' });
-  expect(out).toContainEqual({ from: '/zh/mission/', to: 'https://xx.network/mission/', note: 'stage1-lang' });
+test("a dropped page's language addresses go to the translation of where it went", () => {
+  const built = [{ from: '/the-xx-coin/', to: '/xx-coin/' }, { from: '/mission/', to: '/#our-mission' }, { from: '/get-xx-coins/', to: 'https://hub.xx.network/exchanges' }, { from: '/coin/', to: '/' }];
+  const out = languageRedirects(built, ['/the-xx-coin/', '/mission/', '/get-xx-coins/', '/latest/'], own, sister);
+  expect(out).toContainEqual({ from: '/de/the-xx-coin/', to: '/de/xx-coin/', note: 'lang' });
+  expect(out).toContainEqual({ from: '/de/mission/', to: '/de/#our-mission', note: 'lang' });
+  expect(out).toContainEqual({ from: '/zh/get-xx-coins/', to: 'https://hub.xx.network/exchanges', note: 'lang' });
   // Only dropped pages that forward somewhere; other rules keep their own addresses.
-  expect(out).toHaveLength(18);
-  expect(out.some((r) => r.from.endsWith('/coin/') || r.from.endsWith('/latest/'))).toBe(false);
+  expect(out).toHaveLength(27);
+});
+
+test("on xxfoundation.org a page that moved to xx.network goes to xx.network's translation", () => {
+  const out = languageRedirects([{ from: '/mission/', to: 'https://xx.network/#our-mission' }, { from: '/nodes/', to: 'https://xx.network/nodes/' }], ['/mission/', '/nodes/'], new Set(['/']), sister);
+  expect(out).toContainEqual({ from: '/de/mission/', to: 'https://xx.network/de/#our-mission', note: 'lang' });
+  expect(out).toContainEqual({ from: '/de/nodes/', to: 'https://xx.network/de/nodes/', note: 'lang' });
 });
 
 test('redirects that land on nothing are dropped', () => {
@@ -86,13 +104,12 @@ test('file-like old addresses pointing at local documents are served as copies',
   ])).toEqual([{ from: '/xx-whitepaper-v1.3.pdf', to: '/wp-content/uploads/2021/10/xx-whitepaper-v2.0.pdf' }]);
 });
 
-test('stage 1: specific rules win over language forwards, and land in one hop', () => {
-  const built = [{ from: '/de/developers/', to: '/de/developers-mixnet/' }, { from: '/coin/', to: '/' }];
-  const lang = languageForwards(['/', '/developers/', '/developers-mixnet/']);
-  const merged = mergeStage1(built, lang);
-  expect(merged.redirects).toEqual([{ from: '/de/developers/', to: '/developers-mixnet/' }, { from: '/coin/', to: '/' }]);
-  expect(merged.lang.some((r) => r.from === '/de/developers/')).toBe(false);
-  expect(merged.lang).toContainEqual({ from: '/de/developers-mixnet/', to: '/developers-mixnet/', note: 'stage1-lang' });
+test('old rules for language addresses go to the translation, and lose to a translated page', () => {
+  const built = [{ from: '/de/developers/', to: '/de/developers-mixnet/' }, { from: '/de/coin/', to: '/' }, { from: '/ja/nodes/', to: '/nodes/' }, { from: '/coin/', to: '/' }];
+  const lang = [{ from: '/de/coin/', to: '/de/', note: 'lang' }, { from: '/de/mission/', to: '/de/#our-mission', note: 'lang' }];
+  const merged = mergeLang(built, lang, own, sister);
+  expect(merged.redirects).toEqual([{ from: '/de/developers/', to: '/de/developers-mixnet/' }, { from: '/de/coin/', to: '/de/' }, { from: '/coin/', to: '/' }]);
+  expect(merged.lang).toEqual([{ from: '/de/mission/', to: '/de/#our-mission', note: 'lang' }]);
 });
 
 test('a forward can land on a section of a page', () => {
@@ -102,12 +119,16 @@ test('a forward can land on a section of a page', () => {
   expect(buildRedirects([], [{ from: '/mission/', to: 'https://xx.network/#our-mission' }], new Set(), 'xxf')).toEqual([{ from: '/mission/', to: 'https://xx.network/#our-mission' }]);
 });
 
-test('stage 1 language forwards cover pages, posts and dropped pages', () => {
-  const lang = stage1LanguageForwards(['/', '/nodes/'], ['/blog/the-xx-coin-what-is-it/'], [{ from: '/welcome/', to: '/#join-xx' }], ['/welcome/']);
-  expect(lang).toContainEqual({ from: '/de/blog/the-xx-coin-what-is-it/', to: '/blog/the-xx-coin-what-is-it/', note: 'stage1-lang' });
-  expect(lang).toContainEqual({ from: '/zh/nodes/', to: '/nodes/', note: 'stage1-lang' });
-  expect(lang).toContainEqual({ from: '/ko/welcome/', to: '/#join-xx', note: 'stage1-lang' });
-  expect(lang).toHaveLength(4 * 9);
+// The generated lists themselves: no redirect may claim an address that now has a translated page.
+const sites = (Object.keys(SITES) as (keyof typeof SITES)[]).filter((s) => existsSync(join(REPO_ROOT, SITES[s].dir, 'redirects-lang.json')));
+test.skipIf(!sites.length)('no redirect source is a translated page', () => {
+  for (const site of sites) {
+    const dir = join(REPO_ROOT, SITES[site].dir);
+    const sources = [...JSON.parse(readFileSync(join(dir, 'redirects.json'), 'utf8')), ...JSON.parse(readFileSync(join(dir, 'redirects-lang.json'), 'utf8'))].map((r: { from: string }) => r.from);
+    const translated = new Set(localizedPaths(site).flatMap((p) => ['de', 'es', 'ja', 'ko', 'pt', 'ru', 'tr', 'uk', 'zh'].map((c) => `/${c}${p}`)));
+    expect(sources.filter((f) => translated.has(f)), site).toEqual([]);
+  }
+  expect(existsSync(join(REPO_ROOT, SITES.xxn.dir, 'redirects-stage1-lang.json'))).toBe(false);
 });
 
 test("a post's earlier slugs (WordPress _wp_old_slug) forward to it; trashed slugs and posts not built are skipped", () => {

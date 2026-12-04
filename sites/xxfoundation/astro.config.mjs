@@ -8,7 +8,7 @@ import { rehypeSafeLinks } from '@xx/design/markdown/safe-links.ts';
 /** @param {string} file */
 const readList = (file) => JSON.parse(readFileSync(new URL(file, import.meta.url), 'utf8'));
 /** @type {{ from: string; to: string; note?: string }[]} */
-const redirectList = [...readList('./redirects.json'), ...readList('./redirects-stage1-lang.json')];
+const redirectList = [...readList('./redirects.json'), ...readList('./redirects-lang.json')];
 // File-like old addresses (/x.pdf) are served as copies of their document (tools/migrate/redirects.ts), not as pages.
 const redirects = Object.fromEntries(redirectList.filter((r) => r.note !== 'copy').map((r) => [r.from, r.to]));
 // Domains the foundation no longer controls: Markdown auto-links must not link to them.

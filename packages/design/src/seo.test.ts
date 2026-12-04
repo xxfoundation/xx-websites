@@ -1,5 +1,5 @@
 import type { SiteConfig } from './config.ts';
-import { canonical, metaDescription, pageTitle } from './seo.ts';
+import { alternates, canonical, metaDescription, pageTitle } from './seo.ts';
 
 const xxn = { name: 'xx network', domain: 'xx.network' } as SiteConfig;
 
@@ -25,4 +25,13 @@ test('meta descriptions fall back to the opening text, cut at a word', () => {
 
 test("a home page keeps a custom title that already names the site", () => {
   expect(pageTitle('Quantum Resistant Decentralized Mixnet with Blockchain | xx network', xxn, '/')).toBe('Quantum Resistant Decentralized Mixnet with Blockchain | xx network');
+});
+
+test('every page lists its versions in English, the nine languages and a default', () => {
+  const links = alternates('/nodes/', xxn);
+  expect(links).toHaveLength(11);
+  expect(links[0]).toEqual({ hreflang: 'en', href: 'https://xx.network/nodes/' });
+  expect(links).toContainEqual({ hreflang: 'pt-BR', href: 'https://xx.network/pt/nodes/' });
+  expect(links).toContainEqual({ hreflang: 'zh-CN', href: 'https://xx.network/zh/nodes/' });
+  expect(links.at(-1)).toEqual({ hreflang: 'x-default', href: 'https://xx.network/nodes/' });
 });

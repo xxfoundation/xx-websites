@@ -1,0 +1,272 @@
+[
+  {
+    "from": "/de/cmixx-how-it-works/",
+    "to": "/de/cmixx/",
+    "note": "lang"
+  },
+  {
+    "from": "/es/cmixx-how-it-works/",
+    "to": "/es/cmixx/",
+    "note": "lang"
+  },
+  {
+    "from": "/ja/cmixx-how-it-works/",
+    "to": "/ja/cmixx/",
+    "note": "lang"
+  },
+  {
+    "from": "/ko/cmixx-how-it-works/",
+    "to": "/ko/cmixx/",
+    "note": "lang"
+  },
+  {
+    "from": "/pt/cmixx-how-it-works/",
+    "to": "/pt/cmixx/",
+    "note": "lang"
+  },
+  {
+    "from": "/ru/cmixx-how-it-works/",
+    "to": "/ru/cmixx/",
+    "note": "lang"
+  },
+  {
+    "from": "/tr/cmixx-how-it-works/",
+    "to": "/tr/cmixx/",
+    "note": "lang"
+  },
+  {
+    "from": "/uk/cmixx-how-it-works/",
+    "to": "/uk/cmixx/",
+    "note": "lang"
+  },
+  {
+    "from": "/zh/cmixx-how-it-works/",
+    "to": "/zh/cmixx/",
+    "note": "lang"
+  },
+  {
+    "from": "/de/get-xx-coins/",
+    "to": "https://hub.xx.network/",
+    "note": "lang"
+  },
+  {
+    "from": "/es/get-xx-coins/",
+    "to": "https://hub.xx.network/",
+    "note": "lang"
+  },
+  {
+    "from": "/ja/get-xx-coins/",
+    "to": "https://hub.xx.network/",
+    "note": "lang"
+  },
+  {
+    "from": "/ko/get-xx-coins/",
+    "to": "https://hub.xx.network/",
+    "note": "lang"
+  },
+  {
+    "from": "/pt/get-xx-coins/",
+    "to": "https://hub.xx.network/",
+    "note": "lang"
+  },
+  {
+    "from": "/ru/get-xx-coins/",
+    "to": "https://hub.xx.network/",
+    "note": "lang"
+  },
+  {
+    "from": "/tr/get-xx-coins/",
+    "to": "https://hub.xx.network/",
+    "note": "lang"
+  },
+  {
+    "from": "/uk/get-xx-coins/",
+    "to": "https://hub.xx.network/",
+    "note": "lang"
+  },
+  {
+    "from": "/zh/get-xx-coins/",
+    "to": "https://hub.xx.network/",
+    "note": "lang"
+  },
+  {
+    "from": "/de/mission/",
+    "to": "/de/#our-mission",
+    "note": "lang"
+  },
+  {
+    "from": "/es/mission/",
+    "to": "/es/#our-mission",
+    "note": "lang"
+  },
+  {
+    "from": "/ja/mission/",
+    "to": "/ja/#our-mission",
+    "note": "lang"
+  },
+  {
+    "from": "/ko/mission/",
+    "to": "/ko/#our-mission",
+    "note": "lang"
+  },
+  {
+    "from": "/pt/mission/",
+    "to": "/pt/#our-mission",
+    "note": "lang"
+  },
+  {
+    "from": "/ru/mission/",
+    "to": "/ru/#our-mission",
+    "note": "lang"
+  },
+  {
+    "from": "/tr/mission/",
+    "to": "/tr/#our-mission",
+    "note": "lang"
+  },
+  {
+    "from": "/uk/mission/",
+    "to": "/uk/#our-mission",
+    "note": "lang"
+  },
+  {
+    "from": "/zh/mission/",
+    "to": "/zh/#our-mission",
+    "note": "lang"
+  },
+  {
+    "from": "/de/more-on-mixnets/",
+    "to": "/de/cmixx/",
+    "note": "lang"
+  },
+  {
+    "from": "/es/more-on-mixnets/",
+    "to": "/es/cmixx/",
+    "note": "lang"
+  },
+  {
+    "from": "/ja/more-on-mixnets/",
+    "to": "/ja/cmixx/",
+    "note": "lang"
+  },
+  {
+    "from": "/ko/more-on-mixnets/",
+    "to": "/ko/cmixx/",
+    "note": "lang"
+  },
+  {
+    "from": "/pt/more-on-mixnets/",
+    "to": "/pt/cmixx/",
+    "note": "lang"
+  },
+  {
+    "from": "/ru/more-on-mixnets/",
+    "to": "/ru/cmixx/",
+    "note": "lang"
+  },
+  {
+    "from": "/tr/more-on-mixnets/",
+    "to": "/tr/cmixx/",
+    "note": "lang"
+  },
+  {
+    "from": "/uk/more-on-mixnets/",
+    "to": "/uk/cmixx/",
+    "note": "lang"
+  },
+  {
+    "from": "/zh/more-on-mixnets/",
+    "to": "/zh/cmixx/",
+    "note": "lang"
+  },
+  {
+    "from": "/de/the-xx-coin/",
+    "to": "/de/xx-coin/",
+    "note": "lang"
+  },
+  {
+    "from": "/es/the-xx-coin/",
+    "to": "/es/xx-coin/",
+    "note": "lang"
+  },
+  {
+    "from": "/ja/the-xx-coin/",
+    "to": "/ja/xx-coin/",
+    "note": "lang"
+  },
+  {
+    "from": "/ko/the-xx-coin/",
+    "to": "/ko/xx-coin/",
+    "note": "lang"
+  },
+  {
+    "from": "/pt/the-xx-coin/",
+    "to": "/pt/xx-coin/",
+    "note": "lang"
+  },
+  {
+    "from": "/ru/the-xx-coin/",
+    "to": "/ru/xx-coin/",
+    "note": "lang"
+  },
+  {
+    "from": "/tr/the-xx-coin/",
+    "to": "/tr/xx-coin/",
+    "note": "lang"
+  },
+  {
+    "from": "/uk/the-xx-coin/",
+    "to": "/uk/xx-coin/",
+    "note": "lang"
+  },
+  {
+    "from": "/zh/the-xx-coin/",
+    "to": "/zh/xx-coin/",
+    "note": "lang"
+  },
+  {
+    "from": "/de/welcome/",
+    "to": "/de/#join-xx",
+    "note": "lang"
+  },
+  {
+    "from": "/es/welcome/",
+    "to": "/es/#join-xx",
+    "note": "lang"
+  },
+  {
+    "from": "/ja/welcome/",
+    "to": "/ja/#join-xx",
+    "note": "lang"
+  },
+  {
+    "from": "/ko/welcome/",
+    "to": "/ko/#join-xx",
+    "note": "lang"
+  },
+  {
+    "from": "/pt/welcome/",
+    "to": "/pt/#join-xx",
+    "note": "lang"
+  },
+  {
+    "from": "/ru/welcome/",
+    "to": "/ru/#join-xx",
+    "note": "lang"
+  },
+  {
+    "from": "/tr/welcome/",
+    "to": "/tr/#join-xx",
+    "note": "lang"
+  },
+  {
+    "from": "/uk/welcome/",
+    "to": "/uk/#join-xx",
+    "note": "lang"
+  },
+  {
+    "from": "/zh/welcome/",
+    "to": "/zh/#join-xx",
+    "note": "lang"
+  }
+]
