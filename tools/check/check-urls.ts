@@ -1,4 +1,5 @@
-import { currentPaths, blogPaths } from '../migrate/redirects.ts';
+import { LOCALES } from '../../packages/design/src/i18n.ts';
+import { blogPaths, currentPaths, localizedPaths } from '../migrate/paths.ts';
 import { siteArg } from '../migrate/sites.ts';
 import { arg, pool, redirectLists } from './cli.ts';
 import { refreshTarget } from './lib.ts';
@@ -24,6 +25,14 @@ const pages = [...new Set([...currentPaths(site), ...blogPaths(site)])];
 await pool(pages, 8, async (path) => {
   const r = await get(url(path));
   if (r.status !== 200) failures.push(`page ${path} → ${r.status}`);
+});
+
+// Every translated copy answers, in its own language.
+const translated = localizedPaths(site).flatMap((path) => LOCALES.map((l) => ({ path: `/${l.code}${path}`, lang: l.lang })));
+await pool(translated, 8, async ({ path, lang }) => {
+  const r = await get(url(path));
+  if (r.status !== 200) failures.push(`page ${path} → ${r.status}`);
+  else if (!r.body.includes(`<html lang="${lang}"`)) failures.push(`page ${path} is not marked lang="${lang}"`);
 });
 
 const redirects = redirectLists(site);
@@ -61,7 +70,7 @@ if (probe) {
   });
 }
 
-console.log(`${site} @ ${base}: ${pages.length} pages, ${redirects.length} redirects checked; ${failures.length} failures`);
+console.log(`${site} @ ${base}: ${pages.length} pages, ${translated.length} translated pages, ${redirects.length} redirects checked; ${failures.length} failures`);
 for (const f of failures.sort()) console.log(`  FAIL ${f}`);
 for (const n of notes.sort()) console.log(`  note ${n} (reported only on a local server)`);
 process.exitCode = failures.length ? 1 : 0;
