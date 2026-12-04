@@ -2,9 +2,13 @@
 //   <1>…</1>  an inline element with text (link, bold, …): the translation keeps it and may move it
 //   <2/>      an element that is not translated (icon, image, code, line break): kept as it is
 import type { HTMLElement, Node } from 'node-html-parser';
-import { escapeText, isAtom, isComment, isElement, isText, tagOf } from './html.ts';
+import { escapeText, isAtom, isComment, isElement, isText } from './html.ts';
 
-export type Slot = { kind: 'pair'; open: string; close: string } | { kind: 'atom'; html: string };
+/**
+ * What a placeholder stands for: the page's own element, read when the translation is put back, so changes made to
+ * it in the meantime (a translated alt text) are kept.
+ */
+export type Slot = { kind: 'pair'; el: HTMLElement } | { kind: 'atom'; node: Node };
 export type Slots = Map<number, Slot>;
 
 export class PlaceholderError extends Error {}
@@ -23,15 +27,15 @@ export function encodeRun(nodes: Node[]): { key: string; slots: Slots } | null {
       .map((node) => {
         if (isText(node)) return node.text;
         if (isComment(node) || !isElement(node)) {
-          slots.set(++n, { kind: 'atom', html: node.toString() });
+          slots.set(++n, { kind: 'atom', node });
           return `<${n}/>`;
         }
         const i = ++n;
         if (isAtom(node) || !hasText(node)) {
-          slots.set(i, { kind: 'atom', html: node.toString() });
+          slots.set(i, { kind: 'atom', node });
           return `<${i}/>`;
         }
-        slots.set(i, { kind: 'pair', open: openTag(node), close: `</${node.rawTagName}>` });
+        slots.set(i, { kind: 'pair', el: node });
         return `<${i}>${walk(node.childNodes)}</${i}>`;
       })
       .join('');
@@ -53,18 +57,18 @@ export function decodeRun(translated: string, slots: Slots): string {
     if (!slot) throw new PlaceholderError(`unknown ${m[0]}`);
     if (m[1]) {
       if (open.pop() !== i || slot.kind !== 'pair') throw new PlaceholderError(`misplaced ${m[0]}`);
-      out.push(slot.close);
+      out.push(`</${slot.el.rawTagName}>`);
       continue;
     }
     if (used.has(i)) throw new PlaceholderError(`repeated ${m[0]}`);
     used.add(i);
     if (m[3]) {
       if (slot.kind !== 'atom') throw new PlaceholderError(`${m[0]} should be a pair`);
-      out.push(slot.html);
+      out.push(slot.node.toString());
     } else {
       if (slot.kind !== 'pair') throw new PlaceholderError(`${m[0]} should be self-closing`);
       open.push(i);
-      out.push(slot.open);
+      out.push(openTag(slot.el));
     }
   }
   out.push(escapeText(translated.slice(last)));
@@ -111,12 +115,12 @@ export function encodeLike(nodes: Node[], slots: Slots): string | null {
         if (isText(node)) return node.text;
         const html = node.toString();
         if (!isElement(node) || isAtom(node) || !hasText(node)) {
-          const i = take((s) => s.kind === 'atom' && s.html === html);
+          const i = take((s) => s.kind === 'atom' && s.node.toString() === html);
           if (i === null) ok = false;
           return i === null ? '' : `<${i}/>`;
         }
         const open = openTag(node);
-        const i = take((s) => s.kind === 'pair' && s.open === open);
+        const i = take((s) => s.kind === 'pair' && openTag(s.el) === open);
         if (i === null) { ok = false; return ''; }
         return `<${i}>${walk(node.childNodes)}</${i}>`;
       })

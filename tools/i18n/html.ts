@@ -7,9 +7,10 @@ export function parseHtml(html: string): HTMLElement {
 }
 
 /** Inline elements whose text is part of the sentence around them: they become paired placeholders. */
-const PAIRED = new Set(['a', 'abbr', 'b', 'bdi', 'bdo', 'button', 'cite', 'data', 'dfn', 'em', 'i', 'label', 'mark', 'q', 's', 'small', 'span', 'strong', 'sub', 'sup', 'time', 'u']);
+const PAIRED = new Set(['a', 'abbr', 'b', 'bdi', 'bdo', 'button', 'cite', 'data', 'dfn', 'em', 'i', 'label', 'mark', 'q', 's', 'small', 'span', 'strong', 'sub', 'sup', 'u']);
 /** Inline elements that are never translated inside: they become self-closing placeholders. */
-const ATOMIC = new Set(['svg', 'img', 'br', 'wbr', 'code', 'kbd', 'samp', 'var', 'input', 'iframe', 'video', 'audio', 'picture', 'canvas', 'math', 'select', 'textarea', 'script', 'style', 'noscript', 'template', 'object', 'embed']);
+/** (Dates are formatted for each language by the localize step, not translated.) */
+const ATOMIC = new Set(['time', 'svg', 'img', 'br', 'wbr', 'code', 'kbd', 'samp', 'var', 'input', 'iframe', 'video', 'audio', 'picture', 'canvas', 'math', 'select', 'textarea', 'script', 'style', 'noscript', 'template', 'object', 'embed']);
 /** Elements skipped with everything inside them when they stand on their own. */
 const SKIPPED_BLOCKS = new Set(['pre', 'script', 'style', 'noscript', 'template', 'head']);
 
@@ -43,6 +44,15 @@ export function setRawAttribute(el: HTMLElement, name: string, value: string): v
   const pattern = new RegExp(`(^|\\s)${name}(\\s*=\\s*(?:"[^"]*"|'[^']*'|[^\\s"'>]+))?(?=\\s|$)`, 'i');
   const written = `${name}="${escapeAttr(value)}"`;
   el.rawAttrs = pattern.test(el.rawAttrs) ? el.rawAttrs.replace(pattern, (_m, pre: string) => `${pre}${written}`) : `${el.rawAttrs} ${written}`.trim();
+  const cached = el as unknown as { _attrs?: unknown; _rawAttrs?: unknown };
+  cached._attrs = undefined;
+  cached._rawAttrs = undefined;
+}
+
+/** Removes one attribute the same way, leaving the others as written. */
+export function removeRawAttribute(el: HTMLElement, name: string): void {
+  const pattern = new RegExp(`(^|\\s)${name}(\\s*=\\s*(?:"[^"]*"|'[^']*'|[^\\s"'>]+))?(?=\\s|$)`, 'i');
+  el.rawAttrs = el.rawAttrs.replace(pattern, '').replace(/\s{2,}/g, ' ').trim();
   const cached = el as unknown as { _attrs?: unknown; _rawAttrs?: unknown };
   cached._attrs = undefined;
   cached._rawAttrs = undefined;
