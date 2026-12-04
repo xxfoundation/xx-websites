@@ -7,11 +7,17 @@ image: /wp-content/uploads/2022/06/Announcement-Privacy-dApps.png
 oldPath: /xx-foundation-announces-the-2022-xx-dapps-grant-program/
 ---
 
-The xx Foundation is launching a special grants initiative to jumpstart the construction of privacy protecting dApps using the [xxDK](https://git.xx.network/elixxir/client). The goal of this program is to build a rich ecosystem of privacy preserving dApps which work with and alongside the xx messenger. The Elixxir team will be involved as advisors for every grant project at this stage, providing support and advice as the projects progress, as well as advising the Foundation on milestones.   All interested developers are welcome to apply for one of these grants. To assist with the application process, the Elixxir Team has prepared the [xxDK](https://git.xx.network/elixxir/client), a [sample iOS app](https://git.xx.network/elixxir/shielded-help-demo/elixxir-dapp-demo) (showing off shielded help) which talks to two types of sample servers ([Standard Connection](https://git.xx.network/elixxir/shielded-help-demo/anonymous-chat) and [Restlike](https://git.xx.network/elixxir/shielded-help-demo/provider))well as [documentation on iOS implementations](https://xxdk-dev.xx.network/), and [documentation on server implementations](https://git.xx.network/elixxir/client/-/blob/release/restlike/README.md) - with more coming.   The Grant Program is live and are ready to be awarded now.
+The xx Foundation is launching a special grants initiative to jumpstart the construction of privacy protecting dApps using the [xxDK](https://git.xx.network/elixxir/client). The goal of this program is to build a rich ecosystem of privacy preserving dApps which work with and alongside the xx messenger. The Elixxir team will be involved as advisors for every grant project at this stage, providing support and advice as the projects progress, as well as advising the Foundation on milestones.
+
+All interested developers are welcome to apply for one of these grants. To assist with the application process, the Elixxir Team has prepared the [xxDK](https://git.xx.network/elixxir/client), a [sample iOS app](https://git.xx.network/elixxir/shielded-help-demo/elixxir-dapp-demo) (showing off shielded help) which talks to two types of sample servers ([Standard Connection](https://git.xx.network/elixxir/shielded-help-demo/anonymous-chat) and [Restlike](https://git.xx.network/elixxir/shielded-help-demo/provider))well as [documentation on iOS implementations](https://xxdk-dev.xx.network/), and [documentation on server implementations](https://git.xx.network/elixxir/client/-/blob/release/restlike/README.md) - with more coming.
+
+The Grant Program is live and are ready to be awarded now.
 
 ## RFPs
 
-The Elixxir team has put together the following RFPs which the Foundation is publishing as targets for this application program.  **Private Communication** - Apps designed to allow for private person to person communication
+The Elixxir team has put together the following RFPs which the Foundation is publishing as targets for this application program.
+
+**Private Communication** - Apps designed to allow for private person to person communication
 
 -   [xx Push To Talk](https://docs.xx.network/rfps/xxRFP-2022-005_Push_to_Talk.pdf)
 -   [Zero Knowledge Calendar](https://docs.xx.network/rfps/xxRFP-2022-003_Scheduler.pdf)
@@ -42,7 +48,9 @@ The Elixxir team has put together the following RFPs which the Foundation is pub
 -   Civil Rights Defense
 -   Intimate Partner
 
-The Foundation is looking for partner organizations to build out a suite of services for a variety of causes. If you are interested in partnering, please email support@xx.network.  **Secure Games** - Online games that maintain privacy
+The Foundation is looking for partner organizations to build out a suite of services for a variety of causes. If you are interested in partnering, please email support@xx.network.
+
+**Secure Games** - Online games that maintain privacy
 
 -   [General RFP](https://docs.xx.network/rfps/xxRFP-2022-008_xx_Games.pdf)
 -   [DeadDrop](https://docs.xx.network/rfps/xxRFP-2022-001_xxDeadDrop.pdf)
@@ -51,14 +59,20 @@ The Foundation is looking for partner organizations to build out a suite of serv
 
 ### Application Submission
 
-The program will award individual grants of up to  **1,000,000 xx coins each from an initial pool of  10,000,000xx**. The Foundation is looking for both experienced and new developers to build out the unique platform offered by the xx network. When applying, an applicant will fill out a two part application. The two sections are:
+The program will award individual grants of up to  **1,000,000 xx coins each from an initial pool of  10,000,000xx**. The Foundation is looking for both experienced and new developers to build out the unique platform offered by the xx network.
+
+When applying, an applicant will fill out a two part application. The two sections are:
 
 -   Public component - There is a different public component per type but in general this describes the project to the community in a simple and well laid out manner and gives an overview of the background of the development team applying for the grant.
     -   [Template](https://docs.xx.network/Technical_Proposal_Template.pdf)
 -   Private Applicant information - Applicants will fill out detailed information about themselves and their team. This will only be shared with the Foundation and its advisors.
     -   [Template](https://docs.xx.network/Confidential_Staffing_Proposal_Template.pdf)
 
-Applicants should, in general, follow the provided templates, but feel free to go off script in order to best convey the proposal - including diagrams, graphs, survey data, and potentially code examples or pseudocode To submit a grant application please email your completed application with both components in separate documents to support@xx.network. We will accept .doc, .docx, .rtf, and .pdf files.
+Applicants should, in general, follow the provided templates, but feel free to go off script in order to best convey the proposal - including diagrams, graphs, survey data, and potentially code examples or pseudocode
+
+To submit a grant application please email your completed application with both components in separate documents to support@xx.network.
+
+We will accept .doc, .docx, .rtf, and .pdf files.
 
 ### **Public Application Review**
 
@@ -68,15 +82,29 @@ The Foundation will make an effort to either post or respond to all applicants w
 
 #### Public Comment
 
-Once screened, the public comment will be posted to the [xx forum](https://forum.xx.network/c/grants/30) for a comment period of 2 weeks. During these two weeks the community and xx Foundation Advisors will review the application.  xx Foundation Advisors will also review the private component of the applications, potentially reaching out to the applicants for further information. The advisors will independently provide their own assessment of the application as a public comment by the end of the 2 week period.
+Once screened, the public comment will be posted to the [xx forum](https://forum.xx.network/c/grants/30) for a comment period of 2 weeks. During these two weeks the community and xx Foundation Advisors will review the application.
+
+xx Foundation Advisors will also review the private component of the applications, potentially reaching out to the applicants for further information. The advisors will independently provide their own assessment of the application as a public comment by the end of the 2 week period.
 
 #### Foundation Decision
 
-Taking into consideration both community and advisor feedback, the Foundation will have 1 week (7 days) from the end of the comment period to make a decision about the application.  In the decision, the Foundation will publicly announce the total award, the grant milestones, and the award schedule. It may differ from the requested amount, but the Foundation is expected to inform the applicant if they significantly diverge during the screening process.   The Foundation may accept, reject, or publish more questions about the application. If the Foundation publishes questions, the 7 days decision clock will restart once the applicant answers the questions.   If the Foundation rejects an application, it may provide feedback as to how it can be resubmitted at a later date with a higher chance of success.   The Foundation reserves the right to change this process at any time.
+Taking into consideration both community and advisor feedback, the Foundation will have 1 week (7 days) from the end of the comment period to make a decision about the application.
+
+In the decision, the Foundation will publicly announce the total award, the grant milestones, and the award schedule. It may differ from the requested amount, but the Foundation is expected to inform the applicant if they significantly diverge during the screening process.
+
+The Foundation may accept, reject, or publish more questions about the application. If the Foundation publishes questions, the 7 days decision clock will restart once the applicant answers the questions.
+
+If the Foundation rejects an application, it may provide feedback as to how it can be resubmitted at a later date with a higher chance of success.
+
+The Foundation reserves the right to change this process at any time.
 
 ### Milestones and Disbursement schedule
 
-The Foundation generally uses the following disbursement schedule: 50% will be awarded at completion with each milestone awarding an equal share of the remaining 50% Applicants may suggest alternate schedules but should be prepared to provide reasoning for their schedules.  All coins will be awarded with a 1 year lockup.
+The Foundation generally uses the following disbursement schedule:
+
+50% will be awarded at completion with each milestone awarding an equal share of the remaining 50%
+
+Applicants may suggest alternate schedules but should be prepared to provide reasoning for their schedules.  All coins will be awarded with a 1 year lockup.
 
 ### Compliance
 

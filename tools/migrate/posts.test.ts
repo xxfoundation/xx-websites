@@ -1,5 +1,5 @@
 import type { InventoryItem } from './inventory.ts';
-import { blocksToHtml, captureDescription, editedPostHtml, htmlToMarkdown, postToMarkdown } from './posts.ts';
+import { autop, blocksToHtml, captureDescription, editedPostHtml, htmlToMarkdown, postToMarkdown } from './posts.ts';
 
 const item = (over: Partial<InventoryItem>): InventoryItem => ({
   id: 1, type: 'post', slug: 'x', path: '/blog/x/', title: 'T', date: '2024-12-13 05:00:48', modified: '2024-12-14 01:00:00',
@@ -70,4 +70,34 @@ test('every kind of recorded edit on a post is kept; one that empties the post s
   ];
   expect(editedPostHtml('/blog/p/', html, edits)).toBe('<p>Write to support@xx.network.</p><p>Added.</p>');
   expect(() => editedPostHtml('/blog/p/', html, [{ path: '/blog/p/', remove: 'Write to', why: 't' }])).toThrow(/whole post/);
+});
+
+describe('autop: paragraphs for posts saved in the classic editor (blank lines, no <p>)', () => {
+  test('blank lines separate paragraphs', () => {
+    expect(autop('One.\n\nTwo.')).toBe('<p>One.</p>\n<p>Two.</p>');
+  });
+
+  test('a single line break stays a line break', () => {
+    expect(autop('Line one\nline two')).toBe('<p>Line one<br>\nline two</p>');
+  });
+
+  test('a block element is never wrapped, even right after a line of text', () => {
+    expect(autop('<h2>T</h2>\n\nText')).toBe('<h2>T</h2>\n<p>Text</p>');
+    expect(autop('Ready.\n<h2>Next</h2>\nMore.')).toBe('<p>Ready.</p>\n<h2>Next</h2>\n<p>More.</p>');
+    expect(autop('<ul>\n<li>a</li>\n<li>b</li>\n</ul>')).toBe('<ul>\n<li>a</li>\n<li>b</li>\n</ul>');
+    for (const tag of ['figure', 'div', 'blockquote', 'table']) expect(autop(`<${tag}>x</${tag}>`)).toBe(`<${tag}>x</${tag}>`);
+  });
+
+  test('inline markup stays inside its paragraph', () => {
+    expect(autop('<span>A <a href="/x/">b</a>.</span>\n\nC')).toBe('<p><span>A <a href="/x/">b</a>.</span></p>\n<p>C</p>');
+  });
+
+  test('Windows line endings count as line breaks', () => {
+    expect(autop('One.\r\n\r\nTwo.')).toBe('<p>One.</p>\n<p>Two.</p>');
+  });
+
+  test('block-editor content and content that already has paragraphs are left alone', () => {
+    expect(autop('<!-- wp:paragraph -->\n<p>A</p>\n<!-- /wp:paragraph -->')).toBe('<!-- wp:paragraph -->\n<p>A</p>\n<!-- /wp:paragraph -->');
+    expect(autop('<p>A</p>\n\nB')).toBe('<p>A</p>\n\nB');
+  });
 });

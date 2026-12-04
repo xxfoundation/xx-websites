@@ -23,6 +23,27 @@ const link = (text: string, href: string | null) => (href ? `<a href="${esc(href
  */
 const trimEnd = (html: string) => html.replace(/(?:\s|&nbsp;)+((?:<\/p>)?\s*)$/, '$1').trimEnd();
 
+const AUTOP_BLOCK = 'address|article|aside|blockquote|details|div|dl|dd|dt|figure|figcaption|footer|h[1-6]|header|hr|iframe|li|ol|pre|section|table|tbody|thead|tfoot|tr|td|th|ul';
+const autopBlockStart = new RegExp(`^</?(?:${AUTOP_BLOCK})[\\s>/]`, 'i');
+
+/**
+ * Posts saved in WordPress's classic editor have no <p> tags: WordPress turned blank lines into paragraphs and single
+ * line breaks into <br> when it showed them (wpautop). Content from the block editor, or that already has paragraphs,
+ * is returned unchanged.
+ */
+export function autop(html: string): string {
+  if (html.includes('<!-- wp:') || /<p[\s>]/i.test(html)) return html;
+  return html
+    .replace(/\r\n?/g, '\n')
+    .replace(new RegExp(`(<(?:${AUTOP_BLOCK})[\\s>/])`, 'gi'), '\n\n$1')
+    .replace(new RegExp(`(</(?:${AUTOP_BLOCK})>)`, 'gi'), '$1\n\n')
+    .split(/\n\s*\n/)
+    .map((chunk) => chunk.trim())
+    .filter(Boolean)
+    .map((chunk) => (autopBlockStart.test(chunk) ? chunk : `<p>${chunk.replace(/\n/g, '<br>\n')}</p>`))
+    .join('\n');
+}
+
 export function blocksToHtml(blocks: Block[], opts: { toggles?: 'headings' | 'details' } = {}): string {
   return blocks
     .map((b) => {
@@ -145,7 +166,7 @@ if (import.meta.url === pathToFileURL(process.argv[1] ?? '').href) {
   for (const item of readInventory(site).filter((i) => i.type === 'post')) {
     if (ARCHIVED_POSTS[site].includes(item.slug)) continue;
     const data = dataById.get(item.id);
-    const html = data ? blocksToHtml(extractBlocks(data, ctx)) : (contentById.get(item.id) ?? '');
+    const html = data ? blocksToHtml(extractBlocks(data, ctx)) : autop(contentById.get(item.id) ?? '');
     writeFileSync(join(dir, `${item.slug}.md`), postToMarkdown(item, editedPostHtml(item.path, html, edits), site, images.get(item.id)));
     written.push(item.slug);
   }
