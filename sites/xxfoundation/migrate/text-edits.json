@@ -88,5 +88,17 @@
     "linkText": "Learn More",
     "href": "https://xx.network/quantum-resistant-decentralized-blockchain/",
     "why": "this button never had a link; it sits under \"xx blockchain\""
+  },
+  {
+    "path": "/terms-of-use/",
+    "find": ", <span>https://sale.xx-coin.io</span>",
+    "replace": "",
+    "why": "sale.xx-coin.io no longer answers; it is not one of the foundation's sites"
+  },
+  {
+    "path": "/terms-of-use/",
+    "find": " <span>https://xxcollective.io</span>",
+    "replace": "",
+    "why": "xxcollective.io was re-registered by an unknown party; it is not one of the foundation's sites"
   }
 ]
