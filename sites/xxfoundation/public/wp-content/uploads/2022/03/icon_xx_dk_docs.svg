@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="136px" height="136px" viewBox="0 0 136 136" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>icon_xx_dk_docs</title>
+    <g id="Updated-Colors" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="icon_xx_dk_docs">
+            <polygon id="Fill-1" fill="#FEFEFE" opacity="0" points="0 136 136 136 136 0 0 0"></polygon>
+            <g id="Group-17" transform="translate(40.000000, 30.000000)" stroke="#00E9E8" stroke-width="4">
+                <path d="M38.0552667,0 L8.512,0 C3.8108,0 0,3.83391743 0,8.56308813 L0.037650378,70.390001 C0.0429536586,73.4869818 2.55408328,75.9965827 5.65106667,76 L50.39,76 C53.4883174,76 56,73.4883174 56,70.39 L56,18.1856531 L56,18.1856531 L38.0552667,0 Z" id="Fill-1"></path>
+                <path d="M38.0196604,12.5439909 L38,0 L56,18 L43.5189452,18 C40.481887,18 38.0196604,15.5571495 38.0196604,12.5439909" id="Fill-4" stroke-linecap="round" stroke-linejoin="round"></path>
+            </g>
+            <g id="Group-24" transform="translate(52.301288, 58.000000)" stroke="#00E9E8" stroke-linecap="round" stroke-linejoin="round" stroke-width="4">
+                <polygon id="Stroke-4" points="19.8240503 0.000160414713 15.8778483 15.8780087 0 19.8242107 11.9316464 31.7558571 27.8094947 27.8096551 31.7556967 11.9318068"></polygon>
+                <polyline id="Stroke-5" points="0.000160414713 19.8240503 3.94636236 3.94620195 19.8242107 0"></polyline>
+                <line x1="15.8780087" y1="15.8780087" x2="27.8096551" y2="27.8096551" id="Stroke-6"></line>
+            </g>
+        </g>
+    </g>
+</svg>
