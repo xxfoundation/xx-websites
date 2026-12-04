@@ -10,6 +10,10 @@ export const site: SiteConfig = {
   logo: '/images/xx-foundation-logo.svg',
   description: 'The xx Foundation is dedicated to building a Web3 ecosystem that prioritizes privacy, security and transparency.',
   email: 'support@xx.network',
-  menus,
+  menus: {
+    // The archived team directory left the header with three links; Blog and Contact are added.
+    header: [...menus.header, { label: 'Blog', href: '/blog/', children: [] }, { label: 'Contact', href: '/contact/', children: [] }],
+    footer: menus.footer,
+  },
   footer: footer.blocks as Block[],
 };
