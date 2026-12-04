@@ -27,7 +27,7 @@ const tag = (level: number) => `h${Math.min(Math.max(level, 2), 4)}`;
 <div class="space-y-6">
   {groups.map((g) => {
     if (g.type === 'cards') return (
-      <div class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+      <div class:list={['grid gap-6 sm:grid-cols-2', g.items.length === 4 ? 'lg:grid-cols-4' : g.items.length === 2 ? '' : 'lg:grid-cols-3']}>
         {g.items.map((c) => <Card title={c.title} image={c.image} href={c.href} linkText={c.linkText ?? 'Learn more'}><Prose html={c.html} /></Card>)}
       </div>
     );
@@ -36,7 +36,7 @@ const tag = (level: number) => `h${Math.min(Math.max(level, 2), 4)}`;
         {g.items.map((img) => <li class="flex h-16 items-center justify-center"><img src={img.src} alt={img.alt} loading="lazy" class="max-h-12 w-auto max-w-full object-contain" /></li>)}
       </ul>
     );
-    if (g.type === 'images') { const img = g.items[0]; return <figure><img src={img.src} alt={img.alt} loading="lazy" class="h-auto max-w-full rounded-lg" /></figure>; }
+    if (g.type === 'images') { const img = g.items[0]; return <figure><img src={img.src} alt={img.alt} loading="lazy" class="h-auto max-h-[28rem] w-auto max-w-full rounded-lg object-contain" /></figure>; }
     if (g.type === 'buttons') return (
       <div class="flex flex-wrap gap-3">
         {g.items.map((b, i) => (b.href ? <Button href={b.href} variant={i === 0 ? 'primary' : 'secondary'}>{b.text}</Button> : <span class="text-sm font-medium text-slate-700">{b.text}</span>))}
@@ -45,7 +45,7 @@ const tag = (level: number) => `h${Math.min(Math.max(level, 2), 4)}`;
     const b = g.block;
     if (b.kind === 'heading') { const H = tag(b.level); return <H class:list={['font-bold text-slate-900', b.level <= 2 ? 'pt-4 text-2xl' : 'pt-2 text-xl']}>{b.text}</H>; }
     if (b.kind === 'text') return <Prose html={b.html} />;
-    if (b.kind === 'image') return <figure><img src={b.src} alt={b.alt} loading="lazy" class="h-auto max-w-full rounded-lg" />{b.caption && <figcaption class="mt-2 text-sm text-slate-500">{b.caption}</figcaption>}</figure>;
+    if (b.kind === 'image') return <figure><img src={b.src} alt={b.alt} loading="lazy" class="h-auto max-h-[28rem] w-auto max-w-full rounded-lg object-contain" />{b.caption && <figcaption class="mt-2 text-sm text-slate-500">{b.caption}</figcaption>}</figure>;
     if (b.kind === 'video') return <VideoEmbed youtubeId={b.youtubeId} />;
     if (b.kind === 'list') return <ul class="list-disc space-y-1 pl-5">{b.items.map((i) => <li>{i.href ? <a href={i.href} class="text-cyan-ink underline underline-offset-2">{i.text}</a> : i.text}</li>)}</ul>;
     if (b.kind === 'toggle') return (

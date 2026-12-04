@@ -161,7 +161,7 @@
       "items": [
         {
           "text": "Join the MainNet",
-          "href": null
+          "href": "https://docs.google.com/forms/d/e/1FAIpQLSfyaDKqna5vKgdQotP4lko_Fr5yL0YsQT0ddDO_v63j3UKEQA/viewform"
         }
       ]
     },
@@ -170,7 +170,7 @@
       "items": [
         {
           "text": "MainNet Block Explorer",
-          "href": null
+          "href": "https://explorer.xx.network/#/explorer"
         }
       ]
     },
@@ -179,7 +179,7 @@
       "items": [
         {
           "text": "MainNet cMix Dashboard",
-          "href": null
+          "href": "https://dashboard.xx.network/"
         }
       ]
     },

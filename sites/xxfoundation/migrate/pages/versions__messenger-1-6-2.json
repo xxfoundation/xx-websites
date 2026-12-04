@@ -4,11 +4,6 @@
   "source": "elementor",
   "blocks": [
     {
-      "kind": "image",
-      "src": "/wp-content/uploads/2022/01/xx-messenger_logotype_white-1.1.svg",
-      "alt": ""
-    },
-    {
       "kind": "heading",
       "level": 2,
       "text": "A quantum leap in privacy"
@@ -73,11 +68,6 @@
     {
       "kind": "text",
       "html": "<p>Switch to xx messenger today to take back control of your digital world.</p>"
-    },
-    {
-      "kind": "image",
-      "src": "/wp-content/uploads/2022/01/xx-messenger_logotype_white-1.1.svg",
-      "alt": ""
     },
     {
       "kind": "heading",

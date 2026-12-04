@@ -57,22 +57,12 @@
     },
     {
       "kind": "image",
-      "src": "/wp-content/uploads/2022/01/xx-messenger_logotype_white-1.1.svg",
-      "alt": ""
-    },
-    {
-      "kind": "image",
       "src": "/wp-content/uploads/2021/12/Download_on_the_App_Store_Badge_US-UK_RGB_blk_092917.svg",
       "alt": ""
     },
     {
       "kind": "image",
       "src": "/wp-content/uploads/2021/12/google-play-badge.svg",
-      "alt": ""
-    },
-    {
-      "kind": "image",
-      "src": "/wp-content/uploads/2022/01/xx-messenger_logotype_white-1.1.svg",
       "alt": ""
     },
     {
@@ -88,16 +78,6 @@
     {
       "kind": "text",
       "html": "<p>An ultra-private messaging app, powered by the quantum-resistant and decentralized xx network</p>"
-    },
-    {
-      "kind": "image",
-      "src": "/wp-content/uploads/2022/01/xx-messenger_logotype_white-1.1.svg",
-      "alt": ""
-    },
-    {
-      "kind": "image",
-      "src": "/wp-content/uploads/2022/01/xx-messenger_logotype_white-1.1.svg",
-      "alt": ""
     },
     {
       "kind": "heading",
@@ -123,11 +103,6 @@
       "kind": "heading",
       "level": 2,
       "text": "Coming soon to App Store & Google Play!"
-    },
-    {
-      "kind": "image",
-      "src": "/wp-content/uploads/2022/01/xx-messenger_logotype_white-1.1.svg",
-      "alt": ""
     },
     {
       "kind": "heading",

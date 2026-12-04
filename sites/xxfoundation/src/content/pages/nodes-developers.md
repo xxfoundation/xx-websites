@@ -58,11 +58,11 @@ Meet MainNet: the successful live version of xx network.
 
 Learn more:
 
--   Join the MainNet
+-   [Join the MainNet](https://docs.google.com/forms/d/e/1FAIpQLSfyaDKqna5vKgdQotP4lko_Fr5yL0YsQT0ddDO_v63j3UKEQA/viewform)
 
--   MainNet Block Explorer
+-   [MainNet Block Explorer](https://explorer.xx.network/#/explorer)
 
--   MainNet cMix Dashboard
+-   [MainNet cMix Dashboard](https://protonet-dashboard.xx.network/)
 
 -   Node Handbook
 

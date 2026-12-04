@@ -2,6 +2,6 @@
 interface Props { youtubeId: string; title?: string }
 const { youtubeId, title = 'YouTube video' } = Astro.props;
 ---
-<div class="aspect-video w-full overflow-hidden rounded-lg bg-slate-100">
+<div class="aspect-video w-full max-w-3xl overflow-hidden rounded-lg bg-slate-100">
   <iframe class="h-full w-full" src={`https://www.youtube-nocookie.com/embed/${youtubeId}`} title={title} loading="lazy" allowfullscreen></iframe>
 </div>

@@ -35,7 +35,7 @@
       "items": [
         {
           "text": "Whitepaper: Network",
-          "href": null
+          "href": "/wp-content/uploads/2021/10/xx-whitepaper-v2.0.pdf"
         }
       ]
     },
@@ -44,7 +44,7 @@
       "items": [
         {
           "text": "Whitepaper: Consensus",
-          "href": null
+          "href": "/wp-content/uploads/2021/10/xx-consensus-whitepaper.pdf"
         }
       ]
     },
@@ -53,7 +53,7 @@
       "items": [
         {
           "text": "Whitepaper: cMix",
-          "href": null
+          "href": "/wp-content/uploads/2021/10/xxcMixwhitepaper.pdf"
         }
       ]
     },
@@ -62,7 +62,7 @@
       "items": [
         {
           "text": "Whitepaper: Network",
-          "href": null
+          "href": "/wp-content/uploads/2021/10/xx-whitepaper-v2.0.pdf"
         }
       ]
     },
@@ -71,7 +71,7 @@
       "items": [
         {
           "text": "Whitepaper: Consensus",
-          "href": null
+          "href": "/wp-content/uploads/2021/10/xx-consensus-whitepaper.pdf"
         }
       ]
     },
@@ -80,7 +80,7 @@
       "items": [
         {
           "text": "Whitepaper: cMix",
-          "href": null
+          "href": "/wp-content/uploads/2021/10/xxcMixwhitepaper.pdf"
         }
       ]
     },
@@ -122,7 +122,7 @@
       "items": [
         {
           "text": "Join the MainNet",
-          "href": null
+          "href": "https://docs.google.com/forms/d/e/1FAIpQLSfyaDKqna5vKgdQotP4lko_Fr5yL0YsQT0ddDO_v63j3UKEQA/viewform"
         }
       ]
     },
@@ -131,7 +131,7 @@
       "items": [
         {
           "text": "MainNet Block Explorer",
-          "href": null
+          "href": "https://explorer.xx.network/#/explorer"
         }
       ]
     },
@@ -140,7 +140,7 @@
       "items": [
         {
           "text": "MainNet cMix Dashboard",
-          "href": null
+          "href": "https://protonet-dashboard.xx.network/"
         }
       ]
     },

@@ -61,6 +61,7 @@ const arr = (v: unknown): Settings[] => (Array.isArray(v) ? (v as Settings[]) : 
 /** The old layout's decoration (background details, side art, link icons): not carried, like the Lottie animations. */
 export function isDecorative(src: string): boolean {
   const name = (src.split('?')[0].split('/').pop() ?? '').toLowerCase();
+  if (/logo/.test(name) && /white/.test(name)) return true; // made for the old dark backgrounds: invisible on the new light pages
   return /(^|[-_])(bg|detail|pattern|dots|line|lines)([-_@.]|$)|side-image|^icon-/.test(name);
 }
 
@@ -228,9 +229,13 @@ export function extractBlocks(nodes: ElementorNode[], ctx: ExtractContext): Bloc
     if (node.elType === 'widget') { out.push(...widgetBlocks(node, ctx)); continue; }
     const inner = extractBlocks(randomizedHeroFirst(node), ctx);
     const link = str(obj(node.settings?.column_link).url);
-    const card = link ? blocksToCard(inner, rewriteHref(link, ctx.site)) : null;
+    const href = link ? rewriteHref(link, ctx.site) : null;
+    const card = link ? blocksToCard(inner, href) : null;
     if (card) out.push(card);
-    else out.push(...inner);
+    else if (link && inner.length === 1 && inner[0].kind === 'list') {
+      // A clickable column around a list ("Whitepaper: Network"): its unlinked items take the column's link.
+      out.push({ ...inner[0], items: inner[0].items.map((i) => ({ ...i, href: i.href ?? href })) });
+    } else out.push(...inner);
   }
   return out;
 }

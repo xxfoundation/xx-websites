@@ -182,3 +182,17 @@ test("a clickable column around a single unlinked card gives the card the column
   }];
   expect(extractBlocks(column, ctx)).toEqual([{ kind: 'card', title: 'Discord', html: '', href: 'https://discord.xx.network' }]);
 });
+
+test("an unlinked list inside a clickable column takes the column's link", () => {
+  const column: ElementorNode[] = [{
+    id: 'c', elType: 'column', settings: { column_link: { url: 'https://xx.network/wp-content/uploads/2021/10/xx-whitepaper-v2.0.pdf' } },
+    elements: widget('icon-list', { icon_list: [{ text: 'Whitepaper: Network' }] }),
+  }];
+  expect(extractBlocks(column, ctx)).toEqual([{ kind: 'list', items: [{ text: 'Whitepaper: Network', href: '/wp-content/uploads/2021/10/xx-whitepaper-v2.0.pdf' }] }]);
+});
+
+test('white logos made for the old dark backgrounds are decoration', () => {
+  expect(isDecorative('/wp-content/uploads/2024/10/Logo_xx-network_white_no_white_space.png')).toBe(true);
+  expect(isDecorative('/wp-content/uploads/2021/10/xx-network_logotype_white.svg')).toBe(true);
+  expect(isDecorative('/wp-content/uploads/2023/05/carbon-logo.png')).toBe(false);
+});
