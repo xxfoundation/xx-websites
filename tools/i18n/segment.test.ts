@@ -103,3 +103,9 @@ test('leftover WordPress shortcodes and segments kept as written need no transla
   expect(needsTranslation('Send it to Suite C2-200, 101 N Indian Hills Blvd, Claremont, CA 91711', glossary.keep, glossary.asIs)).toBe(true);
   expect(needsTranslation('xx Collective', glossary.keep)).toBe(false);
 });
+
+test("setting an attribute never touches another attribute's value that contains its name", () => {
+  const doc = parseHtml(page('<img src="a.png" data-caption="see alt " alt="Map">'));
+  segmentsOf(doc, 'xx network').find((s) => s.key === 'Map')!.set('Karte');
+  expect(doc.toString()).toContain('<img src="a.png" data-caption="see alt " alt="Karte">');
+});

@@ -36,24 +36,43 @@ export const escapeText = (s: string) => s.replace(/&/g, '&amp;').replace(/</g, 
 
 const escapeAttr = (s: string) => s.replace(/&/g, '&amp;').replace(/"/g, '&quot;');
 
-/**
- * Sets one attribute by editing the element's attribute text, leaving every other attribute exactly as written
- * (the parser's own setAttribute rewrites all of them and drops backslashes).
- */
-export function setRawAttribute(el: HTMLElement, name: string, value: string): void {
-  const pattern = new RegExp(`(^|\\s)${name}(\\s*=\\s*(?:"[^"]*"|'[^']*'|[^\\s"'>]+))?(?=\\s|$)`, 'i');
-  const written = `${name}="${escapeAttr(value)}"`;
-  el.rawAttrs = pattern.test(el.rawAttrs) ? el.rawAttrs.replace(pattern, (_m, pre: string) => `${pre}${written}`) : `${el.rawAttrs} ${written}`.trim();
+// One attribute with its value; quoted values are consumed whole, so a name inside another value never matches.
+const ATTRIBUTE = /([^\s=]+)(?:\s*=\s*(?:"[^"]*"|'[^']*'|[^\s"'>]+))?/g;
+
+/** Rewrites or removes (value null) one attribute in the element's attribute text, leaving every other one as written. */
+function editRawAttribute(el: HTMLElement, name: string, value: string | null): void {
+  const raw = el.rawAttrs;
+  let out = '';
+  let last = 0;
+  let found = false;
+  for (const m of raw.matchAll(ATTRIBUTE)) {
+    out += raw.slice(last, m.index);
+    last = m.index + m[0].length;
+    if (!found && m[1]!.toLowerCase() === name.toLowerCase()) {
+      found = true;
+      if (value === null) out = out.replace(/\s+$/, '');
+      else out += `${name}="${escapeAttr(value)}"`;
+      continue;
+    }
+    out += m[0];
+  }
+  out += raw.slice(last);
+  if (!found && value !== null) out = `${out} ${name}="${escapeAttr(value)}"`;
+  el.rawAttrs = out.trim();
   const cached = el as unknown as { _attrs?: unknown; _rawAttrs?: unknown };
   cached._attrs = undefined;
   cached._rawAttrs = undefined;
 }
 
+/**
+ * Sets one attribute by editing the element's attribute text, leaving every other attribute exactly as written
+ * (the parser's own setAttribute rewrites all of them and drops backslashes).
+ */
+export function setRawAttribute(el: HTMLElement, name: string, value: string): void {
+  editRawAttribute(el, name, value);
+}
+
 /** Removes one attribute the same way, leaving the others as written. */
 export function removeRawAttribute(el: HTMLElement, name: string): void {
-  const pattern = new RegExp(`(^|\\s)${name}(\\s*=\\s*(?:"[^"]*"|'[^']*'|[^\\s"'>]+))?(?=\\s|$)`, 'i');
-  el.rawAttrs = el.rawAttrs.replace(pattern, '').replace(/\s{2,}/g, ' ').trim();
-  const cached = el as unknown as { _attrs?: unknown; _rawAttrs?: unknown };
-  cached._attrs = undefined;
-  cached._rawAttrs = undefined;
+  editRawAttribute(el, name, null);
 }

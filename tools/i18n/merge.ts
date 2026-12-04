@@ -3,7 +3,7 @@
 // The file holds [{ key, t }]. Entries for segments this site doesn't have are skipped, and so are segments that already
 // have a translation unless --replace is given (corrections). Entries that fail a check go to
 // tools/i18n/.work/<site>-<locale>-rejected.json with the reasons.
-import { readFileSync, writeFileSync } from 'node:fs';
+import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { pathToFileURL } from 'node:url';
 import { arg } from '../check/cli.ts';
@@ -43,6 +43,7 @@ if (import.meta.url === pathToFileURL(process.argv[1] ?? '').href) {
   const file = dictionaryFile(site, code);
   const result = mergeEntries(readDictionary(file), entries, new Set(siteKeys(site).keys()), code, glossary.keep, process.argv.includes('--replace'));
   writeDictionary(file, result.dict);
+  mkdirSync(join(REPO_ROOT, 'tools/i18n/.work'), { recursive: true });
   writeFileSync(join(REPO_ROOT, 'tools/i18n/.work', `${site}-${code}-rejected.json`), `${JSON.stringify(result.rejected, null, 2)}\n`);
   console.log(`${site} ${code}: ${result.added} added, ${result.replaced} replaced, ${result.rejected.length} rejected, ${result.skipped} skipped (not on this site, already translated, or unchanged)`);
 }

@@ -59,9 +59,13 @@ await pool(redirects, 8, async ({ from, to, note }) => {
 });
 
 if (probe) {
-  const sample = pages.filter((p) => p !== '/').slice(0, 20);
+  const english = pages.filter((p) => p !== '/').slice(0, 20);
+  // Translated copies get their own case rules only when serve-config runs after localize: probe some of them too.
+  const translatedSample = english.slice(0, 6).flatMap((p) => ['de', 'ja', 'pt'].map((code) => `/${code}${p}`));
+  const sample = [...english, ...translatedSample];
   await pool(sample, 8, async (path) => {
-    for (const v of [path.replace(/\/$/, ''), path.replace(/^\/(.)/, (_, c: string) => `/${c.toUpperCase()}`)]) {
+    const capitalised = path.replace(/^\/([a-z]{2})\/(.)/, (m, code: string, c: string) => (translatedSample.includes(path) ? `/${code.toUpperCase()}/${c.toUpperCase()}` : m));
+    for (const v of [path.replace(/\/$/, ''), translatedSample.includes(path) ? capitalised : path.replace(/^\/(.)/, (_, c: string) => `/${c.toUpperCase()}`)]) {
       if (v === path) continue;
       const r = await get(url(v), true);
       const line = `variant ${v} → ${r.status}`;

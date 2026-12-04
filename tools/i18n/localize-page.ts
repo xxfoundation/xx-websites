@@ -26,6 +26,8 @@ export interface LocalizeContext {
 /** A link's address in the locale: only pages that have a translation move; files, other pages and anchors elsewhere stay. */
 export function localizeHref(href: string, code: string, domain: string, own: Set<string>, sister: LocalizeContext['sister']): string {
   const isOwnRoot = href.startsWith('/') && !href.startsWith('//');
+  // In-page anchors, query-only and relative links stay as written: they already resolve within this page's folder.
+  if (!isOwnRoot && !/^https?:\/\//i.test(href)) return href;
   let url: URL;
   try {
     url = new URL(href, `https://${domain}`);

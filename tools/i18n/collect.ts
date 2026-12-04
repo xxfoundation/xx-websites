@@ -1,7 +1,14 @@
 // Collects every English segment of a built site and fills each locale's dictionary from what already exists:
-// the old TranslatePress translations (this site's, then the sister site's) and the sister site's dictionary.
-// What is left is written to tools/i18n/.work/<site>-<locale>-missing.json for translation.
+// the old TranslatePress translations (this site's, then the sister site's; only where the WordPress backups' cache
+// exists) and the sister site's dictionary. What is left is written to tools/i18n/.work/<site>-<locale>-missing.json.
 //   node tools/i18n/collect.ts --site xxn [--prune]
+//
+// After English text changes, for each site:
+//   1. npm run build:<site>                                   (the build falls back to English and prints how much)
+//   2. node tools/i18n/collect.ts --site <site> --prune        (fills what it can; lists the rest per locale)
+//   3. translate each .work/<site>-<locale>-missing.json into [{ "key", "t" }] (keys copied exactly; see glossary.json)
+//   4. node tools/i18n/merge.ts --site <site> --locale <code> --file <that file>   (checks each entry; --replace corrects)
+//   5. node tools/check/check-i18n.ts --site <site> --coverage, then rebuild and run check-i18n without --coverage
 import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { pathToFileURL } from 'node:url';
@@ -13,6 +20,16 @@ import { dictionaryFile, readDictionary, writeDictionary, type Dictionary, type 
 import glossary from './glossary.json' with { type: 'json' };
 import { needsTranslation, parseHtml, segmentsOf } from './segment.ts';
 import { siteTp } from './trp.ts';
+
+/** A source of old translations, or none when the WordPress backups' cache isn't on this machine. */
+export function optionalSource(load: () => Map<string, Entry>): Map<string, Entry> {
+  try {
+    return load();
+  } catch (e) {
+    if (e instanceof Error && e.message.startsWith('no cache for')) return new Map();
+    throw e;
+  }
+}
 
 /** Keeps every existing entry; fills each other key from the first source that has it. */
 export function fillFrom(keys: string[], dict: Dictionary, sources: Map<string, Entry>[]): { dict: Dictionary; missing: string[]; from: number[] } {
@@ -56,7 +73,7 @@ if (import.meta.url === pathToFileURL(process.argv[1] ?? '').href) {
     const file = dictionaryFile(site, code);
     const existing = readDictionary(file);
     const have = [...keys.keys()].filter((k) => existing[k]).length;
-    const { dict, missing, from } = fillFrom([...keys.keys()], existing, [siteTp(site, code), siteTp(sister, code), new Map(Object.entries(readDictionary(dictionaryFile(sister, code))))]);
+    const { dict, missing, from } = fillFrom([...keys.keys()], existing, [optionalSource(() => siteTp(site, code)), optionalSource(() => siteTp(sister, code)), new Map(Object.entries(readDictionary(dictionaryFile(sister, code))))]);
     const unused = Object.keys(dict).filter((k) => !keys.has(k));
     if (prune) for (const k of unused) delete dict[k];
     writeDictionary(file, dict);

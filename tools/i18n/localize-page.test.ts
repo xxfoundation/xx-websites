@@ -80,3 +80,8 @@ test('the language switcher marks the current language', () => {
   expect(html).toContain('<a href="/nodes/" hreflang="en">English</a>');
   expect(html).toContain('<a href="/de/nodes/" hreflang="de" aria-current="page">Deutsch</a>');
 });
+
+test('in-page anchors, query-only and relative links stay as written', () => {
+  const { html } = localizePage(page('<a href="#faq">f</a><a href="#user-content-fn-1">1</a><a href="?page=2">p</a><a href="nodes/">n</a><a href="//cdn.example/x">c</a>'), '/nodes/', ctx());
+  for (const href of ['#faq', '#user-content-fn-1', '?page=2', 'nodes/', '//cdn.example/x']) expect(html).toContain(`href="${href}"`);
+});

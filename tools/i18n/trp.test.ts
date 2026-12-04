@@ -1,4 +1,4 @@
-import { fillFrom } from './collect.ts';
+import { fillFrom, optionalSource } from './collect.ts';
 import { isBadRow, tpIndex, type TpRow } from './trp.ts';
 
 const row = (original: string, translated: string, status = 1, block_type = 0): TpRow => ({ original, translated, status, block_type });
@@ -60,4 +60,12 @@ test('old rows that translate a product name or lose an address are not used', (
   expect(tpIndex([row('Contact Us - xx Foundation', 'Kontakt - xx Stiftung')], 'de').size).toBe(0);
   expect(tpIndex([row('Write to support@xx.network today', 'Schreib heute an bugs@xx.network')], 'de').size).toBe(0);
   expect(tpIndex([row('Contact Us - xx Foundation', 'Kontakt - xx Foundation')], 'de').size).toBe(1);
+});
+
+test("without the WordPress backups' cache the old translations are simply not used; other errors still stop", () => {
+  const missing = () => { throw new Error('no cache for xxn/trp_dictionary_en_us_de_de; run: node tools/migrate/cache.ts --site xxn'); };
+  expect(optionalSource(missing).size).toBe(0);
+  expect(() => optionalSource(() => { throw new Error('disk full'); })).toThrow('disk full');
+  const found = new Map([['Nodes', { t: 'Knoten', src: 'trp-machine' as const }]]);
+  expect(optionalSource(() => found)).toBe(found);
 });
