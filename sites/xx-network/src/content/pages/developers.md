@@ -12,21 +12,21 @@ Build the future we need.
 
 Run your own local cMix network for the development and testing of next-generation metadata-protected apps.
 
-### xxDK (cMix Client API Library) (Git)
+### [xxDK (cMix Client API Library) (Git)](https://git.xx.network/elixxir/client)
 
-### xxDK Docs
+### [xxDK Docs](https://xxdk-dev.xx.network)
 
 ![](/wp-content/uploads/2022/03/icon_xx_dk_docs.svg)
 
-### Integration
+### [Integration](https://git.xx.network/elixxir/integration)
 
 ### [Codebase Overview](https://xxnetwork.wiki/Xx_network_Software_Overview)
 
-### Source Code elixir (Git)
+### [Source Code elixir (Git)](https://git.xx.network/elixxir)
 
-### Source Code xx network (Git)
+### [Source Code xx network (Git)](https://git.xx.network/xx_network)
 
-### Source Code xx labs (Git)
+### [Source Code xx labs (Git)](https://git.xx.network/xx-labs)
 
 ### [Join Our Developer Forum](https://forum.xx.network/)
 

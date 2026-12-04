@@ -46,10 +46,6 @@
       "href": "/david-chaum/"
     },
     {
-      "kind": "video",
-      "youtubeId": "XHOmBV4js_E"
-    },
-    {
       "kind": "image",
       "src": "/wp-content/uploads/2022/01/xx-messenger_logotype_color-1.1.svg",
       "alt": ""
@@ -147,9 +143,10 @@
       "href": "/blog/"
     },
     {
-      "kind": "heading",
-      "level": 2,
-      "text": "Nodes Worldwide: 361"
+      "kind": "card",
+      "title": "Nodes Worldwide: 361",
+      "html": "",
+      "href": "https://dashboard.xx.network"
     },
     {
       "kind": "heading",

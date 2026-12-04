@@ -16,37 +16,37 @@
       "kind": "card",
       "title": "Wallet Generator",
       "html": "",
-      "href": null
+      "href": "https://git.xx.network/xx-labs/wallet-generator"
     },
     {
       "kind": "card",
       "title": "BLOCKCHAIN xx chain",
       "html": "",
-      "href": null
+      "href": "https://github.com/xx-labs/xxchain"
     },
     {
       "kind": "card",
       "title": "BLOCKCHAIN Substrate Fork",
       "html": "",
-      "href": null
+      "href": "https://github.com/xx-labs/substrate/tree/xx-network"
     },
     {
       "kind": "card",
       "title": "SCRIPTS Javascript",
       "html": "",
-      "href": null
+      "href": "https://github.com/xx-labs/scripts"
     },
     {
       "kind": "card",
       "title": "SCRIPTS Python",
       "html": "",
-      "href": null
+      "href": "https://github.com/xx-labs/scripts-py"
     },
     {
       "kind": "card",
       "title": "Sleeve",
       "html": "",
-      "href": null
+      "href": "http://github.com/xx-labs/sleeve"
     },
     {
       "kind": "heading",

@@ -22,3 +22,7 @@ test('meta descriptions fall back to the opening text, cut at a word', () => {
   expect(d.endsWith('…')).toBe(true);
   expect(d).not.toMatch(/wor…$/);
 });
+
+test("a home page keeps a custom title that already names the site", () => {
+  expect(pageTitle('Quantum Resistant Decentralized Mixnet with Blockchain | xx network', xxn, '/')).toBe('Quantum Resistant Decentralized Mixnet with Blockchain | xx network');
+});

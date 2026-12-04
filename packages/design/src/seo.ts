@@ -2,8 +2,8 @@ import type { SiteConfig } from './config.ts';
 
 /** "<title> | <site>"; the site name alone on the home page; titles that already name the site stay as they are. */
 export function pageTitle(title: string, site: SiteConfig, path?: string): string {
-  if (path === '/') return site.name;
   if (title.toLowerCase().includes(site.name.toLowerCase())) return title;
+  if (path === '/') return site.name;
   return `${title} | ${site.name}`;
 }
 

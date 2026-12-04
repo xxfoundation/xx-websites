@@ -7,12 +7,19 @@ import Prose from './Prose.astro';
 import VideoEmbed from './VideoEmbed.astro';
 interface Props { blocks: Block[] }
 const { blocks } = Astro.props;
-type Group = { type: 'cards'; items: Extract<Block, { kind: 'card' }>[] } | { type: 'buttons'; items: Extract<Block, { kind: 'button' }>[] } | { type: 'one'; block: Block };
+type Group =
+  | { type: 'cards'; items: (Extract<Block, { kind: 'card' }> & { linkText?: string })[] }
+  | { type: 'buttons'; items: Extract<Block, { kind: 'button' }>[] }
+  | { type: 'images'; items: Extract<Block, { kind: 'image' }>[] }
+  | { type: 'one'; block: Block };
 const groups: Group[] = [];
 for (const b of blocks) {
   const last = groups.at(-1);
-  if (b.kind === 'card') last?.type === 'cards' ? last.items.push(b) : groups.push({ type: 'cards', items: [b] });
+  if (b.kind === 'card') last?.type === 'cards' ? last.items.push({ ...b }) : groups.push({ type: 'cards', items: [{ ...b }] });
+  // A button right after an unlinked card was that card's link in the old layout ("View on xx hub").
+  else if (b.kind === 'button' && b.href && last?.type === 'cards' && !last.items.at(-1)!.href) Object.assign(last.items.at(-1)!, { href: b.href, linkText: b.text });
   else if (b.kind === 'button') last?.type === 'buttons' ? last.items.push(b) : groups.push({ type: 'buttons', items: [b] });
+  else if (b.kind === 'image' && !b.caption) last?.type === 'images' ? last.items.push(b) : groups.push({ type: 'images', items: [b] });
   else if (b.kind !== 'unhandled') groups.push({ type: 'one', block: b });
 }
 const tag = (level: number) => `h${Math.min(Math.max(level, 2), 4)}`;
@@ -21,9 +28,15 @@ const tag = (level: number) => `h${Math.min(Math.max(level, 2), 4)}`;
   {groups.map((g) => {
     if (g.type === 'cards') return (
       <div class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-        {g.items.map((c) => <Card title={c.title} image={c.image} href={c.href} linkText="Learn more"><Prose html={c.html} /></Card>)}
+        {g.items.map((c) => <Card title={c.title} image={c.image} href={c.href} linkText={c.linkText ?? 'Learn more'}><Prose html={c.html} /></Card>)}
       </div>
     );
+    if (g.type === 'images' && g.items.length > 1) return (
+      <ul class="grid grid-cols-2 items-center gap-8 sm:grid-cols-3 lg:grid-cols-5">
+        {g.items.map((img) => <li class="flex h-16 items-center justify-center"><img src={img.src} alt={img.alt} loading="lazy" class="max-h-12 w-auto max-w-full object-contain" /></li>)}
+      </ul>
+    );
+    if (g.type === 'images') { const img = g.items[0]; return <figure><img src={img.src} alt={img.alt} loading="lazy" class="h-auto max-w-full rounded-lg" /></figure>; }
     if (g.type === 'buttons') return (
       <div class="flex flex-wrap gap-3">
         {g.items.map((b, i) => (b.href ? <Button href={b.href} variant={i === 0 ? 'primary' : 'secondary'}>{b.text}</Button> : <span class="text-sm font-medium text-slate-700">{b.text}</span>))}

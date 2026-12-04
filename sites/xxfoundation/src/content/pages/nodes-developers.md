@@ -12,19 +12,19 @@ path: /nodes-developers/
 
 Run an entire cMix network locally for the development and testing of either the protocol or applications with the client.
 
-### cMix Client API Library (GitLab)
+### [cMix Client API Library (GitLab)](https://git.xx.network/elixxir/client)
 
-### Local Environment (GitLab)
+### [Local Environment (GitLab)](https://git.xx.network/elixxir/localenvironment)
 
-### Integration
+### [Integration](https://git.xx.network/elixxir/integration)
 
 ### [Codebase Overview](https://xx.network/blog/codebase-overview)
 
-### Source Code elixir (GitLab)
+### [Source Code elixir (GitLab)](https://git.xx.network/elixxir)
 
-### Source Code xx network (GitLab)
+### [Source Code xx network (GitLab)](https://git.xx.network/xx_network)
 
-### Source Code xx labs (GitLab)
+### [Source Code xx labs (GitLab)](https://git.xx.network/xx-labs)
 
 ### [Join Our Developer Forum](https://forum.xx.network/)
 

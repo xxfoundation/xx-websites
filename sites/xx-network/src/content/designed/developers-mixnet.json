@@ -1,0 +1,213 @@
+{
+  "title": "xxDK",
+  "description": "",
+  "path": "/developers-mixnet/",
+  "blocks": [
+    {
+      "kind": "heading",
+      "level": 1,
+      "text": "Getting started"
+    },
+    {
+      "kind": "text",
+      "html": "<p>Want to build a privacy dApp or just integrate next generation privacy into your app? Start here.</p><p>And don’t forget to check out the xx Foundation’s <a href=\"https://xxfoundation.org/archive/xx-foundation-announces-the-xx-dapps-grant-program/\">privacy dApp grants</a> to learn just a little more about how you can help build out the xx network platform!</p>"
+    },
+    {
+      "kind": "heading",
+      "level": 3,
+      "text": "Getting Started"
+    },
+    {
+      "kind": "text",
+      "html": "<p>A guide on the basics of using the xxDK.</p>"
+    },
+    {
+      "kind": "button",
+      "text": "Read the Guide",
+      "href": "https://learn.xx.network/cmixx/xxdk/getting-started"
+    },
+    {
+      "kind": "heading",
+      "level": 3,
+      "text": "Learn About cMixx"
+    },
+    {
+      "kind": "text",
+      "html": "<p>The one place with the basics on cMixx, the mixnet protocol powering privacy in the xx network.</p>"
+    },
+    {
+      "kind": "button",
+      "text": "xx network Documentation",
+      "href": "https://learn.xx.network"
+    },
+    {
+      "kind": "heading",
+      "level": 3,
+      "text": "Codebase Overview"
+    },
+    {
+      "kind": "text",
+      "html": "<p>An introduction to how the cMixx codebase is organized</p>"
+    },
+    {
+      "kind": "button",
+      "text": "Read Overview",
+      "href": "https://learn.xx.network/cmixx/"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Libraries"
+    },
+    {
+      "kind": "text",
+      "html": "<p>Now that you are ready to get started, download the right library and codebase!</p>"
+    },
+    {
+      "kind": "card",
+      "title": "xxDK - go library",
+      "html": "<p>Library for go, the underlying implementation</p>",
+      "href": "https://pkg.go.dev/gitlab.com/elixxir/client/xxdk"
+    },
+    {
+      "kind": "card",
+      "title": "Local testnet",
+      "html": "<p>Runs a local cMix network for testing</p>",
+      "href": "https://github.com/xxfoundation/elixxir-Local-Testnet"
+    },
+    {
+      "kind": "card",
+      "title": "iOS",
+      "html": "<p>Library for iOS, built on go implementation</p>",
+      "href": "https://github.com/xxfoundation/elixxir-xx-messenger-iOS"
+    },
+    {
+      "kind": "card",
+      "title": "Android",
+      "html": "<p>Llibrary for Android, built on go implementation</p>",
+      "href": "https://github.com/xxfoundation/elixxir-xx-Messenger-Android"
+    },
+    {
+      "kind": "card",
+      "title": "Integration",
+      "html": "<p>End-to-end tests of the entire mixing platform</p>",
+      "href": "https://github.com/xxfoundation/elixxir-integration"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Examples"
+    },
+    {
+      "kind": "text",
+      "html": "<p>With our <a href=\"https://github.com/xxfoundation/elixxir-xxdk-Examples\">Examples</a> repo, you can find examples and documentation of more than a dozen of the countless ways the xxDK can be used for development in the real world. We’ve selected some highlights included below:</p>"
+    },
+    {
+      "kind": "list",
+      "items": [
+        {
+          "text": "Shielded Help - iOS",
+          "href": "https://git.xx.network/elixxir/shielded-help-demo"
+        },
+        {
+          "text": "Connection Client",
+          "href": "https://git.xx.network/elixxir/xxdk-examples/-/tree/master/connectClient"
+        },
+        {
+          "text": "Connection Server",
+          "href": "https://git.xx.network/elixxir/xxdk-examples/-/tree/master/connectServer"
+        },
+        {
+          "text": "Authenticated Connection Client",
+          "href": "https://git.xx.network/elixxir/xxdk-examples/-/tree/master/connectAuthClient"
+        },
+        {
+          "text": "Authenticated Connection Server",
+          "href": "https://git.xx.network/elixxir/xxdk-examples/-/tree/master/connectAuthServer"
+        },
+        {
+          "text": "Restlike Connection Client",
+          "href": "https://git.xx.network/elixxir/xxdk-examples/-/tree/master/restConnectClient"
+        },
+        {
+          "text": "Restlike Connection Server",
+          "href": "https://git.xx.network/elixxir/xxdk-examples/-/tree/master/restConnectServer"
+        },
+        {
+          "text": "Restlike Single-Use Client",
+          "href": "https://git.xx.network/elixxir/xxdk-examples/-/tree/master/restSingleUseClient"
+        },
+        {
+          "text": "Restlike Single-Use Server",
+          "href": "https://git.xx.network/elixxir/xxdk-examples/-/tree/master/restSingleUseServer"
+        },
+        {
+          "text": "File Transfer Client",
+          "href": "https://git.xx.network/elixxir/xxdk-examples/-/tree/master/fileTransferConnectClient"
+        },
+        {
+          "text": "File Transfer Server",
+          "href": "https://git.xx.network/elixxir/xxdk-examples/-/tree/master/fileTransferConnectServer"
+        },
+        {
+          "text": "Channels GUI Example",
+          "href": "https://git.xx.network/elixxir/cli-client"
+        }
+      ]
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Developer community"
+    },
+    {
+      "kind": "card",
+      "title": "Discord",
+      "html": "",
+      "href": "https://discord.xx.network"
+    },
+    {
+      "kind": "card",
+      "title": "Forum",
+      "html": "",
+      "href": "https://forum.xx.network/"
+    },
+    {
+      "kind": "card",
+      "title": "Grants",
+      "html": "",
+      "href": "https://xxfoundation.org/archive/xx-grants/"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "About xx Messenger"
+    },
+    {
+      "kind": "text",
+      "html": "<p><a href=\"https://en.wikipedia.org/wiki/Xx_messenger\">xx Messenger</a> is a decentralized encrypted instant messaging service for mobile devices that was developed by PrivaTegrity Corporation. PrivaTegrity Corporation ceased development of the xx Messenger in 2023.</p><p>No future updates from PrivaTegrity Corporation to the mobile applications published in the Google Play or Apple App store are expected.</p>"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "xx messenger source code"
+    },
+    {
+      "kind": "text",
+      "html": "<p>xx Messenger is an incredibly important contribution to the xx network ecosystem and why, despite no longer being actively developed, the source code is completely open-source and available to the public.</p>"
+    },
+    {
+      "kind": "toggle",
+      "items": [
+        {
+          "title": "Android Source Code",
+          "html": "<p>[elementor-template id=\"21635\"]</p>"
+        },
+        {
+          "title": "iOS Source Code",
+          "html": "<p>[elementor-template id=\"21638\"]</p>"
+        }
+      ]
+    }
+  ]
+}

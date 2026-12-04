@@ -1,6 +1,10 @@
 ---
+import SectionedPage from '@xx/design/layouts/SectionedPage.astro';
+import { getEntry } from 'astro:content';
+import { site } from '../site.config.ts';
+
+const entry = await getEntry('designed', 'index');
+if (!entry) throw new Error('src/content/designed/index.json is missing');
+const d = entry.data;
 ---
-<html lang="en">
-  <head><meta charset="utf-8" /><title>xx network</title></head>
-  <body><h1>xx network</h1></body>
-</html>
+<SectionedPage site={site} path="/" title={d.title} description={d.description} seoTitle={d.seoTitle} blocks={d.blocks} />

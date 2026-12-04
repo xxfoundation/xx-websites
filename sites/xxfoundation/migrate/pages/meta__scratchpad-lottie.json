@@ -97,25 +97,25 @@
       "kind": "card",
       "title": "Join the Protonet",
       "html": "",
-      "href": null
+      "href": "https://docs.google.com/forms/d/e/1FAIpQLSfyaDKqna5vKgdQotP4lko_Fr5yL0YsQT0ddDO_v63j3UKEQA/viewform"
     },
     {
       "kind": "card",
       "title": "ProtoNet Block Explorer",
       "html": "",
-      "href": null
+      "href": "https://explorer.xx.network/#/explorer"
     },
     {
       "kind": "card",
       "title": "ProtoNet cMix Dashboard",
       "html": "",
-      "href": null
+      "href": "https://protonet-dashboard.xx.network/"
     },
     {
       "kind": "card",
       "title": "Node Handbook",
       "html": "",
-      "href": null
+      "href": "https://xxnetwork.wiki/index.php/Node_Handbook"
     },
     {
       "kind": "list",

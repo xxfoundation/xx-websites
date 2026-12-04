@@ -28,6 +28,32 @@ const SKIPPED = new Set([
 ]);
 
 type Settings = Record<string, unknown>;
+
+/** Elementor's stock "Choose your video" placeholder, left in place on a few pages. */
+const ELEMENTOR_PLACEHOLDER_VIDEO = 'XHOmBV4js_E';
+
+/** A clickable column's content as one linked card: first heading (or text) as title, the rest as body. */
+export function blocksToCard(blocks: Block[], href: string | null): Block | null {
+  // A single card widget without a link of its own takes the column's link.
+  if (blocks.length === 1 && blocks[0].kind === 'card') return blocks[0].href ? blocks[0] : { ...blocks[0], href };
+  // Only card-sized content becomes a card; a whole section that happens to be clickable keeps its blocks.
+  const images = blocks.filter((b) => b.kind === 'image').length;
+  const words = blocks.filter((b) => b.kind === 'heading' || b.kind === 'text').length;
+  const other = blocks.some((b) => !['heading', 'text', 'image'].includes(b.kind));
+  if (images > 1 || words > 4 || other) return null;
+  let title = '';
+  let image: string | undefined;
+  const body: string[] = [];
+  for (const b of blocks) {
+    if (b.kind === 'heading' && !title) title = b.text;
+    else if (b.kind === 'text' && !title) title = plainText(b.html);
+    else if (b.kind === 'text') body.push(b.html);
+    else if (b.kind === 'image' && !image) image = b.src;
+    else if (b.kind === 'heading') body.push(`<p>${b.text}</p>`);
+  }
+  if (!title) return null;
+  return { kind: 'card', title, html: body.join(''), ...(image ? { image } : {}), href };
+}
 const str = (v: unknown): string => (typeof v === 'string' ? v : '');
 const obj = (v: unknown): Settings => (v && typeof v === 'object' && !Array.isArray(v) ? (v as Settings) : {});
 const arr = (v: unknown): Settings[] => (Array.isArray(v) ? (v as Settings[]) : []);
@@ -120,7 +146,7 @@ function widgetBlocks(node: ElementorNode, ctx: ExtractContext): Block[] {
     case 'video':
     case 'premium-addon-video-box': {
       const id = findYoutube(s);
-      return id ? [{ kind: 'video', youtubeId: id }] : [];
+      return id && id !== ELEMENTOR_PLACEHOLDER_VIDEO ? [{ kind: 'video', youtubeId: id }] : [];
     }
     case 'icon-list': {
       const items = arr(s.icon_list)
@@ -199,8 +225,12 @@ export function extractBlocks(nodes: ElementorNode[], ctx: ExtractContext): Bloc
   for (const node of nodes) {
     // Elements hidden on desktop are the mobile copies of desktop content.
     if (node.settings?.hide_desktop) continue;
-    if (node.elType === 'widget') out.push(...widgetBlocks(node, ctx));
-    else out.push(...extractBlocks(randomizedHeroFirst(node), ctx));
+    if (node.elType === 'widget') { out.push(...widgetBlocks(node, ctx)); continue; }
+    const inner = extractBlocks(randomizedHeroFirst(node), ctx);
+    const link = str(obj(node.settings?.column_link).url);
+    const card = link ? blocksToCard(inner, rewriteHref(link, ctx.site)) : null;
+    if (card) out.push(card);
+    else out.push(...inner);
   }
   return out;
 }
@@ -210,12 +240,21 @@ const RENDERED = ['heading', 'text-editor', 'theme-post-content', 'image', 'butt
 /** Blocks from Elementor-rendered HTML (Internet Archive captures). */
 export function blocksFromRenderedHtml(html: string, site: SiteId): Block[] {
   const out: Block[] = [];
-  const walk = (el: HTMLElement) => {
+  const walk = (el: HTMLElement, out: Block[], inClickable = false) => {
     for (const child of el.childNodes) {
       if (!('classList' in child)) continue;
       const e = child as HTMLElement;
+      const clickable = !inClickable ? e.getAttribute('data-column-clickable') : null;
+      if (clickable) {
+        const inner: Block[] = [];
+        walk(e, inner, true);
+        const card = blocksToCard(inner, rewriteHref(clickable, site));
+        if (card) out.push(card);
+        else out.push(...inner);
+        continue;
+      }
       const kind = RENDERED.find((k) => e.classList.contains(`elementor-widget-${k}`));
-      if (!kind) { walk(e); continue; }
+      if (!kind) { walk(e, out, inClickable); continue; }
       const inner = e.querySelector('.elementor-widget-container') ?? e;
       if (kind === 'heading') {
         const h = inner.querySelector('h1, h2, h3, h4, h5, h6');
@@ -240,7 +279,7 @@ export function blocksFromRenderedHtml(html: string, site: SiteId): Block[] {
   const body = ['wp-page', 'wp-post', 'single-post', 'single-page', 'single']
     .map((t) => doc.querySelector(`[data-elementor-type="${t}"]`))
     .find((el): el is HTMLElement => !!el);
-  walk(body ?? doc);
+  walk(body ?? doc, out);
   return out;
 }
 

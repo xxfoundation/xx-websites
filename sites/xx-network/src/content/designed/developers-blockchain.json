@@ -1,0 +1,94 @@
+{
+  "title": "Blockchain dev",
+  "description": "",
+  "path": "/developers-blockchain/",
+  "blocks": [
+    {
+      "kind": "heading",
+      "level": 1,
+      "text": "Code Repositories"
+    },
+    {
+      "kind": "text",
+      "html": "<p>Run your own local xx network blockchain for the development and testing of our groundbreaking quantum-ready wallets in a nPoS environment.</p>"
+    },
+    {
+      "kind": "card",
+      "title": "Wallet Generator",
+      "html": "",
+      "href": "https://git.xx.network/xx-labs/wallet-generator"
+    },
+    {
+      "kind": "card",
+      "title": "BLOCKCHAIN xx chain",
+      "html": "",
+      "href": "https://github.com/xx-labs/xxchain"
+    },
+    {
+      "kind": "card",
+      "title": "BLOCKCHAIN Substrate Fork",
+      "html": "",
+      "href": "https://github.com/xx-labs/substrate/tree/xx-network"
+    },
+    {
+      "kind": "card",
+      "title": "SCRIPTS Javascript",
+      "html": "",
+      "href": "https://github.com/xx-labs/scripts"
+    },
+    {
+      "kind": "card",
+      "title": "SCRIPTS Python",
+      "html": "",
+      "href": "https://github.com/xx-labs/scripts-py"
+    },
+    {
+      "kind": "card",
+      "title": "Sleeve",
+      "html": "",
+      "href": "http://github.com/xx-labs/sleeve"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Documentation"
+    },
+    {
+      "kind": "text",
+      "html": "<p>Learn more about our open API which allows you to integrate your wallet, exchange, or app with the xx network blockchain.</p>"
+    },
+    {
+      "kind": "button",
+      "text": "Blockchain API",
+      "href": "https://learn.xx.network/category/api-documents"
+    },
+    {
+      "kind": "image",
+      "src": "/wp-content/uploads/2022/07/doc-image.png",
+      "alt": ""
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Developer community"
+    },
+    {
+      "kind": "card",
+      "title": "Discord",
+      "html": "",
+      "href": "https://discord.xx.network"
+    },
+    {
+      "kind": "card",
+      "title": "Forum",
+      "html": "",
+      "href": "https://forum.xx.network/"
+    },
+    {
+      "kind": "card",
+      "title": "Grants",
+      "html": "",
+      "href": "https://xxfoundation.org/archive/xx-grants/"
+    }
+  ]
+}

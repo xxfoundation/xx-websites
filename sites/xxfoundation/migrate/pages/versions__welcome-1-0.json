@@ -35,46 +35,42 @@
       "title": "Discord",
       "html": "",
       "image": "/wp-content/uploads/2022/03/icon_discord.svg",
-      "href": null
+      "href": "https://discord.com/invite/Y8pCkbK"
     },
     {
       "kind": "card",
       "title": "Twitter",
       "html": "",
       "image": "/wp-content/uploads/2022/03/icon_twitter.svg",
-      "href": null
+      "href": "https://twitter.com/xx_network"
     },
     {
       "kind": "card",
       "title": "Telegram",
       "html": "",
       "image": "/wp-content/uploads/2022/03/icon_telegram.svg",
-      "href": null
+      "href": "https://t.me/xxnetwork"
     },
     {
       "kind": "card",
       "title": "Technical Forum",
       "html": "",
       "image": "/wp-content/uploads/2022/03/icon_technical_forum.svg",
-      "href": null
+      "href": "https://forum.xx.network/"
     },
     {
       "kind": "card",
       "title": "YouTube",
       "html": "",
       "image": "/wp-content/uploads/2022/03/icon_youtube.svg",
-      "href": null
+      "href": "https://www.youtube.com/c/xxnetwork"
     },
     {
       "kind": "card",
       "title": "Contact",
       "html": "",
       "image": "/wp-content/uploads/2022/03/icon_contact.svg",
-      "href": null
-    },
-    {
-      "kind": "video",
-      "youtubeId": "XHOmBV4js_E"
+      "href": "/contact/"
     },
     {
       "kind": "heading",

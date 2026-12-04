@@ -1,0 +1,80 @@
+{
+  "title": "Whitepapers",
+  "description": "",
+  "path": "/whitepapers/",
+  "blocks": [
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "xx blockchain"
+    },
+    {
+      "kind": "text",
+      "html": "<p>Efficiency shouldn’t come at the cost of security. Using quantum cryptography and scalable consensus to provide an efficient decentralized network for developers.</p>"
+    },
+    {
+      "kind": "button",
+      "text": "Learn More",
+      "href": "/quantum-resistant-decentralized-blockchain/"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Learn how we protect and strengthen digital rights in communications of all kinds"
+    },
+    {
+      "kind": "text",
+      "html": "<p>Designed by leading experts in cryptography, blockchain technology, and privacy. Read more in our whitepapers.</p>"
+    },
+    {
+      "kind": "card",
+      "title": "WHITEPAPER",
+      "html": "<p>Network</p>",
+      "href": "/wp-content/uploads/2021/10/xx-whitepaper-v2.0.pdf"
+    },
+    {
+      "kind": "card",
+      "title": "WHITEPAPER",
+      "html": "<p>Consensus</p>",
+      "href": "/wp-content/uploads/2022/03/xxBFT-March-2022.pdf"
+    },
+    {
+      "kind": "card",
+      "title": "WHITEPAPER",
+      "html": "<p>cMix</p>",
+      "href": "/wp-content/uploads/2021/10/xxcMixwhitepaper.pdf"
+    },
+    {
+      "kind": "card",
+      "title": "WHITEPAPER",
+      "html": "<p>Economics</p>",
+      "href": "/wp-content/uploads/2021/12/xx-economics-v1.2.pdf"
+    },
+    {
+      "kind": "card",
+      "title": "WHITEPAPER",
+      "html": "<p>xxMPC</p>",
+      "href": "/wp-content/uploads/2021/12/xxMPC.pdf"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Join The Conversation"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Be a part of building the xx network:"
+    },
+    {
+      "kind": "button",
+      "text": "Become a Node Runner",
+      "href": "/nodes/"
+    },
+    {
+      "kind": "button",
+      "text": "Develop on xx network",
+      "href": "/developers-mixnet/"
+    }
+  ]
+}

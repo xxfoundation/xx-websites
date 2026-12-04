@@ -51,5 +51,15 @@
     "find": "(https://www.google.com/url?q=http://www.adr.org&amp;sa=D&amp;ust=1556718306151000)[www.adr.org](https://www.google.com/url?q=http://www.adr.org&amp;sa=D&amp;ust=1556718306151000)",
     "replace": "(www.adr.org)",
     "why": "formatting repair: a pasted Markdown link wrapped in Google redirect URLs rendered as garbage; the address it names (www.adr.org) is kept, the tracking URLs go"
+  },
+  {
+    "path": "/",
+    "remove": "\"text\":\"Resources\"",
+    "why": "the old Resources section was a live list of recent posts (a WordPress widget); the blog is in the menu"
+  },
+  {
+    "path": "/",
+    "remove": "Nodes Worldwide: 367",
+    "why": "a counter widget showing a number frozen in June 2025; the live count is on the dashboard"
   }
 ]

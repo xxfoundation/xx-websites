@@ -19,4 +19,10 @@ const blog = defineCollection({
   }),
 });
 
-export const collections = { pages, blog };
+/** Pages with their own layout, built from their content blocks (SectionedPage). */
+const designed = defineCollection({
+  loader: glob({ pattern: '*.json', base: './src/content/designed' }),
+  schema: z.object({ title: z.string(), description: z.string(), seoTitle: z.string().optional(), path: z.string(), blocks: z.array(z.any()) }),
+});
+
+export const collections = { pages, blog, designed };

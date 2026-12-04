@@ -1,0 +1,57 @@
+---
+/**
+ * A designed page built from its content blocks: the opening heading and short intro become a light
+ * page top, each top-level heading starts a section (alternating backgrounds), and <Blocks> lays out
+ * the content inside (card grids, button rows, disclosures).
+ */
+import type { Block } from '../blocks.ts';
+import type { SiteConfig } from '../config.ts';
+import Blocks from '../components/Blocks.astro';
+import Button from '../components/Button.astro';
+import Hero from '../components/Hero.astro';
+import Section from '../components/Section.astro';
+import BaseLayout from './BaseLayout.astro';
+interface Props { site: SiteConfig; path: string; title: string; description: string; seoTitle?: string; blocks: Block[] }
+const { site, path, title, description, seoTitle, blocks } = Astro.props;
+const plain = (h: string) => h.replace(/<[^>]+>/g, ' ').replace(/&nbsp;/g, ' ').replace(/\s+/g, ' ').trim();
+
+let rest = [...blocks];
+let heroTitle = title;
+let subtitle: string | undefined;
+if (rest[0]?.kind === 'heading') { heroTitle = rest[0].text; rest = rest.slice(1); }
+const intro = rest[0];
+if (intro?.kind === 'text' && plain(intro.html).length <= 320 && !/<(a|ul|ol|table|iframe|div)\b/.test(intro.html)) { subtitle = plain(intro.html); rest = rest.slice(1); }
+const heroButtons: Extract<Block, { kind: 'button' }>[] = [];
+while (rest[0]?.kind === 'button') heroButtons.push(rest.shift() as Extract<Block, { kind: 'button' }>);
+
+const raw: { title?: string; blocks: Block[] }[] = [];
+for (const b of rest) {
+  if (b.kind === 'heading' && b.level <= 2) raw.push({ title: b.text, blocks: [] });
+  else {
+    if (!raw.length) raw.push({ blocks: [] });
+    raw.at(-1)!.blocks.push(b);
+  }
+}
+// A heading with nothing under it labelled the next section in the old layout ("Our Mission:"): it becomes that section's kicker.
+const sections: { title?: string; kicker?: string; blocks: Block[] }[] = [];
+let pendingKicker: string | undefined;
+for (const s of raw) {
+  if (!s.blocks.length && s.title && s !== raw.at(-1)) { pendingKicker = pendingKicker ? `${pendingKicker} ${s.title}` : s.title; continue; }
+  sections.push({ ...s, kicker: pendingKicker });
+  pendingKicker = undefined;
+}
+const firstText = blocks.find((b) => b.kind === 'text');
+const fallbackText = subtitle ?? (firstText?.kind === 'text' ? plain(firstText.html) : '');
+---
+<BaseLayout site={site} title={seoTitle ?? title} path={path} description={description} fallbackText={fallbackText}>
+  <div data-pagefind-body>
+    <Hero title={heroTitle} subtitle={subtitle}>
+      {heroButtons.map((b, i) => b.href && <Button href={b.href} variant={i === 0 ? 'primary' : 'secondary'}>{b.text}</Button>)}
+    </Hero>
+    {sections.map((s, i) => (
+      <Section title={s.title} kicker={s.kicker} tone={i % 2 === 1 ? 'muted' : 'white'}>
+        <Blocks blocks={s.blocks} />
+      </Section>
+    ))}
+  </div>
+</BaseLayout>

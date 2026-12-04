@@ -22,10 +22,6 @@
       "html": "<p>Be part of a community dedicated to private and secure communication for all. The xx movement is a diverse group of people from around the globe that care about protecting personal data from bad actors. Together, we can support a world where privacy is an inalienable right for everyone.</p>"
     },
     {
-      "kind": "video",
-      "youtubeId": "XHOmBV4js_E"
-    },
-    {
       "kind": "heading",
       "level": 2,
       "text": "Connect with xx"
@@ -39,42 +35,42 @@
       "title": "Discord",
       "html": "",
       "image": "/wp-content/uploads/2022/03/icon_discord.svg",
-      "href": null
+      "href": "https://discord.xx.network"
     },
     {
       "kind": "card",
       "title": "Twitter",
       "html": "",
       "image": "/wp-content/uploads/2022/03/icon_twitter.svg",
-      "href": null
+      "href": "https://twitter.com/xx_network"
     },
     {
       "kind": "card",
       "title": "Telegram",
       "html": "",
       "image": "/wp-content/uploads/2022/03/icon_telegram.svg",
-      "href": null
+      "href": "https://t.me/xxnetwork"
     },
     {
       "kind": "card",
       "title": "Technical Forum",
       "html": "",
       "image": "/wp-content/uploads/2022/03/icon_technical_forum.svg",
-      "href": null
+      "href": "https://forum.xx.network/"
     },
     {
       "kind": "card",
       "title": "YouTube",
       "html": "",
       "image": "/wp-content/uploads/2022/03/icon_youtube.svg",
-      "href": null
+      "href": "https://www.youtube.com/c/xxnetwork"
     },
     {
       "kind": "card",
       "title": "Contact",
       "html": "",
       "image": "/wp-content/uploads/2022/03/icon_contact.svg",
-      "href": null
+      "href": "/contact/"
     },
     {
       "kind": "heading",
@@ -121,10 +117,6 @@
       "kind": "button",
       "text": "Visit the xx Hub!",
       "href": "https://hub.xx.network/"
-    },
-    {
-      "kind": "video",
-      "youtubeId": "XHOmBV4js_E"
     },
     {
       "kind": "heading",

@@ -88,10 +88,6 @@
       "href": "/david-chaum/"
     },
     {
-      "kind": "video",
-      "youtubeId": "XHOmBV4js_E"
-    },
-    {
       "kind": "heading",
       "level": 2,
       "text": "As featured in:"
@@ -142,9 +138,10 @@
       "text": "Resources"
     },
     {
-      "kind": "heading",
-      "level": 2,
-      "text": "Nodes Worldwide: 344"
+      "kind": "card",
+      "title": "Nodes Worldwide: 344",
+      "html": "",
+      "href": "https://dashboard.xx.network"
     },
     {
       "kind": "heading",

@@ -69,5 +69,3 @@ Over the next five years, the essential elements were developed in stealth as xx
 <iframe src="https://www.youtube-nocookie.com/embed/eDF2N1eD0rg" title="YouTube video" loading="lazy" allowfullscreen></iframe>
 
 ### Our Quantum-Resistant Consensus Technology
-
-<iframe src="https://www.youtube-nocookie.com/embed/XHOmBV4js_E" title="YouTube video" loading="lazy" allowfullscreen></iframe>

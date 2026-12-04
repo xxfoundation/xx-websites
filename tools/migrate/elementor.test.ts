@@ -140,3 +140,45 @@ test('decorative layout images are recognised by name', () => {
 test('decorative images are not extracted', () => {
   expect(extractBlocks(widget('image', { image: { url: 'https://xx.network/wp-content/uploads/2021/10/side-image-05.png' } }), ctx)).toEqual([]);
 });
+
+test('a clickable column becomes one linked card', () => {
+  const column: ElementorNode[] = [{
+    id: 'c', elType: 'column', settings: { column_link: { url: 'https://discord.xx.network' } }, elements: [
+      ...widget('image', { image: { url: 'https://xx.network/wp-content/uploads/2021/10/discord-logo.png' } }),
+      ...widget('heading', { title: 'Discord' }),
+      ...widget('text-editor', { editor: '<p>Chat with us.</p>' }),
+    ],
+  }];
+  expect(extractBlocks(column, ctx)).toEqual([
+    { kind: 'card', title: 'Discord', html: '<p>Chat with us.</p>', image: '/wp-content/uploads/2021/10/discord-logo.png', href: 'https://discord.xx.network' },
+  ]);
+});
+
+test('a clickable column in rendered HTML becomes one linked card', () => {
+  const html = '<div data-elementor-type="wp-page"><div class="elementor-column" data-column-clickable="https://xx.network/wp-content/uploads/2021/10/xx-whitepaper-v2.0.pdf"><div class="elementor-widget-text-editor" data-column-clickable="x"><p>WHITEPAPER</p></div><div class="elementor-widget-text-editor"><p>Network</p></div></div></div>';
+  expect(blocksFromRenderedHtml(html, 'xxn')).toEqual([
+    { kind: 'card', title: 'WHITEPAPER', html: '<p>Network</p>', href: '/wp-content/uploads/2021/10/xx-whitepaper-v2.0.pdf' },
+  ]);
+});
+
+test("Elementor's placeholder video is not content", () => {
+  expect(extractBlocks(widget('video', { youtube_url: 'https://www.youtube.com/watch?v=XHOmBV4js_E' }), ctx)).toEqual([]);
+});
+
+test('a clickable column holding a whole section (several images) is not squeezed into a card', () => {
+  const column: ElementorNode[] = [{
+    id: 'c', elType: 'column', settings: { column_link: { url: 'https://carbon.website' } }, elements: [
+      ...widget('heading', { title: 'Partners' }),
+      ...widget('image', { image: { url: 'https://xx.network/wp-content/uploads/a-logo.png' } }),
+      ...widget('image', { image: { url: 'https://xx.network/wp-content/uploads/b-logo.png' } }),
+    ],
+  }];
+  expect(extractBlocks(column, ctx).map((b) => b.kind)).toEqual(['heading', 'image', 'image']);
+});
+
+test("a clickable column around a single unlinked card gives the card the column's link", () => {
+  const column: ElementorNode[] = [{
+    id: 'c', elType: 'column', settings: { column_link: { url: 'https://discord.xx.network' } }, elements: widget('icon-box', { title_text: 'Discord', description_text: '' }),
+  }];
+  expect(extractBlocks(column, ctx)).toEqual([{ kind: 'card', title: 'Discord', html: '', href: 'https://discord.xx.network' }]);
+});

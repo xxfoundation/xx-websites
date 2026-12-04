@@ -171,44 +171,34 @@
       "html": "<p>Designed by leading experts in cryptography, blockchain technology, and privacy. Read more in our whitepapers.</p>"
     },
     {
-      "kind": "text",
-      "html": "<p>WHITEPAPER</p>"
+      "kind": "card",
+      "title": "WHITEPAPER",
+      "html": "<p>Network</p>",
+      "href": "/wp-content/uploads/2021/10/xx-whitepaper-v2.0.pdf"
     },
     {
-      "kind": "text",
-      "html": "<p>Network</p>"
+      "kind": "card",
+      "title": "WHITEPAPER",
+      "html": "<p>Consensus</p>",
+      "href": "/wp-content/uploads/2022/03/xxBFT-March-2022.pdf"
     },
     {
-      "kind": "text",
-      "html": "<p>WHITEPAPER</p>"
+      "kind": "card",
+      "title": "WHITEPAPER",
+      "html": "<p>cMix</p>",
+      "href": "/wp-content/uploads/2021/10/xxcMixwhitepaper.pdf"
     },
     {
-      "kind": "text",
-      "html": "<p>Consensus</p>"
+      "kind": "card",
+      "title": "WHITEPAPER",
+      "html": "<p>Economics</p>",
+      "href": "/wp-content/uploads/2021/12/xx-economics-v1.2.pdf"
     },
     {
-      "kind": "text",
-      "html": "<p>WHITEPAPER</p>"
-    },
-    {
-      "kind": "text",
-      "html": "<p>cMix</p>"
-    },
-    {
-      "kind": "text",
-      "html": "<p>WHITEPAPER</p>"
-    },
-    {
-      "kind": "text",
-      "html": "<p>Economics</p>"
-    },
-    {
-      "kind": "text",
-      "html": "<p>WHITEPAPER</p>"
-    },
-    {
-      "kind": "text",
-      "html": "<p>xxMPC</p>"
+      "kind": "card",
+      "title": "WHITEPAPER",
+      "html": "<p>xxMPC</p>",
+      "href": "/wp-content/uploads/2021/12/xxMPC.pdf"
     },
     {
       "kind": "card",

@@ -1,0 +1,80 @@
+{
+  "title": "Mission",
+  "description": "",
+  "path": "/mission/",
+  "blocks": [
+    {
+      "kind": "heading",
+      "level": 1,
+      "text": "We are building a world where your life belongs to you."
+    },
+    {
+      "kind": "image",
+      "src": "/wp-content/uploads/2024/10/Logo_xx-network_white_no_white_space.png",
+      "alt": ""
+    },
+    {
+      "kind": "text",
+      "html": "<p><strong>Communication is the foundation of the Internet.</strong></p><p><strong> Social media, news, shopping, and educational platforms are all underpinned by the ability to communicate across the world.</strong></p><p><strong>We form relationships, we learn, we grow – and up until now, we’ve done it by selling our identities to the most powerful companies in the world.</strong></p>"
+    },
+    {
+      "kind": "video",
+      "youtubeId": "VOsa5kTtcIo"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Welcome to the xx network"
+    },
+    {
+      "kind": "text",
+      "html": "<p><span>xx revolutionizes the platforms that make the Internet so ubiquitous in our daily lives.</span></p><p><span>xx network provides the most private communications infrastructure in the world. It isn’t owned by a corporation, individual, or government.</span></p>"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Our Mission:"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "We’re on a mission to make your life genuinely yours, sovereign and protected."
+    },
+    {
+      "kind": "video",
+      "youtubeId": "VOsa5kTtcIo"
+    },
+    {
+      "kind": "heading",
+      "level": 3,
+      "text": "The Reality"
+    },
+    {
+      "kind": "text",
+      "html": "<p>In our world today, even your most personal data isn’t truly controlled by you. That goes for everything from communicating online to how you spend your money. Your information doesn’t belong to you, and more than that: it’s for sale.</p>"
+    },
+    {
+      "kind": "heading",
+      "level": 3,
+      "text": "The Change"
+    },
+    {
+      "kind": "text",
+      "html": "<p>xx Network offers a tracking-free, spying-free, and advertiser-free platform. Now, no matter where you are in the world, you can communicate and transact securely and with full control of who has access to your data – resting easy that your digital footprint is safe from advertisers and bad actors.</p>"
+    },
+    {
+      "kind": "heading",
+      "level": 4,
+      "text": "Creation of the xx network"
+    },
+    {
+      "kind": "text",
+      "html": "<p>Since the early days of Bitcoin, many projects have attempted to develop decentralized platforms capable of providing global-scale payments systems. However, these networks are burdened by hefty fees, slow payment confirmation times, high energy consumption, and outdated cryptography. This has slowed user adoption and prevented decentralized networks from achieving global scale.</p><p>Building on our founders' involvement in several successful and cutting-edge crypto projects, in 2016 we began designing a new protocol that would maintain the technology’s critical elements of decentralization and speed with even better user privacy and protection from hackers and data miners.</p><p>Over the next five years, the essential elements were developed in stealth. In November of 2021, xx Mainnet launched merging these innovations to form the xx network.</p>"
+    },
+    {
+      "kind": "button",
+      "text": "Join xx network",
+      "href": "/welcome/"
+    }
+  ]
+}
