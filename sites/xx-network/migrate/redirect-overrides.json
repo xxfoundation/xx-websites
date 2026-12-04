@@ -1,0 +1,19 @@
+[
+  { "from": "/team/", "to": "https://xxfoundation.org/directory/", "why": "team pages used to land on the /check-back/ placeholder; the team directory lives on xxfoundation.org" },
+  { "from": "/founders/", "to": "https://xxfoundation.org/directory/" },
+  { "from": "/founder/", "to": "https://xxfoundation.org/directory/" },
+  { "from": "/david-chaum/", "to": "https://xxfoundation.org/directory/" },
+  { "from": "/david-chaum-new/", "to": "https://xxfoundation.org/directory/" },
+  { "from": "/rick-carback/", "to": "https://xxfoundation.org/directory/" },
+  { "from": "/rick-carback-new/", "to": "https://xxfoundation.org/directory/" },
+  { "from": "/william-carter/", "to": "https://xxfoundation.org/directory/" },
+  { "from": "/james-dolbear/", "to": "https://xxfoundation.org/directory/" },
+  { "from": "/ben-wenger/", "to": "https://xxfoundation.org/directory/" },
+  { "from": "/latest/", "to": "/blog/", "why": "the old news page; the blog is its successor" },
+  { "from": "/in-the-news/", "to": "/blog/" },
+  { "from": "/overview/", "to": "https://xxfoundation.org/overview/" },
+  { "from": "/messenger/", "to": "https://xxfoundation.org/messenger/", "why": "elixxir.io now just forwards to the xx.network home page; revisit after the page list decides xx Messenger" },
+  { "from": "/messenger/tech-specs/", "to": "https://xxfoundation.org/messenger/tech-specs/" },
+  { "from": "/privategrity-corporation-privacy-policy/", "to": "https://xxfoundation.org/privategrity-corporation-privacy-policy/" },
+  { "from": "/privategrity-corporation-terms-of-use/", "to": "https://xxfoundation.org/privategrity-corporation-terms-of-use/" }
+]

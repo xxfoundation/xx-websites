@@ -1,0 +1,60 @@
+import { buildRedirects, languageForwards } from './redirects.ts';
+
+const r = (from: string, to: string) => ({ url: from, action_data: to, status: 'enabled', regex: '0', last_count: '10', last_access: '2025-06-01 00:00:00' });
+
+test('chains collapse and overrides win', () => {
+  expect(buildRedirects([r('/in-the-news/', '/latest/'), r('/latest/', '/check-back/')], [{ from: '/latest/', to: '/blog/' }], new Set(['/blog/']), 'xxn')).toEqual([
+    { from: '/in-the-news/', to: '/blog/' },
+    { from: '/latest/', to: '/blog/' },
+  ]);
+});
+
+test('rules to dangerous or dead destinations are dropped', () => {
+  expect(buildRedirects([r('/betanetportal/', 'https://sale.xx-coin.io/')], [], new Set(), 'xxn')).toEqual([]);
+});
+
+test('rules whose source is now a real page are dropped', () => {
+  expect(buildRedirects([r('/nodes/', '/x/')], [], new Set(['/nodes/']), 'xxn')).toEqual([]);
+});
+
+test('regex rules, unused rules and rules not used in 2025 are not carried', () => {
+  expect(buildRedirects([{ ...r('^/archive/(.+)$', '/blog/$1'), regex: '1' }], [], new Set(), 'xxn')).toEqual([]);
+  expect(buildRedirects([{ ...r('/old/', '/'), last_count: '0' }], [], new Set(), 'xxn')).toEqual([]);
+  expect(buildRedirects([{ ...r('/old/', '/'), last_access: '2024-12-31 23:59:59' }], [], new Set(), 'xxn')).toEqual([]);
+  expect(buildRedirects([{ ...r('/old/', '/'), status: 'disabled' }], [], new Set(), 'xxn')).toEqual([]);
+});
+
+test('sources and targets are normalized; file-like sources keep their form', () => {
+  const targets = new Set(['/', '/xx-network-sells-9-point-7-million-in-xx-coins/', '/wp-content/uploads/2021/10/xx-whitepaper-v2.0.pdf']);
+  expect(buildRedirects([r('/coin', '/'), r('/initial-sale/', 'xx-network-sells-9-point-7-million-in-xx-coins'), r('/xx-whitepaper-v1.3.pdf', '/wp-content/uploads/2021/10/xx-whitepaper-v2.0.pdf')], [], targets, 'xxn')).toEqual([
+    { from: '/coin/', to: '/' },
+    { from: '/initial-sale/', to: '/xx-network-sells-9-point-7-million-in-xx-coins/' },
+    { from: '/xx-whitepaper-v1.3.pdf', to: '/wp-content/uploads/2021/10/xx-whitepaper-v2.0.pdf' },
+  ]);
+});
+
+test('stage 1 forwards every language prefix to the English page', () => {
+  expect(languageForwards(['/', '/nodes/'])).toContainEqual({ from: '/de/nodes/', to: '/nodes/', note: 'stage1-lang' });
+  expect(languageForwards(['/'])).toHaveLength(9);
+});
+
+test('redirects that land on nothing are dropped', () => {
+  expect(buildRedirects([r('/archive/old-post/', '/blog/old-post/')], [], new Set(['/']), 'xxn')).toEqual([]);
+});
+
+test('chains resolve through enabled rules even when those were not used in 2025', () => {
+  const rules = [r('/xx-consensus/', '/blockchain/'), { ...r('/blockchain/', '/quantum-resistant-decentralized-blockchain/'), last_access: '2023-01-01 00:00:00' }];
+  expect(buildRedirects(rules, [], new Set(['/quantum-resistant-decentralized-blockchain/']), 'xxn')).toEqual([
+    { from: '/xx-consensus/', to: '/quantum-resistant-decentralized-blockchain/' },
+  ]);
+});
+
+test('a language version of a current page is a valid target', () => {
+  expect(buildRedirects([r('/de/coin/', '/de/')], [], new Set(['/']), 'xxn')).toEqual([{ from: '/de/coin/', to: '/de/' }]);
+});
+
+test('external targets are kept', () => {
+  expect(buildRedirects([r('/cryptowaley24', 'https://forum.xx.network/c/grants/30')], [], new Set(), 'xxn')).toEqual([
+    { from: '/cryptowaley24/', to: 'https://forum.xx.network/c/grants/30' },
+  ]);
+});

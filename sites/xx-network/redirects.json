@@ -1,0 +1,258 @@
+[
+  {
+    "from": "/founder/",
+    "to": "https://xxfoundation.org/directory/"
+  },
+  {
+    "from": "/learn/",
+    "to": "/blog/"
+  },
+  {
+    "from": "/nodes/build/",
+    "to": "/nodes/"
+  },
+  {
+    "from": "/nodes/commit/",
+    "to": "/nodes/"
+  },
+  {
+    "from": "/nodes/community-selection/",
+    "to": "/nodes/"
+  },
+  {
+    "from": "/nodes/run/",
+    "to": "/nodes/"
+  },
+  {
+    "from": "/protonet-tarballs/",
+    "to": "/nodes/"
+  },
+  {
+    "from": "/software-faq/",
+    "to": "/faq/"
+  },
+  {
+    "from": "/xx-whitepaper/",
+    "to": "/wp-content/uploads/2021/10/xx-whitepaper-v2.0.pdf"
+  },
+  {
+    "from": "/xxdk/",
+    "to": "/developers/"
+  },
+  {
+    "from": "/in-the-news/",
+    "to": "/blog/"
+  },
+  {
+    "from": "/mainnet-tarballs/",
+    "to": "/nodes/"
+  },
+  {
+    "from": "/archive/mainnet-commit-wallet/",
+    "to": "/mainnet-commit-wallet/"
+  },
+  {
+    "from": "/david-chaum-new/",
+    "to": "https://xxfoundation.org/directory/"
+  },
+  {
+    "from": "/rick-carback-new/",
+    "to": "https://xxfoundation.org/directory/"
+  },
+  {
+    "from": "/xxcMixwhitepaper.pdf/",
+    "to": "/wp-content/uploads/2021/10/xxcMixwhitepaper.pdf"
+  },
+  {
+    "from": "/whitepaper/",
+    "to": "/wp-content/uploads/2021/10/xx-whitepaper-v2.0.pdf"
+  },
+  {
+    "from": "/xx-consensus-whitepaper.pdf",
+    "to": "/wp-content/uploads/2022/03/xxBFT-March-2022.pdf"
+  },
+  {
+    "from": "/xx-economics-v1.2.pdf",
+    "to": "/wp-content/uploads/2021/12/xx-economics-v1.2.pdf"
+  },
+  {
+    "from": "/praxxis-technical-paper-v1.pdf",
+    "to": "/wp-content/uploads/2021/10/xx-consensus-whitepaper.pdf"
+  },
+  {
+    "from": "/xx-whitepaper-v1.3.pdf",
+    "to": "/wp-content/uploads/2021/10/xx-whitepaper-v2.0.pdf"
+  },
+  {
+    "from": "/coin/",
+    "to": "/"
+  },
+  {
+    "from": "/de/coin/",
+    "to": "/de/"
+  },
+  {
+    "from": "/es/coin/",
+    "to": "/es/"
+  },
+  {
+    "from": "/ja/coin/",
+    "to": "/ja/"
+  },
+  {
+    "from": "/ru/coin/",
+    "to": "/ru/"
+  },
+  {
+    "from": "/pt/coin/",
+    "to": "/pt/"
+  },
+  {
+    "from": "/zh/coin/",
+    "to": "/zh/"
+  },
+  {
+    "from": "/ko/coin/",
+    "to": "/ko/"
+  },
+  {
+    "from": "/uk/coin/",
+    "to": "/uk/"
+  },
+  {
+    "from": "/tr/coin/",
+    "to": "/tr/"
+  },
+  {
+    "from": "/team/",
+    "to": "https://xxfoundation.org/directory/"
+  },
+  {
+    "from": "/founders/",
+    "to": "https://xxfoundation.org/directory/"
+  },
+  {
+    "from": "/david-chaum/",
+    "to": "https://xxfoundation.org/directory/"
+  },
+  {
+    "from": "/rick-carback/",
+    "to": "https://xxfoundation.org/directory/"
+  },
+  {
+    "from": "/william-carter/",
+    "to": "https://xxfoundation.org/directory/"
+  },
+  {
+    "from": "/james-dolbear/",
+    "to": "https://xxfoundation.org/directory/"
+  },
+  {
+    "from": "/ben-wenger/",
+    "to": "https://xxfoundation.org/directory/"
+  },
+  {
+    "from": "/latest/",
+    "to": "/blog/"
+  },
+  {
+    "from": "/overview/",
+    "to": "https://xxfoundation.org/overview/"
+  },
+  {
+    "from": "/messenger/",
+    "to": "https://xxfoundation.org/messenger/"
+  },
+  {
+    "from": "/messenger/tech-specs/",
+    "to": "https://xxfoundation.org/messenger/tech-specs/"
+  },
+  {
+    "from": "/privategrity-corporation-privacy-policy/",
+    "to": "https://xxfoundation.org/privategrity-corporation-privacy-policy/"
+  },
+  {
+    "from": "/privategrity-corporation-terms-of-use/",
+    "to": "https://xxfoundation.org/privategrity-corporation-terms-of-use/"
+  },
+  {
+    "from": "/resources/",
+    "to": "/blog/"
+  },
+  {
+    "from": "/de/resources/",
+    "to": "/de/blog/"
+  },
+  {
+    "from": "/es/resources/",
+    "to": "/es/blog/"
+  },
+  {
+    "from": "/ja/resources/",
+    "to": "/ja/blog/"
+  },
+  {
+    "from": "/ru/resources/",
+    "to": "/ru/blog/"
+  },
+  {
+    "from": "/pt/resources/",
+    "to": "/pt/blog/"
+  },
+  {
+    "from": "/zh/resources/",
+    "to": "/zh/blog/"
+  },
+  {
+    "from": "/ko/resources/",
+    "to": "/ko/blog/"
+  },
+  {
+    "from": "/uk/resources/",
+    "to": "/uk/blog/"
+  },
+  {
+    "from": "/tr/resources/",
+    "to": "/tr/blog/"
+  },
+  {
+    "from": "/de/developers/",
+    "to": "/de/developers-mixnet/"
+  },
+  {
+    "from": "/es/developers/",
+    "to": "/es/developers-mixnet/"
+  },
+  {
+    "from": "/ja/developers/",
+    "to": "/ja/developers-mixnet/"
+  },
+  {
+    "from": "/ru/developers/",
+    "to": "/ru/developers-mixnet/"
+  },
+  {
+    "from": "/pt/developers/",
+    "to": "/pt/developers-mixnet/"
+  },
+  {
+    "from": "/zh/developers/",
+    "to": "/zh/developers-mixnet/"
+  },
+  {
+    "from": "/ko/developers/",
+    "to": "/ko/developers-mixnet/"
+  },
+  {
+    "from": "/uk/developers/",
+    "to": "/uk/developers-mixnet/"
+  },
+  {
+    "from": "/tr/developers/",
+    "to": "/tr/developers-mixnet/"
+  },
+  {
+    "from": "/cryptowaley24/",
+    "to": "https://forum.xx.network/c/grants/30"
+  }
+]

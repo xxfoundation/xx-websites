@@ -1,0 +1,1712 @@
+[
+  {
+    "from": "/de/",
+    "to": "/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/es/",
+    "to": "/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ja/",
+    "to": "/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ko/",
+    "to": "/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/pt/",
+    "to": "/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ru/",
+    "to": "/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/tr/",
+    "to": "/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/uk/",
+    "to": "/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/zh/",
+    "to": "/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/de/2022-xx-grants-program/",
+    "to": "/2022-xx-grants-program/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/es/2022-xx-grants-program/",
+    "to": "/2022-xx-grants-program/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ja/2022-xx-grants-program/",
+    "to": "/2022-xx-grants-program/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ko/2022-xx-grants-program/",
+    "to": "/2022-xx-grants-program/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/pt/2022-xx-grants-program/",
+    "to": "/2022-xx-grants-program/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ru/2022-xx-grants-program/",
+    "to": "/2022-xx-grants-program/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/tr/2022-xx-grants-program/",
+    "to": "/2022-xx-grants-program/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/uk/2022-xx-grants-program/",
+    "to": "/2022-xx-grants-program/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/zh/2022-xx-grants-program/",
+    "to": "/2022-xx-grants-program/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/de/2024-privacy-grants-applications-are-live/",
+    "to": "/2024-privacy-grants-applications-are-live/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/es/2024-privacy-grants-applications-are-live/",
+    "to": "/2024-privacy-grants-applications-are-live/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ja/2024-privacy-grants-applications-are-live/",
+    "to": "/2024-privacy-grants-applications-are-live/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ko/2024-privacy-grants-applications-are-live/",
+    "to": "/2024-privacy-grants-applications-are-live/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/pt/2024-privacy-grants-applications-are-live/",
+    "to": "/2024-privacy-grants-applications-are-live/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ru/2024-privacy-grants-applications-are-live/",
+    "to": "/2024-privacy-grants-applications-are-live/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/tr/2024-privacy-grants-applications-are-live/",
+    "to": "/2024-privacy-grants-applications-are-live/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/uk/2024-privacy-grants-applications-are-live/",
+    "to": "/2024-privacy-grants-applications-are-live/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/zh/2024-privacy-grants-applications-are-live/",
+    "to": "/2024-privacy-grants-applications-are-live/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/de/ben-wenger/",
+    "to": "/ben-wenger/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/es/ben-wenger/",
+    "to": "/ben-wenger/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ja/ben-wenger/",
+    "to": "/ben-wenger/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ko/ben-wenger/",
+    "to": "/ben-wenger/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/pt/ben-wenger/",
+    "to": "/ben-wenger/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ru/ben-wenger/",
+    "to": "/ben-wenger/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/tr/ben-wenger/",
+    "to": "/ben-wenger/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/uk/ben-wenger/",
+    "to": "/ben-wenger/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/zh/ben-wenger/",
+    "to": "/ben-wenger/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/de/blog/",
+    "to": "/blog/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/es/blog/",
+    "to": "/blog/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ja/blog/",
+    "to": "/blog/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ko/blog/",
+    "to": "/blog/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/pt/blog/",
+    "to": "/blog/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ru/blog/",
+    "to": "/blog/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/tr/blog/",
+    "to": "/blog/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/uk/blog/",
+    "to": "/blog/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/zh/blog/",
+    "to": "/blog/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/de/contact/",
+    "to": "/contact/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/es/contact/",
+    "to": "/contact/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ja/contact/",
+    "to": "/contact/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ko/contact/",
+    "to": "/contact/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/pt/contact/",
+    "to": "/contact/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ru/contact/",
+    "to": "/contact/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/tr/contact/",
+    "to": "/contact/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/uk/contact/",
+    "to": "/contact/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/zh/contact/",
+    "to": "/contact/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/de/directory/",
+    "to": "/directory/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/es/directory/",
+    "to": "/directory/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ja/directory/",
+    "to": "/directory/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ko/directory/",
+    "to": "/directory/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/pt/directory/",
+    "to": "/directory/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ru/directory/",
+    "to": "/directory/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/tr/directory/",
+    "to": "/directory/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/uk/directory/",
+    "to": "/directory/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/zh/directory/",
+    "to": "/directory/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/de/entity/",
+    "to": "/entity/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/es/entity/",
+    "to": "/entity/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ja/entity/",
+    "to": "/entity/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ko/entity/",
+    "to": "/entity/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/pt/entity/",
+    "to": "/entity/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ru/entity/",
+    "to": "/entity/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/tr/entity/",
+    "to": "/entity/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/uk/entity/",
+    "to": "/entity/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/zh/entity/",
+    "to": "/entity/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/de/example-project-xxtweet-relay/",
+    "to": "/example-project-xxtweet-relay/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/es/example-project-xxtweet-relay/",
+    "to": "/example-project-xxtweet-relay/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ja/example-project-xxtweet-relay/",
+    "to": "/example-project-xxtweet-relay/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ko/example-project-xxtweet-relay/",
+    "to": "/example-project-xxtweet-relay/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/pt/example-project-xxtweet-relay/",
+    "to": "/example-project-xxtweet-relay/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ru/example-project-xxtweet-relay/",
+    "to": "/example-project-xxtweet-relay/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/tr/example-project-xxtweet-relay/",
+    "to": "/example-project-xxtweet-relay/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/uk/example-project-xxtweet-relay/",
+    "to": "/example-project-xxtweet-relay/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/zh/example-project-xxtweet-relay/",
+    "to": "/example-project-xxtweet-relay/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/de/foundation-homepage-2/",
+    "to": "/foundation-homepage-2/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/es/foundation-homepage-2/",
+    "to": "/foundation-homepage-2/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ja/foundation-homepage-2/",
+    "to": "/foundation-homepage-2/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ko/foundation-homepage-2/",
+    "to": "/foundation-homepage-2/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/pt/foundation-homepage-2/",
+    "to": "/foundation-homepage-2/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ru/foundation-homepage-2/",
+    "to": "/foundation-homepage-2/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/tr/foundation-homepage-2/",
+    "to": "/foundation-homepage-2/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/uk/foundation-homepage-2/",
+    "to": "/foundation-homepage-2/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/zh/foundation-homepage-2/",
+    "to": "/foundation-homepage-2/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/de/hubspot/",
+    "to": "/hubspot/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/es/hubspot/",
+    "to": "/hubspot/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ja/hubspot/",
+    "to": "/hubspot/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ko/hubspot/",
+    "to": "/hubspot/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/pt/hubspot/",
+    "to": "/hubspot/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ru/hubspot/",
+    "to": "/hubspot/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/tr/hubspot/",
+    "to": "/hubspot/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/uk/hubspot/",
+    "to": "/hubspot/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/zh/hubspot/",
+    "to": "/hubspot/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/de/james-dolbear/",
+    "to": "/james-dolbear/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/es/james-dolbear/",
+    "to": "/james-dolbear/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ja/james-dolbear/",
+    "to": "/james-dolbear/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ko/james-dolbear/",
+    "to": "/james-dolbear/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/pt/james-dolbear/",
+    "to": "/james-dolbear/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ru/james-dolbear/",
+    "to": "/james-dolbear/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/tr/james-dolbear/",
+    "to": "/james-dolbear/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/uk/james-dolbear/",
+    "to": "/james-dolbear/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/zh/james-dolbear/",
+    "to": "/james-dolbear/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/de/latest/",
+    "to": "/latest/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/es/latest/",
+    "to": "/latest/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ja/latest/",
+    "to": "/latest/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ko/latest/",
+    "to": "/latest/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/pt/latest/",
+    "to": "/latest/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ru/latest/",
+    "to": "/latest/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/tr/latest/",
+    "to": "/latest/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/uk/latest/",
+    "to": "/latest/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/zh/latest/",
+    "to": "/latest/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/de/mainnet-commit-wallet/",
+    "to": "/mainnet-commit-wallet/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/es/mainnet-commit-wallet/",
+    "to": "/mainnet-commit-wallet/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ja/mainnet-commit-wallet/",
+    "to": "/mainnet-commit-wallet/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ko/mainnet-commit-wallet/",
+    "to": "/mainnet-commit-wallet/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/pt/mainnet-commit-wallet/",
+    "to": "/mainnet-commit-wallet/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ru/mainnet-commit-wallet/",
+    "to": "/mainnet-commit-wallet/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/tr/mainnet-commit-wallet/",
+    "to": "/mainnet-commit-wallet/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/uk/mainnet-commit-wallet/",
+    "to": "/mainnet-commit-wallet/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/zh/mainnet-commit-wallet/",
+    "to": "/mainnet-commit-wallet/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/de/mainnet-transition-program-configuration-and-commitment-applet-instructions/",
+    "to": "/mainnet-transition-program-configuration-and-commitment-applet-instructions/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/es/mainnet-transition-program-configuration-and-commitment-applet-instructions/",
+    "to": "/mainnet-transition-program-configuration-and-commitment-applet-instructions/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ja/mainnet-transition-program-configuration-and-commitment-applet-instructions/",
+    "to": "/mainnet-transition-program-configuration-and-commitment-applet-instructions/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ko/mainnet-transition-program-configuration-and-commitment-applet-instructions/",
+    "to": "/mainnet-transition-program-configuration-and-commitment-applet-instructions/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/pt/mainnet-transition-program-configuration-and-commitment-applet-instructions/",
+    "to": "/mainnet-transition-program-configuration-and-commitment-applet-instructions/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ru/mainnet-transition-program-configuration-and-commitment-applet-instructions/",
+    "to": "/mainnet-transition-program-configuration-and-commitment-applet-instructions/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/tr/mainnet-transition-program-configuration-and-commitment-applet-instructions/",
+    "to": "/mainnet-transition-program-configuration-and-commitment-applet-instructions/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/uk/mainnet-transition-program-configuration-and-commitment-applet-instructions/",
+    "to": "/mainnet-transition-program-configuration-and-commitment-applet-instructions/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/zh/mainnet-transition-program-configuration-and-commitment-applet-instructions/",
+    "to": "/mainnet-transition-program-configuration-and-commitment-applet-instructions/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/de/messenger/",
+    "to": "/messenger/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/es/messenger/",
+    "to": "/messenger/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ja/messenger/",
+    "to": "/messenger/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ko/messenger/",
+    "to": "/messenger/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/pt/messenger/",
+    "to": "/messenger/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ru/messenger/",
+    "to": "/messenger/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/tr/messenger/",
+    "to": "/messenger/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/uk/messenger/",
+    "to": "/messenger/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/zh/messenger/",
+    "to": "/messenger/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/de/messenger/tech-specs/",
+    "to": "/messenger/tech-specs/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/es/messenger/tech-specs/",
+    "to": "/messenger/tech-specs/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ja/messenger/tech-specs/",
+    "to": "/messenger/tech-specs/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ko/messenger/tech-specs/",
+    "to": "/messenger/tech-specs/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/pt/messenger/tech-specs/",
+    "to": "/messenger/tech-specs/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ru/messenger/tech-specs/",
+    "to": "/messenger/tech-specs/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/tr/messenger/tech-specs/",
+    "to": "/messenger/tech-specs/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/uk/messenger/tech-specs/",
+    "to": "/messenger/tech-specs/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/zh/messenger/tech-specs/",
+    "to": "/messenger/tech-specs/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/de/mission/",
+    "to": "/mission/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/es/mission/",
+    "to": "/mission/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ja/mission/",
+    "to": "/mission/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ko/mission/",
+    "to": "/mission/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/pt/mission/",
+    "to": "/mission/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ru/mission/",
+    "to": "/mission/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/tr/mission/",
+    "to": "/mission/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/uk/mission/",
+    "to": "/mission/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/zh/mission/",
+    "to": "/mission/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/de/new-xx-explorer-released/",
+    "to": "/new-xx-explorer-released/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/es/new-xx-explorer-released/",
+    "to": "/new-xx-explorer-released/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ja/new-xx-explorer-released/",
+    "to": "/new-xx-explorer-released/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ko/new-xx-explorer-released/",
+    "to": "/new-xx-explorer-released/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/pt/new-xx-explorer-released/",
+    "to": "/new-xx-explorer-released/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ru/new-xx-explorer-released/",
+    "to": "/new-xx-explorer-released/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/tr/new-xx-explorer-released/",
+    "to": "/new-xx-explorer-released/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/uk/new-xx-explorer-released/",
+    "to": "/new-xx-explorer-released/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/zh/new-xx-explorer-released/",
+    "to": "/new-xx-explorer-released/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/de/nodes-developers/",
+    "to": "/nodes-developers/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/es/nodes-developers/",
+    "to": "/nodes-developers/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ja/nodes-developers/",
+    "to": "/nodes-developers/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ko/nodes-developers/",
+    "to": "/nodes-developers/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/pt/nodes-developers/",
+    "to": "/nodes-developers/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ru/nodes-developers/",
+    "to": "/nodes-developers/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/tr/nodes-developers/",
+    "to": "/nodes-developers/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/uk/nodes-developers/",
+    "to": "/nodes-developers/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/zh/nodes-developers/",
+    "to": "/nodes-developers/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/de/nodes/",
+    "to": "/nodes/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/es/nodes/",
+    "to": "/nodes/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ja/nodes/",
+    "to": "/nodes/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ko/nodes/",
+    "to": "/nodes/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/pt/nodes/",
+    "to": "/nodes/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ru/nodes/",
+    "to": "/nodes/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/tr/nodes/",
+    "to": "/nodes/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/uk/nodes/",
+    "to": "/nodes/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/zh/nodes/",
+    "to": "/nodes/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/de/november-betanet-compensation-applet-instructions/",
+    "to": "/november-betanet-compensation-applet-instructions/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/es/november-betanet-compensation-applet-instructions/",
+    "to": "/november-betanet-compensation-applet-instructions/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ja/november-betanet-compensation-applet-instructions/",
+    "to": "/november-betanet-compensation-applet-instructions/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ko/november-betanet-compensation-applet-instructions/",
+    "to": "/november-betanet-compensation-applet-instructions/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/pt/november-betanet-compensation-applet-instructions/",
+    "to": "/november-betanet-compensation-applet-instructions/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ru/november-betanet-compensation-applet-instructions/",
+    "to": "/november-betanet-compensation-applet-instructions/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/tr/november-betanet-compensation-applet-instructions/",
+    "to": "/november-betanet-compensation-applet-instructions/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/uk/november-betanet-compensation-applet-instructions/",
+    "to": "/november-betanet-compensation-applet-instructions/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/zh/november-betanet-compensation-applet-instructions/",
+    "to": "/november-betanet-compensation-applet-instructions/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/de/overview/",
+    "to": "/overview/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/es/overview/",
+    "to": "/overview/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ja/overview/",
+    "to": "/overview/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ko/overview/",
+    "to": "/overview/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/pt/overview/",
+    "to": "/overview/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ru/overview/",
+    "to": "/overview/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/tr/overview/",
+    "to": "/overview/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/uk/overview/",
+    "to": "/overview/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/zh/overview/",
+    "to": "/overview/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/de/post-test-1-0/",
+    "to": "/post-test-1-0/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/es/post-test-1-0/",
+    "to": "/post-test-1-0/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ja/post-test-1-0/",
+    "to": "/post-test-1-0/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ko/post-test-1-0/",
+    "to": "/post-test-1-0/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/pt/post-test-1-0/",
+    "to": "/post-test-1-0/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ru/post-test-1-0/",
+    "to": "/post-test-1-0/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/tr/post-test-1-0/",
+    "to": "/post-test-1-0/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/uk/post-test-1-0/",
+    "to": "/post-test-1-0/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/zh/post-test-1-0/",
+    "to": "/post-test-1-0/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/de/privacy-policy/",
+    "to": "/privacy-policy/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/es/privacy-policy/",
+    "to": "/privacy-policy/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ja/privacy-policy/",
+    "to": "/privacy-policy/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ko/privacy-policy/",
+    "to": "/privacy-policy/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/pt/privacy-policy/",
+    "to": "/privacy-policy/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ru/privacy-policy/",
+    "to": "/privacy-policy/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/tr/privacy-policy/",
+    "to": "/privacy-policy/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/uk/privacy-policy/",
+    "to": "/privacy-policy/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/zh/privacy-policy/",
+    "to": "/privacy-policy/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/de/privategrity-corporation-privacy-policy/",
+    "to": "/privategrity-corporation-privacy-policy/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/es/privategrity-corporation-privacy-policy/",
+    "to": "/privategrity-corporation-privacy-policy/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ja/privategrity-corporation-privacy-policy/",
+    "to": "/privategrity-corporation-privacy-policy/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ko/privategrity-corporation-privacy-policy/",
+    "to": "/privategrity-corporation-privacy-policy/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/pt/privategrity-corporation-privacy-policy/",
+    "to": "/privategrity-corporation-privacy-policy/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ru/privategrity-corporation-privacy-policy/",
+    "to": "/privategrity-corporation-privacy-policy/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/tr/privategrity-corporation-privacy-policy/",
+    "to": "/privategrity-corporation-privacy-policy/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/uk/privategrity-corporation-privacy-policy/",
+    "to": "/privategrity-corporation-privacy-policy/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/zh/privategrity-corporation-privacy-policy/",
+    "to": "/privategrity-corporation-privacy-policy/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/de/privategrity-corporation-terms-of-use/",
+    "to": "/privategrity-corporation-terms-of-use/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/es/privategrity-corporation-terms-of-use/",
+    "to": "/privategrity-corporation-terms-of-use/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ja/privategrity-corporation-terms-of-use/",
+    "to": "/privategrity-corporation-terms-of-use/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ko/privategrity-corporation-terms-of-use/",
+    "to": "/privategrity-corporation-terms-of-use/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/pt/privategrity-corporation-terms-of-use/",
+    "to": "/privategrity-corporation-terms-of-use/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ru/privategrity-corporation-terms-of-use/",
+    "to": "/privategrity-corporation-terms-of-use/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/tr/privategrity-corporation-terms-of-use/",
+    "to": "/privategrity-corporation-terms-of-use/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/uk/privategrity-corporation-terms-of-use/",
+    "to": "/privategrity-corporation-terms-of-use/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/zh/privategrity-corporation-terms-of-use/",
+    "to": "/privategrity-corporation-terms-of-use/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/de/research/",
+    "to": "/research/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/es/research/",
+    "to": "/research/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ja/research/",
+    "to": "/research/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ko/research/",
+    "to": "/research/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/pt/research/",
+    "to": "/research/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ru/research/",
+    "to": "/research/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/tr/research/",
+    "to": "/research/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/uk/research/",
+    "to": "/research/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/zh/research/",
+    "to": "/research/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/de/resources/",
+    "to": "/resources/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/es/resources/",
+    "to": "/resources/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ja/resources/",
+    "to": "/resources/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ko/resources/",
+    "to": "/resources/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/pt/resources/",
+    "to": "/resources/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ru/resources/",
+    "to": "/resources/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/tr/resources/",
+    "to": "/resources/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/uk/resources/",
+    "to": "/resources/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/zh/resources/",
+    "to": "/resources/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/de/rick-carback/",
+    "to": "/rick-carback/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/es/rick-carback/",
+    "to": "/rick-carback/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ja/rick-carback/",
+    "to": "/rick-carback/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ko/rick-carback/",
+    "to": "/rick-carback/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/pt/rick-carback/",
+    "to": "/rick-carback/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ru/rick-carback/",
+    "to": "/rick-carback/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/tr/rick-carback/",
+    "to": "/rick-carback/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/uk/rick-carback/",
+    "to": "/rick-carback/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/zh/rick-carback/",
+    "to": "/rick-carback/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/de/search/",
+    "to": "/search/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/es/search/",
+    "to": "/search/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ja/search/",
+    "to": "/search/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ko/search/",
+    "to": "/search/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/pt/search/",
+    "to": "/search/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ru/search/",
+    "to": "/search/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/tr/search/",
+    "to": "/search/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/uk/search/",
+    "to": "/search/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/zh/search/",
+    "to": "/search/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/de/splash/",
+    "to": "/splash/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/es/splash/",
+    "to": "/splash/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ja/splash/",
+    "to": "/splash/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ko/splash/",
+    "to": "/splash/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/pt/splash/",
+    "to": "/splash/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ru/splash/",
+    "to": "/splash/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/tr/splash/",
+    "to": "/splash/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/uk/splash/",
+    "to": "/splash/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/zh/splash/",
+    "to": "/splash/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/de/terms-of-use/",
+    "to": "/terms-of-use/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/es/terms-of-use/",
+    "to": "/terms-of-use/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ja/terms-of-use/",
+    "to": "/terms-of-use/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ko/terms-of-use/",
+    "to": "/terms-of-use/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/pt/terms-of-use/",
+    "to": "/terms-of-use/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ru/terms-of-use/",
+    "to": "/terms-of-use/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/tr/terms-of-use/",
+    "to": "/terms-of-use/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/uk/terms-of-use/",
+    "to": "/terms-of-use/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/zh/terms-of-use/",
+    "to": "/terms-of-use/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/de/welcome/",
+    "to": "/welcome/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/es/welcome/",
+    "to": "/welcome/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ja/welcome/",
+    "to": "/welcome/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ko/welcome/",
+    "to": "/welcome/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/pt/welcome/",
+    "to": "/welcome/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ru/welcome/",
+    "to": "/welcome/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/tr/welcome/",
+    "to": "/welcome/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/uk/welcome/",
+    "to": "/welcome/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/zh/welcome/",
+    "to": "/welcome/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/de/william-carter/",
+    "to": "/william-carter/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/es/william-carter/",
+    "to": "/william-carter/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ja/william-carter/",
+    "to": "/william-carter/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ko/william-carter/",
+    "to": "/william-carter/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/pt/william-carter/",
+    "to": "/william-carter/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ru/william-carter/",
+    "to": "/william-carter/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/tr/william-carter/",
+    "to": "/william-carter/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/uk/william-carter/",
+    "to": "/william-carter/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/zh/william-carter/",
+    "to": "/william-carter/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/de/xx-foundation-announces-the-2022-xx-dapps-grant-program/",
+    "to": "/xx-foundation-announces-the-2022-xx-dapps-grant-program/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/es/xx-foundation-announces-the-2022-xx-dapps-grant-program/",
+    "to": "/xx-foundation-announces-the-2022-xx-dapps-grant-program/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ja/xx-foundation-announces-the-2022-xx-dapps-grant-program/",
+    "to": "/xx-foundation-announces-the-2022-xx-dapps-grant-program/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ko/xx-foundation-announces-the-2022-xx-dapps-grant-program/",
+    "to": "/xx-foundation-announces-the-2022-xx-dapps-grant-program/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/pt/xx-foundation-announces-the-2022-xx-dapps-grant-program/",
+    "to": "/xx-foundation-announces-the-2022-xx-dapps-grant-program/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ru/xx-foundation-announces-the-2022-xx-dapps-grant-program/",
+    "to": "/xx-foundation-announces-the-2022-xx-dapps-grant-program/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/tr/xx-foundation-announces-the-2022-xx-dapps-grant-program/",
+    "to": "/xx-foundation-announces-the-2022-xx-dapps-grant-program/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/uk/xx-foundation-announces-the-2022-xx-dapps-grant-program/",
+    "to": "/xx-foundation-announces-the-2022-xx-dapps-grant-program/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/zh/xx-foundation-announces-the-2022-xx-dapps-grant-program/",
+    "to": "/xx-foundation-announces-the-2022-xx-dapps-grant-program/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/de/xx-foundation-approves-the-grant-and-commencement-of-xx-evm-bridge-development/",
+    "to": "/xx-foundation-approves-the-grant-and-commencement-of-xx-evm-bridge-development/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/es/xx-foundation-approves-the-grant-and-commencement-of-xx-evm-bridge-development/",
+    "to": "/xx-foundation-approves-the-grant-and-commencement-of-xx-evm-bridge-development/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ja/xx-foundation-approves-the-grant-and-commencement-of-xx-evm-bridge-development/",
+    "to": "/xx-foundation-approves-the-grant-and-commencement-of-xx-evm-bridge-development/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ko/xx-foundation-approves-the-grant-and-commencement-of-xx-evm-bridge-development/",
+    "to": "/xx-foundation-approves-the-grant-and-commencement-of-xx-evm-bridge-development/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/pt/xx-foundation-approves-the-grant-and-commencement-of-xx-evm-bridge-development/",
+    "to": "/xx-foundation-approves-the-grant-and-commencement-of-xx-evm-bridge-development/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ru/xx-foundation-approves-the-grant-and-commencement-of-xx-evm-bridge-development/",
+    "to": "/xx-foundation-approves-the-grant-and-commencement-of-xx-evm-bridge-development/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/tr/xx-foundation-approves-the-grant-and-commencement-of-xx-evm-bridge-development/",
+    "to": "/xx-foundation-approves-the-grant-and-commencement-of-xx-evm-bridge-development/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/uk/xx-foundation-approves-the-grant-and-commencement-of-xx-evm-bridge-development/",
+    "to": "/xx-foundation-approves-the-grant-and-commencement-of-xx-evm-bridge-development/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/zh/xx-foundation-approves-the-grant-and-commencement-of-xx-evm-bridge-development/",
+    "to": "/xx-foundation-approves-the-grant-and-commencement-of-xx-evm-bridge-development/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/de/xx-grants-program-reboot/",
+    "to": "/xx-grants-program-reboot/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/es/xx-grants-program-reboot/",
+    "to": "/xx-grants-program-reboot/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ja/xx-grants-program-reboot/",
+    "to": "/xx-grants-program-reboot/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ko/xx-grants-program-reboot/",
+    "to": "/xx-grants-program-reboot/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/pt/xx-grants-program-reboot/",
+    "to": "/xx-grants-program-reboot/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ru/xx-grants-program-reboot/",
+    "to": "/xx-grants-program-reboot/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/tr/xx-grants-program-reboot/",
+    "to": "/xx-grants-program-reboot/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/uk/xx-grants-program-reboot/",
+    "to": "/xx-grants-program-reboot/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/zh/xx-grants-program-reboot/",
+    "to": "/xx-grants-program-reboot/",
+    "note": "stage1-lang"
+  }
+]

@@ -1,0 +1,58 @@
+[
+  {
+    "from": "/rick-carback-new/",
+    "to": "/rick-carback/"
+  },
+  {
+    "from": "/coin/",
+    "to": "/"
+  },
+  {
+    "from": "/de/coin/",
+    "to": "/de/"
+  },
+  {
+    "from": "/es/coin/",
+    "to": "/es/"
+  },
+  {
+    "from": "/ja/coin/",
+    "to": "/ja/"
+  },
+  {
+    "from": "/ru/coin/",
+    "to": "/ru/"
+  },
+  {
+    "from": "/pt/coin/",
+    "to": "/pt/"
+  },
+  {
+    "from": "/zh/coin/",
+    "to": "/zh/"
+  },
+  {
+    "from": "/ko/coin/",
+    "to": "/ko/"
+  },
+  {
+    "from": "/uk/coin/",
+    "to": "/uk/"
+  },
+  {
+    "from": "/tr/coin/",
+    "to": "/tr/"
+  },
+  {
+    "from": "/new-xx-explorer/",
+    "to": "/new-xx-explorer-released/"
+  },
+  {
+    "from": "/privacy-dapps-grants/",
+    "to": "/xx-foundation-announces-the-2022-xx-dapps-grant-program/"
+  },
+  {
+    "from": "/xx-grants/",
+    "to": "/xx-grants-program-reboot/"
+  }
+]

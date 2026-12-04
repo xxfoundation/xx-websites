@@ -1,0 +1,1487 @@
+[
+  {
+    "from": "/de/",
+    "to": "/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/es/",
+    "to": "/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ja/",
+    "to": "/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ko/",
+    "to": "/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/pt/",
+    "to": "/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ru/",
+    "to": "/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/tr/",
+    "to": "/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/uk/",
+    "to": "/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/zh/",
+    "to": "/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/de/blog/",
+    "to": "/blog/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/es/blog/",
+    "to": "/blog/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ja/blog/",
+    "to": "/blog/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ko/blog/",
+    "to": "/blog/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/pt/blog/",
+    "to": "/blog/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ru/blog/",
+    "to": "/blog/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/tr/blog/",
+    "to": "/blog/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/uk/blog/",
+    "to": "/blog/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/zh/blog/",
+    "to": "/blog/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/de/blog/crowdswap/",
+    "to": "/blog/crowdswap/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/es/blog/crowdswap/",
+    "to": "/blog/crowdswap/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ja/blog/crowdswap/",
+    "to": "/blog/crowdswap/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ko/blog/crowdswap/",
+    "to": "/blog/crowdswap/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/pt/blog/crowdswap/",
+    "to": "/blog/crowdswap/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ru/blog/crowdswap/",
+    "to": "/blog/crowdswap/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/tr/blog/crowdswap/",
+    "to": "/blog/crowdswap/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/uk/blog/crowdswap/",
+    "to": "/blog/crowdswap/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/zh/blog/crowdswap/",
+    "to": "/blog/crowdswap/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/de/blog/haven-communication-for-freedom-and-human-potential/",
+    "to": "/blog/haven-communication-for-freedom-and-human-potential/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/es/blog/haven-communication-for-freedom-and-human-potential/",
+    "to": "/blog/haven-communication-for-freedom-and-human-potential/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ja/blog/haven-communication-for-freedom-and-human-potential/",
+    "to": "/blog/haven-communication-for-freedom-and-human-potential/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ko/blog/haven-communication-for-freedom-and-human-potential/",
+    "to": "/blog/haven-communication-for-freedom-and-human-potential/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/pt/blog/haven-communication-for-freedom-and-human-potential/",
+    "to": "/blog/haven-communication-for-freedom-and-human-potential/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ru/blog/haven-communication-for-freedom-and-human-potential/",
+    "to": "/blog/haven-communication-for-freedom-and-human-potential/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/tr/blog/haven-communication-for-freedom-and-human-potential/",
+    "to": "/blog/haven-communication-for-freedom-and-human-potential/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/uk/blog/haven-communication-for-freedom-and-human-potential/",
+    "to": "/blog/haven-communication-for-freedom-and-human-potential/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/zh/blog/haven-communication-for-freedom-and-human-potential/",
+    "to": "/blog/haven-communication-for-freedom-and-human-potential/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/de/blog/metadata-shredding-protecting-your-privacy-in-a-digital-world/",
+    "to": "/blog/metadata-shredding-protecting-your-privacy-in-a-digital-world/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/es/blog/metadata-shredding-protecting-your-privacy-in-a-digital-world/",
+    "to": "/blog/metadata-shredding-protecting-your-privacy-in-a-digital-world/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ja/blog/metadata-shredding-protecting-your-privacy-in-a-digital-world/",
+    "to": "/blog/metadata-shredding-protecting-your-privacy-in-a-digital-world/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ko/blog/metadata-shredding-protecting-your-privacy-in-a-digital-world/",
+    "to": "/blog/metadata-shredding-protecting-your-privacy-in-a-digital-world/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/pt/blog/metadata-shredding-protecting-your-privacy-in-a-digital-world/",
+    "to": "/blog/metadata-shredding-protecting-your-privacy-in-a-digital-world/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ru/blog/metadata-shredding-protecting-your-privacy-in-a-digital-world/",
+    "to": "/blog/metadata-shredding-protecting-your-privacy-in-a-digital-world/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/tr/blog/metadata-shredding-protecting-your-privacy-in-a-digital-world/",
+    "to": "/blog/metadata-shredding-protecting-your-privacy-in-a-digital-world/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/uk/blog/metadata-shredding-protecting-your-privacy-in-a-digital-world/",
+    "to": "/blog/metadata-shredding-protecting-your-privacy-in-a-digital-world/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/zh/blog/metadata-shredding-protecting-your-privacy-in-a-digital-world/",
+    "to": "/blog/metadata-shredding-protecting-your-privacy-in-a-digital-world/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/de/blog/quantum-hype-or-quantum-hope-the-quantum-challenge-and-how-xx-network-is-solving-it/",
+    "to": "/blog/quantum-hype-or-quantum-hope-the-quantum-challenge-and-how-xx-network-is-solving-it/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/es/blog/quantum-hype-or-quantum-hope-the-quantum-challenge-and-how-xx-network-is-solving-it/",
+    "to": "/blog/quantum-hype-or-quantum-hope-the-quantum-challenge-and-how-xx-network-is-solving-it/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ja/blog/quantum-hype-or-quantum-hope-the-quantum-challenge-and-how-xx-network-is-solving-it/",
+    "to": "/blog/quantum-hype-or-quantum-hope-the-quantum-challenge-and-how-xx-network-is-solving-it/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ko/blog/quantum-hype-or-quantum-hope-the-quantum-challenge-and-how-xx-network-is-solving-it/",
+    "to": "/blog/quantum-hype-or-quantum-hope-the-quantum-challenge-and-how-xx-network-is-solving-it/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/pt/blog/quantum-hype-or-quantum-hope-the-quantum-challenge-and-how-xx-network-is-solving-it/",
+    "to": "/blog/quantum-hype-or-quantum-hope-the-quantum-challenge-and-how-xx-network-is-solving-it/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ru/blog/quantum-hype-or-quantum-hope-the-quantum-challenge-and-how-xx-network-is-solving-it/",
+    "to": "/blog/quantum-hype-or-quantum-hope-the-quantum-challenge-and-how-xx-network-is-solving-it/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/tr/blog/quantum-hype-or-quantum-hope-the-quantum-challenge-and-how-xx-network-is-solving-it/",
+    "to": "/blog/quantum-hype-or-quantum-hope-the-quantum-challenge-and-how-xx-network-is-solving-it/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/uk/blog/quantum-hype-or-quantum-hope-the-quantum-challenge-and-how-xx-network-is-solving-it/",
+    "to": "/blog/quantum-hype-or-quantum-hope-the-quantum-challenge-and-how-xx-network-is-solving-it/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/zh/blog/quantum-hype-or-quantum-hope-the-quantum-challenge-and-how-xx-network-is-solving-it/",
+    "to": "/blog/quantum-hype-or-quantum-hope-the-quantum-challenge-and-how-xx-network-is-solving-it/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/de/blog/the-xx-coin-what-is-it/",
+    "to": "/blog/the-xx-coin-what-is-it/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/es/blog/the-xx-coin-what-is-it/",
+    "to": "/blog/the-xx-coin-what-is-it/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ja/blog/the-xx-coin-what-is-it/",
+    "to": "/blog/the-xx-coin-what-is-it/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ko/blog/the-xx-coin-what-is-it/",
+    "to": "/blog/the-xx-coin-what-is-it/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/pt/blog/the-xx-coin-what-is-it/",
+    "to": "/blog/the-xx-coin-what-is-it/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ru/blog/the-xx-coin-what-is-it/",
+    "to": "/blog/the-xx-coin-what-is-it/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/tr/blog/the-xx-coin-what-is-it/",
+    "to": "/blog/the-xx-coin-what-is-it/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/uk/blog/the-xx-coin-what-is-it/",
+    "to": "/blog/the-xx-coin-what-is-it/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/zh/blog/the-xx-coin-what-is-it/",
+    "to": "/blog/the-xx-coin-what-is-it/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/de/blog/xx-network-unveils-2025-roadmap/",
+    "to": "/blog/xx-network-unveils-2025-roadmap/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/es/blog/xx-network-unveils-2025-roadmap/",
+    "to": "/blog/xx-network-unveils-2025-roadmap/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ja/blog/xx-network-unveils-2025-roadmap/",
+    "to": "/blog/xx-network-unveils-2025-roadmap/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ko/blog/xx-network-unveils-2025-roadmap/",
+    "to": "/blog/xx-network-unveils-2025-roadmap/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/pt/blog/xx-network-unveils-2025-roadmap/",
+    "to": "/blog/xx-network-unveils-2025-roadmap/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ru/blog/xx-network-unveils-2025-roadmap/",
+    "to": "/blog/xx-network-unveils-2025-roadmap/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/tr/blog/xx-network-unveils-2025-roadmap/",
+    "to": "/blog/xx-network-unveils-2025-roadmap/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/uk/blog/xx-network-unveils-2025-roadmap/",
+    "to": "/blog/xx-network-unveils-2025-roadmap/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/zh/blog/xx-network-unveils-2025-roadmap/",
+    "to": "/blog/xx-network-unveils-2025-roadmap/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/de/check-back/",
+    "to": "/check-back/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/es/check-back/",
+    "to": "/check-back/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ja/check-back/",
+    "to": "/check-back/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ko/check-back/",
+    "to": "/check-back/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/pt/check-back/",
+    "to": "/check-back/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ru/check-back/",
+    "to": "/check-back/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/tr/check-back/",
+    "to": "/check-back/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/uk/check-back/",
+    "to": "/check-back/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/zh/check-back/",
+    "to": "/check-back/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/de/cmixx-how-it-works/",
+    "to": "/cmixx-how-it-works/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/es/cmixx-how-it-works/",
+    "to": "/cmixx-how-it-works/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ja/cmixx-how-it-works/",
+    "to": "/cmixx-how-it-works/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ko/cmixx-how-it-works/",
+    "to": "/cmixx-how-it-works/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/pt/cmixx-how-it-works/",
+    "to": "/cmixx-how-it-works/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ru/cmixx-how-it-works/",
+    "to": "/cmixx-how-it-works/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/tr/cmixx-how-it-works/",
+    "to": "/cmixx-how-it-works/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/uk/cmixx-how-it-works/",
+    "to": "/cmixx-how-it-works/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/zh/cmixx-how-it-works/",
+    "to": "/cmixx-how-it-works/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/de/cmixx/",
+    "to": "/cmixx/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/es/cmixx/",
+    "to": "/cmixx/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ja/cmixx/",
+    "to": "/cmixx/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ko/cmixx/",
+    "to": "/cmixx/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/pt/cmixx/",
+    "to": "/cmixx/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ru/cmixx/",
+    "to": "/cmixx/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/tr/cmixx/",
+    "to": "/cmixx/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/uk/cmixx/",
+    "to": "/cmixx/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/zh/cmixx/",
+    "to": "/cmixx/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/de/contact-xx-network/",
+    "to": "/contact-xx-network/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/es/contact-xx-network/",
+    "to": "/contact-xx-network/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ja/contact-xx-network/",
+    "to": "/contact-xx-network/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ko/contact-xx-network/",
+    "to": "/contact-xx-network/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/pt/contact-xx-network/",
+    "to": "/contact-xx-network/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ru/contact-xx-network/",
+    "to": "/contact-xx-network/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/tr/contact-xx-network/",
+    "to": "/contact-xx-network/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/uk/contact-xx-network/",
+    "to": "/contact-xx-network/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/zh/contact-xx-network/",
+    "to": "/contact-xx-network/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/de/developers-blockchain/",
+    "to": "/developers-blockchain/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/es/developers-blockchain/",
+    "to": "/developers-blockchain/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ja/developers-blockchain/",
+    "to": "/developers-blockchain/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ko/developers-blockchain/",
+    "to": "/developers-blockchain/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/pt/developers-blockchain/",
+    "to": "/developers-blockchain/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ru/developers-blockchain/",
+    "to": "/developers-blockchain/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/tr/developers-blockchain/",
+    "to": "/developers-blockchain/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/uk/developers-blockchain/",
+    "to": "/developers-blockchain/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/zh/developers-blockchain/",
+    "to": "/developers-blockchain/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/de/developers-mixnet/",
+    "to": "/developers-mixnet/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/es/developers-mixnet/",
+    "to": "/developers-mixnet/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ja/developers-mixnet/",
+    "to": "/developers-mixnet/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ko/developers-mixnet/",
+    "to": "/developers-mixnet/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/pt/developers-mixnet/",
+    "to": "/developers-mixnet/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ru/developers-mixnet/",
+    "to": "/developers-mixnet/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/tr/developers-mixnet/",
+    "to": "/developers-mixnet/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/uk/developers-mixnet/",
+    "to": "/developers-mixnet/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/zh/developers-mixnet/",
+    "to": "/developers-mixnet/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/de/developers/",
+    "to": "/developers/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/es/developers/",
+    "to": "/developers/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ja/developers/",
+    "to": "/developers/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ko/developers/",
+    "to": "/developers/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/pt/developers/",
+    "to": "/developers/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ru/developers/",
+    "to": "/developers/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/tr/developers/",
+    "to": "/developers/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/uk/developers/",
+    "to": "/developers/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/zh/developers/",
+    "to": "/developers/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/de/faq/",
+    "to": "/faq/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/es/faq/",
+    "to": "/faq/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ja/faq/",
+    "to": "/faq/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ko/faq/",
+    "to": "/faq/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/pt/faq/",
+    "to": "/faq/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ru/faq/",
+    "to": "/faq/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/tr/faq/",
+    "to": "/faq/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/uk/faq/",
+    "to": "/faq/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/zh/faq/",
+    "to": "/faq/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/de/get-xx-coins/",
+    "to": "/get-xx-coins/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/es/get-xx-coins/",
+    "to": "/get-xx-coins/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ja/get-xx-coins/",
+    "to": "/get-xx-coins/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ko/get-xx-coins/",
+    "to": "/get-xx-coins/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/pt/get-xx-coins/",
+    "to": "/get-xx-coins/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ru/get-xx-coins/",
+    "to": "/get-xx-coins/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/tr/get-xx-coins/",
+    "to": "/get-xx-coins/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/uk/get-xx-coins/",
+    "to": "/get-xx-coins/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/zh/get-xx-coins/",
+    "to": "/get-xx-coins/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/de/mainnet-commit-wallet/",
+    "to": "/mainnet-commit-wallet/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/es/mainnet-commit-wallet/",
+    "to": "/mainnet-commit-wallet/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ja/mainnet-commit-wallet/",
+    "to": "/mainnet-commit-wallet/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ko/mainnet-commit-wallet/",
+    "to": "/mainnet-commit-wallet/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/pt/mainnet-commit-wallet/",
+    "to": "/mainnet-commit-wallet/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ru/mainnet-commit-wallet/",
+    "to": "/mainnet-commit-wallet/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/tr/mainnet-commit-wallet/",
+    "to": "/mainnet-commit-wallet/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/uk/mainnet-commit-wallet/",
+    "to": "/mainnet-commit-wallet/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/zh/mainnet-commit-wallet/",
+    "to": "/mainnet-commit-wallet/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/de/mainnet-transition-program-configuration-and-commitment-applet-instructions/",
+    "to": "/mainnet-transition-program-configuration-and-commitment-applet-instructions/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/es/mainnet-transition-program-configuration-and-commitment-applet-instructions/",
+    "to": "/mainnet-transition-program-configuration-and-commitment-applet-instructions/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ja/mainnet-transition-program-configuration-and-commitment-applet-instructions/",
+    "to": "/mainnet-transition-program-configuration-and-commitment-applet-instructions/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ko/mainnet-transition-program-configuration-and-commitment-applet-instructions/",
+    "to": "/mainnet-transition-program-configuration-and-commitment-applet-instructions/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/pt/mainnet-transition-program-configuration-and-commitment-applet-instructions/",
+    "to": "/mainnet-transition-program-configuration-and-commitment-applet-instructions/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ru/mainnet-transition-program-configuration-and-commitment-applet-instructions/",
+    "to": "/mainnet-transition-program-configuration-and-commitment-applet-instructions/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/tr/mainnet-transition-program-configuration-and-commitment-applet-instructions/",
+    "to": "/mainnet-transition-program-configuration-and-commitment-applet-instructions/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/uk/mainnet-transition-program-configuration-and-commitment-applet-instructions/",
+    "to": "/mainnet-transition-program-configuration-and-commitment-applet-instructions/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/zh/mainnet-transition-program-configuration-and-commitment-applet-instructions/",
+    "to": "/mainnet-transition-program-configuration-and-commitment-applet-instructions/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/de/mission/",
+    "to": "/mission/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/es/mission/",
+    "to": "/mission/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ja/mission/",
+    "to": "/mission/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ko/mission/",
+    "to": "/mission/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/pt/mission/",
+    "to": "/mission/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ru/mission/",
+    "to": "/mission/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/tr/mission/",
+    "to": "/mission/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/uk/mission/",
+    "to": "/mission/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/zh/mission/",
+    "to": "/mission/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/de/more-on-mixnets/",
+    "to": "/more-on-mixnets/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/es/more-on-mixnets/",
+    "to": "/more-on-mixnets/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ja/more-on-mixnets/",
+    "to": "/more-on-mixnets/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ko/more-on-mixnets/",
+    "to": "/more-on-mixnets/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/pt/more-on-mixnets/",
+    "to": "/more-on-mixnets/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ru/more-on-mixnets/",
+    "to": "/more-on-mixnets/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/tr/more-on-mixnets/",
+    "to": "/more-on-mixnets/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/uk/more-on-mixnets/",
+    "to": "/more-on-mixnets/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/zh/more-on-mixnets/",
+    "to": "/more-on-mixnets/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/de/nodes/",
+    "to": "/nodes/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/es/nodes/",
+    "to": "/nodes/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ja/nodes/",
+    "to": "/nodes/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ko/nodes/",
+    "to": "/nodes/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/pt/nodes/",
+    "to": "/nodes/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ru/nodes/",
+    "to": "/nodes/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/tr/nodes/",
+    "to": "/nodes/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/uk/nodes/",
+    "to": "/nodes/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/zh/nodes/",
+    "to": "/nodes/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/de/non-participants-2/",
+    "to": "/non-participants-2/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/es/non-participants-2/",
+    "to": "/non-participants-2/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ja/non-participants-2/",
+    "to": "/non-participants-2/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ko/non-participants-2/",
+    "to": "/non-participants-2/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/pt/non-participants-2/",
+    "to": "/non-participants-2/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ru/non-participants-2/",
+    "to": "/non-participants-2/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/tr/non-participants-2/",
+    "to": "/non-participants-2/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/uk/non-participants-2/",
+    "to": "/non-participants-2/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/zh/non-participants-2/",
+    "to": "/non-participants-2/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/de/non-participants/",
+    "to": "/non-participants/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/es/non-participants/",
+    "to": "/non-participants/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ja/non-participants/",
+    "to": "/non-participants/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ko/non-participants/",
+    "to": "/non-participants/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/pt/non-participants/",
+    "to": "/non-participants/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ru/non-participants/",
+    "to": "/non-participants/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/tr/non-participants/",
+    "to": "/non-participants/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/uk/non-participants/",
+    "to": "/non-participants/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/zh/non-participants/",
+    "to": "/non-participants/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/de/november-betanet-compensation-applet-instructions/",
+    "to": "/november-betanet-compensation-applet-instructions/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/es/november-betanet-compensation-applet-instructions/",
+    "to": "/november-betanet-compensation-applet-instructions/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ja/november-betanet-compensation-applet-instructions/",
+    "to": "/november-betanet-compensation-applet-instructions/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ko/november-betanet-compensation-applet-instructions/",
+    "to": "/november-betanet-compensation-applet-instructions/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/pt/november-betanet-compensation-applet-instructions/",
+    "to": "/november-betanet-compensation-applet-instructions/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ru/november-betanet-compensation-applet-instructions/",
+    "to": "/november-betanet-compensation-applet-instructions/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/tr/november-betanet-compensation-applet-instructions/",
+    "to": "/november-betanet-compensation-applet-instructions/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/uk/november-betanet-compensation-applet-instructions/",
+    "to": "/november-betanet-compensation-applet-instructions/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/zh/november-betanet-compensation-applet-instructions/",
+    "to": "/november-betanet-compensation-applet-instructions/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/de/participants/",
+    "to": "/participants/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/es/participants/",
+    "to": "/participants/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ja/participants/",
+    "to": "/participants/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ko/participants/",
+    "to": "/participants/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/pt/participants/",
+    "to": "/participants/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ru/participants/",
+    "to": "/participants/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/tr/participants/",
+    "to": "/participants/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/uk/participants/",
+    "to": "/participants/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/zh/participants/",
+    "to": "/participants/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/de/privacy-policy/",
+    "to": "/privacy-policy/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/es/privacy-policy/",
+    "to": "/privacy-policy/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ja/privacy-policy/",
+    "to": "/privacy-policy/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ko/privacy-policy/",
+    "to": "/privacy-policy/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/pt/privacy-policy/",
+    "to": "/privacy-policy/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ru/privacy-policy/",
+    "to": "/privacy-policy/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/tr/privacy-policy/",
+    "to": "/privacy-policy/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/uk/privacy-policy/",
+    "to": "/privacy-policy/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/zh/privacy-policy/",
+    "to": "/privacy-policy/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/de/quantum-resistant-decentralized-blockchain/",
+    "to": "/quantum-resistant-decentralized-blockchain/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/es/quantum-resistant-decentralized-blockchain/",
+    "to": "/quantum-resistant-decentralized-blockchain/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ja/quantum-resistant-decentralized-blockchain/",
+    "to": "/quantum-resistant-decentralized-blockchain/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ko/quantum-resistant-decentralized-blockchain/",
+    "to": "/quantum-resistant-decentralized-blockchain/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/pt/quantum-resistant-decentralized-blockchain/",
+    "to": "/quantum-resistant-decentralized-blockchain/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ru/quantum-resistant-decentralized-blockchain/",
+    "to": "/quantum-resistant-decentralized-blockchain/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/tr/quantum-resistant-decentralized-blockchain/",
+    "to": "/quantum-resistant-decentralized-blockchain/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/uk/quantum-resistant-decentralized-blockchain/",
+    "to": "/quantum-resistant-decentralized-blockchain/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/zh/quantum-resistant-decentralized-blockchain/",
+    "to": "/quantum-resistant-decentralized-blockchain/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/de/terms-of-use/",
+    "to": "/terms-of-use/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/es/terms-of-use/",
+    "to": "/terms-of-use/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ja/terms-of-use/",
+    "to": "/terms-of-use/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ko/terms-of-use/",
+    "to": "/terms-of-use/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/pt/terms-of-use/",
+    "to": "/terms-of-use/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ru/terms-of-use/",
+    "to": "/terms-of-use/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/tr/terms-of-use/",
+    "to": "/terms-of-use/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/uk/terms-of-use/",
+    "to": "/terms-of-use/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/zh/terms-of-use/",
+    "to": "/terms-of-use/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/de/the-xx-coin/",
+    "to": "/the-xx-coin/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/es/the-xx-coin/",
+    "to": "/the-xx-coin/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ja/the-xx-coin/",
+    "to": "/the-xx-coin/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ko/the-xx-coin/",
+    "to": "/the-xx-coin/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/pt/the-xx-coin/",
+    "to": "/the-xx-coin/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ru/the-xx-coin/",
+    "to": "/the-xx-coin/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/tr/the-xx-coin/",
+    "to": "/the-xx-coin/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/uk/the-xx-coin/",
+    "to": "/the-xx-coin/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/zh/the-xx-coin/",
+    "to": "/the-xx-coin/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/de/welcome/",
+    "to": "/welcome/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/es/welcome/",
+    "to": "/welcome/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ja/welcome/",
+    "to": "/welcome/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ko/welcome/",
+    "to": "/welcome/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/pt/welcome/",
+    "to": "/welcome/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ru/welcome/",
+    "to": "/welcome/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/tr/welcome/",
+    "to": "/welcome/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/uk/welcome/",
+    "to": "/welcome/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/zh/welcome/",
+    "to": "/welcome/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/de/whitepapers/",
+    "to": "/whitepapers/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/es/whitepapers/",
+    "to": "/whitepapers/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ja/whitepapers/",
+    "to": "/whitepapers/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ko/whitepapers/",
+    "to": "/whitepapers/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/pt/whitepapers/",
+    "to": "/whitepapers/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ru/whitepapers/",
+    "to": "/whitepapers/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/tr/whitepapers/",
+    "to": "/whitepapers/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/uk/whitepapers/",
+    "to": "/whitepapers/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/zh/whitepapers/",
+    "to": "/whitepapers/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/de/xx-coin/",
+    "to": "/xx-coin/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/es/xx-coin/",
+    "to": "/xx-coin/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ja/xx-coin/",
+    "to": "/xx-coin/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ko/xx-coin/",
+    "to": "/xx-coin/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/pt/xx-coin/",
+    "to": "/xx-coin/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ru/xx-coin/",
+    "to": "/xx-coin/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/tr/xx-coin/",
+    "to": "/xx-coin/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/uk/xx-coin/",
+    "to": "/xx-coin/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/zh/xx-coin/",
+    "to": "/xx-coin/",
+    "note": "stage1-lang"
+  }
+]
