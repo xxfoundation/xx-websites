@@ -100,5 +100,29 @@
     "find": " <span>https://xxcollective.io</span>",
     "replace": "",
     "why": "xxcollective.io was re-registered by an unknown party; it is not one of the foundation's sites"
+  },
+  {
+    "path": "/terms-of-use/",
+    "find": "; or (vi) use software",
+    "replace": "; or (vii) use software",
+    "why": "the list numbered two items (vi); the last one is (vii)"
+  },
+  {
+    "path": "/privategrity-corporation-terms-of-use/",
+    "find": "; or (vi) use software",
+    "replace": "; or (vii) use software",
+    "why": "the list numbered two items (vi); the last one is (vii)"
+  },
+  {
+    "path": "/privategrity-corporation-terms-of-use/",
+    "find": "Terms, and are not at least 18 years old",
+    "replace": "Terms, or are not at least 18 years old",
+    "why": "either condition is enough: not agreeing, or being under 18"
+  },
+  {
+    "path": "/overview/",
+    "find": "Using quantum cryptography and scalable consensus",
+    "replace": "Using quantum-resistant cryptography and scalable consensus",
+    "why": "the network uses quantum-resistant cryptography, not quantum cryptography"
   }
 ]

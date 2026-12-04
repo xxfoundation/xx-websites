@@ -207,5 +207,29 @@
     "path": "/developers-mixnet/",
     "remove": "[elementor-template id=",
     "why": "the Android and iOS source code disclosures held only WordPress shortcodes for live lists of posts that no longer exist, so they showed raw code"
+  },
+  {
+    "path": "/terms-of-use/",
+    "find": "; or (vi) use software",
+    "replace": "; or (vii) use software",
+    "why": "the list numbered two items (vi); the last one is (vii)"
+  },
+  {
+    "path": "/developers-mixnet/",
+    "find": "Llibrary for Android",
+    "replace": "Library for Android",
+    "why": "typo"
+  },
+  {
+    "path": "/whitepapers/",
+    "find": "Using quantum cryptography and scalable consensus",
+    "replace": "Using quantum-resistant cryptography and scalable consensus",
+    "why": "the network uses quantum-resistant cryptography, not quantum cryptography"
+  },
+  {
+    "path": "/faq/",
+    "find": "participate in</p><p>an endorsing team",
+    "replace": "participate in an endorsing team",
+    "why": "one sentence was split over two paragraphs"
   }
 ]

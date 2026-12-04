@@ -7,8 +7,8 @@
     "t": "(a) お客様は、本サービスを利用して、次のいずれかに該当するユーザーコンテンツを収集、アップロード、送信、表示または配布しないことに同意します。(i) 著作権、商標、特許、営業秘密、著作者人格権、プライバシー権、パブリシティ権その他の知的財産権もしくは財産的権利を含む、第三者の権利を侵害するもの。(ii) 違法、嫌がらせ的、虐待的、不法、脅迫的、有害、他者のプライバシーを侵害する、下品、名誉毀損的、虚偽、意図的に誤解を招く、営業誹謗的、ポルノ的、わいせつ、もしくは明らかに不快なもの、いずれかの集団もしくは個人に対する人種差別、偏見、憎悪もしくはあらゆる種類の身体的危害を助長するもの、またはその他好ましくないもの。(iii) 何らかの形で未成年者に有害なもの。(iv) 法律、規制、または第三者によって課された義務もしくは制限に違反するもの。",
     "src": "machine"
   },
-  "(b) In addition, you agree not to: (i) upload, transmit, or distribute to or through the Services any computer viruses, worms, or any software intended to damage or alter a computer system or data; (ii) send through the Services unsolicited or unauthorized advertising, promotional materials, junk mail, spam, chain letters, pyramid schemes, or any other form of duplicative or unsolicited messages, whether commercial or otherwise; (iii) use the Services to harvest, collect, gather or assemble information or data regarding other users, including e-mail addresses, without their consent; (iv) interfere with, disrupt, or create an undue burden on servers or networks connected to the Services, or violate the regulations, policies or procedures of such networks; (v) attempt to gain unauthorized access to the Services (or to other computer systems or networks connected to or used together with the Services), whether through password mining or any other means; (vi) harass or interfere with any other user’s use and enjoyment of the Services; or (vi) use software or automated agents or scripts to produce multiple accounts on the Services, or to generate automated searches, requests, or queries to (or to strip, scrape, or mine data from) the Services (provided, however, that we conditionally grant to the operators of public search engines revocable permission to use spiders to copy materials from the Site for the sole purpose of and solely to the extent necessary for creating publicly available searchable indices of the materials, but not caches or archives of such materials, subject to the parameters set forth in our robots.txt file).": {
-    "t": "(b) さらに、お客様は、以下の行為を行わないことに同意するものとします。(i) コンピューターウイルス、ワーム、またはコンピューターシステムもしくはデータを損傷もしくは改変することを意図したソフトウェアを、本サービスにアップロードもしくは送信し、または本サービスを通じて配布すること。(ii) 商用か否かを問わず、未承諾もしくは無許可の広告、販促資料、ジャンクメール、スパム、チェーンレター、ねずみ講、またはその他の形態の重複したメッセージもしくは未承諾のメッセージを、本サービスを通じて送信すること。(iii) 本サービスを利用して、電子メールアドレスを含む他のユーザーに関する情報またはデータを、本人の同意なく取得、収集、集積または集約すること。(iv) 本サービスに接続されたサーバーもしくはネットワークを妨害もしくは混乱させ、もしくはこれらに過度の負担をかけ、または当該ネットワークの規則、ポリシーもしくは手続きに違反すること。(v) パスワードマイニングその他の手段により、本サービス（または本サービスに接続され、もしくは本サービスとともに使用される他のコンピューターシステムもしくはネットワーク）への不正アクセスを試みること。(vi) 他のユーザーに嫌がらせをし、または他のユーザーによる本サービスの利用および享受を妨げること。(vi) ソフトウェアまたは自動化されたエージェントもしくはスクリプトを使用して、本サービス上で複数のアカウントを作成し、または本サービスに対する自動化された検索、リクエストもしくはクエリーを生成すること（または本サービスからデータを抽出、スクレイピングもしくはマイニングすること）（ただし、当社は、公開検索エンジンの運営者に対し、当社のrobots.txtファイルに定めるパラメーターに従うことを条件として、資料の公開された検索可能なインデックス（当該資料のキャッシュまたはアーカイブを除きます）を作成することのみを目的として、かつそのために必要な範囲に限り、スパイダーを使用して本サイトから資料をコピーすることについて、取り消し可能な許可を条件付きで付与します）。",
+  "(b) In addition, you agree not to: (i) upload, transmit, or distribute to or through the Services any computer viruses, worms, or any software intended to damage or alter a computer system or data; (ii) send through the Services unsolicited or unauthorized advertising, promotional materials, junk mail, spam, chain letters, pyramid schemes, or any other form of duplicative or unsolicited messages, whether commercial or otherwise; (iii) use the Services to harvest, collect, gather or assemble information or data regarding other users, including e-mail addresses, without their consent; (iv) interfere with, disrupt, or create an undue burden on servers or networks connected to the Services, or violate the regulations, policies or procedures of such networks; (v) attempt to gain unauthorized access to the Services (or to other computer systems or networks connected to or used together with the Services), whether through password mining or any other means; (vi) harass or interfere with any other user’s use and enjoyment of the Services; or (vii) use software or automated agents or scripts to produce multiple accounts on the Services, or to generate automated searches, requests, or queries to (or to strip, scrape, or mine data from) the Services (provided, however, that we conditionally grant to the operators of public search engines revocable permission to use spiders to copy materials from the Site for the sole purpose of and solely to the extent necessary for creating publicly available searchable indices of the materials, but not caches or archives of such materials, subject to the parameters set forth in our robots.txt file).": {
+    "t": "(b) さらに、お客様は、以下の行為を行わないことに同意するものとします。(i) コンピューターウイルス、ワーム、またはコンピューターシステムもしくはデータを損傷もしくは改変することを意図したソフトウェアを、本サービスにアップロードもしくは送信し、または本サービスを通じて配布すること。(ii) 商用か否かを問わず、未承諾もしくは無許可の広告、販促資料、ジャンクメール、スパム、チェーンレター、ねずみ講、またはその他の形態の重複したメッセージもしくは未承諾のメッセージを、本サービスを通じて送信すること。(iii) 本サービスを利用して、電子メールアドレスを含む他のユーザーに関する情報またはデータを、本人の同意なく取得、収集、集積または集約すること。(iv) 本サービスに接続されたサーバーもしくはネットワークを妨害もしくは混乱させ、もしくはこれらに過度の負担をかけ、または当該ネットワークの規則、ポリシーもしくは手続きに違反すること。(v) パスワードマイニングその他の手段により、本サービス（または本サービスに接続され、もしくは本サービスとともに使用される他のコンピューターシステムもしくはネットワーク）への不正アクセスを試みること。(vi) 他のユーザーに嫌がらせをし、または他のユーザーによる本サービスの利用および享受を妨げること。(vii) ソフトウェアまたは自動化されたエージェントもしくはスクリプトを使用して、本サービス上で複数のアカウントを作成し、または本サービスに対する自動化された検索、リクエストもしくはクエリーを生成すること（または本サービスからデータを抽出、スクレイピングもしくはマイニングすること）（ただし、当社は、公開検索エンジンの運営者に対し、当社のrobots.txtファイルに定めるパラメーターに従うことを条件として、資料の公開された検索可能なインデックス（当該資料のキャッシュまたはアーカイブを除きます）を作成することのみを目的として、かつそのために必要な範囲に限り、スパイダーを使用して本サイトから資料をコピーすることについて、取り消し可能な許可を条件付きで付与します）。",
     "src": "machine"
   },
   "(b) Notice Requirement and Informal Dispute Resolution. Before either party may seek arbitration, the party must first send to the other party a written Notice of Dispute (“Notice”) describing the nature and basis of the claim or dispute, and the requested relief. A Notice to the Company should be sent to: xx Foundation, ATTN: Legal Department, c/o Hermes Corporate Services Ltd., P.O. Box 31493, George Town, Grand Cayman KY1 1206, Cayman Islands. After the Notice is received, you and the Company may attempt to resolve the claim or dispute informally. If you and the Company do not resolve the claim or dispute within thirty (30) days after the Notice is received, either party may begin an arbitration proceeding. The amount of any settlement offer made by any party may not be disclosed to the arbitrator until after the arbitrator has determined the amount of the award, if any, to which either party is entitled.": {
@@ -703,12 +703,12 @@
     "t": "2026年12月施行。本ポリシーは、xx Foundationが運営するxx.networkおよびxxfoundation.orgに適用されます。これらのサイトが収集する情報 利用者に関する情報は一切…",
     "src": "machine"
   },
-  "Efficiency shouldn’t come at the cost of security. Using quantum cryptography and scalable consensus to provide an efficient decentralized network for developers.": {
-    "t": "効率のためにセキュリティを犠牲にすべきではありません。量子暗号とスケーラブルなコンセンサスを用いて、開発者のための効率的な分散型ネットワークを提供します。",
+  "Efficiency shouldn’t come at the cost of security. Using quantum-resistant cryptography and scalable consensus to provide an efficient decentralized network for developers.": {
+    "t": "効率のためにセキュリティを犠牲にすべきではありません。耐量子暗号とスケーラブルなコンセンサスを用いて、開発者のための効率的な分散型ネットワークを提供します。",
     "src": "machine"
   },
-  "Efficiency shouldn’t come at the cost of security. Using quantum cryptography and scalable consensus to provide an efficient decentralized network for…": {
-    "t": "効率のためにセキュリティを犠牲にすべきではありません。量子暗号とスケーラブルなコンセンサスを用いて、…のための効率的な分散型ネットワークを提供します…",
+  "Efficiency shouldn’t come at the cost of security. Using quantum-resistant cryptography and scalable consensus to provide an efficient decentralized…": {
+    "t": "効率のためにセキュリティを犠牲にすべきではありません。耐量子暗号とスケーラブルなコンセンサスを用いて、開発者のための効率的な分散型ネットワークを提供します。",
     "src": "machine"
   },
   "Email": {
@@ -1043,6 +1043,10 @@
     "t": "ライブラリ",
     "src": "machine"
   },
+  "Library for Android, built on go implementation": {
+    "t": "Go実装をベースにしたAndroid用ライブラリ",
+    "src": "machine"
+  },
   "Library for go, the underlying implementation": {
     "t": "Go用ライブラリ（基盤となる実装）",
     "src": "machine"
@@ -1061,10 +1065,6 @@
   },
   "Links to other websites, such as the forum, exchanges or code repositories, take you to sites with their own privacy practices.": {
     "t": "フォーラム、取引所、コードリポジトリなど、他のウェブサイトへのリンク先は、それぞれ独自のプライバシー方針を持つサイトです。",
-    "src": "machine"
-  },
-  "Llibrary for Android, built on go implementation": {
-    "t": "Go実装をベースにしたAndroid用ライブラリ",
     "src": "machine"
   },
   "Local testnet": {
@@ -1995,10 +1995,6 @@
     "t": "YouTube動画",
     "src": "machine"
   },
-  "an endorsing team that checks and confirms results and reaches consensus for each xx block.": {
-    "t": "各xxブロックについて結果をチェック・確認し、コンセンサスに達するエンドーサーチーム。",
-    "src": "machine"
-  },
   "cMixx Dashboard": {
     "t": "cMixxダッシュボード",
     "src": "trp-machine"
@@ -2179,12 +2175,12 @@
     "t": "xxMPCは、セキュリティとプライバシーを確保するデータ検証の一形態である、マルチパーティ計算に対する私たちのアプローチです。従来のスマートコントラクトとは異なり、xxMPCは機密情報を意図しない相手に開示しません。あなたのデータは、かつてないほど安全です。",
     "src": "machine"
   },
-  "— An xx node can be selected to participate in": {
-    "t": "— xxノードは、次のチームに参加するよう選ばれることがあります：",
-    "src": "machine"
-  },
   "— An xx node can be selected to participate in a block producer team that produces each xx block and records it on the xx blockchain.": {
     "t": "— xxノードは、各xxブロックを生成してxx blockchainに記録するブロック生成チームに参加するよう選ばれることがあります。",
+    "src": "machine"
+  },
+  "— An xx node can be selected to participate in an endorsing team that checks and confirms results and reaches consensus for each xx block.": {
+    "t": "— xxノードは、各xxブロックについて結果をチェック・確認し、コンセンサスに達するエンドーサーチームに参加するよう選ばれることがあります。",
     "src": "machine"
   },
   "“The 2025 roadmap represents the next phase in our mission to deliver real privacy, decentralization, and quantum-ready infrastructure to users around the globe,” said Aaron Welwood - xx Foundation Co-director.”": {

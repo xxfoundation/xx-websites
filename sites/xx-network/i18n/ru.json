@@ -7,8 +7,8 @@
     "t": "(a) Вы соглашаетесь не использовать Услуги для сбора, загрузки, передачи, отображения или распространения любого Пользовательского контента, (i) который нарушает любое право третьих лиц, включая авторское право, право на товарный знак, патент, коммерческую тайну, личное неимущественное право, право на неприкосновенность частной жизни, право на публичный образ или любое другое право интеллектуальной собственности или право собственности; (ii) который является незаконным, содержит преследование или оскорбления, является противоправным, угрожающим, вредоносным, нарушающим неприкосновенность частной жизни других лиц, вульгарным, клеветническим, ложным, намеренно вводящим в заблуждение, порочащим деловую репутацию, порнографическим, непристойным, явно оскорбительным, пропагандирует расизм, нетерпимость, ненависть или причинение физического вреда любого рода любой группе или отдельному лицу либо иным образом является неприемлемым; (iii) который каким-либо образом вреден для несовершеннолетних; или (iv) который нарушает любой закон, нормативный акт или обязательства или ограничения, наложенные любой третьей стороной.",
     "src": "machine"
   },
-  "(b) In addition, you agree not to: (i) upload, transmit, or distribute to or through the Services any computer viruses, worms, or any software intended to damage or alter a computer system or data; (ii) send through the Services unsolicited or unauthorized advertising, promotional materials, junk mail, spam, chain letters, pyramid schemes, or any other form of duplicative or unsolicited messages, whether commercial or otherwise; (iii) use the Services to harvest, collect, gather or assemble information or data regarding other users, including e-mail addresses, without their consent; (iv) interfere with, disrupt, or create an undue burden on servers or networks connected to the Services, or violate the regulations, policies or procedures of such networks; (v) attempt to gain unauthorized access to the Services (or to other computer systems or networks connected to or used together with the Services), whether through password mining or any other means; (vi) harass or interfere with any other user’s use and enjoyment of the Services; or (vi) use software or automated agents or scripts to produce multiple accounts on the Services, or to generate automated searches, requests, or queries to (or to strip, scrape, or mine data from) the Services (provided, however, that we conditionally grant to the operators of public search engines revocable permission to use spiders to copy materials from the Site for the sole purpose of and solely to the extent necessary for creating publicly available searchable indices of the materials, but not caches or archives of such materials, subject to the parameters set forth in our robots.txt file).": {
-    "t": "(b) Кроме того, вы соглашаетесь не: (i) загружать, передавать или распространять в Услуги или через них любые компьютерные вирусы, черви или любое программное обеспечение, предназначенное для повреждения или изменения компьютерной системы или данных; (ii) отправлять через Услуги нежелательную или несанкционированную рекламу, рекламные материалы, нежелательную почту, спам, письма счастья, финансовые пирамиды или любые другие формы повторяющихся или нежелательных сообщений, коммерческих или иных; (iii) использовать Услуги для сбора, накопления, получения или объединения информации или данных о других пользователях, включая адреса электронной почты, без их согласия; (iv) вмешиваться в работу серверов или сетей, подключенных к Услугам, нарушать их работу или создавать на них чрезмерную нагрузку, а также нарушать правила, политики или процедуры таких сетей; (v) пытаться получить несанкционированный доступ к Услугам (или к другим компьютерным системам или сетям, подключенным к Услугам или используемым вместе с ними) путем подбора паролей или любыми другими способами; (vi) преследовать других пользователей или препятствовать использованию ими Услуг; или (vi) использовать программное обеспечение, автоматизированных агентов или скрипты для создания нескольких учетных записей в Услугах или для автоматизированного поиска, запросов или обращений к Услугам (или для извлечения, сбора или добычи данных из Услуг) (при условии, однако, что мы условно предоставляем операторам общедоступных поисковых систем отзывное разрешение на использование поисковых роботов для копирования материалов с Сайта исключительно с целью и исключительно в объеме, необходимом для создания общедоступных поисковых индексов материалов, но не кэшей или архивов таких материалов, с соблюдением параметров, установленных в нашем файле robots.txt).",
+  "(b) In addition, you agree not to: (i) upload, transmit, or distribute to or through the Services any computer viruses, worms, or any software intended to damage or alter a computer system or data; (ii) send through the Services unsolicited or unauthorized advertising, promotional materials, junk mail, spam, chain letters, pyramid schemes, or any other form of duplicative or unsolicited messages, whether commercial or otherwise; (iii) use the Services to harvest, collect, gather or assemble information or data regarding other users, including e-mail addresses, without their consent; (iv) interfere with, disrupt, or create an undue burden on servers or networks connected to the Services, or violate the regulations, policies or procedures of such networks; (v) attempt to gain unauthorized access to the Services (or to other computer systems or networks connected to or used together with the Services), whether through password mining or any other means; (vi) harass or interfere with any other user’s use and enjoyment of the Services; or (vii) use software or automated agents or scripts to produce multiple accounts on the Services, or to generate automated searches, requests, or queries to (or to strip, scrape, or mine data from) the Services (provided, however, that we conditionally grant to the operators of public search engines revocable permission to use spiders to copy materials from the Site for the sole purpose of and solely to the extent necessary for creating publicly available searchable indices of the materials, but not caches or archives of such materials, subject to the parameters set forth in our robots.txt file).": {
+    "t": "(b) Кроме того, вы соглашаетесь не: (i) загружать, передавать или распространять в Услуги или через них любые компьютерные вирусы, черви или любое программное обеспечение, предназначенное для повреждения или изменения компьютерной системы или данных; (ii) отправлять через Услуги нежелательную или несанкционированную рекламу, рекламные материалы, нежелательную почту, спам, письма счастья, финансовые пирамиды или любые другие формы повторяющихся или нежелательных сообщений, коммерческих или иных; (iii) использовать Услуги для сбора, накопления, получения или объединения информации или данных о других пользователях, включая адреса электронной почты, без их согласия; (iv) вмешиваться в работу серверов или сетей, подключенных к Услугам, нарушать их работу или создавать на них чрезмерную нагрузку, а также нарушать правила, политики или процедуры таких сетей; (v) пытаться получить несанкционированный доступ к Услугам (или к другим компьютерным системам или сетям, подключенным к Услугам или используемым вместе с ними) путем подбора паролей или любыми другими способами; (vi) преследовать других пользователей или препятствовать использованию ими Услуг; или (vii) использовать программное обеспечение, автоматизированных агентов или скрипты для создания нескольких учетных записей в Услугах или для автоматизированного поиска, запросов или обращений к Услугам (или для извлечения, сбора или добычи данных из Услуг) (при условии, однако, что мы условно предоставляем операторам общедоступных поисковых систем отзывное разрешение на использование поисковых роботов для копирования материалов с Сайта исключительно с целью и исключительно в объеме, необходимом для создания общедоступных поисковых индексов материалов, но не кэшей или архивов таких материалов, с соблюдением параметров, установленных в нашем файле robots.txt).",
     "src": "machine"
   },
   "(b) Notice Requirement and Informal Dispute Resolution. Before either party may seek arbitration, the party must first send to the other party a written Notice of Dispute (“Notice”) describing the nature and basis of the claim or dispute, and the requested relief. A Notice to the Company should be sent to: xx Foundation, ATTN: Legal Department, c/o Hermes Corporate Services Ltd., P.O. Box 31493, George Town, Grand Cayman KY1 1206, Cayman Islands. After the Notice is received, you and the Company may attempt to resolve the claim or dispute informally. If you and the Company do not resolve the claim or dispute within thirty (30) days after the Notice is received, either party may begin an arbitration proceeding. The amount of any settlement offer made by any party may not be disclosed to the arbitrator until after the arbitrator has determined the amount of the award, if any, to which either party is entitled.": {
@@ -703,12 +703,12 @@
     "t": "Действует с декабря 2026 г. Настоящая политика распространяется на сайты xx.network и xxfoundation.org, которыми управляет xx Foundation. Что собирают эти сайты. Ничего о вас…",
     "src": "machine"
   },
-  "Efficiency shouldn’t come at the cost of security. Using quantum cryptography and scalable consensus to provide an efficient decentralized network for developers.": {
-    "t": "Эффективность не должна достигаться ценой безопасности. Использование квантовой криптографии и масштабируемого консенсуса для создания эффективной децентрализованной сети для разработчиков.",
-    "src": "trp-machine"
+  "Efficiency shouldn’t come at the cost of security. Using quantum-resistant cryptography and scalable consensus to provide an efficient decentralized network for developers.": {
+    "t": "Эффективность не должна достигаться ценой безопасности. Использование квантово-устойчивой криптографии и масштабируемого консенсуса для создания эффективной децентрализованной сети для разработчиков.",
+    "src": "machine"
   },
-  "Efficiency shouldn’t come at the cost of security. Using quantum cryptography and scalable consensus to provide an efficient decentralized network for…": {
-    "t": "Эффективность не должна достигаться ценой безопасности. Мы используем квантовую криптографию и масштабируемый консенсус, чтобы предоставить эффективную децентрализованную сеть для…",
+  "Efficiency shouldn’t come at the cost of security. Using quantum-resistant cryptography and scalable consensus to provide an efficient decentralized…": {
+    "t": "Эффективность не должна достигаться ценой безопасности. Использование квантово-устойчивой криптографии и масштабируемого консенсуса для создания эффективной децентрализованной сети для разработчиков.",
     "src": "machine"
   },
   "Email": {
@@ -1043,6 +1043,10 @@
     "t": "Библиотеки",
     "src": "trp-machine"
   },
+  "Library for Android, built on go implementation": {
+    "t": "Библиотека для Android, построенная на реализации go",
+    "src": "machine"
+  },
   "Library for go, the underlying implementation": {
     "t": "Библиотека для go, базовая реализация",
     "src": "machine"
@@ -1062,10 +1066,6 @@
   "Links to other websites, such as the forum, exchanges or code repositories, take you to sites with their own privacy practices.": {
     "t": "Ссылки на другие веб-сайты, например на форум, биржи или репозитории кода, ведут на сайты с собственными правилами конфиденциальности.",
     "src": "machine"
-  },
-  "Llibrary for Android, built on go implementation": {
-    "t": "Библиотека для Android, построенная на реализации go",
-    "src": "trp-machine"
   },
   "Local testnet": {
     "t": "Локальная тестовая сеть",
@@ -1995,10 +1995,6 @@
     "t": "Видео на YouTube",
     "src": "machine"
   },
-  "an endorsing team that checks and confirms results and reaches consensus for each xx block.": {
-    "t": "команде подтверждающих узлов, которая проверяет и подтверждает результаты и достигает консенсуса по каждому блоку xx.",
-    "src": "machine"
-  },
   "cMixx Dashboard": {
     "t": "Панель мониторинга cMixx",
     "src": "machine"
@@ -2179,12 +2175,12 @@
     "t": "xxMPC — это наш подход к многосторонним вычислениям, форме проверки данных, которая обеспечивает безопасность и конфиденциальность. В отличие от традиционных смарт-контрактов, xxMPC не раскрывает конфиденциальную информацию нежелательным сторонам. Ваши данные еще никогда не были в такой безопасности.",
     "src": "machine"
   },
-  "— An xx node can be selected to participate in": {
-    "t": "— Узел xx может быть выбран для участия в",
-    "src": "machine"
-  },
   "— An xx node can be selected to participate in a block producer team that produces each xx block and records it on the xx blockchain.": {
     "t": "— Узел xx может быть выбран для участия в команде производителей блоков, которая создает каждый блок xx и записывает его в xx blockchain.",
+    "src": "machine"
+  },
+  "— An xx node can be selected to participate in an endorsing team that checks and confirms results and reaches consensus for each xx block.": {
+    "t": "— Узел xx может быть выбран для участия в команде подтверждающих узлов, которая проверяет и подтверждает результаты и достигает консенсуса по каждому блоку xx.",
     "src": "machine"
   },
   "“The 2025 roadmap represents the next phase in our mission to deliver real privacy, decentralization, and quantum-ready infrastructure to users around the globe,” said Aaron Welwood - xx Foundation Co-director.”": {
