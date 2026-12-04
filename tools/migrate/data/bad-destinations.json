@@ -1,5 +1,5 @@
 {
-  "_why": "Domains and listings the xx Foundation no longer controls, or that are dead. Links to them are removed (text kept). See spec section 6.6. Checked 2026-12-04 with tools/check/check-domains: votexx.org expired 2026-10-20 with no DNS; xxcollective.io was re-registered 2024-11-09 by an unknown party; xxnetwork.wiki has no DNS.",
+  "_why": "Domains and listings the xx Foundation no longer controls, or that are dead. Links to them are removed (text kept). See spec section 6.6. Checked 2026-12-04 with tools/check/check-domains: votexx.org expired 2026-10-20 with no DNS; xxcollective.io was re-registered 2024-11-09 by an unknown party; xxnetwork.wiki has no DNS. protonet-dashboard.xx.network (the old testnet dashboard) no longer resolves.",
   "hosts": [
     "phoenixx.io",
     "xxmessenger.io",
@@ -7,7 +7,8 @@
     "sale.xx-coin.io",
     "votexx.org",
     "xxcollective.io",
-    "xxnetwork.wiki"
+    "xxnetwork.wiki",
+    "protonet-dashboard.xx.network"
   ],
   "urlPrefixes": [
     "https://play.google.com/store/apps/details?id=io.xxlabs.messenger",

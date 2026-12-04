@@ -34,6 +34,8 @@ export function rewriteHref(href: string, site: SiteId): string | null {
     return BAD.hosts.some((b) => domain === b || domain.endsWith(`.${b}`)) ? null : h;
   }
   if (h.startsWith('#') || /^tel:/i.test(h)) return h;
+  // "//wp-content/..." is a path with a doubled slash, not a protocol-relative URL: a host has a dot.
+  if (/^\/\/[^/.]+(\/|$)/.test(h)) return h.replace(/^\/+/, '/');
   if (!/^[a-z][a-z0-9+.-]*:\/\//i.test(h) && !h.startsWith('//')) return h; // already relative
   const absolute = h.startsWith('//') ? `https:${h}` : h;
   if (isBadDestination(absolute)) return null;
@@ -45,7 +47,7 @@ export function rewriteHref(href: string, site: SiteId): string | null {
   }
   const info = SITES[site];
   const host = bareHost(url.hostname);
-  const local = `${url.pathname}${url.search}${url.hash}`;
+  const local = `${url.pathname.replace(/^\/{2,}/, '/')}${url.search}${url.hash}`;
   if (host === info.domain || info.stagingHosts.includes(host)) return local;
   const other = SITES[site === 'xxn' ? 'xxf' : 'xxn'];
   if (other.stagingHosts.includes(host)) {

@@ -62,7 +62,7 @@ Learn more:
 
 -   [MainNet Block Explorer](https://explorer.xx.network/#/explorer)
 
--   [MainNet cMix Dashboard](https://protonet-dashboard.xx.network/)
+-   MainNet cMix Dashboard
 
 -   Node Handbook
 

@@ -71,3 +71,12 @@ test('domains found lapsed or re-registered on 2026-12-04 are dropped', () => {
   expect(rewriteHref('https://xxcollective.io/', 'xxn')).toBeNull();
   expect(rewriteHref('https://xxnetwork.wiki/wiki/Main_Page', 'xxn')).toBeNull();
 });
+
+test('a path typed with a doubled slash is a local path, not a host', () => {
+  expect(rewriteHref('//wp-content/uploads/2022/03/xxBFT-March-2022.pdf', 'xxn')).toBe('/wp-content/uploads/2022/03/xxBFT-March-2022.pdf');
+  expect(rewriteHref('//forum.xx.network/', 'xxn')).toBe('https://forum.xx.network/');
+});
+
+test('a doubled slash after the domain does not survive into the local path', () => {
+  expect(rewriteHref('https://xx.network//wp-content/uploads/2022/03/xxBFT-March-2022.pdf', 'xxn')).toBe('/wp-content/uploads/2022/03/xxBFT-March-2022.pdf');
+});

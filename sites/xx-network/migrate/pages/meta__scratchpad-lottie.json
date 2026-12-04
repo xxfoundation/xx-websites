@@ -109,7 +109,7 @@
       "kind": "card",
       "title": "ProtoNet cMix Dashboard",
       "html": "",
-      "href": "https://protonet-dashboard.xx.network/"
+      "href": null
     },
     {
       "kind": "card",
@@ -140,7 +140,7 @@
       "items": [
         {
           "text": "MainNet cMix Dashboard",
-          "href": "https://protonet-dashboard.xx.network/"
+          "href": null
         }
       ]
     },
