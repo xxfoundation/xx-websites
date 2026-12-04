@@ -13,7 +13,7 @@ const { site, posts, path, current, last, prev, next } = Astro.props;
   <PageHeader title="Blog" />
   <div class="mx-auto max-w-6xl px-4 py-12 sm:px-6 lg:px-8">
     <div class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-      {posts.map((p) => <BlogCard title={p.data.title} href={p.data.oldPath} date={p.data.date} excerpt={p.data.description || excerptOf(p.body ?? '')} image={p.data.image} />)}
+      {posts.map((p) => <BlogCard title={p.data.title} href={p.data.oldPath} date={p.data.date} excerpt={p.data.description || excerptOf(p.body ?? '')} image={p.data.image} placeholder={site.logo} />)}
     </div>
     <Pagination current={current} last={last} prev={prev} next={next} />
   </div>

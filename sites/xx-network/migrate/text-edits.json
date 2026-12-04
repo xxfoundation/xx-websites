@@ -63,6 +63,11 @@
     "why": "a counter widget showing a number frozen in June 2025; the live count is on the dashboard"
   },
   {
+    "path": "/quantum-resistant-decentralized-blockchain/",
+    "remove": "\"text\":\"Learn More About xx Quantum-Resistant Consensus Technology\"",
+    "why": "a heading with nothing under it; what it introduced didn't survive the backup"
+  },
+  {
     "path": "*",
     "find": "https://staking.xx.nework",
     "replace": "https://staking.xx.network",

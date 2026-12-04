@@ -1,58 +1,149 @@
 ---
-/** Renders content blocks from the old sites: runs of cards become a grid, runs of buttons a row. */
+/**
+ * Renders content blocks from the old sites: runs of cards become a grid, runs of buttons a row, runs of
+ * subheadings (when `features` is on) columns. Headings sit close to the content they introduce.
+ */
 import type { Block } from '../blocks.ts';
+import { findFeatures, isLinkOnlyCard, labelHtml } from '../layout-rules.ts';
 import Button from './Button.astro';
 import Card from './Card.astro';
+import type { IconName } from '../icons.ts';
+import Icon from './Icon.astro';
 import Prose from './Prose.astro';
 import VideoEmbed from './VideoEmbed.astro';
-interface Props { blocks: Block[] }
-const { blocks } = Astro.props;
+interface Props { blocks: Block[]; features?: boolean; compact?: boolean }
+const { blocks, features = false, compact = false } = Astro.props;
+
+type CardBlock = Extract<Block, { kind: 'card' }> & { linkText?: string };
 type Group =
-  | { type: 'cards'; items: (Extract<Block, { kind: 'card' }> & { linkText?: string })[] }
+  | { type: 'cards'; items: CardBlock[] }
   | { type: 'buttons'; items: Extract<Block, { kind: 'button' }>[] }
   | { type: 'images'; items: Extract<Block, { kind: 'image' }>[] }
+  | { type: 'list'; items: Extract<Block, { kind: 'list' }>['items'] }
+  | { type: 'toggles'; items: Extract<Block, { kind: 'toggle' }>['items'] }
+  | { type: 'label'; html: string }
+  | { type: 'features'; items: Block[][] }
   | { type: 'one'; block: Block };
 const groups: Group[] = [];
-for (const b of blocks) {
+const pieces = features ? findFeatures(blocks) : blocks.map((block) => ({ kind: 'block' as const, block }));
+for (const p of pieces) {
+  if (p.kind === 'features') { groups.push({ type: 'features', items: p.items }); continue; }
+  const b = p.block;
   const last = groups.at(-1);
-  if (b.kind === 'card') last?.type === 'cards' ? last.items.push({ ...b }) : groups.push({ type: 'cards', items: [{ ...b }] });
+  const label = labelHtml(b);
+  if (label) groups.push({ type: 'label', html: label });
+  else if (b.kind === 'card') last?.type === 'cards' ? last.items.push({ ...b }) : groups.push({ type: 'cards', items: [{ ...b }] });
   // A button right after an unlinked card was that card's link in the old layout ("View on xx hub").
   else if (b.kind === 'button' && b.href && last?.type === 'cards' && !last.items.at(-1)!.href) Object.assign(last.items.at(-1)!, { href: b.href, linkText: b.text });
   else if (b.kind === 'button') last?.type === 'buttons' ? last.items.push(b) : groups.push({ type: 'buttons', items: [b] });
   else if (b.kind === 'image' && !b.caption) last?.type === 'images' ? last.items.push(b) : groups.push({ type: 'images', items: [b] });
+  // Each whitepaper link was its own one-item list: consecutive lists read as one.
+  else if (b.kind === 'list') last?.type === 'list' ? last.items.push(...b.items) : groups.push({ type: 'list', items: [...b.items] });
+  else if (b.kind === 'toggle') last?.type === 'toggles' ? last.items.push(...b.items) : groups.push({ type: 'toggles', items: [...b.items] });
   else if (b.kind !== 'unhandled') groups.push({ type: 'one', block: b });
 }
+
+const isHeading = (g?: Group) => g?.type === 'one' && g.block.kind === 'heading';
+const isLabel = (g?: Group) => g?.type === 'label';
+/** Space above a group: tight under a heading or label, wider before a new heading. */
+const gap = (prev: Group | undefined, g: Group) => {
+  if (!prev) return '';
+  if (isHeading(prev)) return compact ? 'mt-2' : 'mt-3';
+  if (isLabel(prev)) return 'mt-2';
+  if (isHeading(g) || isLabel(g)) return compact ? 'mt-5' : 'mt-9';
+  return compact ? 'mt-4' : 'mt-6';
+};
 const tag = (level: number) => `h${Math.min(Math.max(level, 2), 4)}`;
+const headingClass = (level: number) =>
+  compact ? 'text-lg font-bold leading-snug text-slate-900'
+  : level <= 2 ? 'text-2xl font-bold leading-snug text-slate-900'
+  : level === 3 ? 'text-xl font-bold leading-snug text-slate-900'
+  : 'text-lg font-bold leading-snug text-slate-900';
+const external = (href: string) => /^https?:\/\//.test(href);
+
+/** Plain line icons for link tiles, when every tile in the row has its own. */
+const tileIcon = (href: string): IconName | undefined =>
+  /discord/.test(href) ? 'message-circle'
+  : /twitter\.com|\/\/x\.com/.test(href) ? 'twitter'
+  : /\/\/t\.me\//.test(href) ? 'send'
+  : /youtube\.com/.test(href) ? 'youtube'
+  : /forum\./.test(href) ? 'messages-square'
+  : /contact/.test(href) ? 'mail'
+  : /grant/.test(href) ? 'hand-coins'
+  : undefined;
+const tileIcons = (items: CardBlock[]) => {
+  const icons = items.map((c) => tileIcon(c.href!));
+  return icons.every(Boolean) && new Set(icons).size === icons.length ? (icons as IconName[]) : undefined;
+};
+const featureCols = (n: number) => (n === 4 ? 'sm:grid-cols-2' : 'sm:grid-cols-2 lg:grid-cols-3');
 ---
-<div class="space-y-6">
-  {groups.map((g) => {
+<div class:list={[compact && 'flex h-full flex-col']}>
+  {groups.map((g, gi) => {
+    // In a column, a closing button row sits at the bottom so buttons line up across the row.
+    const space = compact && g.type === 'buttons' && gi === groups.length - 1 && gi > 0 ? 'mt-auto pt-4' : gap(groups[gi - 1], g);
+    if (g.type === 'features') return (
+      <div class:list={[space, 'grid gap-x-10 gap-y-8', featureCols(g.items.length)]}>
+        {g.items.map((item) => <div class="flex flex-col border-t border-slate-200 pt-5"><Astro.self blocks={item} compact /></div>)}
+      </div>
+    );
+    // Cards that only name a link become compact tiles; the old art was drawn for dark backgrounds.
+    if (g.type === 'cards' && g.items.every(isLinkOnlyCard)) {
+      const icons = tileIcons(g.items);
+      return (
+        <ul class:list={[space, 'grid grid-cols-2 gap-3', g.items.length % 3 === 0 || g.items.length > 4 ? 'lg:grid-cols-3' : 'lg:grid-cols-4']}>
+          {g.items.map((c, i) => (
+            <li>
+              <a href={c.href!} {...(external(c.href!) ? { rel: 'noopener' } : {})} class="group flex h-full items-center gap-3 rounded-lg border border-slate-200 bg-white px-3 py-3 font-medium leading-snug text-slate-900 transition-colors hover:border-cyan-ink hover:text-cyan-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-cyan-ink sm:px-4">
+                {icons ? <span class="flex h-9 w-9 shrink-0 items-center justify-center rounded-md bg-cyan-bg text-cyan-ink"><Icon name={icons[i]} size={20} /></span>
+                  : c.image ? <img src={c.image} alt="" loading="lazy" class="h-9 w-9 shrink-0 object-contain" /> : null}
+                <span class="min-w-0 flex-1">{c.title}</span>
+                <Icon name={external(c.href!) ? 'external-link' : 'arrow-right'} size={16} class="hidden shrink-0 text-slate-400 group-hover:text-cyan-ink sm:block" />
+              </a>
+            </li>
+          ))}
+        </ul>
+      );
+    }
     if (g.type === 'cards') return (
-      <div class:list={['grid gap-6 sm:grid-cols-2', g.items.length === 4 ? 'lg:grid-cols-4' : g.items.length === 2 ? '' : 'lg:grid-cols-3']}>
+      <div class:list={[space, 'grid gap-6 sm:grid-cols-2', g.items.length === 4 ? 'lg:grid-cols-4' : g.items.length === 2 ? '' : 'lg:grid-cols-3']}>
         {g.items.map((c) => <Card title={c.title} image={c.image} href={c.href} linkText={c.linkText ?? 'Learn more'}><Prose html={c.html} /></Card>)}
       </div>
     );
     if (g.type === 'images' && g.items.length > 1) return (
-      <ul class="grid grid-cols-2 items-center gap-8 sm:grid-cols-3 lg:grid-cols-5">
-        {g.items.map((img) => <li class="flex h-16 items-center justify-center"><img src={img.src} alt={img.alt} loading="lazy" class="max-h-12 w-auto max-w-full object-contain" /></li>)}
+      <ul class:list={[space, 'grid grid-cols-2 items-center gap-x-8 gap-y-6 sm:grid-cols-3 lg:grid-cols-5']}>
+        {g.items.map((img) => <li class="flex h-14 items-center justify-center"><img src={img.src} alt={img.alt} loading="lazy" class="h-auto max-h-10 w-auto max-w-36 object-contain" /></li>)}
       </ul>
     );
-    if (g.type === 'images') { const img = g.items[0]; return <figure><img src={img.src} alt={img.alt} loading="lazy" class="h-auto max-h-[28rem] w-auto max-w-full rounded-lg object-contain" /></figure>; }
+    if (g.type === 'images') { const img = g.items[0]; return <figure class={space}><img src={img.src} alt={img.alt} loading="lazy" class="h-auto max-h-[28rem] w-auto max-w-full rounded-lg object-contain" /></figure>; }
     if (g.type === 'buttons') return (
-      <div class="flex flex-wrap gap-3">
+      <div class:list={[space, 'flex flex-wrap gap-3']}>
         {g.items.map((b, i) => (b.href ? <Button href={b.href} variant={i === 0 ? 'primary' : 'secondary'}>{b.text}</Button> : <span class="text-sm font-medium text-slate-700">{b.text}</span>))}
       </div>
     );
-    const b = g.block;
-    if (b.kind === 'heading') { const H = tag(b.level); return <H class:list={['font-bold text-slate-900', b.level <= 2 ? 'pt-4 text-2xl' : 'pt-2 text-xl']}>{b.text}</H>; }
-    if (b.kind === 'text') return <Prose html={b.html} />;
-    if (b.kind === 'image') return <figure><img src={b.src} alt={b.alt} loading="lazy" class="h-auto max-h-[28rem] w-auto max-w-full rounded-lg object-contain" />{b.caption && <figcaption class="mt-2 text-sm text-slate-500">{b.caption}</figcaption>}</figure>;
-    if (b.kind === 'video') return <VideoEmbed youtubeId={b.youtubeId} />;
-    if (b.kind === 'list') return <ul class="list-disc space-y-1 pl-5">{b.items.map((i) => <li>{i.href ? <a href={i.href} class="text-cyan-ink underline underline-offset-2">{i.text}</a> : i.text}</li>)}</ul>;
-    if (b.kind === 'toggle') return (
-      <div class="divide-y divide-slate-200 rounded-lg border border-slate-200">
-        {b.items.map((i) => <details class="group p-4"><summary class="cursor-pointer font-medium text-slate-900">{i.title}</summary><Prose html={i.html} class="mt-3" /></details>)}
+    if (g.type === 'label') return <p class:list={[space, 'text-sm font-semibold tracking-wide text-cyan-ink']} set:html={g.html} />;
+    if (g.type === 'list') return (
+      <ul class:list={[space, 'list-disc space-y-1.5 pl-5 marker:text-slate-400']}>
+        {g.items.map((i) => <li>{i.href ? <a href={i.href} class="text-cyan-ink underline underline-offset-2 hover:text-cyan-ink-dark">{i.text}</a> : i.text}</li>)}
+      </ul>
+    );
+    if (g.type === 'toggles') return (
+      <div class:list={[space, 'max-w-3xl divide-y divide-slate-200 rounded-lg border border-slate-200 bg-white']}>
+        {g.items.map((i) => (
+          <details class="group">
+            <summary class="flex cursor-pointer list-none items-center justify-between gap-4 px-4 py-3.5 font-medium text-slate-900 hover:text-cyan-ink focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-cyan-ink sm:px-5 [&::-webkit-details-marker]:hidden">
+              {i.title}<Icon name="chevron-down" size={18} class="shrink-0 text-slate-400 transition-transform group-open:rotate-180" />
+            </summary>
+            <Prose html={i.html} class="px-4 pb-4 sm:px-5" />
+          </details>
+        ))}
       </div>
     );
+    if (g.type !== 'one') return null;
+    const b = g.block;
+    if (b.kind === 'heading') { const H = tag(b.level); return <H class:list={[space, headingClass(b.level)]}>{b.text}</H>; }
+    if (b.kind === 'text') return <Prose html={b.html} class={space} />;
+    if (b.kind === 'image') return <figure class={space}><img src={b.src} alt={b.alt} loading="lazy" class="h-auto max-h-[28rem] w-auto max-w-full rounded-lg object-contain" />{b.caption && <figcaption class="mt-2 text-sm text-slate-500">{b.caption}</figcaption>}</figure>;
+    if (b.kind === 'video') return <div class={space}><VideoEmbed youtubeId={b.youtubeId} /></div>;
     return null;
   })}
 </div>

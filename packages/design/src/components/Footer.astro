@@ -15,8 +15,8 @@ const year = new Date().getFullYear();
       <div>
         <img src={site.logo} alt={site.name} class="h-7 w-auto brightness-0 invert" loading="lazy" />
         {site.menus.footer.length > 0 && (
-          <ul class="mt-6 space-y-2 text-sm">
-            {site.menus.footer.map((l) => <li><a href={l.href} class="hover:text-white">{l.label}</a></li>)}
+          <ul class="mt-6 columns-2 gap-x-8 text-sm sm:max-w-xs">
+            {site.menus.footer.map((l) => <li class="mb-2 break-inside-avoid"><a href={l.href} class="hover:text-white">{l.label}</a></li>)}
           </ul>
         )}
       </div>

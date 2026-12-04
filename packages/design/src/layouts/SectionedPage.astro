@@ -10,12 +10,13 @@ import Blocks from '../components/Blocks.astro';
 import Button from '../components/Button.astro';
 import Hero from '../components/Hero.astro';
 import Section from '../components/Section.astro';
+import { isShortSection, withoutRepeatedVideos } from '../layout-rules.ts';
 import BaseLayout from './BaseLayout.astro';
 interface Props { site: SiteConfig; path: string; title: string; description: string; seoTitle?: string; blocks: Block[] }
 const { site, path, title, description, seoTitle, blocks } = Astro.props;
 const plain = (h: string) => h.replace(/<[^>]+>/g, ' ').replace(/&nbsp;/g, ' ').replace(/\s+/g, ' ').trim();
 
-let rest = [...blocks];
+let rest = withoutRepeatedVideos(blocks);
 let heroTitle = title;
 let subtitle: string | undefined;
 // Art placed before the opening heading was a page-top icon drawn for the old dark backgrounds (white strokes):
@@ -57,7 +58,7 @@ for (const s of sections) {
     s.layout = 'media';
     s.aside = media[0];
     s.blocks = rest;
-  } else if ((s.title || s.kicker) && s.blocks.length > 0 && s.blocks.every((b) => TEXTISH.has(b.kind))) {
+  } else if ((s.title || s.kicker) && s.blocks.length > 0 && s.blocks.every((b) => TEXTISH.has(b.kind)) && isShortSection(s.title, s.blocks)) {
     s.layout = 'split';
   } else s.layout = 'stack';
 }
@@ -71,7 +72,7 @@ const fallbackText = subtitle ?? (firstText?.kind === 'text' ? plain(firstText.h
     </Hero>
     {sections.map((s, i) => (
       <Section title={s.title} kicker={s.kicker} layout={s.layout} tone={i % 2 === 1 ? 'muted' : 'white'}>
-        <Blocks blocks={s.blocks} />
+        <Blocks blocks={s.blocks} features={s.layout === 'stack'} />
         {s.aside && <div slot="aside"><Blocks blocks={[s.aside]} /></div>}
       </Section>
     ))}
