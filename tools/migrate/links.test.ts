@@ -36,3 +36,8 @@ test('cleanHtml turns YouTube iframes into a marker and drops other iframes', ()
 test('cleanHtml rewrites link targets inside kept anchors', () => {
   expect(cleanHtml('<a href="https://xx.network/nodes/" target="_blank" rel="noopener">n</a>', 'xxn')).toBe('<a href="/nodes/">n</a>');
 });
+
+test('cleanHtml keeps an existing YouTube marker (cleaning twice is safe)', () => {
+  expect(cleanHtml('<div data-youtube="abc123XYZ_-"></div>', 'xxn')).toBe('<div data-youtube="abc123XYZ_-"></div>');
+  expect(cleanHtml('<div class="x"><p>Kept</p></div>', 'xxn')).toBe('<p>Kept</p>');
+});

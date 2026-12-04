@@ -69,6 +69,10 @@ export function cleanHtml(html: string, site: SiteId): string {
         return href === null ? { tagName: 'span', attribs: {} } : { tagName, attribs: { href } };
       },
       img: (tagName, attribs) => ({ tagName, attribs: { ...attribs, src: rewriteHref(attribs.src ?? '', site) ?? '' } }),
+      div: (tagName, attribs) => {
+        const id = attribs['data-youtube'];
+        return id && /^[A-Za-z0-9_-]{6,}$/.test(id) ? { tagName: MARKER, attribs: { 'data-youtube': id } } : { tagName, attribs };
+      },
       iframe: (tagName, attribs) => {
         const id = youtubeId(attribs.src ?? '');
         return id ? { tagName: MARKER, attribs: { 'data-youtube': id } } : { tagName, attribs };

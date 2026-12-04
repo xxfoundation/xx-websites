@@ -1,0 +1,48 @@
+import type { InventoryItem } from './inventory.ts';
+import { blocksToHtml, captureDescription, htmlToMarkdown, postToMarkdown } from './posts.ts';
+
+const item = (over: Partial<InventoryItem>): InventoryItem => ({
+  id: 1, type: 'post', slug: 'x', path: '/blog/x/', title: 'T', date: '2024-12-13 05:00:48', modified: '2024-12-14 01:00:00',
+  seoTitle: 'T', seoDescription: 'D', inSitemap: true, ...over,
+});
+
+test('frontmatter plus Markdown body with rewritten links', () => {
+  const md = postToMarkdown(item({}), '<h2>H</h2><p>P <a href="https://xx.network/nodes/">n</a></p>', 'xxn');
+  expect(md).toBe(`---\ntitle: "T"\ndate: 2024-12-13T05:00:48Z\nupdated: 2024-12-14T01:00:00Z\ndescription: "D"\noldPath: /blog/x/\n---\n\n## H\n\nP [n](/nodes/)\n`);
+});
+
+test('custom SEO title and featured image go into the frontmatter', () => {
+  const md = postToMarkdown(item({ seoTitle: 'Custom | xx network' }), '<p>B</p>', 'xxn', '/wp-content/uploads/2024/12/a.png');
+  expect(md).toContain('seoTitle: "Custom | xx network"\n');
+  expect(md).toContain('image: /wp-content/uploads/2024/12/a.png\n');
+});
+
+test('YouTube markers become privacy-enhanced iframes', () => {
+  const md = postToMarkdown(item({}), '<p>Watch:</p><iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ"></iframe>', 'xxn');
+  expect(md).toContain('<iframe src="https://www.youtube-nocookie.com/embed/dQw4w9WgXcQ" title="YouTube video" loading="lazy" allowfullscreen></iframe>');
+});
+
+test('Elementor blocks render to HTML in order', () => {
+  expect(
+    blocksToHtml([
+      { kind: 'heading', level: 2, text: 'A & B' },
+      { kind: 'button', text: 'Go', href: '/nodes/' },
+      { kind: 'list', items: [{ text: 'one', href: null }, { text: 'two', href: '/two/' }] },
+      { kind: 'video', youtubeId: 'dQw4w9WgXcQ' },
+    ]),
+  ).toBe('<h2>A &amp; B</h2><p><a href="/nodes/">Go</a></p><ul><li>one</li><li><a href="/two/">two</a></li></ul><div data-youtube="dQw4w9WgXcQ"></div>');
+});
+
+test('trailing line breaks inside list items and paragraphs are dropped', () => {
+  expect(htmlToMarkdown('<ul><li>a<br><br></li><li>b</li></ul><p>c<br></p>', 'xxn')).toBe('-   a\n-   b\n\nc');
+});
+
+test('a captured page description comes from the meta or Open Graph tag', () => {
+  expect(captureDescription('<meta name="description" content="Plain &amp; simple">')).toBe('Plain & simple');
+  expect(captureDescription('<meta property="og:description" content="From OG" />')).toBe('From OG');
+  expect(captureDescription('<p>none</p>')).toBe('');
+});
+
+test('line breaks wrapped in a span at the end of a list item are dropped too', () => {
+  expect(htmlToMarkdown('<ul><li><span>a</span><span style="font-weight: 400;"><br /><br /></span></li><li>b</li></ul>', 'xxn')).toBe('-   a\n-   b');
+});
