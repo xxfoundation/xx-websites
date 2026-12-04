@@ -1,0 +1,16 @@
+---
+import type { SiteConfig } from '../config.ts';
+import { excerptOf, formatDate } from '../dates.ts';
+import BaseLayout from './BaseLayout.astro';
+interface Props { site: SiteConfig; title: string; date: Date; description: string; seoTitle?: string; image?: string; path: string; body: string }
+const { site, title, date, description, seoTitle, image, path, body } = Astro.props;
+---
+<BaseLayout site={site} title={seoTitle ?? title} path={path} description={description} fallbackText={excerptOf(body, 300)} image={image}>
+  <article class="mx-auto max-w-3xl px-4 py-12 sm:px-6 lg:px-8" data-pagefind-body>
+    <p class="text-sm"><a href="/blog/" class="font-medium text-cyan-ink hover:text-cyan-ink-dark">← Blog</a></p>
+    <time datetime={date.toISOString()} class="mt-6 block text-sm text-slate-500">{formatDate(date)}</time>
+    <h1 class="mt-2 text-3xl font-bold leading-tight tracking-tight text-slate-900 sm:text-4xl">{title}</h1>
+    {image && <img src={image} alt="" class="mt-8 w-full rounded-lg" />}
+    <div class="prose-xx mt-8"><slot /></div>
+  </article>
+</BaseLayout>

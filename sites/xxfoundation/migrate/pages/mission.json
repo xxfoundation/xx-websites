@@ -14,11 +14,6 @@
       "href": "/overview/"
     },
     {
-      "kind": "image",
-      "src": "/wp-content/uploads/2021/11/side-image-09.svg",
-      "alt": "side-image-09"
-    },
-    {
       "kind": "video",
       "youtubeId": "VOsa5kTtcIo"
     },
@@ -71,11 +66,6 @@
     {
       "kind": "image",
       "src": "/wp-content/uploads/2021/12/google-play-badge.svg",
-      "alt": ""
-    },
-    {
-      "kind": "image",
-      "src": "/wp-content/uploads/2021/10/side-image-08.png",
       "alt": ""
     },
     {
@@ -141,11 +131,6 @@
     {
       "kind": "video",
       "youtubeId": "eDF2N1eD0rg"
-    },
-    {
-      "kind": "image",
-      "src": "/wp-content/uploads/2021/10/side-image-07-copy.png",
-      "alt": ""
     },
     {
       "kind": "heading",

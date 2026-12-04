@@ -2,10 +2,9 @@ import { mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { join, resolve } from 'node:path';
 import { pathToFileURL } from 'node:url';
 import { readCache } from './cache.ts';
-import { blocksFromRenderedHtml, extractBlocks, type Block, type ElementorNode, type ExtractContext } from './elementor.ts';
+import { blocksFromRenderedHtml, extractBlocks, postContentBlocks, type Block, type ElementorNode, type ExtractContext } from './elementor.ts';
 import { applyEdits, loadEdits } from './edits.ts';
 import { readInventory } from './inventory.ts';
-import { cleanHtml } from './links.ts';
 import { REPO_ROOT, SITES, siteArg } from './sites.ts';
 import type { SiteId } from './types.ts';
 
@@ -90,8 +89,7 @@ if (import.meta.url === pathToFileURL(process.argv[1] ?? '').href) {
     } else if (dataById.has(item.id)) {
       dump = { path: item.path, title: item.title, source: 'elementor', blocks: extractBlocks(dataById.get(item.id)!, ctx) };
     } else {
-      const html = cleanHtml(contentById.get(item.id) ?? '', site).trim();
-      dump = { path: item.path, title: item.title, source: 'post_content', blocks: html ? [{ kind: 'text', html }] : [] };
+      dump = { path: item.path, title: item.title, source: 'post_content', blocks: postContentBlocks(contentById.get(item.id) ?? '', site) };
     }
     dump.blocks = applyEdits(item.path, dump.blocks, edits);
     for (const b of dump.blocks) if (b.kind === 'unhandled') (unhandled[b.widgetType] ??= []).push(item.path);

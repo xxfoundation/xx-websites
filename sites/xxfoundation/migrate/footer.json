@@ -11,11 +11,6 @@
       "html": "<p>Join our communities on <a href=\"https://discord.xx.network\">Discord</a>, <a href=\"https://t.me/xxnetwork\">Telegram</a>, the <a href=\"https://forum.xx.network/\">Technical Forum</a>, and <a href=\"mailto:support@xx.network\">more</a>.</p>"
     },
     {
-      "kind": "image",
-      "src": "/wp-content/uploads/2021/10/the-future-of-communication-bg-detail@3x-2.png",
-      "alt": ""
-    },
-    {
       "kind": "button",
       "text": "Get in Touch",
       "href": "mailto:support@xx.network"

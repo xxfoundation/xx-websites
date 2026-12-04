@@ -8,6 +8,8 @@ export default defineConfig({
   output: 'static',
   trailingSlash: 'always',
   build: { format: 'directory' },
+  // Keep the old sites' punctuation exactly: no curly quotes, ellipses or (c)→©.
+  markdown: { smartypants: false },
   vite: { plugins: [tailwindcss()] },
   integrations: [sitemap()],
 });

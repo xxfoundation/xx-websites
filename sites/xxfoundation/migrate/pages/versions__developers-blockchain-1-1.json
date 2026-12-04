@@ -13,11 +13,6 @@
       "html": "<p>Aliquam tristique tincidunt suscipit. Nullam eget mollis erat. Suspendisse aliquam accumsan dui vel tempus. Cras auctor vestibulum est, at faucibus neque ullamcorper et.</p>"
     },
     {
-      "kind": "image",
-      "src": "/wp-content/uploads/2022/07/lines_drawing_6.png",
-      "alt": "lines_drawing_6"
-    },
-    {
       "kind": "card",
       "title": "Wallet Generator",
       "html": "",

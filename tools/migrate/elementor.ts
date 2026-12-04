@@ -32,6 +32,12 @@ const str = (v: unknown): string => (typeof v === 'string' ? v : '');
 const obj = (v: unknown): Settings => (v && typeof v === 'object' && !Array.isArray(v) ? (v as Settings) : {});
 const arr = (v: unknown): Settings[] => (Array.isArray(v) ? (v as Settings[]) : []);
 
+/** The old layout's decoration (background details, side art, link icons): not carried, like the Lottie animations. */
+export function isDecorative(src: string): boolean {
+  const name = (src.split('?')[0].split('/').pop() ?? '').toLowerCase();
+  return /(^|[-_])(bg|detail|pattern|dots|line|lines)([-_@.]|$)|side-image|^icon-/.test(name);
+}
+
 /** Plain text of a fragment: tags removed, entities decoded, whitespace collapsed. */
 export function plainText(html: string): string {
   return parse(html.replace(/<br\s*\/?>/gi, ' ')).text.replace(/\s+/g, ' ').trim();
@@ -84,6 +90,7 @@ function widgetBlocks(node: ElementorNode, ctx: ExtractContext): Block[] {
     case 'text-editor':
     case 'html': {
       const html = cleanHtml(str(type === 'html' ? s.html : s.editor), site).trim();
+      if (/^\[[^\]]*\]$/.test(plainText(html))) return []; // only a shortcode: renders nothing without WordPress
       return plainText(html) || html.includes('data-youtube') ? [{ kind: 'text', html }] : [];
     }
     case 'shortcode': {
@@ -106,7 +113,7 @@ function widgetBlocks(node: ElementorNode, ctx: ExtractContext): Block[] {
     case 'image': {
       const image = obj(s.image);
       const src = rewriteHref(str(image.url), site);
-      if (!src) return [];
+      if (!src || isDecorative(src)) return [];
       const caption = plainText(str(s.caption));
       return [{ kind: 'image', src, alt: str(image.alt), ...(caption ? { caption } : {}) }];
     }
@@ -130,7 +137,8 @@ function widgetBlocks(node: ElementorNode, ctx: ExtractContext): Block[] {
     case 'icon-box': {
       const title = plainText(str(s.title_text));
       const description = str(s.description_text);
-      const image = rewriteHref(str(obj(s.image).url), site);
+      const rawImage = rewriteHref(str(obj(s.image).url), site);
+      const image = rawImage && !isDecorative(rawImage) ? rawImage : null;
       if (!title && !description) return [];
       return [{ kind: 'card', title, html: description ? asHtml(description, site) : '', ...(image ? { image } : {}), href: href(s.link, site) }];
     }
@@ -139,7 +147,7 @@ function widgetBlocks(node: ElementorNode, ctx: ExtractContext): Block[] {
       const urls = type === 'media-carousel' ? arr(s.slides).map((sl) => str(obj(sl.image).url)) : arr(s.carousel).map((c) => str(c.url));
       return urls
         .map((u) => rewriteHref(u, site))
-        .filter((u): u is string => !!u)
+        .filter((u): u is string => !!u && !isDecorative(u))
         .map((src) => ({ kind: 'image' as const, src, alt: '' }));
     }
     case 'premium-addon-modal-box': {
@@ -216,7 +224,7 @@ export function blocksFromRenderedHtml(html: string, site: SiteId): Block[] {
       } else if (kind === 'image') {
         const img = inner.querySelector('img');
         const src = img ? rewriteHref(img.getAttribute('src') ?? '', site) : null;
-        if (img && src) out.push({ kind: 'image', src, alt: img.getAttribute('alt') ?? '' });
+        if (img && src && !isDecorative(src)) out.push({ kind: 'image', src, alt: img.getAttribute('alt') ?? '' });
       } else if (kind === 'button') {
         const a = inner.querySelector('a');
         const text = a ? plainText(a.innerHTML) : '';
@@ -234,4 +242,12 @@ export function blocksFromRenderedHtml(html: string, site: SiteId): Block[] {
     .find((el): el is HTMLElement => !!el);
   walk(body ?? doc);
   return out;
+}
+
+/** A page body saved without Elementor (post_content). Bare shortcodes render nothing without WordPress. */
+export function postContentBlocks(html: string, site: SiteId): Block[] {
+  const clean = cleanHtml(html, site).trim();
+  const text = plainText(clean);
+  if (!text || /^(\s*\[[^\]]*\]\s*)+$/.test(text)) return [];
+  return [{ kind: 'text', html: clean }];
 }

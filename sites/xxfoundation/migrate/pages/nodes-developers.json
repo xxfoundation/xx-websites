@@ -26,56 +26,48 @@
       "kind": "card",
       "title": "cMix Client API Library (GitLab)",
       "html": "",
-      "image": "/wp-content/uploads/2021/10/icon-api-library.png",
       "href": null
     },
     {
       "kind": "card",
       "title": "Local Environment (GitLab)",
       "html": "",
-      "image": "/wp-content/uploads/2021/10/icon-local-environment.png",
       "href": null
     },
     {
       "kind": "card",
       "title": "Integration",
       "html": "",
-      "image": "/wp-content/uploads/2021/11/icon-local-environment-inv.png",
       "href": null
     },
     {
       "kind": "card",
       "title": "Codebase Overview",
       "html": "",
-      "image": "/wp-content/uploads/2021/10/icon-codebase.png",
       "href": "https://xx.network/blog/codebase-overview"
     },
     {
       "kind": "card",
       "title": "Source Code elixir (GitLab)",
       "html": "",
-      "image": "/wp-content/uploads/2021/10/icon-source-code.png",
       "href": null
     },
     {
       "kind": "card",
       "title": "Source Code xx network (GitLab)",
       "html": "",
-      "image": "/wp-content/uploads/2021/10/icon-source-code.png",
       "href": null
     },
     {
       "kind": "card",
       "title": "Source Code xx labs (GitLab)",
       "html": "",
-      "image": "/wp-content/uploads/2021/10/icon-source-code.png",
       "href": null
     },
     {
       "kind": "card",
       "title": "Join Our Developer Forum",
       "html": "",
-      "image": "/wp-content/uploads/2021/10/icon-join-developer-forum.png",
       "href": "https://forum.xx.network/"
     },
     {
@@ -91,11 +83,6 @@
       "kind": "button",
       "text": "MainNet Dashboard",
       "href": "https://dashboard.xx.network"
-    },
-    {
-      "kind": "image",
-      "src": "/wp-content/uploads/2021/10/the-future-of-communication-bg-detail@3x-2.png",
-      "alt": ""
     },
     {
       "kind": "image",
@@ -289,11 +276,6 @@
     {
       "kind": "text",
       "html": "<p>Join our communities on <a href=\"https://discord.com/invite/Y8pCkbK\">Discord</a>, <a href=\"https://t.me/xxnetwork\">Telegram</a>, the <a href=\"https://forum.xx.network/\">Forum</a>, and <a href=\"/contact/\">more</a>.</p>"
-    },
-    {
-      "kind": "image",
-      "src": "/wp-content/uploads/2021/10/the-future-of-communication-bg-detail@3x-2.png",
-      "alt": ""
     },
     {
       "kind": "button",

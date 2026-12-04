@@ -46,3 +46,7 @@ test('a captured page description comes from the meta or Open Graph tag', () => 
 test('line breaks wrapped in a span at the end of a list item are dropped too', () => {
   expect(htmlToMarkdown('<ul><li><span>a</span><span style="font-weight: 400;"><br /><br /></span></li><li>b</li></ul>', 'xxn')).toBe('-   a\n-   b');
 });
+
+test('content headings are clamped to h2–h4 (the page title is the h1)', () => {
+  expect(blocksToHtml([{ kind: 'heading', level: 1, text: 'A' }, { kind: 'heading', level: 6, text: 'B' }])).toBe('<h2>A</h2><h4>B</h4>');
+});

@@ -1,0 +1,13 @@
+---
+import Button from '@xx/design/components/Button.astro';
+import PageHeader from '@xx/design/components/PageHeader.astro';
+import BaseLayout from '@xx/design/layouts/BaseLayout.astro';
+import { site } from '../site.config.ts';
+---
+<BaseLayout site={site} title="Page not found" path="/404/" noindex>
+  <PageHeader title="Page not found" lead="The page you were looking for isn't here. It may have moved when this site was rebuilt." />
+  <div class="mx-auto flex max-w-6xl flex-wrap gap-3 px-4 py-12 sm:px-6 lg:px-8">
+    <Button href="/">Go to the home page</Button>
+    <Button href="/blog/" variant="secondary">Read the blog</Button>
+  </div>
+</BaseLayout>

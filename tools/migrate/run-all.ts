@@ -19,6 +19,7 @@ for (const site of ['xxn', 'xxf']) {
   steps.push(['media.ts', '--site', site]);
   steps.push(['redirects.ts', '--site', site]);
   steps.push(['relink.ts', '--site', site]);
+  steps.push(['text-pages.ts', '--site', site]);
 }
 for (const [script, ...args] of steps) {
   const r = spawnSync('node', [`tools/migrate/${script}`, ...args], { stdio: ['ignore', 'pipe', 'inherit'], encoding: 'utf8' });

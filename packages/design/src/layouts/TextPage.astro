@@ -1,0 +1,14 @@
+---
+import type { SiteConfig } from '../config.ts';
+import { excerptOf } from '../dates.ts';
+import PageHeader from '../components/PageHeader.astro';
+import BaseLayout from './BaseLayout.astro';
+interface Props { site: SiteConfig; title: string; description: string; seoTitle?: string; path: string; body: string }
+const { site, title, description, seoTitle, path, body } = Astro.props;
+---
+<BaseLayout site={site} title={seoTitle ?? title} path={path} description={description} fallbackText={excerptOf(body, 300)}>
+  <PageHeader title={title} />
+  <div class="mx-auto max-w-6xl px-4 py-12 sm:px-6 lg:px-8">
+    <div class="prose-xx" data-pagefind-body><slot /></div>
+  </div>
+</BaseLayout>

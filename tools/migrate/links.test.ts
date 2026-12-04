@@ -61,3 +61,7 @@ test('mail links to dangerous domains are dropped too', () => {
   expect(rewriteHref('MAILTO:x@links.xx.network?subject=hi', 'xxf')).toBeNull();
   expect(rewriteHref('mailto:contact@xxfoundation.org', 'xxf')).toBe('mailto:contact@xxfoundation.org');
 });
+
+test('cleanHtml keeps details/summary disclosures', () => {
+  expect(cleanHtml('<details><summary>Q</summary><p>A</p></details>', 'xxn')).toBe('<details><summary>Q</summary><p>A</p></details>');
+});

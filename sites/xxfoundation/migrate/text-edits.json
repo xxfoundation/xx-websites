@@ -60,5 +60,11 @@
     "path": "/privacy-policy/",
     "htmlFile": "new-pages/privacy-policy.html",
     "why": "the old policy described cookies, HubSpot forms and tracking the new site does not have; it goes to the archive"
+  },
+  {
+    "path": "/terms-of-use/",
+    "find": "(https://www.google.com/url?q=http://www.adr.org&amp;sa=D&amp;ust=1556718306151000)[www.adr.org](https://www.google.com/url?q=http://www.adr.org&amp;sa=D&amp;ust=1556718306151000)",
+    "replace": "(www.adr.org)",
+    "why": "formatting repair: a pasted Markdown link wrapped in Google redirect URLs rendered as garbage; the address it names (www.adr.org) is kept, the tracking URLs go"
   }
 ]

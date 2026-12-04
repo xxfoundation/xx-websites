@@ -25,7 +25,6 @@
       "kind": "card",
       "title": "xxDK (cMix Client API Library) (Git)",
       "html": "",
-      "image": "/wp-content/uploads/2021/10/icon-api-library.png",
       "href": null
     },
     {
@@ -39,53 +38,42 @@
       "kind": "card",
       "title": "Integration",
       "html": "",
-      "image": "/wp-content/uploads/2021/11/icon-local-environment-inv.png",
       "href": null
     },
     {
       "kind": "card",
       "title": "Codebase Overview",
       "html": "",
-      "image": "/wp-content/uploads/2021/10/icon-codebase.png",
       "href": "https://xxnetwork.wiki/Xx_network_Software_Overview"
     },
     {
       "kind": "card",
       "title": "Source Code elixir (Git)",
       "html": "",
-      "image": "/wp-content/uploads/2021/10/icon-source-code.png",
       "href": null
     },
     {
       "kind": "card",
       "title": "Source Code xx network (Git)",
       "html": "",
-      "image": "/wp-content/uploads/2021/10/icon-source-code.png",
       "href": null
     },
     {
       "kind": "card",
       "title": "Source Code xx labs (Git)",
       "html": "",
-      "image": "/wp-content/uploads/2021/10/icon-source-code.png",
       "href": null
     },
     {
       "kind": "card",
       "title": "Join Our Developer Forum",
       "html": "",
-      "image": "/wp-content/uploads/2021/10/icon-join-developer-forum.png",
       "href": "https://forum.xx.network/"
     },
     {
       "kind": "heading",
       "level": 2,
       "text": "Explore the xx network"
-    },
-    {
-      "kind": "image",
-      "src": "/wp-content/uploads/2021/10/the-future-of-communication-bg-detail@3x-2.png",
-      "alt": ""
     },
     {
       "kind": "text",
@@ -149,11 +137,6 @@
     {
       "kind": "text",
       "html": "<p>Join our communities on <a href=\"https://discord.com/invite/Y8pCkbK\">Discord</a>, <a href=\"https://t.me/xxnetwork\">Telegram</a>, the <a href=\"https://forum.xx.network/\">Technical Forum</a>, and <a href=\"/contact/\">more</a>.</p>"
-    },
-    {
-      "kind": "image",
-      "src": "/wp-content/uploads/2021/10/the-future-of-communication-bg-detail@3x-2.png",
-      "alt": ""
     },
     {
       "kind": "button",

@@ -18,17 +18,20 @@ export const ARCHIVED_POSTS: Record<SiteId, string[]> = { xxn: ['crowdswap'], xx
 const esc = (s: string) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 const link = (text: string, href: string | null) => (href ? `<a href="${esc(href)}">${esc(text)}</a>` : esc(text));
 
-export function blocksToHtml(blocks: Block[]): string {
+export function blocksToHtml(blocks: Block[], opts: { toggles?: 'headings' | 'details' } = {}): string {
   return blocks
     .map((b) => {
       switch (b.kind) {
-        case 'heading': return `<h${b.level}>${esc(b.text)}</h${b.level}>`;
+        case 'heading': { const l = Math.min(Math.max(b.level, 2), 4); return `<h${l}>${esc(b.text)}</h${l}>`; }
         case 'text': return b.html;
         case 'button': return `<p>${link(b.text, b.href)}</p>`;
         case 'image': return `<figure><img src="${esc(b.src)}" alt="${esc(b.alt)}">${b.caption ? `<figcaption>${esc(b.caption)}</figcaption>` : ''}</figure>`;
         case 'video': return `<div data-youtube="${esc(b.youtubeId)}"></div>`;
         case 'list': return `<ul>${b.items.map((i) => `<li>${link(i.text, i.href)}</li>`).join('')}</ul>`;
-        case 'toggle': return b.items.map((i) => `<h3>${esc(i.title)}</h3>${i.html}`).join('');
+        case 'toggle':
+          return opts.toggles === 'details'
+            ? b.items.map((i) => `<details><summary>${esc(i.title)}</summary>${i.html}</details>`).join('')
+            : b.items.map((i) => `<h3>${esc(i.title)}</h3>${i.html}`).join('');
         case 'card': return `<h3>${link(b.title, b.href)}</h3>${b.image ? `<p><img src="${esc(b.image)}" alt=""></p>` : ''}${b.html}`;
         case 'unhandled': return '';
       }
@@ -52,6 +55,8 @@ const turndown = new TurndownService({
     return (node as unknown as MarkerNode).isBlock ? '\n\n' : '';
   },
 });
+
+turndown.keep(['details']);
 
 const iso = (d: string) => `${d.trim().replace(' ', 'T')}Z`;
 

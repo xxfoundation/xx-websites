@@ -53,3 +53,11 @@ test('domains for whois lookups', () => {
   expect(whoisCreated('created:      1997-09-16\nCreation Date: 2019-11-12T20:21:17Z')).toBe('2019-11-12');
   expect(whoisCreated('No match')).toBeNull();
 });
+
+test('inline links added by Markdown autolinking do not count as changed text', () => {
+  expect(parityMisses([{ kind: 'text', html: '<p>see (https://x.org/a) or mail support@xx.network. Done</p>' }], '<p>see (<a href="https://x.org/a">https://x.org/a</a>) or mail <a href="mailto:support@xx.network">support@xx.network</a>. Done</p>', [])).toEqual([]);
+});
+
+test('a difference only in letter case is not a miss', () => {
+  expect(parityMisses([{ kind: 'heading', level: 2, text: 'The xx Coin' }], '<h1>The xx coin</h1>', [])).toEqual([]);
+});

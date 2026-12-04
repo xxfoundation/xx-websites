@@ -53,11 +53,6 @@
       "text": "Learn more about our full suite of game-changing technologies"
     },
     {
-      "kind": "image",
-      "src": "/wp-content/uploads/2021/10/full-suite-detail-bg@3x.png",
-      "alt": ""
-    },
-    {
       "kind": "button",
       "text": "Learn More",
       "href": "/projects/"

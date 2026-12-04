@@ -2,10 +2,5 @@
   "path": "/blog/",
   "title": "Blog",
   "source": "post_content",
-  "blocks": [
-    {
-      "kind": "text",
-      "html": "[elementor-template id=\"6696\"]"
-    }
-  ]
+  "blocks": []
 }

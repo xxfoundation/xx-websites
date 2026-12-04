@@ -1,5 +1,5 @@
 import { readFileSync } from 'node:fs';
-import { blocksFromRenderedHtml, extractBlocks, type ElementorNode } from './elementor.ts';
+import { blocksFromRenderedHtml, extractBlocks, isDecorative, postContentBlocks, type ElementorNode } from './elementor.ts';
 
 const sample = JSON.parse(readFileSync(new URL('./fixtures/elementor-sample.json', import.meta.url), 'utf8')) as ElementorNode[];
 const templates: Record<string, ElementorNode[]> = {
@@ -118,4 +118,25 @@ test('a carousel of templates named by title pulls in each template', () => {
     { kind: 'heading', level: 2, text: 'xx explorer' },
     { kind: 'heading', level: 2, text: 'VoteXX' },
   ]);
+});
+
+test('a text block holding only a shortcode is dropped', () => {
+  expect(extractBlocks(widget('text-editor', { editor: '<p>[elementor-template id="6696"]</p>' }), ctx)).toEqual([]);
+});
+
+test('a plain WordPress page body becomes a text block, unless it is only shortcodes', () => {
+  expect(postContentBlocks('<p>Hello <a href="https://xx.network/nodes/">nodes</a></p>', 'xxn')).toEqual([{ kind: 'text', html: '<p>Hello <a href="/nodes/">nodes</a></p>' }]);
+  expect(postContentBlocks('[elementor-template id="6696"]', 'xxn')).toEqual([]);
+  expect(postContentBlocks('', 'xxn')).toEqual([]);
+});
+
+test('decorative layout images are recognised by name', () => {
+  for (const d of ['/wp-content/uploads/2021/10/full-suite-detail-bg@3x.png', '/wp-content/uploads/2021/10/horizontal-line-detail-bg@3x-1030x135.png', '/wp-content/uploads/2021/10/side-image-05.png', '/wp-content/uploads/2021/10/icon-discord.png', '/wp-content/uploads/2021/12/the-future-of-communication-bg-detail@3x-2.png'])
+    expect(isDecorative(d)).toBe(true);
+  for (const c of ['/wp-content/uploads/2022/08/project_icon-1.png', '/wp-content/uploads/2023/11/cMixx__Dark-Green-e1700192996268.png', '/wp-content/uploads/2022/01/team-photo-keith-millette.png', '/wp-content/uploads/2024/04/roadmap.jpg'])
+    expect(isDecorative(c)).toBe(false);
+});
+
+test('decorative images are not extracted', () => {
+  expect(extractBlocks(widget('image', { image: { url: 'https://xx.network/wp-content/uploads/2021/10/side-image-05.png' } }), ctx)).toEqual([]);
 });

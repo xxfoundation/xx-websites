@@ -1,0 +1,10 @@
+---
+import BlogList from '@xx/design/layouts/BlogList.astro';
+import { getCollection } from 'astro:content';
+import { site } from '../../site.config.ts';
+
+export const PER_PAGE = 10;
+const posts = (await getCollection('blog')).sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf());
+const last = Math.max(1, Math.ceil(posts.length / PER_PAGE));
+---
+<BlogList site={site} posts={posts.slice(0, PER_PAGE)} path="/blog/" current={1} last={last} next={last > 1 ? '/blog/page/2/' : undefined} />

@@ -16,14 +16,12 @@
       "kind": "card",
       "title": "The best place for all things technical",
       "html": "",
-      "image": "/wp-content/uploads/2021/10/icon-discord.png",
       "href": "https://discord.gg/Y8pCkbK"
     },
     {
       "kind": "card",
       "title": "Connect with others in the community",
       "html": "",
-      "image": "/wp-content/uploads/2021/10/icon-telegram.png",
       "href": "https://t.me/xxnetwork"
     },
     {
@@ -208,11 +206,6 @@
       "kind": "heading",
       "level": 2,
       "text": "Learn more about our full suite of game-changing technologies"
-    },
-    {
-      "kind": "image",
-      "src": "/wp-content/uploads/2021/10/the-future-of-communication-bg-detail@2x-1.png",
-      "alt": ""
     },
     {
       "kind": "button",

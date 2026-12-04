@@ -1,0 +1,30 @@
+---
+/** Standard pages (src/content/pages) and blog posts (src/content/blog), each at its old address. */
+import PostPage from '@xx/design/layouts/PostPage.astro';
+import TextPage from '@xx/design/layouts/TextPage.astro';
+import { getCollection, render } from 'astro:content';
+import { site } from '../site.config.ts';
+
+export async function getStaticPaths() {
+  const strip = (p: string) => p.replace(/^\/|\/$/g, '');
+  const pages = (await getCollection('pages')).map((entry) => ({ params: { path: strip(entry.data.path) }, props: { post: false, entry } }));
+  const posts = (await getCollection('blog')).map((entry) => ({ params: { path: strip(entry.data.oldPath) }, props: { post: true, entry } }));
+  const routes = [...pages, ...posts];
+  const seen = new Set<string>();
+  for (const r of routes) {
+    if (seen.has(r.params.path)) throw new Error(`two entries want the address /${r.params.path}/`);
+    seen.add(r.params.path);
+  }
+  return routes;
+}
+
+const { post, entry } = Astro.props;
+const { Content } = await render(entry);
+const path = `/${Astro.params.path}/`;
+const d = entry.data as Record<string, any>;
+---
+{post ? (
+  <PostPage site={site} title={d.title} date={d.date} description={d.description} seoTitle={d.seoTitle} image={d.image} path={path} body={entry.body ?? ''}><Content /></PostPage>
+) : (
+  <TextPage site={site} title={d.title} description={d.description} seoTitle={d.seoTitle} path={path} body={entry.body ?? ''}><Content /></TextPage>
+)}

@@ -94,9 +94,11 @@ export function refreshTarget(html: string): string | null {
   return m ? m[1].trim() : null;
 }
 
-/** Visible text with a space between elements, entities decoded, whitespace collapsed. */
+const BLOCK_TAG = /<(\/?)(p|div|li|ul|ol|h[1-6]|br|tr|td|th|table|thead|tbody|section|article|header|footer|nav|main|blockquote|figure|figcaption|details|summary|pre|hr)\b/gi;
+
+/** Visible text with a space between block elements (not inline ones), entities decoded, whitespace collapsed. */
 export function normText(html: string): string {
-  return parse(html.replace(/</g, ' <')).text.replace(/\s+/g, ' ').trim();
+  return parse(html.replace(BLOCK_TAG, ' <$1$2')).text.replace(/\s+/g, ' ').trim();
 }
 
 function blockTexts(b: Block): string[] {
@@ -119,13 +121,14 @@ function blockTexts(b: Block): string[] {
 
 /** Text from the old page that the built page doesn't contain (approved exceptions excluded). */
 export function parityMisses(blocks: Block[], html: string, exceptions: { text: string }[]): string[] {
-  const page = normText(html);
+  // Letter case is ignored: a heading dropped as a duplicate of the page title may differ only in case.
+  const page = normText(html).toLowerCase();
   const skip = new Set(exceptions.map((e) => e.text.replace(/\s+/g, ' ').trim()));
   const out: string[] = [];
   for (const b of blocks) {
     for (const t of blockTexts(b)) {
       const text = t.replace(/\s+/g, ' ').trim();
-      if (text && !skip.has(text) && !page.includes(text)) out.push(text);
+      if (text && !skip.has(text) && !page.includes(text.toLowerCase())) out.push(text);
     }
   }
   return out;

@@ -1,0 +1,24 @@
+---
+/** Blog pages 2 and up, at WordPress's old /blog/page/N/ addresses. */
+import BlogList from '@xx/design/layouts/BlogList.astro';
+import { getCollection } from 'astro:content';
+import { site } from '../../../site.config.ts';
+
+const PER_PAGE = 10;
+export async function getStaticPaths() {
+  const posts = (await getCollection('blog')).sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf());
+  const last = Math.ceil(posts.length / 10);
+  return Array.from({ length: Math.max(0, last - 1) }, (_, i) => ({ params: { page: String(i + 2) }, props: { posts, last } }));
+}
+const { posts, last } = Astro.props;
+const current = Number(Astro.params.page);
+---
+<BlogList
+  site={site}
+  posts={posts.slice((current - 1) * PER_PAGE, current * PER_PAGE)}
+  path={`/blog/page/${current}/`}
+  current={current}
+  last={last}
+  prev={current === 2 ? '/blog/' : `/blog/page/${current - 1}/`}
+  next={current < last ? `/blog/page/${current + 1}/` : undefined}
+/>

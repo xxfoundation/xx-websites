@@ -27,11 +27,6 @@
       "html": "<p>Designed by leading experts in cryptography, blockchain technology, and privacy. Read more in our whitepapers.</p>"
     },
     {
-      "kind": "image",
-      "src": "/wp-content/uploads/2021/10/horizontal-line-detail-bg@3x.png",
-      "alt": ""
-    },
-    {
       "kind": "text",
       "html": "<p>WHITEPAPER</p>"
     },
@@ -75,11 +70,6 @@
       "kind": "heading",
       "level": 2,
       "text": "Join The Conversation"
-    },
-    {
-      "kind": "image",
-      "src": "/wp-content/uploads/2021/10/side-image-05.png",
-      "alt": ""
     },
     {
       "kind": "heading",

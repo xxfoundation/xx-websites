@@ -63,7 +63,7 @@ export function youtubeId(src: string): string | null {
 
 const ALLOWED_TAGS = [
   'p', 'h2', 'h3', 'h4', 'ul', 'ol', 'li', 'a', 'strong', 'em', 'b', 'i', 'br', 'blockquote', 'code', 'pre', 'img',
-  'figure', 'figcaption', 'table', 'thead', 'tbody', 'tr', 'th', 'td', 'hr', 'span',
+  'figure', 'figcaption', 'table', 'thead', 'tbody', 'tr', 'th', 'td', 'hr', 'span', 'details', 'summary',
 ];
 const MARKER = 'xx-youtube';
 

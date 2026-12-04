@@ -33,11 +33,6 @@
       "href": "/contact/"
     },
     {
-      "kind": "image",
-      "src": "/wp-content/uploads/2021/11/side-image-09.svg",
-      "alt": "side-image-09"
-    },
-    {
       "kind": "video",
       "youtubeId": "VOsa5kTtcIo"
     },
@@ -77,11 +72,6 @@
     {
       "kind": "text",
       "html": "<p>Designed by leading experts in cryptography, blockchain technology, and privacy. Read more in our whitepapers.</p>"
-    },
-    {
-      "kind": "image",
-      "src": "/wp-content/uploads/2021/10/horizontal-line-detail-bg@3x.png",
-      "alt": ""
     },
     {
       "kind": "list",
@@ -128,28 +118,24 @@
       "kind": "card",
       "title": "How does xx coin work with the xx blockchain network?",
       "html": "<p>xx coin is a secure digital currency that can be traded among users and businesses as a quantum-ready payment mechanism. xx coin is also used to incentivize governance that enforces transparent operation of the network and empowers users to participate in the ecosystem. xx coin is also used to pay for high-volume messaging and for dApp incentivization.</p>",
-      "image": "/wp-content/uploads/2021/10/icon-forward-slash.png",
       "href": null
     },
     {
       "kind": "card",
       "title": "How can I purchase xx coins?",
       "html": "<p>Prior to MainNet, the xx coin has been available to non-U.S. persons in limited public sales. More than 500 coin holders from 55 countries on 5 continents have already participated in a $9.7M initial sale, totalling approximately 3.5% of the overall xx coin supply. Join our Discord and Telegram channels below to stay informed!\n</p>",
-      "image": "/wp-content/uploads/2021/10/icon-forward-slash.png",
       "href": null
     },
     {
       "kind": "card",
       "title": "The best place for all things technical",
       "html": "",
-      "image": "/wp-content/uploads/2021/10/icon-discord.png",
       "href": "https://discord.gg/Y8pCkbK"
     },
     {
       "kind": "card",
       "title": "Connect with others in the community",
       "html": "",
-      "image": "/wp-content/uploads/2021/10/icon-telegram.png",
       "href": "https://t.me/xxnetwork"
     },
     {

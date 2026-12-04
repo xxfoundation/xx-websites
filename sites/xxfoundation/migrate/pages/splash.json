@@ -69,11 +69,6 @@
       "html": "<p> Start using the xx network today to take back control of your data.</p>"
     },
     {
-      "kind": "image",
-      "src": "/wp-content/uploads/2021/10/the-future-of-communication-bg-detail@3x.png",
-      "alt": ""
-    },
-    {
       "kind": "button",
       "text": "Learn More",
       "href": null

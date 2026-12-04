@@ -97,11 +97,6 @@
       "youtubeId": "eDF2N1eD0rg"
     },
     {
-      "kind": "image",
-      "src": "/wp-content/uploads/2021/10/side-image-07-copy.png",
-      "alt": ""
-    },
-    {
       "kind": "heading",
       "level": 2,
       "text": "With xx messenger, your life stays yours"
@@ -113,11 +108,6 @@
     {
       "kind": "video",
       "youtubeId": "wu7_w8xsenw"
-    },
-    {
-      "kind": "image",
-      "src": "/wp-content/uploads/2021/10/side-image-07-copy-2.png",
-      "alt": ""
     },
     {
       "kind": "heading",
@@ -151,11 +141,6 @@
       "html": "<p>Get in touch and learn more about partnerships, career opportunities, and more.</p>"
     },
     {
-      "kind": "image",
-      "src": "/wp-content/uploads/2021/10/the-future-of-communication-bg-detail@2x-1.png",
-      "alt": ""
-    },
-    {
       "kind": "button",
       "text": "Get in Touch",
       "href": "/contact/"
@@ -173,11 +158,6 @@
     {
       "kind": "video",
       "youtubeId": "eDF2N1eD0rg"
-    },
-    {
-      "kind": "image",
-      "src": "/wp-content/uploads/2021/10/side-image-07-copy.png",
-      "alt": ""
     }
   ]
 }
