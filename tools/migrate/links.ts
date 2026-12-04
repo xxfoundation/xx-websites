@@ -29,7 +29,11 @@ export function rewriteHref(href: string, site: SiteId): string | null {
   const h = href.trim();
   if (!h) return null;
   if (/^javascript:/i.test(h)) return null;
-  if (h.startsWith('#') || /^(mailto|tel):/i.test(h)) return h;
+  if (/^mailto:/i.test(h)) {
+    const domain = (/@([^?&>\s]+)/.exec(h)?.[1] ?? '').toLowerCase();
+    return BAD.hosts.some((b) => domain === b || domain.endsWith(`.${b}`)) ? null : h;
+  }
+  if (h.startsWith('#') || /^tel:/i.test(h)) return h;
   if (!/^[a-z][a-z0-9+.-]*:\/\//i.test(h) && !h.startsWith('//')) return h; // already relative
   const absolute = h.startsWith('//') ? `https:${h}` : h;
   if (isBadDestination(absolute)) return null;

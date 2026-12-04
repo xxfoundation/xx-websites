@@ -1,0 +1,446 @@
+[
+  {
+    "path": "/",
+    "title": "Foundation - Homepage",
+    "class": "designed",
+    "flags": []
+  },
+  {
+    "path": "/ben-wenger/",
+    "title": "Ben Wenger",
+    "class": "text",
+    "flags": []
+  },
+  {
+    "path": "/blog/",
+    "title": "Blog",
+    "class": "designed",
+    "flags": []
+  },
+  {
+    "path": "/contact/",
+    "title": "Contact Us",
+    "class": "text",
+    "flags": []
+  },
+  {
+    "path": "/directory/",
+    "title": "Directory",
+    "class": "designed",
+    "flags": []
+  },
+  {
+    "path": "/entity/",
+    "title": "Entity",
+    "class": "designed",
+    "flags": []
+  },
+  {
+    "path": "/foundation-homepage-2/",
+    "title": "Foundation - Homepage",
+    "class": "test",
+    "flags": []
+  },
+  {
+    "path": "/hubspot/",
+    "title": "HubSpot Form",
+    "class": "test",
+    "flags": []
+  },
+  {
+    "path": "/james-dolbear/",
+    "title": "James Dolbear",
+    "class": "text",
+    "flags": []
+  },
+  {
+    "path": "/latest/",
+    "title": "Latest",
+    "class": "drop",
+    "flags": [],
+    "note": "hub of blog-category links that no longer exist; forwards to /blog/"
+  },
+  {
+    "path": "/mainnet-commit-wallet/",
+    "title": "MainNet Wallet Commitment Applet Instructions",
+    "class": "archive",
+    "flags": []
+  },
+  {
+    "path": "/mainnet-transition-program-configuration-and-commitment-applet-instructions/",
+    "title": "MainNet Transition Program Configuration and Commitment Applet Instructions",
+    "class": "archive",
+    "flags": []
+  },
+  {
+    "path": "/messenger/",
+    "title": "Messenger",
+    "class": "archive",
+    "flags": [],
+    "note": "xx Messenger was discontinued in 2023"
+  },
+  {
+    "path": "/messenger/tech-specs/",
+    "title": "Tech Specs",
+    "class": "archive",
+    "flags": [],
+    "note": "xx Messenger was discontinued in 2023"
+  },
+  {
+    "path": "/meta/",
+    "title": "META",
+    "class": "test",
+    "flags": []
+  },
+  {
+    "path": "/meta/master-styling-wordpress/",
+    "title": "MASTER STYLING - WordPress",
+    "class": "test",
+    "flags": []
+  },
+  {
+    "path": "/meta/master-styling/",
+    "title": "MASTER STYLING - Elementor",
+    "class": "test",
+    "flags": []
+  },
+  {
+    "path": "/meta/push-to-live-elements/",
+    "title": "PUSH TO LIVE ELEMENTS",
+    "class": "test",
+    "flags": []
+  },
+  {
+    "path": "/meta/scratchpad-0-0/",
+    "title": "SCRATCHPAD-0.0",
+    "class": "test",
+    "flags": []
+  },
+  {
+    "path": "/meta/scratchpad-1-0/",
+    "title": "SCRATCHPAD-1.0",
+    "class": "test",
+    "flags": []
+  },
+  {
+    "path": "/meta/scratchpad-2-0/",
+    "title": "SCRATCHPAD-2.0",
+    "class": "test",
+    "flags": []
+  },
+  {
+    "path": "/meta/scratchpad-3-0/",
+    "title": "SCRATCHPAD-3.0",
+    "class": "test",
+    "flags": []
+  },
+  {
+    "path": "/meta/scratchpad-4-0/",
+    "title": "SCRATCHPAD-4.0",
+    "class": "test",
+    "flags": []
+  },
+  {
+    "path": "/meta/scratchpad-chaum/",
+    "title": "SCRATCHPAD-Chaum",
+    "class": "test",
+    "flags": []
+  },
+  {
+    "path": "/meta/scratchpad-coin-content/",
+    "title": "SCRATCHPAD-Coin Content",
+    "class": "test",
+    "flags": []
+  },
+  {
+    "path": "/meta/scratchpad-lottie/",
+    "title": "SCRATCHPAD-Lottie",
+    "class": "test",
+    "flags": []
+  },
+  {
+    "path": "/meta/scratchpad-nodes-animation/",
+    "title": "SCRATCHPAD-Nodes Animation",
+    "class": "test",
+    "flags": []
+  },
+  {
+    "path": "/meta/test-hubspot-forms-1-0/",
+    "title": "Test-HubSpot Forms-1.0",
+    "class": "test",
+    "flags": []
+  },
+  {
+    "path": "/meta/test-lottie-2/",
+    "title": "Test Lottie",
+    "class": "test",
+    "flags": []
+  },
+  {
+    "path": "/meta/test-lottie/",
+    "title": "test Lottie",
+    "class": "test",
+    "flags": []
+  },
+  {
+    "path": "/mission/",
+    "title": "Mission",
+    "class": "text",
+    "flags": []
+  },
+  {
+    "path": "/nodes-developers/",
+    "title": "Nodes &amp; Developers",
+    "class": "text",
+    "flags": []
+  },
+  {
+    "path": "/nodes/",
+    "title": "Nodes",
+    "class": "text",
+    "flags": []
+  },
+  {
+    "path": "/november-betanet-compensation-applet-instructions/",
+    "title": "November BetaNet Compensation Applet Instructions",
+    "class": "archive",
+    "flags": []
+  },
+  {
+    "path": "/overview/",
+    "title": "Overview",
+    "class": "text",
+    "flags": [
+      "xx Messenger (discontinued): “Truly private and secure messaging Introducing xx messenger.”"
+    ]
+  },
+  {
+    "path": "/post-test-1-0/",
+    "title": "Post Test-1.0",
+    "class": "test",
+    "flags": []
+  },
+  {
+    "path": "/privacy-policy/",
+    "title": "Privacy Policy",
+    "class": "text",
+    "flags": [],
+    "note": "replaced by a policy that matches the new sites"
+  },
+  {
+    "path": "/privategrity-corporation-privacy-policy/",
+    "title": "Privategrity Corporation Privacy Policy",
+    "class": "text",
+    "flags": [],
+    "note": "legal record of Privategrity Corp.; contact address replaced (privacy@xxmessenger.io)"
+  },
+  {
+    "path": "/privategrity-corporation-terms-of-use/",
+    "title": "Privategrity Corporation Terms of Use",
+    "class": "text",
+    "flags": [],
+    "note": "legal record of Privategrity Corp.; contact address replaced (privacy@xxmessenger.io)"
+  },
+  {
+    "path": "/research/",
+    "title": "Research",
+    "class": "designed",
+    "flags": []
+  },
+  {
+    "path": "/resources/",
+    "title": "Resources",
+    "class": "drop",
+    "flags": [],
+    "note": "hub of blog-category links that no longer exist; forwards to /blog/"
+  },
+  {
+    "path": "/rick-carback/",
+    "title": "Rick Carback",
+    "class": "text",
+    "flags": []
+  },
+  {
+    "path": "/search/",
+    "title": "Search",
+    "class": "designed",
+    "flags": []
+  },
+  {
+    "path": "/splash/",
+    "title": "Splash Front",
+    "class": "test",
+    "flags": []
+  },
+  {
+    "path": "/terms-of-use/",
+    "title": "Terms of Use",
+    "class": "text",
+    "flags": [],
+    "note": "contact address replaced (privacy@xx-coin.io)"
+  },
+  {
+    "path": "/versions/",
+    "title": "VERSIONS",
+    "class": "test",
+    "flags": []
+  },
+  {
+    "path": "/versions/coin-1-3-1/",
+    "title": "Coin-1.3.1",
+    "class": "test",
+    "flags": []
+  },
+  {
+    "path": "/versions/coin-1-3-2/",
+    "title": "Coin-1.3.2",
+    "class": "test",
+    "flags": []
+  },
+  {
+    "path": "/versions/coin-1-3-4/",
+    "title": "Coin-1.3.4",
+    "class": "test",
+    "flags": []
+  },
+  {
+    "path": "/versions/coin-1-3-5/",
+    "title": "Coin-1.3.5",
+    "class": "test",
+    "flags": []
+  },
+  {
+    "path": "/versions/coin-1-3/",
+    "title": "Coin-1.3",
+    "class": "test",
+    "flags": []
+  },
+  {
+    "path": "/versions/coin-2-1/",
+    "title": "Coin-2.1",
+    "class": "test",
+    "flags": []
+  },
+  {
+    "path": "/versions/dapps-1-0/",
+    "title": "dApps-1.0",
+    "class": "test",
+    "flags": []
+  },
+  {
+    "path": "/versions/developers-blockchain-1-0/",
+    "title": "Blockchain dev-1.0",
+    "class": "test",
+    "flags": []
+  },
+  {
+    "path": "/versions/developers-blockchain-1-1/",
+    "title": "Blockchain dev-1.1",
+    "class": "test",
+    "flags": []
+  },
+  {
+    "path": "/versions/developers-mixnet-1-0/",
+    "title": "xxDK-1.0",
+    "class": "test",
+    "flags": []
+  },
+  {
+    "path": "/versions/developers-mixnet-1-1/",
+    "title": "xxDK-1.1",
+    "class": "test",
+    "flags": []
+  },
+  {
+    "path": "/versions/faq-1-6-2/",
+    "title": "FAQ-1.6.2",
+    "class": "test",
+    "flags": []
+  },
+  {
+    "path": "/versions/founders-1-0/",
+    "title": "Founders-1.0",
+    "class": "test",
+    "flags": []
+  },
+  {
+    "path": "/versions/home-2-0/",
+    "title": "Home-2.0",
+    "class": "test",
+    "flags": []
+  },
+  {
+    "path": "/versions/home-2-1/",
+    "title": "Home-2.1",
+    "class": "test",
+    "flags": []
+  },
+  {
+    "path": "/versions/messenger-1-6-1/",
+    "title": "Messenger-1.6.1",
+    "class": "test",
+    "flags": []
+  },
+  {
+    "path": "/versions/messenger-1-6-2/",
+    "title": "Messenger-1.6.2",
+    "class": "test",
+    "flags": []
+  },
+  {
+    "path": "/versions/messenger-1-6-3/",
+    "title": "Messenger-1.6.3",
+    "class": "test",
+    "flags": []
+  },
+  {
+    "path": "/versions/messenger-1-6/",
+    "title": "Messenger-1.6",
+    "class": "test",
+    "flags": []
+  },
+  {
+    "path": "/versions/resources-subnav-arrow/",
+    "title": "Resources - Subnav - arrow",
+    "class": "test",
+    "flags": []
+  },
+  {
+    "path": "/versions/resources-subnav-close-button-2/",
+    "title": "Resources - Subnav - close button 2",
+    "class": "test",
+    "flags": []
+  },
+  {
+    "path": "/versions/resources-subnav-close-button/",
+    "title": "Resources - Subnav - close button",
+    "class": "test",
+    "flags": []
+  },
+  {
+    "path": "/versions/resources-subnav-stripe-above/",
+    "title": "Resources - Subnav - stripe above",
+    "class": "test",
+    "flags": []
+  },
+  {
+    "path": "/versions/welcome-1-0/",
+    "title": "Welcome-1.0",
+    "class": "test",
+    "flags": []
+  },
+  {
+    "path": "/welcome/",
+    "title": "Welcome",
+    "class": "designed",
+    "flags": [
+      "xx Messenger (discontinued): “Send secure messages on xx messenger and complete transactions on the xx network, all while knowing your metadata is safe from third parties.”"
+    ]
+  },
+  {
+    "path": "/william-carter/",
+    "title": "William Carter",
+    "class": "text",
+    "flags": []
+  }
+]

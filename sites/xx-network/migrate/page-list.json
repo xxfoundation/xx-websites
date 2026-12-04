@@ -1,0 +1,425 @@
+[
+  {
+    "path": "/",
+    "title": "Home",
+    "class": "designed",
+    "flags": []
+  },
+  {
+    "path": "/blog/",
+    "title": "Blog",
+    "class": "designed",
+    "flags": []
+  },
+  {
+    "path": "/check-back/",
+    "title": "Check Back Soon",
+    "class": "test",
+    "flags": [],
+    "note": "placeholder: \"We are reorganizing our site\""
+  },
+  {
+    "path": "/cmixx-how-it-works/",
+    "title": "cMixx - How It Works",
+    "class": "text",
+    "flags": []
+  },
+  {
+    "path": "/cmixx/",
+    "title": "cMixx",
+    "class": "designed",
+    "flags": []
+  },
+  {
+    "path": "/contact-xx-network/",
+    "title": "Contact Us",
+    "class": "text",
+    "flags": []
+  },
+  {
+    "path": "/developers-blockchain/",
+    "title": "Blockchain dev",
+    "class": "designed",
+    "flags": []
+  },
+  {
+    "path": "/developers-mixnet/",
+    "title": "xxDK",
+    "class": "designed",
+    "flags": [],
+    "note": "already says xx Messenger was discontinued in 2023"
+  },
+  {
+    "path": "/developers/",
+    "title": "Developers",
+    "class": "text",
+    "flags": []
+  },
+  {
+    "path": "/faq/",
+    "title": "FAQ",
+    "class": "text",
+    "flags": [
+      "xx Messenger (discontinued): “The xx labs team built these platforms, including xx messenger and xx blockchain to be completely decentralized.”",
+      "contact address bugs@xx.network — still read?: “Please email bugs@xx.network as soon as you identify a potential security concern.”"
+    ],
+    "note": "standard page template (questions as headings)"
+  },
+  {
+    "path": "/get-xx-coins/",
+    "title": "Get xx coins",
+    "class": "text",
+    "flags": []
+  },
+  {
+    "path": "/mainnet-commit-wallet/",
+    "title": "MainNet Wallet Commitment Applet Instructions",
+    "class": "archive",
+    "flags": []
+  },
+  {
+    "path": "/mainnet-transition-program-configuration-and-commitment-applet-instructions/",
+    "title": "MainNet Transition Program Configuration and Commitment Applet Instructions",
+    "class": "archive",
+    "flags": []
+  },
+  {
+    "path": "/meta/",
+    "title": "META",
+    "class": "test",
+    "flags": []
+  },
+  {
+    "path": "/meta/master-styling-wordpress/",
+    "title": "MASTER STYLING - WordPress",
+    "class": "test",
+    "flags": []
+  },
+  {
+    "path": "/meta/master-styling/",
+    "title": "MASTER STYLING - Elementor",
+    "class": "test",
+    "flags": []
+  },
+  {
+    "path": "/meta/push-to-live-elements/",
+    "title": "PUSH TO LIVE ELEMENTS",
+    "class": "test",
+    "flags": []
+  },
+  {
+    "path": "/meta/scratchpad-0-0/",
+    "title": "SCRATCHPAD-0.0",
+    "class": "test",
+    "flags": []
+  },
+  {
+    "path": "/meta/scratchpad-1-0/",
+    "title": "SCRATCHPAD-1.0",
+    "class": "test",
+    "flags": []
+  },
+  {
+    "path": "/meta/scratchpad-2-0/",
+    "title": "SCRATCHPAD-2.0",
+    "class": "test",
+    "flags": []
+  },
+  {
+    "path": "/meta/scratchpad-3-0/",
+    "title": "SCRATCHPAD-3.0",
+    "class": "test",
+    "flags": []
+  },
+  {
+    "path": "/meta/scratchpad-4-0/",
+    "title": "SCRATCHPAD-4.0",
+    "class": "test",
+    "flags": []
+  },
+  {
+    "path": "/meta/scratchpad-chaum/",
+    "title": "SCRATCHPAD-Chaum",
+    "class": "test",
+    "flags": []
+  },
+  {
+    "path": "/meta/scratchpad-coin-content/",
+    "title": "SCRATCHPAD-Coin Content",
+    "class": "test",
+    "flags": []
+  },
+  {
+    "path": "/meta/scratchpad-lottie/",
+    "title": "SCRATCHPAD-Lottie",
+    "class": "test",
+    "flags": []
+  },
+  {
+    "path": "/meta/scratchpad-nodes-animation/",
+    "title": "SCRATCHPAD-Nodes Animation",
+    "class": "test",
+    "flags": []
+  },
+  {
+    "path": "/meta/test-hubspot-forms-1-0/",
+    "title": "Test-HubSpot Forms-1.0",
+    "class": "test",
+    "flags": []
+  },
+  {
+    "path": "/meta/test-lottie-2/",
+    "title": "Test Lottie",
+    "class": "test",
+    "flags": []
+  },
+  {
+    "path": "/meta/test-lottie/",
+    "title": "test Lottie",
+    "class": "test",
+    "flags": []
+  },
+  {
+    "path": "/mission/",
+    "title": "Mission",
+    "class": "designed",
+    "flags": []
+  },
+  {
+    "path": "/more-on-mixnets/",
+    "title": "cMixx - More on Mixnets",
+    "class": "text",
+    "flags": []
+  },
+  {
+    "path": "/nodes/",
+    "title": "Nodes",
+    "class": "designed",
+    "flags": []
+  },
+  {
+    "path": "/non-participants-2/",
+    "title": "non-participants",
+    "class": "test",
+    "flags": []
+  },
+  {
+    "path": "/non-participants/",
+    "title": "non-participants",
+    "class": "archive",
+    "flags": [],
+    "note": "crowdswap country-restriction notice; crowdswap is defunct"
+  },
+  {
+    "path": "/november-betanet-compensation-applet-instructions/",
+    "title": "November BetaNet Compensation Applet Instructions",
+    "class": "archive",
+    "flags": []
+  },
+  {
+    "path": "/participants/",
+    "title": "participants",
+    "class": "test",
+    "flags": []
+  },
+  {
+    "path": "/privacy-policy/",
+    "title": "Privacy Policy",
+    "class": "text",
+    "flags": [],
+    "note": "replaced by a policy that matches the new sites"
+  },
+  {
+    "path": "/quantum-resistant-decentralized-blockchain/",
+    "title": "Blockchain",
+    "class": "designed",
+    "flags": []
+  },
+  {
+    "path": "/terms-of-use/",
+    "title": "Terms of Use",
+    "class": "text",
+    "flags": [],
+    "note": "contact address replaced (privacy@xx-coin.io)"
+  },
+  {
+    "path": "/the-xx-coin/",
+    "title": "The xx coin",
+    "class": "text",
+    "flags": []
+  },
+  {
+    "path": "/versions/",
+    "title": "VERSIONS",
+    "class": "test",
+    "flags": []
+  },
+  {
+    "path": "/versions/coin-1-3-1/",
+    "title": "Coin-1.3.1",
+    "class": "test",
+    "flags": []
+  },
+  {
+    "path": "/versions/coin-1-3-2/",
+    "title": "Coin-1.3.2",
+    "class": "test",
+    "flags": []
+  },
+  {
+    "path": "/versions/coin-1-3-4/",
+    "title": "Coin-1.3.4",
+    "class": "test",
+    "flags": []
+  },
+  {
+    "path": "/versions/coin-1-3-5/",
+    "title": "Coin-1.3.5",
+    "class": "test",
+    "flags": []
+  },
+  {
+    "path": "/versions/coin-1-3/",
+    "title": "Coin-1.3",
+    "class": "test",
+    "flags": []
+  },
+  {
+    "path": "/versions/coin-2-1/",
+    "title": "Coin-2.1",
+    "class": "test",
+    "flags": []
+  },
+  {
+    "path": "/versions/dapps-1-0/",
+    "title": "dApps-1.0",
+    "class": "test",
+    "flags": []
+  },
+  {
+    "path": "/versions/developers-blockchain-1-0/",
+    "title": "Blockchain dev-1.0",
+    "class": "test",
+    "flags": []
+  },
+  {
+    "path": "/versions/developers-blockchain-1-1/",
+    "title": "Blockchain dev-1.1",
+    "class": "test",
+    "flags": []
+  },
+  {
+    "path": "/versions/developers-mixnet-1-0/",
+    "title": "xxDK-1.0",
+    "class": "test",
+    "flags": []
+  },
+  {
+    "path": "/versions/developers-mixnet-1-1/",
+    "title": "xxDK-1.1",
+    "class": "test",
+    "flags": []
+  },
+  {
+    "path": "/versions/faq-1-6-2/",
+    "title": "FAQ-1.6.2",
+    "class": "test",
+    "flags": []
+  },
+  {
+    "path": "/versions/founders-1-0/",
+    "title": "Founders-1.0",
+    "class": "test",
+    "flags": []
+  },
+  {
+    "path": "/versions/home-2-0/",
+    "title": "Home-2.0",
+    "class": "test",
+    "flags": []
+  },
+  {
+    "path": "/versions/home-2-1/",
+    "title": "Home-2.1",
+    "class": "test",
+    "flags": []
+  },
+  {
+    "path": "/versions/messenger-1-6-1/",
+    "title": "Messenger-1.6.1",
+    "class": "test",
+    "flags": []
+  },
+  {
+    "path": "/versions/messenger-1-6-2/",
+    "title": "Messenger-1.6.2",
+    "class": "test",
+    "flags": []
+  },
+  {
+    "path": "/versions/messenger-1-6-3/",
+    "title": "Messenger-1.6.3",
+    "class": "test",
+    "flags": []
+  },
+  {
+    "path": "/versions/messenger-1-6/",
+    "title": "Messenger-1.6",
+    "class": "test",
+    "flags": []
+  },
+  {
+    "path": "/versions/resources-subnav-arrow/",
+    "title": "Resources - Subnav - arrow",
+    "class": "test",
+    "flags": []
+  },
+  {
+    "path": "/versions/resources-subnav-close-button-2/",
+    "title": "Resources - Subnav - close button 2",
+    "class": "test",
+    "flags": []
+  },
+  {
+    "path": "/versions/resources-subnav-close-button/",
+    "title": "Resources - Subnav - close button",
+    "class": "test",
+    "flags": []
+  },
+  {
+    "path": "/versions/resources-subnav-stripe-above/",
+    "title": "Resources - Subnav - stripe above",
+    "class": "test",
+    "flags": []
+  },
+  {
+    "path": "/versions/welcome-1-0/",
+    "title": "Welcome-1.0",
+    "class": "test",
+    "flags": []
+  },
+  {
+    "path": "/versions/whitepapers-1-0/",
+    "title": "Whitepapers-1.0",
+    "class": "test",
+    "flags": []
+  },
+  {
+    "path": "/welcome/",
+    "title": "Welcome",
+    "class": "designed",
+    "flags": []
+  },
+  {
+    "path": "/whitepapers/",
+    "title": "Whitepapers",
+    "class": "designed",
+    "flags": []
+  },
+  {
+    "path": "/xx-coin/",
+    "title": "xx Coin",
+    "class": "designed",
+    "flags": []
+  }
+]

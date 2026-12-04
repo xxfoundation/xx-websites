@@ -55,3 +55,9 @@ test("the other site's old hosts become absolute links to that site; uploads sta
   expect(rewriteHref('https://xx-fdn.site.strattic.io/wp-content/uploads/a.png', 'xxn')).toBe('/wp-content/uploads/a.png');
   expect(rewriteHref('https://xxfoundation.org/wp-content/uploads/b.pdf', 'xxn')).toBe('https://xxfoundation.org/wp-content/uploads/b.pdf');
 });
+
+test('mail links to dangerous domains are dropped too', () => {
+  expect(rewriteHref('mailto:privacy@xxmessenger.io', 'xxf')).toBeNull();
+  expect(rewriteHref('MAILTO:x@links.xx.network?subject=hi', 'xxf')).toBeNull();
+  expect(rewriteHref('mailto:contact@xxfoundation.org', 'xxf')).toBe('mailto:contact@xxfoundation.org');
+});

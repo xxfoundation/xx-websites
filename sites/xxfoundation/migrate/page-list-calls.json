@@ -1,0 +1,10 @@
+[
+  { "path": "/latest/", "class": "drop", "note": "hub of blog-category links that no longer exist; forwards to /blog/" },
+  { "path": "/resources/", "class": "drop", "note": "hub of blog-category links that no longer exist; forwards to /blog/" },
+  { "path": "/messenger/", "class": "archive", "clearFlags": true, "note": "xx Messenger was discontinued in 2023" },
+  { "path": "/messenger/tech-specs/", "class": "archive", "clearFlags": true, "note": "xx Messenger was discontinued in 2023" },
+  { "path": "/privacy-policy/", "clearFlags": true, "note": "replaced by a policy that matches the new sites" },
+  { "path": "/terms-of-use/", "clearFlags": true, "note": "contact address replaced (privacy@xx-coin.io)" },
+  { "path": "/privategrity-corporation-privacy-policy/", "clearFlags": true, "note": "legal record of Privategrity Corp.; contact address replaced (privacy@xxmessenger.io)" },
+  { "path": "/privategrity-corporation-terms-of-use/", "clearFlags": true, "note": "legal record of Privategrity Corp.; contact address replaced (privacy@xxmessenger.io)" }
+]

@@ -54,5 +54,13 @@
   {
     "from": "/xx-grants/",
     "to": "/xx-grants-program-reboot/"
+  },
+  {
+    "from": "/resources/",
+    "to": "/blog/"
+  },
+  {
+    "from": "/latest/",
+    "to": "/blog/"
   }
 ]

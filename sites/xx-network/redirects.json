@@ -48,10 +48,6 @@
     "to": "/nodes/"
   },
   {
-    "from": "/archive/mainnet-commit-wallet/",
-    "to": "/mainnet-commit-wallet/"
-  },
-  {
     "from": "/david-chaum-new/",
     "to": "https://xxfoundation.org/directory/"
   },
@@ -161,11 +157,11 @@
   },
   {
     "from": "/messenger/",
-    "to": "https://xxfoundation.org/messenger/"
+    "to": "/developers-mixnet/"
   },
   {
     "from": "/messenger/tech-specs/",
-    "to": "https://xxfoundation.org/messenger/tech-specs/"
+    "to": "/developers-mixnet/"
   },
   {
     "from": "/privategrity-corporation-privacy-policy/",
