@@ -16,8 +16,12 @@
     "src": "trp-machine"
   },
   "(b) Notice Requirement and Informal Dispute Resolution. Before either party may seek arbitration, the party must first send to the other party a written Notice of Dispute (“Notice”) describing the nature and basis of the claim or dispute, and the requested relief. A Notice to the Company should be sent to: xx Foundation, ATTN: Legal Department, c/o Hermes Corporate Services Ltd., P.O. Box 31493, George Town, Grand Cayman KY1 1206, Cayman Islands. After the Notice is received, you and the Company may attempt to resolve the claim or dispute informally. If you and the Company do not resolve the claim or dispute within thirty (30) days after the Notice is received, either party may begin an arbitration proceeding. The amount of any settlement offer made by any party may not be disclosed to the arbitrator until after the arbitrator has determined the amount of the award, if any, to which either party is entitled.": {
-    "t": "(b) 通知要求和非正式争端解决。在任何一方寻求仲裁之前，该方必须首先向另一方发出书面的争议通知（\"通知\"），说明索赔或争议的性质和依据，以及要求的救济。给本公司的通知应寄至：xx基金会，ATTN：法律部，c/o Hermes Corporate Services Ltd.，P.O. Box 31493, George Town, Grand Cayman KY1 1206, Cayman Islands。收到通知后，您和公司可尝试以非正式方式解决索赔或争议。如果您和公司在收到通知后三十（30）天内未解决索赔或争议，任何一方均可启动仲裁程序。任何一方提出的任何和解提议的金额不得向仲裁员披露，直到仲裁员确定任何一方有权获得的裁决金额（如有）。",
-    "src": "trp-machine"
+    "t": "(b) 通知要求与非正式争议解决。任何一方在寻求仲裁之前，必须先向另一方发送书面争议通知（以下简称“通知”），说明索赔或争议的性质和依据以及所请求的救济。致公司的通知应寄送至：xx Foundation, ATTN: Legal Department, c/o Hermes Corporate Services Ltd., P.O. Box 31493, George Town, Grand Cayman KY1 1206, Cayman Islands（收件部门：法务部）。收到通知后，您与公司可尝试以非正式方式解决该索赔或争议。如果您与公司在通知收到后三十（30）天内未能解决该索赔或争议，任何一方均可启动仲裁程序。在仲裁员确定任何一方有权获得的裁决金额（如有）之前，任何一方提出的和解要约金额均不得向仲裁员披露。",
+    "src": "machine"
+  },
+  "(c) Arbitration Rules. Arbitration shall be initiated through the American Arbitration Association (“AAA”), an established alternative dispute resolution provider (“ADR Provider”) that offers arbitration as set forth in this section. If AAA is not available to arbitrate, the parties shall agree to select an alternative ADR Provider. The rules of the ADR Provider shall govern all aspects of the arbitration, including but not limited to the method of initiating and/or demanding arbitration, except to the extent such rules are in conflict with the Terms. The AAA Consumer Arbitration Rules (“Arbitration Rules”) governing the arbitration are available online at (<1>www.adr.org</1>) or by calling the AAA at 1-800-778-7879. The arbitration shall be conducted by a single, neutral arbitrator. Any claims or disputes where the total amount of the award sought is less than Ten Thousand U.S. Dollars (US $10,000.00) may be resolved through binding non-appearance-based arbitration, at the option of the party seeking relief. For claims or disputes where the total amount of the award sought is Ten Thousand U.S. Dollars (US $10,000.00) or more, the right to a hearing will be determined by the Arbitration Rules. Any hearing will be held in a location within 100 miles of your residence, unless you reside outside of the United States, and unless the parties agree otherwise. If you reside outside of the U.S., the arbitrator shall give the parties reasonable notice of the date, time and place of any oral hearings. Any judgment on the award rendered by the arbitrator may be entered in any court of competent jurisdiction. If the arbitrator grants you an award that is greater than the last settlement offer that the Company made to you prior to the initiation of arbitration, the Company will pay you the greater of the award or $2,500.00. Each party shall bear its own costs (including attorney’s fees) and disbursements arising out of the arbitration and shall pay an equal share of the fees and costs of the ADR Provider.": {
+    "t": "(c) 仲裁规则。仲裁应通过美国仲裁协会（以下简称“AAA”）启动。AAA 是一家知名的替代性争议解决服务提供者（以下简称“ADR 提供者”），按本节规定提供仲裁服务。如果 AAA 无法进行仲裁，双方应协商选择另一家 ADR 提供者。ADR 提供者的规则适用于仲裁的所有方面，包括但不限于启动和/或要求仲裁的方式，但该等规则与本条款相冲突的除外。适用于本仲裁的《AAA 消费者仲裁规则》（以下简称“仲裁规则”）可在线查阅（<1>www.adr.org</1>），或致电 AAA 获取，电话：1-800-778-7879。仲裁应由一名中立的独任仲裁员进行。对于所寻求的裁决总金额低于一万美元（US $10,000.00）的任何索赔或争议，寻求救济的一方可选择通过具有约束力的非出庭仲裁解决。对于所寻求的裁决总金额为一万美元（US $10,000.00）或以上的索赔或争议，是否举行听证由仲裁规则确定。任何听证均应在距您住所 100 英里范围内的地点举行，除非您居住在美国境外，或双方另有约定。如果您居住在美国境外，仲裁员应就任何口头听证的日期、时间和地点向双方发出合理通知。对仲裁员作出的裁决所作的任何判决，均可在任何有管辖权的法院登记。如果仲裁员裁定给予您的金额高于公司在仲裁启动前向您提出的最后一次和解要约，公司将向您支付裁决金额与 $2,500.00 两者中的较高者。各方应自行承担因仲裁产生的费用（包括律师费）和支出，并平均分摊 ADR 提供者的费用和成本。",
+    "src": "machine"
   },
   "(c) Arbitration Rules. Arbitration shall be initiated through the American Arbitration Association (“AAA”), an established alternative dispute resolution provider (“ADR Provider”) that offers arbitration as set forth in this section. If AAA is not available to arbitrate, the parties shall agree to select an alternative ADR Provider. The rules of the ADR Provider shall govern all aspects of the arbitration, including but not limited to the method of initiating and/or demanding arbitration, except to the extent such rules are in conflict with the Terms. The AAA Consumer Arbitration Rules (“Arbitration Rules”) governing the arbitration are available online at AAA’s website. The arbitration shall be conducted by a single, neutral arbitrator. Any claims or disputes where the total amount of the award sought is less than Ten Thousand U.S. Dollars (US $10,000.00) may be resolved through binding non-appearance-based arbitration, at the option of the party seeking relief. For claims or disputes where the total amount of the award sought is Ten Thousand U.S. Dollars (US $10,000.00) or more, the right to a hearing will be determined by the Arbitration Rules. Any hearing will be held in a location within 100 miles of your residence, unless you reside outside of the United States, and unless the parties agree otherwise. If you reside outside of the U.S., the arbitrator shall give the parties reasonable notice of the date, time and place of any oral hearings. Any judgment on the award rendered by the arbitrator may be entered in any court of competent jurisdiction. If the arbitrator grants you an award that is greater than the last settlement offer that the Company made to you prior to the initiation of arbitration, the Company will pay you the greater of the award or $2,500.00. Each party shall bear its own costs (including attorney’s fees) and disbursements arising out of the arbitration and shall pay an equal share of the fees and costs of the ADR Provider.": {
     "t": "(c) 仲裁规则。仲裁应通过美国仲裁协会（\"AAA\"）启动，该协会是一个既定的替代性争端解决机构（\"ADR提供商\"），提供本节规定的仲裁。如果AAA不能提供仲裁，双方应同意选择一个替代性的ADR提供者。ADR提供者的规则应管辖仲裁的所有方面，包括但不限于启动和/或要求仲裁的方法，除非这些规则与本条款有冲突。AAA消费者仲裁规则（\"仲裁规则\"）管辖仲裁，可在AAA的网站上在线获取。仲裁应当由一名中立的仲裁员进行。任何寻求裁决的总金额低于一万美元（US $10,000.00）的索赔或争议，可由寻求救济的一方选择通过具有约束力的非出庭仲裁解决。对于寻求裁决的总金额为一万美元（US $10,000.00）或以上的索赔或争议，听证的权利将由仲裁规则决定。任何听证会都将在离您的住所100英里范围内举行，除非您居住在美国境外，且双方另有约定。如果您居住在美国境外，仲裁员应将任何口头听证的日期、时间和地点合理地通知双方。对仲裁员作出的裁决的任何判决可在任何有管辖权的法院进行。如果仲裁员授予您的裁决高于公司在启动仲裁之前向您提出的最后一次和解提议，则公司将向您支付该裁决或$2,500.00的较大数额。每一方应承担自己的费用（包括律师费）和仲裁产生的支出，并应支付同等份额的ADR提供者的费用和成本。",
@@ -128,8 +132,8 @@
     "src": "trp-machine"
   },
   "10.7 Copyright/Trademark Information. Copyright ©2022 xx Foundation all rights reserved. All trademarks, logos and service marks (“Marks”) displayed on the Site are our property or the property of other third parties. You are not permitted to use these Marks without our prior written consent or the consent of such third party which may own the Marks.": {
-    "t": "10.7 版权/商标信息。版权©2022年xx基金会保留所有权利。本网站上显示的所有商标、标识和服务标记（\"标记\"）都是我们的财产或其他第三方的财产。未经我们事先书面同意或可能拥有这些标志的第三方的同意，您不得使用这些标志。",
-    "src": "trp-machine"
+    "t": "10.7 版权/商标信息。版权所有 ©2022 xx Foundation，保留所有权利。本网站上展示的所有商标、标识和服务标记（以下简称“标记”）均为我们或其他第三方的财产。未经我们事先书面同意或可能拥有该等标记的第三方同意，您不得使用这些标记。",
+    "src": "machine"
   },
   "10.8 Contact Information:": {
     "t": "10.8 联系信息。",
@@ -263,6 +267,50 @@
     "t": "9.版权政策。",
     "src": "trp-machine"
   },
+  "<1>Become a Node Runner</1><2>Develop on xx network</2>": {
+    "t": "<1>成为节点运行者</1><2>在 xx network 上开发</2>",
+    "src": "machine"
+  },
+  "<1>Cryptocurrency and Finance</1> - Apps which allow users to interact with cryptocurrency or finance applications while maintaining their privacy. Currently, the Elixxir team is focused on integrating payments functionality into the xx messenger. The whitepaper can be found <2>here</2>.": {
+    "t": "<1>加密货币与金融</1>——让用户在保护隐私的同时使用加密货币或金融应用的应用。目前，Elixxir 团队正专注于将支付功能集成到 xx messenger 中。白皮书请见<2>此处</2>。",
+    "src": "machine"
+  },
+  "<1>Feed Me</1> (RSS feeds)": {
+    "t": "<1>Feed Me</1>（RSS 订阅源）",
+    "src": "machine"
+  },
+  "<1>Privacy Shielding</1> - Apps designed to allow users to access the non private internet while maintaining their privacy": {
+    "t": "<1>隐私屏蔽</1>——让用户在保护隐私的同时访问非私密互联网的应用",
+    "src": "machine"
+  },
+  "<1>Private Communication</1> - Apps designed to allow for private person to person communication": {
+    "t": "<1>私密通信</1>——支持人与人之间私密通信的应用",
+    "src": "machine"
+  },
+  "<1>Private Social Media</1> - Apps designed to allow people to interact socially while maintaining their privacy": {
+    "t": "<1>私密社交媒体</1>——让人们在保护隐私的同时进行社交互动的应用",
+    "src": "machine"
+  },
+  "<1>Private Town Square</1> (Twitter like functionality)": {
+    "t": "<1>私密城镇广场</1>（类似 Twitter 的功能）",
+    "src": "machine"
+  },
+  "<1>Research Grant Application</1><2>Development Grant Application</2>": {
+    "t": "<1>研究资助申请</1><2>开发资助申请</2>",
+    "src": "machine"
+  },
+  "<1>Secure Games</1> - Online games that maintain privacy": {
+    "t": "<1>安全游戏</1>——保护隐私的在线游戏",
+    "src": "machine"
+  },
+  "<1>Shielded Help Services</1>- Apps designed to allow for private person to person communication (connected to back-end help desk that can guide you to ensure your safety and privacy). An RFP for a reference implication can be found <2>here</2>, but the Foundation is looking for projects which will provide services in the following areas:": {
+    "t": "<1>受保护的求助服务</1>——支持人与人之间私密通信的应用（连接后端求助台，由其指导您确保自身安全和隐私）。参考实现的需求征集书（RFP）请见<2>此处</2>，但基金会正在寻找能在以下领域提供服务的项目：",
+    "src": "machine"
+  },
+  "<1>xx Forum</1> (Reddit, 4chan, ect)": {
+    "t": "<1>xx 论坛</1>（类似 Reddit、4chan 等）",
+    "src": "machine"
+  },
   "A Commitment to Digital Sovereignty and Privacy": {
     "t": "对数字主权和隐私的承诺",
     "src": "trp-machine"
@@ -295,9 +343,29 @@
     "t": "地址。",
     "src": "trp-machine"
   },
+  "After review of the first batch or 2024 grant applications, the xx Foundation is thrilled to announce the approval of its first grant under the newly revamped 2024 xx network development grants program. This marks a major milestone for the Foundation and the xx network community. The grant, awarded to a collaborative project led by longtime community leader and node runner, Bulldog, developed in partnership with <1>BitFashioned</1>, focuses on the development of the much-anticipated XX EVM Bridge. More grant approvals are expected in the next 30 days.": {
+    "t": "在审阅了首批 2024 年资助申请之后，xx Foundation 欣然宣布，在全新改版的 2024 年 xx network 开发资助计划下批准了首笔资助。这是基金会和 xx network 社区的一个重要里程碑。该笔资助授予一个由资深社区领袖、节点运行者 Bulldog 牵头，并与 <1>BitFashioned</1> 合作开发的项目，重点开发备受期待的 XX EVM 跨链桥。预计未来 30 天内还将有更多资助获批。",
+    "src": "machine"
+  },
+  "After review of the first batch or 2024 grant applications, the xx Foundation is thrilled to announce the approval of its first grant under the newly revamped 2024 xx network development grants program. This marks a…": {
+    "t": "在审阅了首批 2024 年资助申请之后，xx Foundation 欣然宣布，在全新改版的 2024 年 xx network 开发资助计划下批准了首笔资助。这标志着……",
+    "src": "machine"
+  },
+  "After review of the first batch or 2024 grant applications, the xx Foundation is thrilled to announce the approval of its first grant under the newly…": {
+    "t": "在审阅了首批 2024 年资助申请之后，xx Foundation 欣然宣布，已在全新……下批准了首笔资助",
+    "src": "machine"
+  },
+  "All collection, processing and storing of personal data is performed in accordance with the Regulations (EU) 2016/679 of the European Parliament and of the Council of 27th April 2016 on the protection of natural persons with regard to the processing of personal data and on the free movement of such data, known as the General Data Protection Regulation (“GDPR”), and the Company’s processing will take place in accordance with the GDPR. You can exercise your right to complain to a data protection authority by using the contact info found here.": {
+    "t": "个人数据的所有收集、处理和存储，均依据欧洲议会和欧盟理事会于2016年四月27日通过的关于在个人数据处理方面保护自然人以及此类数据自由流动的第 (EU) 2016/679 号条例，即《通用数据保护条例》（“GDPR”）进行，公司的处理活动亦将遵循 GDPR。您可以通过此处提供的联系方式，行使向数据保护机构投诉的权利。",
+    "src": "machine"
+  },
   "All interested developers are welcome to apply for one of these grants.": {
     "t": "欢迎所有感兴趣的开发商申请这些资助。",
     "src": "trp-machine"
+  },
+  "All interested developers are welcome to apply for one of these grants. To assist with the application process, the Elixxir Team has prepared the <1>xxDK</1>, a <2>sample iOS app</2> (showing off shielded help) which talks to two types of sample servers (<3>Standard Connection</3> and <4>Restlike</4>)well as <5>documentation on iOS implementations</5>, and <6>documentation on server implementations</6> - with more coming.": {
+    "t": "欢迎所有感兴趣的开发者申请这些资助。为协助申请流程，Elixxir 团队已准备了 <1>xxDK</1>、一个<2>示例 iOS 应用</2>（用于展示受保护的求助服务），该应用可与两类示例服务器（<3>Standard Connection</3> 和 <4>Restlike</4>）通信；此外还有<5>iOS 实现文档</5>和<6>服务器实现文档</6>，更多内容即将推出。",
+    "src": "machine"
   },
   "Applicants may suggest alternate schedules but should be prepared to provide reasoning for their schedules. All coins will be awarded with a 1 year lockup.": {
     "t": "申请人可以提出替代的时间表，但应准备提供其时间表的理由。 所有硬币都将被授予1年的锁定期。",
@@ -306,6 +374,10 @@
   "Applicants may suggest alternate schedules but should be prepared to provide reasoning for their schedules. All coins will be awarded with lockups (details to be determined by the foundation based on context of the project.).": {
     "t": "申请者可提出其他时间安排，但应准备好时间安排的理由。 所有硬币都将被锁定（具体细节由基金会根据项目背景决定）。",
     "src": "trp-machine"
+  },
+  "Applicants should, in general, follow the provided google form application format, but may attempt to go off script in order to best convey their proposal - including diagrams, graphs, survey data, and potentially code examples or pseudocode.": {
+    "t": "申请人一般应遵循所提供的 Google 表单申请格式，但为了更好地阐述提案，也可以不拘泥于该格式——例如加入示意图、图表、调查数据，甚至代码示例或伪代码。",
+    "src": "machine"
   },
   "Applicants should, in general, follow the provided templates, but feel free to go off script in order to best convey the proposal - including diagrams, graphs, survey data, and potentially code examples or pseudocode": {
     "t": "一般来说，申请人应遵循所提供的模板，但为了更好地表达建议，可以自由发挥，包括图表、图形、调查数据，以及可能的代码示例或伪代码。",
@@ -331,13 +403,17 @@
     "t": "在此申请",
     "src": "trp-machine"
   },
+  "Apps built on the xx network, such as Haven, keep conversations private. Imagine a world where no one – no one – can read your messages and sell your data.": {
+    "t": "基于 xx network 构建的应用（例如 Haven）能够让对话保持私密。想象这样一个世界：没有任何人——绝对没有任何人——能够读取您的消息并出售您的数据。",
+    "src": "machine"
+  },
   "As part of our unwavering commitment to bolstering privacy and digital sovereignty, the xx Foundation is both elevating financial contributions, and continuing to enhance the tools offered to passionate innovators. Let's get into it.": {
-    "t": "作为我们对加强隐私和数字主权的坚定承诺的一部分，xx 基金会正在提高财政捐款，并继续加强为充满激情的创新者提供的工具。让我们开始吧",
-    "src": "trp-machine"
+    "t": "作为我们坚定致力于加强隐私和数字主权的举措之一，xx Foundation 不仅提高资金投入，还将继续完善为充满热情的创新者提供的工具。下面就来详细了解一下。",
+    "src": "machine"
   },
   "At its core, the XX Foundation remains steadfast in its mission to bolster privacy and digital sovereignty. The development of the XX EVM Bridge is a reflection of this mission, promising to offer users enhanced control and security in their blockchain interactions.": {
-    "t": "XX 基金会的核心是坚定不移地支持隐私和数字主权。XX EVM Bridge 的开发正是这一使命的体现，有望为用户提供更强的区块链交互控制和安全性。",
-    "src": "trp-machine"
+    "t": "从根本上说，XX Foundation 始终坚定地致力于加强隐私和数字主权这一使命。XX EVM 跨链桥的开发正是这一使命的体现，有望让用户在区块链交互中获得更强的控制权和安全性。",
+    "src": "machine"
   },
   "Attention: Legal Department": {
     "t": "请注意。法律部",
@@ -423,6 +499,10 @@
     "t": "联系基金会",
     "src": "trp-machine"
   },
+  "Control of the core software that is run by xx nodes and that underpins the xx network is vested in xx onchain governance that is ultimately controlled by and voted on by xx coinholders. The xx Foundation is a support organization as laid out in its charter.": {
+    "t": "由 xx 节点运行、支撑 xx network 的核心软件，其控制权归属于 xx 链上治理，而链上治理最终由 xx coin 持有者控制并投票决定。根据其章程，xx Foundation 是一个支持性组织。",
+    "src": "machine"
+  },
   "Copyright Policy.": {
     "t": "版权政策。",
     "src": "trp-machine"
@@ -447,12 +527,12 @@
     "t": "我们鼓励开发者提出他们自己对dApps的想法，利用xx network的独特技术。 我们还概述了一些初步的概念，这些概念很适合该平台，可供开发者申请。 例如，具有类似twitter功能的去中心化城市广场，允许用户向订阅的听众进行私人广播的海盗电台应用，以及允许任何区块链钱包和用户通过路由XX cMix层为其交易添加元数据保护的隧道功能，这是世界上最私密和去中心化的通信网络。",
     "src": "trp-machine"
   },
+  "Development for the XX EVM Bridge is set to begin immediately, with an ambitious target for completion in April Q2 of this year. This project, representing innovation and technical prowess, aims to create a seamless bridge from the xx network blockchain to EVM-enabled blockchains, starting with the Ethereum blockchain. We purposefully launched with the native xxcoin at MainNet in November 2021 to assure the security of the network through staking of the native coin. That said, since MainNet, an EVM Bridge had been hoped for by the Foundation.": {
+    "t": "XX EVM 跨链桥的开发将立即启动，目标是力争在今年 Q2 的四月完成。该项目体现了创新精神和技术实力，旨在打造一座从 xx network 区块链通往支持 EVM 的区块链的无缝桥梁，首先对接以太坊区块链。2021年十一月 MainNet 上线时，我们有意只采用原生 xxcoin，以通过原生代币质押保障网络安全。尽管如此，自 MainNet 上线以来，基金会一直期望能建立一座 EVM 跨链桥。",
+    "src": "machine"
+  },
   "Disclaimers": {
     "t": "免责声明",
-    "src": "trp-machine"
-  },
-  "Discord": {
-    "t": "纪元",
     "src": "trp-machine"
   },
   "Discord: The best place for all things technical": {
@@ -463,13 +543,17 @@
     "t": "加倍推进我们的赠款计划",
     "src": "trp-machine"
   },
-  "E-Cash 2.0": {
-    "t": "E-Cash 2.0",
-    "src": "trp-machine"
-  },
   "Easy to use tools to access the xx network": {
     "t": "易于使用的工具来访问xx network",
     "src": "trp-machine"
+  },
+  "Effective December 2026. This policy covers xx.network and xxfoundation.org, which the xx Foundation operates.": {
+    "t": "自2026年十二月起生效。本政策适用于 xx Foundation 运营的 xx.network 和 xxfoundation.org。",
+    "src": "machine"
+  },
+  "Effective December 2026. This policy covers xx.network and xxfoundation.org, which the xx Foundation operates. What these sites collect Nothing about you…": {
+    "t": "自2026年十二月起生效。本政策适用于 xx Foundation 运营的 xx.network 和 xxfoundation.org。这些网站收集哪些信息 不收集任何关于您的信息……",
+    "src": "machine"
   },
   "Efficiency shouldn’t come at the cost of security. Using quantum cryptography and scalable consensus to provide an efficient decentralized network for developers.": {
     "t": "效率不应该以安全为代价。使用量子密码学和可扩展的共识，为开发者提供一个高效的去中心化网络。",
@@ -483,13 +567,21 @@
     "t": "电子邮件",
     "src": "trp-machine"
   },
+  "Email: <1>support@xx.network</1>": {
+    "t": "电子邮件：<1>support@xx.network</1>",
+    "src": "machine"
+  },
+  "Embedded videos": {
+    "t": "嵌入式视频",
+    "src": "machine"
+  },
   "End-to-end verifiable coercion-resistant remote election system": {
     "t": "端到端可验证的抗胁迫远程选举系统",
     "src": "trp-machine"
   },
   "Enhancing the XX Network Ecosystem": {
-    "t": "加强 XX 网络生态系统",
-    "src": "trp-machine"
+    "t": "壮大 XX Network 生态系统",
+    "src": "machine"
   },
   "Entity": {
     "t": "实体",
@@ -515,9 +607,41 @@
     "t": "特色项目",
     "src": "trp-machine"
   },
+  "Find it here: <1>explorer.xx.network</1>": {
+    "t": "访问地址：<1>explorer.xx.network</1>",
+    "src": "machine"
+  },
+  "Find it now at: <1>wallet.xx.network</1>": {
+    "t": "立即访问：<1>wallet.xx.network</1>",
+    "src": "machine"
+  },
   "Follow @xx_network on Twitter for the latest news": {
     "t": "在Twitter上关注@xx_network，了解最新信息",
     "src": "trp-machine"
+  },
+  "Follow this link to download the xxTweet\\ Relay PDF: xxRFP 2024 007\\ xx\\ Tweet\\ Relay": {
+    "t": "点击此链接下载 xxTweet\\ Relay PDF：xxRFP 2024 007\\ xx\\ Tweet\\ Relay",
+    "src": "machine"
+  },
+  "Follow this link to download the xxTweet_Relay PDF: <1>xxRFP-2024-007_xx_Tweet_Relay</1>": {
+    "t": "点击此链接下载 xxTweet_Relay PDF：<1>xxRFP-2024-007_xx_Tweet_Relay</1>",
+    "src": "machine"
+  },
+  "For all inquiries, please email <1>support@xx.network</1>.": {
+    "t": "如有任何咨询，请发送电子邮件至 <1>support@xx.network</1>。",
+    "src": "machine"
+  },
+  "For all inquiries, please email support@xx.network .": {
+    "t": "如有任何咨询，请发送电子邮件至 support@xx.network。",
+    "src": "machine"
+  },
+  "For more information about our privacy practices, if you have questions, or if you would like to make a complaint, please contact us by email at: <1>support@xx.network</1>. You may direct privacy inquiries to the attention of Richard Carback, our designated Data Protection Officer.": {
+    "t": "如需进一步了解我们的隐私惯例，或有任何疑问或投诉，请发送电子邮件至：<1>support@xx.network</1>。您可以将隐私相关咨询提交给我们指定的数据保护官 Richard Carback。",
+    "src": "machine"
+  },
+  "For more information about the 2024 XX Grants Program, please visit our website: <1>Homepage - xx Foundation</1>": {
+    "t": "如需进一步了解 2024 年 XX 资助计划，请访问我们的网站：<1>首页 - xx Foundation</1>",
+    "src": "machine"
   },
   "Foundation Decision": {
     "t": "基金会决定",
@@ -563,6 +687,22 @@
     "t": "如果基金会拒绝了一项申请，它可能会提供反馈意见，说明如何在以后的日子里重新提交申请，以提高成功的机会。",
     "src": "trp-machine"
   },
+  "If this policy changes, we will update this page and its date. Questions go to <1>support@xx.network</1>.": {
+    "t": "如本政策有所变更，我们将更新本页面及其日期。如有疑问，请联系 <1>support@xx.network</1>。",
+    "src": "machine"
+  },
+  "If you email us at <1>support@xx.network</1>, we use your address and message only to reply to you.": {
+    "t": "如果您发送电子邮件至 <1>support@xx.network</1>，我们仅会将您的邮箱地址和邮件内容用于回复您。",
+    "src": "machine"
+  },
+  "If you have any further questions regarding our grants program you may email us at <1>support@xx.network</1>": {
+    "t": "如对我们的资助计划还有任何疑问，请发送电子邮件至 <1>support@xx.network</1>。",
+    "src": "machine"
+  },
+  "If you wish to exercise any of these rights, you may contact Richard Carback, who we have designated as the Company’s Data Protection Officer under the GDPR (as defined below), at <1>support@xx.network</1>. In your request, please make clear: (i) what personal information is concerned; and (ii) which of the above rights you would like to enforce. For your protection, we may only implement requests with respect to the personal information associated with the particular email address that you use to send us your request, and we may need to verify your identity before implementing your request. We will try to comply with your request as soon as reasonably practicable. Please note, certain applicable laws may require that we maintain a record of certain personal information notwithstanding your wish to exercise these rights, such as financial information for purposes of complying with anti-money laundering laws or sanctions laws. Whenever possible, we will disclose any conflicts between such laws and your request to exercise your rights under this section and work with you to reach a resolution in compliance with applicable laws.": {
+    "t": "如果您希望行使上述任何权利，可通过 <1>support@xx.network</1> 联系 Richard Carback，我们已根据 GDPR（定义见下文）指定其为公司的数据保护官。在您的请求中，请明确说明：(i) 涉及哪些个人信息；以及 (ii) 您希望行使上述哪项权利。为保护您的利益，我们可能仅处理与您发送请求时所使用的特定电子邮件地址相关联的个人信息的请求，并且在处理您的请求之前可能需要核实您的身份。我们将在合理可行的范围内尽快满足您的请求。请注意，即使您希望行使上述权利，某些适用法律仍可能要求我们保留某些个人信息的记录，例如为遵守反洗钱法或制裁法而保留的财务信息。在可能的情况下，我们将向您披露此类法律与您根据本节行使权利的请求之间存在的任何冲突，并与您合作，在遵守适用法律的前提下寻求解决方案。",
+    "src": "machine"
+  },
   "Improved version of original Sleeve (a mechanism to integrate a quantum-secure fallback into existing cryptocurrency wallets). This work provides a cleaner and more modular construction.": {
     "t": "原始Sleeve的改进版（将量子安全的回退机制整合到现有的加密货币钱包中）。这项工作提供了一个更清洁、更模块化的结构。",
     "src": "trp-machine"
@@ -596,12 +736,16 @@
     "src": "trp-machine"
   },
   "Initial xx Foundation Screening": {
-    "t": "xx 基础初步筛查",
-    "src": "trp-machine"
+    "t": "xx Foundation 初步筛选",
+    "src": "machine"
   },
   "Integration of quantum-resistant signatures into existing cryptocurrency wallets which creates a fallback mechanism in the event of an attack on legacy signatures.": {
     "t": "将抗量子签名整合到现有的加密货币钱包中，在传统签名受到攻击的情况下创建一个后备机制。",
     "src": "trp-machine"
+  },
+  "Interested developers should review the published guidelines <1>here</1> and submit a proposal for implementation. To assist with the application process, the cMix Team has prepared xxDK documentation as well as a technical definition for each concept. Members of the original xx network development team will be involved as advisors for these grants, providing support and advice as the projects progress as well as advising the Foundation on milestones. We can’t wait to see what new ideas you come up with and we look forward to joining you all in this exciting new phase of the xx network.": {
+    "t": "有意参与的开发者请先查阅<1>此处</1>发布的指南，然后提交实施提案。为协助申请流程，cMix 团队已准备了 xxDK 文档以及每个构想的技术定义。xx network 原开发团队的成员将担任这些资助项目的顾问，在项目推进过程中提供支持和建议，并就里程碑向基金会提供意见。我们迫不及待地想看到您的新创意，也期待与大家一起迈入 xx network 这一激动人心的新阶段。",
+    "src": "machine"
   },
   "Intimate Partner": {
     "t": "亲密伴侣",
@@ -610,6 +754,10 @@
   "Join Today": {
     "t": "今天加入",
     "src": "trp-machine"
+  },
+  "Join our communities on <1>Discord</1>, <2>Telegram</2>, the <3>Technical Forum</3>, and <4>more</4>.": {
+    "t": "欢迎加入我们在 <1>Discord</1>、<2>Telegram</2>、<3>技术论坛</3>及<4>其他平台</4>上的社区。",
+    "src": "machine"
   },
   "Join the Community": {
     "t": "加入社区",
@@ -632,16 +780,32 @@
     "src": "trp-machine"
   },
   "Let's put that into perspective. Given the XX coin's current price, this enhanced allocation represents more than mere monetary support. It’s a testament to our belief in the transformative potential of the projects we select and their ability to bring sustainable growth to the xx ecosystem.": {
-    "t": "让我们从这个角度来看。考虑到 XX 币目前的价格，此次增加分配所代表的不仅仅是货币支持。它证明了我们对所选项目的变革潜力及其为 xx 生态系统带来可持续增长的能力的信心。",
-    "src": "trp-machine"
+    "t": "换个角度来看：以 XX coin 的当前价格计算，这笔增加的拨款意味着的不仅仅是资金支持。它体现了我们对所选项目的变革潜力及其为 xx 生态系统带来可持续增长的能力的信心。",
+    "src": "machine"
+  },
+  "Like any website, the servers that deliver these pages receive your IP address and basic details of each request. The sites are hosted on the Flux network and delivered through Cloudflare, which process this information to serve the pages and to protect them from abuse. We do not use it to identify you.": {
+    "t": "与任何网站一样，提供这些页面的服务器会接收您的 IP 地址以及每次请求的基本信息。这些网站托管在 Flux 网络上，并通过 Cloudflare 分发；二者会处理这些信息，以提供页面并防止滥用。我们不会利用这些信息识别您的身份。",
+    "src": "machine"
   },
   "Limitation on Liability": {
     "t": "责任的限制",
     "src": "trp-machine"
   },
+  "Links to other sites": {
+    "t": "指向其他网站的链接",
+    "src": "machine"
+  },
+  "Links to other websites, such as the forum, exchanges or code repositories, take you to sites with their own privacy practices.": {
+    "t": "指向其他网站（例如论坛、交易所或代码库）的链接会将您带往拥有各自隐私惯例的网站。",
+    "src": "machine"
+  },
   "Looking Forward": {
     "t": "展望未来",
     "src": "trp-machine"
+  },
+  "Main": {
+    "t": "主导航",
+    "src": "machine"
   },
   "Menu": {
     "t": "菜单",
@@ -667,13 +831,25 @@
     "t": "新的XX探索器发布",
     "src": "trp-machine"
   },
+  "News and announcements from the xx Foundation.": {
+    "t": "来自 xx Foundation 的新闻与公告。",
+    "src": "machine"
+  },
+  "Nothing about you. The sites have no accounts, no forms, no analytics and no advertising, and they set no cookies.": {
+    "t": "不收集任何关于您的信息。这些网站没有账户、表单、分析工具或广告，也不设置任何 Cookie。",
+    "src": "machine"
+  },
   "Novel voting scheme that meets the security and privacy challenges of remote and online voting including addressing the threat of manipulation through vote selling.": {
     "t": "新颖的投票方案，满足远程和在线投票的安全和隐私挑战，包括解决通过卖票进行操纵的威胁。",
     "src": "trp-machine"
   },
   "Once an application is initially screened and an applicant is notified that their application has been accepted into the review process, xx Foundation will closely review the applications, potentially reaching out to the applicants for further information. The Foundation reviewers will independently provide their own assessment of the applications, typically within 2 weeks (14 business days).": {
-    "t": "一旦申请通过初步筛选，且申请人收到其申请已被纳入审查流程的通知，xx 基金会将对申请进行仔细审查，并有可能联系申请人以获取更多信息。基金会审查员将独立对申请进行评估，评估时间通常为 2 周（14 个工作日）。",
-    "src": "trp-machine"
+    "t": "申请通过初步筛选、且申请人收到其申请已进入评审流程的通知后，xx Foundation 将对申请进行细致评审，并可能联系申请人以获取更多信息。基金会评审人员将各自独立地对申请作出评估，通常在 2 周（14 个工作日）内完成。",
+    "src": "machine"
+  },
+  "Once screened, the public comment will be posted to the <1>xx forum</1> for a comment period of 2 weeks. During these two weeks the community and xx Foundation Advisors will review the application.": {
+    "t": "通过筛选后，公开部分将发布到 <1>xx 论坛</1>，接受为期 2 周的公开评议。在这两周内，社区和 xx Foundation 顾问将对申请进行评审。",
+    "src": "machine"
   },
   "Onwards!": {
     "t": "前进！",
@@ -695,9 +871,13 @@
     "t": "概述",
     "src": "trp-machine"
   },
+  "Paper submitted, waiting for potential acceptance. Published with multiple well-known academic authors. <1>A useable voting system</1> has been developed based on this work.": {
+    "t": "论文已投稿，正等待录用结果。合著者包括多位知名学者。基于该研究成果，已开发出<1>一套可用的投票系统</1>。",
+    "src": "machine"
+  },
   "Part of the xx Foundation initiative is the commitment of up to 10,000,000 xx coins to developers building privacy dApps on the xx network with integration into the xx messenger ecosystem. By integrating development, the over 50,000 xx users (and growing) will be able to immediately access a suite of communication tools all from their single, pseudonymous identity.": {
-    "t": "xx基金会倡议的一部分是承诺向在xx network上构建隐私dApps的开发者提供多达10,000,000个xx coin，并将其整合到xx messenger生态系统中。通过整合开发，超过50,000名xx用户（还在不断增加）将能够立即访问一套通信工具，所有这些都来自于他们的单一、假名身份。",
-    "src": "trp-machine"
+    "t": "xx Foundation 计划的内容之一，是向在 xx network 上构建隐私 dApp 并将其集成到 xx messenger 生态系统中的开发者，承诺提供最高 10,000,000 枚 xx coin 的资助。通过集成开发，超过 50,000 名（且仍在增长的）xx 用户将能够凭借各自单一的化名身份，立即使用一整套通信工具。",
+    "src": "machine"
   },
   "Partnership and Collaboration": {
     "t": "伙伴关系与合作",
@@ -727,6 +907,10 @@
     "t": "隐私政策",
     "src": "trp-machine"
   },
+  "Private Applicant information - Applicants will fill out detailed information about themselves and their team. This will only be shared with the Foundation and its advisors.": {
+    "t": "申请人私密信息——申请人需填写有关本人及其团队的详细信息。这些信息仅与基金会及其顾问共享。",
+    "src": "machine"
+  },
   "Private User Discovery": {
     "t": "发现私人用户",
     "src": "trp-machine"
@@ -742,6 +926,10 @@
   "Privategrity Corporation Privacy Policy for xx messenger": {
     "t": "Privategrity公司xx messenger的隐私政策",
     "src": "trp-machine"
+  },
+  "Privategrity Corporation Privacy Policy for xx messenger This Privacy Policy (this “Policy”) describes how Privategrity Corporation and its related…": {
+    "t": "Privategrity Corporation 关于 xx messenger 的隐私政策 本隐私政策（以下简称“本政策”）说明了 Privategrity Corporation 及其关联……",
+    "src": "machine"
   },
   "Privategrity Corporation Terms of Use": {
     "t": "Privategrity公司使用条款",
@@ -762,6 +950,10 @@
   "Public Comment": {
     "t": "公众评论",
     "src": "trp-machine"
+  },
+  "Public component - There is a different public component per type but in general this describes the project to the community in a simple and well laid out manner and gives an overview of the background of the development team applying for the grant.": {
+    "t": "公开部分——不同类型的申请对应不同的公开部分，但总体而言，这一部分以简明、条理清晰的方式向社区介绍项目，并概述申请资助的开发团队的背景。",
+    "src": "machine"
   },
   "RFPs": {
     "t": "RFPs",
@@ -799,9 +991,17 @@
     "t": "搜索",
     "src": "trp-machine"
   },
+  "Search the xx Foundation website.": {
+    "t": "搜索 xx Foundation 网站。",
+    "src": "machine"
+  },
   "Sharing Your Personal Information.": {
     "t": "分享你的个人信息。",
     "src": "trp-machine"
+  },
+  "Some pages show YouTube videos in YouTube's privacy-enhanced mode, which YouTube says stores no information about you unless you play the video. Once you play one, YouTube's privacy policy applies.": {
+    "t": "部分页面以 YouTube 的隐私增强模式显示 YouTube 视频；据 YouTube 称，除非您播放视频，否则该模式不会存储任何关于您的信息。一旦您播放视频，即适用 YouTube 的隐私政策。",
+    "src": "machine"
   },
   "Status": {
     "t": "状况",
@@ -827,12 +1027,20 @@
     "t": "在法律允许的最大范围内，在任何情况下，公司（或我们的供应商）都不对您或任何第三方的任何利润损失、数据丢失、采购替代产品的费用，或任何间接的、后果性的、惩戒性的、偶然的、特殊的或惩罚性的损害负责，或与这些条款或您使用或无法使用服务有关，即使公司已被告知此类损害的可能性。访问和使用服务的风险由您自己决定，您将对您的设备或计算机系统的任何损坏或由此造成的数据丢失负全责。",
     "src": "trp-machine"
   },
+  "TO THE MAXIMUM EXTENT PERMITTED BY LAW, NOTWITHSTANDING ANYTHING TO THE CONTRARY CONTAINED HEREIN, OUR LIABILITY TO YOU FOR ANY DAMAGES ARISING FROM OR RELATED TO THIS AGREEMENT (FOR ANY CAUSE WHATSOEVER AND REGARDLESS OF THE FORM OF THE ACTION), WILL AT ALL TIMES BE LIMITED TO A MAXIMUM OF FIFTY US DOLLARS (U.S. $50). THE EXISTENCE OF MORE THAN ONE CLAIM WILL NOT ENLARGE THIS LIMIT. YOU AGREE THAT OUR SUPPLIERS WILL HAVE NO LIABILITY OF ANY KIND ARISING FROM OR RELATING TO THIS AGREEMENT.": {
+    "t": "在法律允许的最大范围内，尽管本协议中有任何相反规定，对于因本协议引起或与本协议相关的任何损害（无论出于何种原因，也无论诉讼形式如何），我们对您承担的责任在任何情况下均以五十美元（U.S. $50）为上限。存在多项索赔亦不会提高此上限。您同意，我们的供应商不对因本协议引起或与本协议相关的任何事项承担任何形式的责任。",
+    "src": "machine"
+  },
+  "Taking into consideration both community and advisor feedback, the Foundation will have 1 week (7 days) from the end of the comment period to make a decision about the application.": {
+    "t": "基金会将综合考虑社区和顾问的反馈，在评议期结束后 1 周（7 天）内就申请作出决定。",
+    "src": "machine"
+  },
+  "Taking into consideration reviewer feedback, the Foundation will have 1 week (7 business days) from the end of the review stage to make a decision about the application.": {
+    "t": "基金会将综合考虑评审人员的反馈，在评审阶段结束后 1 周（7 个工作日）内就申请作出决定。",
+    "src": "machine"
+  },
   "Technical Forum": {
     "t": "技术论坛",
-    "src": "trp-machine"
-  },
-  "Telegram": {
-    "t": "电报",
     "src": "trp-machine"
   },
   "Template": {
@@ -847,6 +1055,10 @@
     "t": "使用条款",
     "src": "trp-machine"
   },
+  "The App and our services are not intended for individuals under the age of 18. By using or interacting with our App, you are affirming that you are at least 18 years old. We do not knowingly collect personal information from children under 13. If you believe that a child under the age of 13 has provided information to us, please notify us at <1>support@xx.network</1>. If we inadvertently collect information of children under 13, we will delete that information immediately upon notice. We are not liable for any damages that may result from the user’s misrepresentation of age.": {
+    "t": "本应用及我们的服务不面向 18 岁以下的个人。使用本应用或与之互动，即表示您确认自己已年满 18 周岁。我们不会在知情的情况下收集 13 岁以下儿童的个人信息。如果您认为有 13 岁以下的儿童向我们提供了信息，请通过 <1>support@xx.network</1> 通知我们。如果我们无意中收集了 13 岁以下儿童的信息，我们将在收到通知后立即删除这些信息。对于因用户虚报年龄而可能造成的任何损害，我们概不负责。",
+    "src": "machine"
+  },
   "The Elixxir team has put together the following RFPs which the Foundation is publishing as targets for this application program.": {
     "t": "Elixxir团队已将以下征求意见稿整理出来，基金会将其作为本申请项目的目标公布。",
     "src": "trp-machine"
@@ -858,6 +1070,10 @@
   "The Foundation is looking for both experienced and new developers to build out the unique platform offered by the xx network.": {
     "t": "基金会正在寻找经验丰富的开发人员和新开发人员来构建 xx network 提供的独特平台。",
     "src": "trp-machine"
+  },
+  "The Foundation is looking for partner organizations to build out a suite of services for a variety of causes. If you are interested in partnering, please email <1>support@xx.network</1>.": {
+    "t": "基金会正在寻找合作组织，为各类公益事业打造一整套服务。如有合作意向，请发送电子邮件至 <1>support@xx.network</1>。",
+    "src": "machine"
   },
   "The Foundation may accept, reject, or ask more questions about the application. If the Foundation asks more questions, the 7 days decision clock will restart once the applicant answers the questions.": {
     "t": "基金会可能会接受、拒绝或就申请提出更多问题。如果基金会提出更多问题，申请人回答问题后，7 天的决定时间将重新开始。",
@@ -879,6 +1095,10 @@
     "t": "基金会支持对推动去中心化网络、区块链技术和隐私平台的性能和可用性进展至关重要的领域的基础密码研究，包括支持数字签名、共识协议、混合网络和MPC及智能合约计算方面的发现。",
     "src": "trp-machine"
   },
+  "The Foundation supports fundamental cryptographic research in areas critical to driving progress in the performance and useability of decentralized…": {
+    "t": "基金会支持基础密码学研究，重点关注对推动去中心化……的性能和易用性进步至关重要的领域",
+    "src": "machine"
+  },
   "The Foundation will make an effort to either post or respond to all applicants within 1 week (7 days) of application submission. The Foundation may inform the applicant of improvements before publishing, giving the applicant the option to improve it. If the applicant wants it published as is, the Foundation will do so with a warning that the posting was against advice. If the applicant revises the application, that will create a new 7 day screening period.": {
     "t": "基金会将努力在申请提交后1周（7天）内公布或回复所有申请人。基金会可能会在发布前通知申请人改进，让申请人选择改进。如果申请人希望按原样公布，基金会将在公布时警告说，该公布是违背建议的。如果申请人修改申请，将产生一个新的7天筛选期。",
     "src": "trp-machine"
@@ -886,6 +1106,10 @@
   "The Grant Program is live and are ready to be awarded now.": {
     "t": "资助计划已经启动，现在就可以颁发。",
     "src": "trp-machine"
+  },
+  "The Grants Program is live as of Jan 1, 2024 and grants are ready to be awarded upon.": {
+    "t": "资助计划已于2024年一月1日正式启动，现已开始发放资助。",
+    "src": "machine"
   },
   "The XX EVM Bridge is more than just a technical endeavor; it’s a step towards enhancing the overall xx network ecosystem. By enabling a bridge to Ethereum and other EVM-compatible blockchains, the project aims to significantly increase the utility and reach of the xx network. The Bridge paves the way for a myriad of privacy-focused applications and services, while also making it easier to hold and trade the xx coin.": {
     "t": "XX EVM Bridge 不仅仅是一项技术工作，它还是朝着增强整个 xx network 生态系统迈出的一步。通过实现与以太坊和其他 EVM 兼容区块链的桥接，该项目旨在显著提高 xx network 的实用性和覆盖范围。 该桥梁为无数注重隐私的应用和服务铺平了道路，同时也使 xx coin 的持有和交易变得更加容易。",
@@ -895,6 +1119,14 @@
     "t": "资源管理器由 xx network 上所有交易的数据库提供支持。这样，用户就可以轻松查看自己的交易历史以及所有链上交易的详细信息。",
     "src": "trp-machine"
   },
+  "The foregoing notice should be sent to our designated Copyright Agent, Richard Carback at <1>support@xx.network</1>.": {
+    "t": "上述通知应发送给我们指定的版权代理人 Richard Carback，邮箱为 <1>support@xx.network</1>。",
+    "src": "machine"
+  },
+  "The full suite of xx network tech makes it easier than ever to connect with other like-minded individuals across the decentralized ecosystem. Send secure messages and complete transactions on the xx network, all while knowing your metadata is safe from third parties. The future of privacy is calling–join us to reshape what this looks like in the tech world.": {
+    "t": "借助全套 xx network 技术，您可以比以往任何时候都更轻松地与去中心化生态系统中志同道合的人建立联系。在 xx network 上发送安全消息、完成交易，同时确信您的元数据不会落入第三方之手。隐私的未来正在召唤——加入我们，一起重塑科技世界中隐私的面貌。",
+    "src": "machine"
+  },
   "The goal of this explorer was to provide users with an easy-to-use interface to explore blockchain data and transaction information. We hope this explorer will grow based upon user feedback to better accommodate needs and give greater access to everything users want to be part of the xx network.": {
     "t": "这个探索器的目标是为用户提供一个易于使用的界面来探索区块链数据和交易信息。我们希望这个探索器能根据用户的反馈而成长，以更好地适应需求，并让用户能更多地接触到xx network的一切。",
     "src": "trp-machine"
@@ -903,49 +1135,109 @@
     "t": "移动应用程序xx messenger（\"服务\"）是属于Privategrity公司（\"公司\"、\"我们 \"和 \"我们\"）的版权作品。服务的某些功能可能受制于额外的准则、条款或规则，这些准则、条款或规则将在我们的网站或应用程序（合称 \"网站\"）上公布，与这些功能有关。所有此类附加条款、准则和规则均通过提及方式纳入本条款中。",
     "src": "trp-machine"
   },
+  "The mobile app, xx messenger (the “Services”) are copyrighted works belonging to Privategrity Corporation (“Company”, “us”, “our”, and “we”). Certain…": {
+    "t": "移动应用 xx messenger（以下简称“服务”）是 Privategrity Corporation（以下简称“公司”“我们”或“我们的”）所拥有的受版权保护的作品。某些……",
+    "src": "machine"
+  },
   "The old explorer is sticking around to become the xx network wallet, and is still the tool for xx coin transfers and governance, staking, nominating, and validating transactions.": {
     "t": "旧的探索者坚持成为xx network钱包，并且仍然是xx coin转账和治理、押注、提名和验证交易的工具。",
     "src": "trp-machine"
   },
+  "The partnership among the xx Foundation, Bulldog as the project lead and BitFashioned as the 3rd party developer, underscores the collaborative spirit that defines the xx network. This synergy is not just about technological development but also a testament to the Foundation’s commitment to nurturing and supporting talent within the blockchain community.": {
+    "t": "xx Foundation、作为项目负责人的 Bulldog 以及作为第3方开发者的 BitFashioned 之间的合作，彰显了 xx network 所秉持的协作精神。这种协同不仅关乎技术开发，也印证了基金会培养和支持区块链社区人才的承诺。",
+    "src": "machine"
+  },
+  "The program will award individual grants of up to <1>1,000,000 xx coins each from an initial pool of 10,000,000xx</1>. The Foundation is looking for both experienced and new developers to build out the unique platform offered by the xx network.": {
+    "t": "该计划将<1>从初始规模为 10,000,000xx 的资金池中提供单项资助，每项最高 1,000,000 枚 xx coin</1>。基金会正在寻找经验丰富的开发者和新晋开发者，共同建设 xx network 提供的独特平台。",
+    "src": "machine"
+  },
+  "The program will award individual grants of up to <1>2,000,000 xx coins each from a pool of 20,000,000xx</1>.": {
+    "t": "该计划将<1>从总额为 20,000,000xx 的资金池中提供单项资助，每项最高 2,000,000 枚 xx coin</1>。",
+    "src": "machine"
+  },
+  "The websites located at <1>https://xx.network</1>, <2>https://xxfoundation.org</2>, <3>https://xx-coin.io/</3> (the “Sites”) and a mobile app, xx collective (the “App” and together with the Sites, the “Services”) are copyrighted works belonging to xx Foundation (“Company”, “us”, “our”, and “we”). Certain features of the Services may be subject to additional guidelines, terms, or rules, which will be posted on the Sites or App in connection with such features. All such additional terms, guidelines, and rules are incorporated by reference into these Terms.": {
+    "t": "位于 <1>https://xx.network</1>、<2>https://xxfoundation.org</2>、<3>https://xx-coin.io/</3> 的网站（以下简称“网站”）以及移动应用 xx collective（以下简称“应用”，与网站合称“服务”）均为 xx Foundation（以下简称“公司”“我们”或“我们的”）所拥有的受版权保护的作品。服务的某些功能可能受附加准则、条款或规则的约束，这些内容将结合相关功能发布在网站或应用上。所有此类附加条款、准则和规则均通过引用纳入本条款。",
+    "src": "machine"
+  },
+  "The websites located at https://xx.network, https://xxfoundation.org, https://xx coin.io/ (the “Sites”) and a mobile app, xx collective (the “App” and…": {
+    "t": "位于 https://xx.network, https://xxfoundation.org, https://xx coin.io/ 的网站（以下简称“网站”）以及移动应用 xx collective（以下简称“应用”，与……",
+    "src": "machine"
+  },
   "The xx Foundation": {
-    "t": "xx基金会",
-    "src": "trp-machine"
+    "t": "xx Foundation 基金会",
+    "src": "machine"
   },
   "The xx Foundation board is currently made up of 4 directors. One is an original node runner and community leader who joined the Foundation. One is an expert in DAO and crypto legal compliance. One is a core software developer for the xx network and one is an expert in corporate structuring and management.": {
-    "t": "xx 基金会董事会目前由 4 名董事组成。一位是加入基金会的原始节点运行者和社区领袖。一位是 DAO 和加密货币法律合规方面的专家。一位是 xx network 的核心软件开发人员，一位是企业结构和管理方面的专家。",
-    "src": "trp-machine"
+    "t": "xx Foundation 董事会目前由 4 名董事组成：一位是加入基金会的元老级节点运行者和社区领袖；一位是 DAO 与加密货币法律合规专家；一位是 xx network 的核心软件开发者；还有一位是公司架构与管理专家。",
+    "src": "machine"
   },
   "The xx Foundation goal": {
-    "t": "xx基金会的目标",
-    "src": "trp-machine"
+    "t": "xx Foundation 的目标",
+    "src": "machine"
   },
   "The xx Foundation is a Cayman foundation company legally chartered to focus on supporting and marketing the xx network through backing community efforts in holding physical and virtual events, dApp development, competitions, research, hackathons and partnerships.": {
-    "t": "xx 基金会是一家开曼基金公司，经合法特许，通过支持社区举办实体和虚拟活动、开发 dApp、竞赛、研究、黑客马拉松和建立合作伙伴关系，重点支持和推广 xx network 项目。",
-    "src": "trp-machine"
+    "t": "xx Foundation 是一家开曼基金会公司，其法定宗旨是通过支持社区举办线下与线上活动、开展 dApp 开发、竞赛、研究、黑客松以及建立合作伙伴关系，专注于支持和推广 xx network。",
+    "src": "machine"
   },
   "The xx Foundation is dedicated to building a Web3 ecosystem that prioritizes privacy, security and transparency.": {
-    "t": "xx基金会致力于建立一个以隐私、安全和透明为优先的Web3生态系统。",
-    "src": "trp-machine"
+    "t": "xx Foundation 致力于构建以隐私、安全和透明为优先的 Web3 生态系统。",
+    "src": "machine"
+  },
+  "The xx Foundation is excited to announce that it is Re launching it's grants initiative to jumpstart the construction of privacy protecting dApps using the xxDK and incentivize fundamental research on the xx network.…": {
+    "t": "xx Foundation 欣然宣布重新启动其资助计划，以推动使用 xxDK 构建保护隐私的 dApp，并激励围绕 xx network 开展基础研究。……",
+    "src": "machine"
+  },
+  "The xx Foundation is excited to announce that it is Re launching it's grants initiative to jumpstart the construction of privacy protecting dApps using…": {
+    "t": "xx Foundation 欣然宣布重新启动其资助计划，以推动使用……构建保护隐私的 dApp",
+    "src": "machine"
+  },
+  "The xx Foundation is excited to announce that it is Re-launching it's grants initiative to jumpstart the construction of privacy protecting dApps using the <1>xxDK</1> and incentivize fundamental research on the xx network.": {
+    "t": "xx Foundation 欣然宣布重新启动其资助计划，以推动使用 <1>xxDK</1> 构建保护隐私的 dApp，并激励围绕 xx network 开展基础研究。",
+    "src": "machine"
+  },
+  "The xx Foundation is launching a special grants initiative to jumpstart the construction of privacy protecting dApps using the <1>xxDK</1>. The goal of this program is to build a rich ecosystem of privacy preserving dApps which work with and alongside the xx messenger. The Elixxir team will be involved as advisors for every grant project at this stage, providing support and advice as the projects progress, as well as advising the Foundation on milestones.": {
+    "t": "xx Foundation 正在推出一项专项资助计划，以推动使用 <1>xxDK</1> 构建保护隐私的 dApp。该计划的目标是打造一个丰富的隐私保护 dApp 生态系统，这些 dApp 可与 xx messenger 协同运行。在本阶段，Elixxir 团队将担任每个资助项目的顾问，在项目推进过程中提供支持和建议，并就里程碑向基金会提供意见。",
+    "src": "machine"
+  },
+  "The xx Foundation is launching a special grants initiative to jumpstart the construction of privacy protecting dApps using the xxDK. The goal of this program is to build a rich ecosystem of privacy preserving dApps…": {
+    "t": "xx Foundation 正在推出一项专项资助计划，以推动使用 xxDK 构建保护隐私的 dApp。该计划的目标是打造一个由保护隐私的 dApp 组成的丰富生态系统……",
+    "src": "machine"
+  },
+  "The xx Foundation is launching a special grants initiative to jumpstart the construction of privacy protecting dApps using the xxDK. The goal of this…": {
+    "t": "xx Foundation 正在推出一项专项资助计划，以推动使用 xxDK 构建保护隐私的 dApp。该计划的目标……",
+    "src": "machine"
+  },
+  "The xx Foundation is pleased to announce a new grant program focused on building out digital communications for Web3. The first grant was to CO2 labs in March 2022 to build an ESG reporting platform in partnership with major mineral mines around the world as part of the Foundation's support for projects that promote social good. Now additional grant monies have been allocated for continued work on xx network infrastructure as well as development of user-facing tools and dApps including the upcoming <1>block explorer</1>. The Foundation is also committed to supporting fundamental cryptographic research.": {
+    "t": "xx Foundation 欣然宣布推出一项新的资助计划，重点建设 Web3 的数字通信。作为基金会支持促进社会公益项目的举措之一，首笔资助已于2022年三月授予 CO2 labs，用于与全球各大矿山合作建设 ESG 报告平台。目前，基金会已划拨更多资助资金，用于 xx network 基础设施的持续建设，以及面向用户的工具和 dApp 的开发，其中包括即将推出的<1>区块浏览器</1>。基金会还致力于支持基础密码学研究。",
+    "src": "machine"
+  },
+  "The xx Foundation is pleased to announce a new grant program focused on building out digital communications for Web3. The first grant was to CO2 labs in March 2022 to build an ESG reporting platform in partnership with…": {
+    "t": "xx Foundation 欣然宣布推出一项新的资助计划，重点建设 Web3 的数字通信。首笔资助已于2022年三月授予 CO2 labs，用于与……合作建设 ESG 报告平台",
+    "src": "machine"
+  },
+  "The xx Foundation is pleased to announce a new grant program focused on building out digital communications for Web3. The first grant was to CO2 labs in…": {
+    "t": "xx Foundation 欣然宣布推出一项新的资助计划，重点建设 Web3 的数字通信。首笔资助授予了 CO2 labs，……",
+    "src": "machine"
   },
   "The xx Foundation supports the right to transfer value when and as needed and the right to control one's own data and personal information. We believe that online communication applications should be private, secure, and accessible to everyone.": {
-    "t": "xx基金会支持在需要时转移价值的权利以及控制自己的数据和个人信息的权利。我们相信，在线通信应用应该是私密的、安全的，并且每个人都可以使用。",
-    "src": "trp-machine"
+    "t": "xx Foundation 支持人们在需要时随时转移价值的权利，以及掌控自身数据和个人信息的权利。我们相信，在线通信应用应当私密、安全，并且人人可用。",
+    "src": "machine"
   },
   "The xx Foundation will be involved as advisors for every grant project at this stage, providing support and advice as the projects progress.": {
-    "t": "在此阶段，xx 基金会将作为顾问参与每个资助项目，随着项目的进展提供支持和建议。",
-    "src": "trp-machine"
+    "t": "在本阶段，xx Foundation 将担任每个资助项目的顾问，在项目推进过程中提供支持和建议。",
+    "src": "machine"
   },
   "The xx Foundation will make an effort to respond to all applicants within 1 week (7 business days) of application submission. The Foundation may inform the applicant of suggested improvements before final submission is accepted, giving the applicant the option to improve it. At that point If the applicant wants it submit as is, the Foundation will accept as is. In the case that the applicant decides to revise the application, that will create a new 7 day screening period.": {
-    "t": "xx 基金会将尽力在申请提交后 1 周（7 个工作日）内答复所有申请者。基金会可能会在接受最终提交的申请之前通知申请者改进建议，让申请者选择是否改进。此时，如果申请人希望按原样提交，基金会将按原样接受。如果申请人决定修改申请材料，则将重新开始 7 天的筛选期。",
-    "src": "trp-machine"
+    "t": "xx Foundation 将尽力在申请提交后 1 周（7 个工作日）内回复所有申请人。在正式接受最终提交之前，基金会可能会向申请人提出改进建议，申请人可自行选择是否改进。届时，如果申请人希望按原样提交，基金会将按原样接受。如果申请人决定修改申请，则将重新开始为期 7 天的筛选期。",
+    "src": "machine"
   },
   "The xx network ecosystem maintains a transparent on-chain governance model where the community votes on all changes to the technology and network. The Foundation will expand and build new resources that make it easier and more accessible for xx network community members to participate in this vital process. We are building a community where everyone has a voice.": {
     "t": "xx network生态系统维持一个透明的链上治理模式，社区对技术和网络的所有变化进行投票。基金会将扩大和建立新的资源，使xx network社区成员更容易和更容易参与这一重要过程。我们正在建立一个人人都有发言权的社区。",
     "src": "trp-machine"
   },
   "The xx network is backed by a community of privacy-conscious, talented and passionate individuals from around the world. The xx Foundation supports the network through physical and virtual events, competitions, meetups, hackathons, and partnerships.": {
-    "t": "xx network 由来自世界各地注重隐私、才华横溢、充满激情的个人组成的社区提供支持。xx 基金会通过实体和虚拟活动、竞赛、聚会、黑客马拉松和合作为网络提供支持。",
-    "src": "trp-machine"
+    "t": "xx network 的背后，是一个由来自世界各地、重视隐私、才华横溢且充满热情的人士组成的社区。xx Foundation 通过线下与线上活动、竞赛、聚会、黑客松和合作伙伴关系为网络提供支持。",
+    "src": "machine"
   },
   "There may be KYC/AML and residence requirements for reception of grants. Requirements are subject to change without notice.": {
     "t": "接受赠款可能有KYC/AML和居住要求。要求如有变化，恕不另行通知。",
@@ -975,13 +1267,29 @@
     "t": "该计划的发布是为了支持继续开展工作，使区块链技术更快、更安全、更可靠、更私密。",
     "src": "trp-machine"
   },
+  "To submit a grant application either fill out the google form, or email your completed custom application to <1>support@xx.network</1>": {
+    "t": "如需提交资助申请，请填写 Google 表单，或将填写完整的自定义申请通过电子邮件发送至 <1>support@xx.network</1>。",
+    "src": "machine"
+  },
+  "To submit a grant application please email your completed application with both components in separate documents to <1>support@xx.network</1>.": {
+    "t": "如需提交资助申请，请将填写完整的申请（两个部分分别作为单独文件）通过电子邮件发送至 <1>support@xx.network</1>。",
+    "src": "machine"
+  },
   "To support the development of a privacy-oriented Web3 community": {
     "t": "支持面向隐私的Web3社区的发展",
     "src": "trp-machine"
   },
+  "Today, the Foundation is excited to release the new xx network explorer that was announced last month. This is your one stop shop for all things mainnet. It provides a comprehensive view of the xx network, including…": {
+    "t": "今天，基金会欣然发布上月宣布的全新 xx network 浏览器。这是您一站式获取 MainNet 相关信息的平台。它全面展示 xx network 的各项信息，包括……",
+    "src": "machine"
+  },
+  "Today, the Foundation is excited to release the new xx network explorer that was announced last month. This is your one stop shop for all things mainnet…": {
+    "t": "今天，基金会欣然发布上月宣布的全新 xx network 浏览器。这是您一站式获取 MainNet 相关信息的平台……",
+    "src": "machine"
+  },
   "Today, the Foundation is excited to release the new xx network explorer that was announced last month. This is your one-stop shop for all things mainnet. It provides a comprehensive view of the xx network, including token economics metrics, staking information, and data on all on-chain transactions and events.": {
-    "t": "今天，基金会很高兴发布上个月发布的全新 xx network 浏览器。这是您了解主网所有信息的一站式商店。它提供了 xx network 的全面视图，包括代币经济指标、赌注信息以及所有链上交易和事件的数据。",
-    "src": "trp-machine"
+    "t": "今天，基金会欣然发布上月宣布的全新 xx network 浏览器。这是您一站式获取 MainNet 相关信息的平台。它全面展示 xx network 的各项信息，包括代币经济指标、质押信息以及所有链上交易和事件的数据。",
+    "src": "machine"
   },
   "Truly private and secure messaging": {
     "t": "真正的隐私和安全的信息传递",
@@ -993,10 +1301,6 @@
   },
   "Tweet Relay": {
     "t": "鸣叫接力",
-    "src": "trp-machine"
-  },
-  "Twitter": {
-    "t": "推特",
     "src": "trp-machine"
   },
   "Unless otherwise noted, all terms not specifically defined in this Policy have the meaning assigned to them in our Terms of Use. This Policy forms part of the Terms of Use.": {
@@ -1012,8 +1316,8 @@
     "src": "trp-machine"
   },
   "View on xx hub": {
-    "t": "在xx中心查看",
-    "src": "trp-machine"
+    "t": "在 xx hub 上查看",
+    "src": "machine"
   },
   "Visit the cMix dashboard to see nodes processing messages in real time while checking statistics on their performance, uptime, and network throughput.": {
     "t": "访问cMix仪表板，看到节点实时处理信息，同时检查其性能、正常运行时间和网络吞吐量的统计数据。",
@@ -1026,6 +1330,10 @@
   "Votexx (Submitted, waiting for potential acceptance) [w/ many academic powerhouse names]": {
     "t": "Votexx (已提交，等待可能的录取) [包括许多学术强国的名字]",
     "src": "trp-machine"
+  },
+  "W-OTS(+) Up my Sleeve [w/ IOHK/Cardano]": {
+    "t": "W-OTS(+) Up my Sleeve（与 IOHK/Cardano 合作）",
+    "src": "machine"
   },
   "Wallet": {
     "t": "钱包",
@@ -1135,6 +1443,10 @@
     "t": "我们按照下文 \"分享您的个人信息 \"一节所述，使用您的个人信息。",
     "src": "trp-machine"
   },
+  "We welcome you to use your creativity to explore new ideas that utilize the xx network. Find out more details about how to apply for xx-Grants <1>here</1>.": {
+    "t": "欢迎您发挥创造力，探索利用 xx network 的新构想。有关如何申请 xx-Grants 的更多详情，请见<1>此处</1>。",
+    "src": "machine"
+  },
   "We will accept .doc, .docx, .rtf, and .pdf files.": {
     "t": "我们将接受.doc、.docx、.rtf和.pdf文件。",
     "src": "trp-machine"
@@ -1144,16 +1456,36 @@
     "src": "trp-machine"
   },
   "We're thrilled to announce that the xx Foundation is now offering a total of 20,000,000xx for the grants program cap with up to 2,000,000xx potential for a single grant project!": {
-    "t": "我们非常高兴地宣布，xx 基金会现在提供总额为 20,000,000xx 的赠款计划上限，单个赠款项目最高可达 2,000,000xx ！",
-    "src": "trp-machine"
+    "t": "我们很高兴地宣布，xx Foundation 现为资助计划提供总额上限为 20,000,000xx 的资金，单个资助项目最高可获 2,000,000xx！",
+    "src": "machine"
   },
   "Welcome": {
     "t": "欢迎",
     "src": "trp-machine"
   },
+  "Welcome to the Community": {
+    "t": "欢迎加入社区",
+    "src": "machine"
+  },
+  "Welcome to the future": {
+    "t": "欢迎来到未来",
+    "src": "machine"
+  },
   "Welcome to the future of privacy and freedom.": {
     "t": "欢迎来到隐私和自由的未来。",
     "src": "trp-machine"
+  },
+  "We’ve built powerful tools to help you use the xx network. Whether you want to see real time mixnet metrics, access blockchain transaction history, or use your xx coins to stake or vote in the network, we've got you covered.": {
+    "t": "我们打造了强大的工具，帮助您使用 xx network。无论您是想查看混合网络的实时指标、访问区块链交易历史，还是使用您的 xx coin 在网络中质押或投票，我们都能满足您的需求。",
+    "src": "machine"
+  },
+  "What our hosting providers see": {
+    "t": "我们的托管服务商能看到什么",
+    "src": "machine"
+  },
+  "What these sites collect": {
+    "t": "这些网站收集哪些信息",
+    "src": "machine"
   },
   "When applying, an applicant will fill out a google form application which we will link to below.": {
     "t": "申请时，申请人将填写一份谷歌申请表，我们将在下面提供链接。",
@@ -1168,20 +1500,28 @@
     "src": "trp-machine"
   },
   "With the contract officially signed and development underway, the XX Foundation looks forward to sharing future updates on this exciting project. We are confident that the XX EVM Bridge will be a valuable addition to the xx network, reinforcing our position at the forefront of blockchain innovation and privacy protection.": {
-    "t": "随着合同的正式签署和开发的进行，XX 基金会期待着分享这一激动人心的项目的未来更新。我们相信，XX EVM Bridge 将成为 xx network 的重要补充，巩固我们在区块链创新和隐私保护领域的前沿地位。",
-    "src": "trp-machine"
+    "t": "随着合同正式签署、开发工作全面展开，XX Foundation 期待今后与大家分享这一激动人心的项目的最新进展。我们相信，XX EVM 跨链桥将为 xx network 增添宝贵价值，进一步巩固我们在区块链创新和隐私保护领域的前沿地位。",
+    "src": "machine"
   },
   "Working with you to build a more secure future": {
     "t": "与你合作，建立一个更安全的未来",
     "src": "trp-machine"
   },
   "XX Foundation Approves the Grant and Commencement of XX EVM Bridge Development": {
-    "t": "XX 基金会批准拨款并启动 XX EVM 桥梁开发项目",
-    "src": "trp-machine"
+    "t": "XX Foundation 批准资助并启动 XX EVM 跨链桥开发",
+    "src": "machine"
   },
   "XX Foundation’s Enhanced Grant Program & XXDK Updates": {
-    "t": "XX 基金会的强化资助计划和 XXDK 的更新",
-    "src": "trp-machine"
+    "t": "XX Foundation 升级版资助计划与 XXDK 更新",
+    "src": "machine"
+  },
+  "XX Foundation’s Enhanced Grant Program & XXDK Updates As part of our unwavering commitment to bolstering privacy and digital sovereignty, the xx Foundation is both elevating financial contributions, and continuing to…": {
+    "t": "XX Foundation 升级版资助计划与 XXDK 更新 作为我们坚定致力于加强隐私和数字主权的举措之一，xx Foundation 不仅提高资金投入，还将继续……",
+    "src": "machine"
+  },
+  "XX Foundation’s Enhanced Grant Program & XXDK Updates As part of our unwavering commitment to bolstering privacy and digital sovereignty, the xx…": {
+    "t": "XX Foundation 升级版资助计划与 XXDK 更新 作为我们坚定致力于加强隐私和数字主权的举措之一，xx……",
+    "src": "machine"
   },
   "You can also contact us to update or correct any inaccuracies in your personal information.": {
     "t": "你也可以联系我们，更新或纠正你的个人信息中的任何不准确之处。",
@@ -1197,10 +1537,6 @@
   },
   "You may access the information we hold about you at any time by contacting us directly.": {
     "t": "你可以在任何时候通过直接联系我们来获取我们所持有的关于你的信息。",
-    "src": "trp-machine"
-  },
-  "YouTube": {
-    "t": "录像带",
     "src": "trp-machine"
   },
   "Your Rights.": {
@@ -1223,10 +1559,6 @@
     "t": "一份声明，表明你有充分的理由相信，使用这些令人反感的材料没有得到版权所有者、其代理人或法律的授权；以及",
     "src": "trp-machine"
   },
-  "cMixx Plus": {
-    "t": "cMixx Plus",
-    "src": "trp-machine"
-  },
   "cMixx Plus Efficient, Continuous Queryable Re-encrypted codes": {
     "t": "cMixx Plus 高效、可连续查询的重加密代码",
     "src": "trp-machine"
@@ -1247,25 +1579,37 @@
     "t": "识别我们服务中您声称侵权并要求我们删除的材料。",
     "src": "trp-machine"
   },
+  "is a registered Cayman foundation company formed in April 2022.": {
+    "t": "是一家于2022年四月成立、在开曼群岛注册的基金会公司。",
+    "src": "machine"
+  },
   "sufficient information to permit us to locate such material;": {
     "t": "足够的信息使我们能够找到这些材料。",
     "src": "trp-machine"
   },
   "xx Foundation Advisors will also review the private component of the applications, potentially reaching out to the applicants for further information. The advisors will independently provide their own assessment of the application as a public comment by the end of the 2 week period.": {
-    "t": "xx基金会顾问也将审查申请书中的私人部分，有可能与申请人联系以获得进一步信息。顾问们将在2周时间结束前独立提供他们自己对申请的评估，作为公开评论。",
-    "src": "trp-machine"
+    "t": "xx Foundation 顾问还将评审申请的私密部分，并可能联系申请人以获取更多信息。顾问将在 2 周期限结束前，以公开评论的形式各自独立地提交对申请的评估。",
+    "src": "machine"
   },
   "xx Foundation Terms of Use 6/10/2022": {
-    "t": "xx基金会使用条款 6/10/2022",
-    "src": "trp-machine"
+    "t": "xx Foundation 使用条款 6/10/2022",
+    "src": "machine"
+  },
+  "xx Foundation blog": {
+    "t": "xx Foundation 博客",
+    "src": "machine"
   },
   "xx Foundation does not distribute, offer, solicit sales of, or sell any xx coins in any state or jurisdiction in which such a distribution, offer, solicitation or sale would be unlawful prior to registration or qualification under the securities laws of any such state or jurisdiction.": {
-    "t": "xx基金会不在任何州或司法管辖区分发、提供、招揽销售或出售任何xx coin，因为在这些州或司法管辖区的证券法规定的注册或资格之前，这种分发、提供、招揽或出售都是非法的。",
-    "src": "trp-machine"
+    "t": "如在任何州或司法管辖区，依据该州或司法管辖区的证券法完成注册或取得资格之前进行分发、要约、招揽或出售属于违法行为，则 xx Foundation 不会在该州或司法管辖区分发、要约出售、招揽购买或出售任何 xx coin。",
+    "src": "machine"
   },
   "xx Foundation grant program": {
-    "t": "xx基金会资助项目",
-    "src": "trp-machine"
+    "t": "xx Foundation 资助计划",
+    "src": "machine"
+  },
+  "xx Foundation home": {
+    "t": "xx Foundation 首页",
+    "src": "machine"
   },
   "xx Governance": {
     "t": "xx 治理",
@@ -1277,10 +1621,6 @@
   },
   "xx Grants Applications are Live": {
     "t": "xx 拨款申请已上线",
-    "src": "trp-machine"
-  },
-  "xx Push To Talk": {
-    "t": "xx 推介会",
     "src": "trp-machine"
   },
   "xx on ABC": {
@@ -1298,5 +1638,9 @@
   "your physical or electronic signature;": {
     "t": "你的实物或电子签名。",
     "src": "trp-machine"
+  },
+  "← Blog": {
+    "t": "← 博客",
+    "src": "machine"
   }
 }

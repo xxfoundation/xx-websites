@@ -42,3 +42,44 @@ test('coverage: a segment with no entry is missing; an entry that fails a check 
     invalid: [{ key: 'Join the xx network', problems: ['keeps "xx network"'] }],
   });
 });
+
+describe('rules that must not force unnatural translations', () => {
+  test('a translation may add numbers (a month written as a digit), but never lose one', () => {
+    expect(check('Published March 3, 2026', '2026年3月3日に公開', 'ja')).toEqual([]);
+    expect(check('Up to 10,000,000 xx coins', 'Bis zu 1.000.000 xx coins')).toContain('numbers differ');
+  });
+
+  test('ordinals are words, not numbers to keep', () => {
+    expect(check('A 3rd party developer built it', 'Ein Drittanbieter hat es entwickelt')).toEqual([]);
+  });
+
+  test('product names alone need no script of the language and may stay as written', () => {
+    expect(check('The xx Coin', 'The xx Coin', 'ja')).toEqual([]);
+    expect(check('xx coin and the xx network', 'xx coin と xx network', 'ja')).toEqual([]);
+  });
+
+  test('brand names are never translated', () => {
+    expect(check('Join us on Discord', 'Junte-se a nós no Discórdia', 'pt')).toContain('keeps "Discord"');
+    expect(check('Follow us on Telegram', 'Підписуйтесь на нас у Телеграмі', 'uk')).toContain('keeps "Telegram"');
+  });
+});
+
+describe('mergeEntries', () => {
+  const keys = new Set(['Learn more', 'Join the xx network', 'Only on the other site?']);
+  test('adds new valid entries, never replaces existing ones unless asked, refuses invalid ones', async () => {
+    const { mergeEntries } = await import('./merge.ts');
+    const dict = { 'Learn more': { t: 'Mehr lernen', src: 'trp-machine' as const } };
+    const entries = [
+      { key: 'Learn more', t: 'Mehr erfahren' },
+      { key: 'Join the xx network', t: 'Tritt dem xx Netzwerk bei' },
+      { key: 'Not on this site', t: 'Nicht hier' },
+    ];
+    const kept = mergeEntries(dict, entries, keys, 'de', glossary.keep, false);
+    expect(kept.dict['Learn more']).toEqual({ t: 'Mehr lernen', src: 'trp-machine' });
+    expect(kept).toMatchObject({ added: 0, replaced: 0, skipped: 2 });
+    expect(kept.rejected).toEqual([{ key: 'Join the xx network', t: 'Tritt dem xx Netzwerk bei', problems: ['keeps "xx network"'] }]);
+    const replaced = mergeEntries(dict, entries, keys, 'de', glossary.keep, true);
+    expect(replaced.dict['Learn more']).toEqual({ t: 'Mehr erfahren', src: 'machine' });
+    expect(replaced).toMatchObject({ added: 0, replaced: 1, skipped: 1 });
+  });
+});

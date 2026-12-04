@@ -15,6 +15,10 @@
     "t": "(b) Требование об уведомлении и неформальное разрешение спора. Прежде чем одна из сторон может обратиться в арбитраж, она должна сначала направить другой стороне письменное Уведомление о споре (\"Уведомление\") с описанием характера и основания претензии или спора, а также запрашиваемой судебной помощи. Уведомление компании следует направлять по адресу: xx Foundation, ATTN: Legal Department, c/o Hermes Corporate Services Ltd., P.O. Box 31493, George Town, Grand Cayman KY1 1206, Cayman Islands. После получения Уведомления вы и Компания можете попытаться урегулировать претензию или спор неофициально. Если вы и Компания не урегулируете претензию или спор в течение тридцати (30) дней после получения Уведомления, любая из сторон может начать арбитражное разбирательство. Сумма любого предложения об урегулировании, сделанного любой стороной, может быть раскрыта арбитру только после того, как арбитр определит сумму арбитражного решения, если таковое имеется, на которое имеет право любая из сторон.",
     "src": "trp-machine"
   },
+  "(c) Arbitration Rules. Arbitration shall be initiated through the American Arbitration Association (“AAA”), an established alternative dispute resolution provider (“ADR Provider”) that offers arbitration as set forth in this section. If AAA is not available to arbitrate, the parties shall agree to select an alternative ADR Provider. The rules of the ADR Provider shall govern all aspects of the arbitration, including but not limited to the method of initiating and/or demanding arbitration, except to the extent such rules are in conflict with the Terms. The AAA Consumer Arbitration Rules (“Arbitration Rules”) governing the arbitration are available online at (<1>www.adr.org</1>) or by calling the AAA at 1-800-778-7879. The arbitration shall be conducted by a single, neutral arbitrator. Any claims or disputes where the total amount of the award sought is less than Ten Thousand U.S. Dollars (US $10,000.00) may be resolved through binding non-appearance-based arbitration, at the option of the party seeking relief. For claims or disputes where the total amount of the award sought is Ten Thousand U.S. Dollars (US $10,000.00) or more, the right to a hearing will be determined by the Arbitration Rules. Any hearing will be held in a location within 100 miles of your residence, unless you reside outside of the United States, and unless the parties agree otherwise. If you reside outside of the U.S., the arbitrator shall give the parties reasonable notice of the date, time and place of any oral hearings. Any judgment on the award rendered by the arbitrator may be entered in any court of competent jurisdiction. If the arbitrator grants you an award that is greater than the last settlement offer that the Company made to you prior to the initiation of arbitration, the Company will pay you the greater of the award or $2,500.00. Each party shall bear its own costs (including attorney’s fees) and disbursements arising out of the arbitration and shall pay an equal share of the fees and costs of the ADR Provider.": {
+    "t": "(c) Правила арбитража. Арбитраж инициируется через Американскую арбитражную ассоциацию (American Arbitration Association, «AAA») — признанного поставщика услуг альтернативного разрешения споров («Поставщик ADR»), который проводит арбитраж в порядке, установленном настоящим разделом. Если AAA не может провести арбитраж, стороны договариваются о выборе другого Поставщика ADR. Правила Поставщика ADR регулируют все аспекты арбитража, включая, помимо прочего, порядок инициирования арбитража и (или) предъявления требования о его проведении, за исключением случаев, когда такие правила противоречат Условиям. Правила потребительского арбитража AAA («Арбитражные правила»), регулирующие арбитраж, доступны в интернете по адресу (<1>www.adr.org</1>) или по телефону AAA 1-800-778-7879. Арбитраж проводится одним нейтральным арбитром. Любые претензии или споры, в которых общая сумма испрашиваемого возмещения составляет менее десяти тысяч долларов США (10 000,00 долл. США), могут быть разрешены посредством обязательного арбитража без личной явки сторон — по выбору стороны, требующей защиты. В отношении претензий или споров, в которых общая сумма испрашиваемого возмещения составляет десять тысяч долларов США (10 000,00 долл. США) или более, право на слушание определяется Арбитражными правилами. Любое слушание проводится в месте, находящемся в пределах 100 миль от вашего места жительства, если только вы не проживаете за пределами Соединенных Штатов и если стороны не договорились об ином. Если вы проживаете за пределами США, арбитр должен в разумный срок уведомить стороны о дате, времени и месте любых устных слушаний. Судебное решение на основании арбитражного решения, вынесенного арбитром, может быть вынесено любым судом надлежащей юрисдикции. Если арбитр присудит вам сумму, превышающую последнее предложение об урегулировании, сделанное вам Компанией до начала арбитража, Компания выплатит вам большую из двух сумм: присужденную сумму или 2 500,00 долл. США. Каждая сторона несет собственные расходы (включая гонорары адвокатов) и издержки, связанные с арбитражем, и оплачивает равную долю сборов и расходов Поставщика ADR.",
+    "src": "machine"
+  },
   "(d) Additional Rules for Non-Appearance Based Arbitration. If non-appearance based arbitration is elected, the arbitration shall be conducted by telephone, online and/or based solely on written submissions; the specific manner shall be chosen by the party initiating the arbitration. The arbitration shall not involve any personal appearance by the parties or witnesses unless otherwise agreed by the parties.": {
     "t": "(d) Дополнительные правила для арбитража без явки. Если выбран неявочный арбитраж, арбитраж проводится по телефону, в режиме онлайн и/или исключительно на основе письменных представлений; конкретный способ выбирается стороной, инициирующей арбитраж. Арбитраж не предполагает личного присутствия сторон или свидетелей, если стороны не договорились об ином.",
     "src": "trp-machine"
@@ -243,6 +247,122 @@
     "t": "9. Политика в области авторского права.",
     "src": "trp-machine"
   },
+  "<1><2>Build an xx app</2></1>: The xx Foundation has launched a special grant initiative to jumpstart the development and deployment of privacy preserving dApps using the xxDK. The program will award individual grants of up to 1,000,000 xx coins for each successful submission, from an initial pool of 10,000,000 xx coins, and the <3>xx Foundation</3> will also be involved as advisors for every grant project accepted at this stage.": {
+    "t": "<1><2>Создайте приложение для xx</2></1>: xx Foundation запустил специальную грантовую инициативу, чтобы ускорить разработку и развертывание dApp, сохраняющих конфиденциальность, с использованием xxDK. В рамках программы за каждую успешную заявку будут присуждаться индивидуальные гранты в размере до 1 000 000 xx coin из первоначального фонда в 10 000 000 xx coin, а <3>xx Foundation</3> также будет выступать консультантом каждого грантового проекта, принятого на этом этапе.",
+    "src": "machine"
+  },
+  "<1><2>Grow the xx ecosystem</2></1><3>:</3> the xx network’s treasury was created to fund bounties and rewards for ongoing development of the xx ecosystem through activities proposed by the council, the tech committee, or the community at large. Join the xx Discord and Telegram to learn more about new community initiatives and contribute new ideas for how to grow the xx ecosystem.": {
+    "t": "<1><2>Развивайте экосистему xx</2></1><3>:</3> казначейство xx network создано для финансирования вознаграждений за задачи и поощрений за постоянное развитие экосистемы xx в рамках инициатив, предложенных советом, техническим комитетом или сообществом в целом. Присоединяйтесь к Discord и Telegram сообщества xx, чтобы узнать больше о новых инициативах сообщества и предложить свои идеи по развитию экосистемы xx.",
+    "src": "machine"
+  },
+  "<1><2>Nominate an active node</2></1><3>:</3> xx network users who do not want to become validators can stake their coins and nominate validators in order to vote on governance proposals and nominate nodes in the network. These Nominators earn interest on the tokens they have staked on active nodes every “era” according to an interest rate curve and the specific commission and performance of the node. Nominations of active nodes can be manually chosen via the": {
+    "t": "<1><2>Номинируйте активный узел</2></1><3>:</3> пользователи xx network, которые не хотят становиться валидаторами, могут вносить свои монеты в стейк и номинировать валидаторов, чтобы голосовать по предложениям в сфере управления и номинировать узлы в сети. Такие номинаторы в каждую «эру» получают доход на токены, размещенные в стейке на активных узлах, в соответствии с кривой процентной ставки, а также комиссией и показателями конкретного узла. Активные узлы для номинации можно выбрать вручную через",
+    "src": "machine"
+  },
+  "<1><2>Run an active node</2></1>: xx coin holders can become an xx network node operator and earn xx coins in exchange for helping secure the network. Prospective validators must stake a minimum of 1,000 xx coins and attract nominations and stakes from the community to be elected. Once elected, every validator is equal, meaning their xx coin staking rewards are not proportional to the validator’s stake, but rather determined by a point-based system that measures each validator’s relative blockchain performance (uptime, block production, etc.). Today, it takes over 100k xx in nominations to become a node on the xx network blockchain.": {
+    "t": "<1><2>Запустите активный узел</2></1>: держатели xx coin могут стать операторами узлов xx network и получать xx coin за помощь в обеспечении безопасности сети. Кандидаты в валидаторы должны внести в стейк не менее 1 000 xx coin и привлечь номинации и ставки сообщества, чтобы быть избранными. После избрания все валидаторы равны: их вознаграждения за стейкинг в xx coin не пропорциональны стейку валидатора, а определяются балльной системой, которая оценивает относительную эффективность каждого валидатора в блокчейне (время безотказной работы, производство блоков и т. д.). Сегодня, чтобы стать узлом в блокчейне xx network, требуется более 100 тыс. xx в номинациях.",
+    "src": "machine"
+  },
+  "<1><2>Run an active node</2></1>: xx coin holders can become an xx network node operator and earn xx coins in exchange for helping secure the network. Prospective validators must stake xx coins and attract nominations and stakes from the community to be elected. Once elected, every validator is equal, meaning their xx coin staking rewards are not proportional to the validator’s stake, but rather determined by a point-based system that measures each validator’s relative blockchain performance (uptime, block production, etc.). Today, it takes over 100k xx in nominations to become a node on the xx network blockchain.": {
+    "t": "<1><2>Запустите активный узел</2></1>: держатели xx coin могут стать операторами узлов xx network и получать xx coin за помощь в обеспечении безопасности сети. Кандидаты в валидаторы должны внести xx coin в стейк и привлечь номинации и ставки сообщества, чтобы быть избранными. После избрания все валидаторы равны: их вознаграждения за стейкинг в xx coin не пропорциональны стейку валидатора, а определяются балльной системой, которая оценивает относительную эффективность каждого валидатора в блокчейне (время безотказной работы, производство блоков и т. д.). Сегодня, чтобы стать узлом в блокчейне xx network, требуется более 100 тыс. xx в номинациях.",
+    "src": "machine"
+  },
+  "<1>Become a Node Runner</1><2>Develop on xx network</2>": {
+    "t": "<1>Станьте оператором узла</1><2>Разрабатывайте на xx network</2>",
+    "src": "machine"
+  },
+  "<1>Break current cryptographic standards</1>: Quantum computers could bypass encryption used to secure emails, private messages, and cryptocurrency wallets.": {
+    "t": "<1>Взломать действующие криптографические стандарты</1>: квантовые компьютеры смогут обойти шифрование, которое защищает электронную почту, личные сообщения и криптовалютные кошельки.",
+    "src": "machine"
+  },
+  "<1>Community & Outreach</1>:<2/> The <3>Privacy Podcast Series</3> continues with high-profile guests, alongside an international presence at conferences including Token2049 Dubai, Scytale Lugano, EthDam, and W3PN Amsterdam. Also, Ant Soccer Game will launch its game and an integration of the xx coin into their game is forthcoming after launch.": {
+    "t": "<1>Сообщество и популяризация</1>:<2/> продолжается <3>серия подкастов о конфиденциальности</3> с известными гостями, а также международное участие в конференциях, включая Token2049 Dubai, Scytale Lugano, EthDam и W3PN Amsterdam. Кроме того, Ant Soccer Game выпустит свою игру, а после запуска в нее будет интегрирован xx coin.",
+    "src": "machine"
+  },
+  "<1>Compromise Web2 systems</1>: Quantum computing could enable real-time attacks on e-commerce platforms and financial websites, leading to compromised personal information and financial data.": {
+    "t": "<1>Скомпрометировать системы Web2</1>: квантовые вычисления сделают возможными атаки в реальном времени на платформы электронной коммерции и финансовые сайты, что приведет к компрометации персональной информации и финансовых данных.",
+    "src": "machine"
+  },
+  "<1>Core infrastructure</1>:<2/> Xx Foundation continues to work on infrastructure efficiency for core infra servers while it also works towards our ultimate goal of full decentralization of xx network.": {
+    "t": "<1>Базовая инфраструктура</1>:<2/> xx Foundation продолжает повышать эффективность основных инфраструктурных серверов и одновременно движется к нашей конечной цели — полной децентрализации xx network.",
+    "src": "machine"
+  },
+  "<1>Doxxier & OpenVoice</1>:<2/> Doxxier, a secure large file transfer solution integrated into the XX mixnet, which will power a future whistleblower dapp.": {
+    "t": "<1>Doxxier и OpenVoice</1>:<2/> Doxxier — решение для безопасной передачи больших файлов, интегрированное в микс-сеть XX, на котором будет работать будущее dApp для информаторов.",
+    "src": "machine"
+  },
+  "<1>Ecosystem Partnerships</1>:<2/> Integration with <3>Quip.Network</3>, a cross-chain quantum vault and atomic swap protocol, and <4>Superset.Finance</4>, focused on deep liquidity across chains and quick crypto access.": {
+    "t": "<1>Партнерства в экосистеме</1>:<2/> интеграция с <3>Quip.Network</3> — межсетевым квантовым хранилищем и протоколом атомарных свопов, а также с <4>Superset.Finance</4>, ориентированным на глубокую межсетевую ликвидность и быстрый доступ к криптовалютам.",
+    "src": "machine"
+  },
+  "<1>Explore Our Node Network</1><2>Become a Node Runner</2>": {
+    "t": "<1>Изучите нашу сеть узлов</1><2>Станьте оператором узла</2>",
+    "src": "machine"
+  },
+  "<1>Get Nominated</1><2/>Get <3>nominated</3>, which helps maintain the status of an Active Node. Find nominators through the various xx community channels such as our <4>Telegram</4> and <5>Discord</5> channels and the <6>xx network Forum</6>.": {
+    "t": "<1>Получите номинации</1><2/>Получите <3>номинации</3> — это помогает сохранять статус активного узла. Ищите номинаторов в различных каналах сообщества xx, например в наших каналах <4>Telegram</4> и <5>Discord</5>, а также на <6>форуме xx network</6>.",
+    "src": "machine"
+  },
+  "<1>Harvest Now Decrypt Later</1>: All of your encrypted data like emails and messages from your favorite messenger that you have sent in your digital lifetime are being stored in data centers, so when the time has arrived adversaries could decrypt ALL of your messages <2><3>retroactively</3></2>. Read more about this chilling revelation <4>here</4>.": {
+    "t": "<1>«Собери сейчас, расшифруй потом»</1>: все ваши зашифрованные данные, например электронные письма и сообщения из вашего любимого мессенджера, отправленные вами за всю вашу цифровую жизнь, хранятся в центрах обработки данных, и, когда придет время, злоумышленники смогут расшифровать ВСЕ ваши сообщения <2><3>задним числом</3></2>. Подробнее об этом пугающем факте читайте <4>здесь</4>.",
+    "src": "machine"
+  },
+  "<1>Haven Messenger & Browser Extension</1>:<2/> Haven is being architected with a modular messaging SDK, full React integration, and a modernized web app experience. Developers will gain access to a documented, flexible toolkit (xxdk) and a UI layer (xxdk-react) powered by hooks, Wasm, and custom state management. This overhaul positions Haven for long-term multi-platform support and privacy-first messaging. Haven’s PWA will also see a new ID system which uses a browser extension app for a more secure and convenient user experience.": {
+    "t": "<1>Мессенджер Haven и расширение для браузера</1>:<2/> Haven проектируется на основе модульного SDK для обмена сообщениями, с полной интеграцией React и обновленным веб-приложением. Разработчики получат доступ к документированному гибкому набору инструментов (xxdk) и слою пользовательского интерфейса (xxdk-react) на базе хуков, Wasm и собственного управления состоянием. Эта переработка обеспечит Haven долгосрочную поддержку разных платформ и обмен сообщениями с приоритетом конфиденциальности. В PWA-версии Haven также появится новая система идентификации, использующая расширение для браузера, что сделает работу более безопасной и удобной.",
+    "src": "machine"
+  },
+  "<1>Privacy Policy</1> | <2>Terms of Use</2>": {
+    "t": "<1>Политика конфиденциальности</1> | <2>Условия использования</2>",
+    "src": "machine"
+  },
+  "<1>Private communications:</1> Usage of the xx network’s private communication layer is designed to be accessible to anyone with a suitable mobile phone. The system is currently designed to be free to use for xx user accounts up to a predetermined volume per day.": {
+    "t": "<1>Конфиденциальная связь:</1> уровень конфиденциальной связи xx network задуман так, чтобы им мог пользоваться любой владелец подходящего мобильного телефона. Сейчас система спроектирована так, чтобы учетные записи пользователей xx могли пользоваться ею бесплатно в пределах заранее установленного суточного объема.",
+    "src": "machine"
+  },
+  "<1>Private communications:</1> Usage of the xx network’s private communication layer is designed to be accessible to anyone with a suitable mobile phone. The system is currently designed to be free to use for xx user accounts who stake or burn a small number of xx coins in order to acquire free postage.": {
+    "t": "<1>Конфиденциальная связь:</1> уровень конфиденциальной связи xx network задуман так, чтобы им мог пользоваться любой владелец подходящего мобильного телефона. Сейчас система спроектирована так, чтобы быть бесплатной для учетных записей пользователей xx, которые вносят в стейк или сжигают небольшое количество xx coin, чтобы получить бесплатные «почтовые марки».",
+    "src": "machine"
+  },
+  "<1>Quantum XX Wallet</1>:<2/> Incorporating WOTS+ cryptography for next-generation, quantum-resistant transactions.": {
+    "t": "<1>Квантовый xx Wallet</1>:<2/> криптография WOTS+ для квантово-устойчивых транзакций нового поколения.",
+    "src": "machine"
+  },
+  "<1>Secure payments: </1>Every xx coin on the network is held in an account or wallet that is seeded with the strongest type of quantum-secure cryptography known. This ensures that, unlike traditional banking or other cryptocurrencies, not only are your individual coins protected from the rapid development of quantum computers, but just as importantly the infrastructure securing your coins is protected from systemic risk.": {
+    "t": "<1>Безопасные платежи: </1>каждая монета xx coin в сети хранится на счете или в кошельке, созданном с использованием самого стойкого из известных видов квантово-защищенной криптографии. Благодаря этому, в отличие от традиционных банков или других криптовалют, от быстрого развития квантовых компьютеров защищены не только ваши монеты, но и, что не менее важно, инфраструктура, обеспечивающая их безопасность, защищена от системного риска.",
+    "src": "machine"
+  },
+  "<1>Secure payments:</1> Every xx coin on the network is held in an account or wallet that is seeded with the strongest type of quantum-secure cryptography known. This ensures that, unlike traditional banking or other cryptocurrencies, not only are your individual coins protected from the rapid development of quantum computers, but just as importantly the infrastructure securing your coins is protected from systemic risk.": {
+    "t": "<1>Безопасные платежи:</1> каждая монета xx coin в сети хранится на счете или в кошельке, созданном с использованием самого стойкого из известных видов квантово-защищенной криптографии. Благодаря этому, в отличие от традиционных банков или других криптовалют, от быстрого развития квантовых компьютеров защищены не только ваши монеты, но и, что не менее важно, инфраструктура, обеспечивающая их безопасность, защищена от системного риска.",
+    "src": "machine"
+  },
+  "<1>Stake</1><2/>Staking requires a native <3>xx network wallet</3> for the stash and controller accounts to <4>stake the node</4> with the minimum stake (15,000 xx) through the <5>xx network wallet</5>.": {
+    "t": "<1>Стейкинг</1><2/>Для стейкинга нужен нативный <3>кошелек xx network</3> для счетов stash и controller, чтобы <4>выполнить стейкинг узла</4> с минимальной суммой (15 000 xx) через <5>кошелек xx network</5>.",
+    "src": "machine"
+  },
+  "<1>Undermine blockchain security</1>: Blockchains rely on cryptography for security. Quantum computers could break this encryption, exposing entire networks to theft and manipulation.": {
+    "t": "<1>Подорвать безопасность блокчейнов</1>: безопасность блокчейнов основана на криптографии. Квантовые компьютеры смогут взломать это шифрование, сделав целые сети уязвимыми для краж и манипуляций.",
+    "src": "machine"
+  },
+  "<1>xx Messenger</1> is a decentralized encrypted instant messaging service for mobile devices that was developed by PrivaTegrity Corporation. PrivaTegrity Corporation ceased development of the xx Messenger in 2023.": {
+    "t": "<1>xx Messenger</1> — децентрализованный сервис зашифрованного обмена мгновенными сообщениями для мобильных устройств, разработанный PrivaTegrity Corporation. PrivaTegrity Corporation прекратила разработку xx Messenger в 2023 году.",
+    "src": "machine"
+  },
+  "<1>xx network’s economic model</1> is designed to accelerate the inherent utility of a scalable, quantum-secure coin and leverage the growth and versatility of the platform’s native private messaging functionalities. In that respect, we believe the xx coin is essential to the future of online privacy.": {
+    "t": "<1>Экономическая модель xx network</1> призвана повысить полезность, присущую масштабируемой квантово-защищенной монете, и использовать рост и универсальность встроенных функций конфиденциального обмена сообщениями на платформе. Поэтому мы считаем, что xx coin необходим для будущего конфиденциальности в интернете.",
+    "src": "machine"
+  },
+  "<1>xxDK Upgrades</1>:<2/> Expanded support for React, React Native, Rust, and C to streamline development across platforms.": {
+    "t": "<1>Обновления xxDK</1>:<2/> расширенная поддержка React, React Native, Rust и C для упрощения разработки на разных платформах.",
+    "src": "machine"
+  },
+  "<1>“It is imperative for all organizations, especially critical infrastructure, to begin preparing now for migration to post-quantum cryptography.”</1> <2><3>–</3></2> <4>Jen Easterly, Director of the US Cybersecurity & Infrastructure Security Agency (CISA)</4>": {
+    "t": "<1>«Всем организациям, особенно объектам критической инфраструктуры, крайне необходимо уже сейчас начать подготовку к переходу на постквантовую криптографию».</1> <2><3>—</3></2> <4>Джен Истерли, директор Агентства по кибербезопасности и безопасности инфраструктуры США (CISA)</4>",
+    "src": "machine"
+  },
+  "A commitment to deeper liquidity and better price execution where the majority of trading already occurs": {
+    "t": "Стремление к более глубокой ликвидности и лучшему исполнению по цене там, где уже проходит основная часть торгов",
+    "src": "machine"
+  },
   "A guide on the basics of using the xxDK.": {
     "t": "Руководство по основам использования xxDK.",
     "src": "trp-machine"
@@ -263,6 +383,10 @@
     "t": "Мир без частных коммуникаций - это мир без свободы. И когда правительства начинают пресекать использование частных средств коммуникации, важно помнить, что подобная цензура затрагивает не только тех, на кого непосредственно направлена, - она влияет на более широкую экосистему творчества, инноваций и свободы.",
     "src": "trp-machine"
   },
+  "About XX": {
+    "t": "О проекте XX",
+    "src": "machine"
+  },
   "About xx Messenger": {
     "t": "О программе xx Messenger",
     "src": "trp-machine"
@@ -279,6 +403,10 @@
     "t": "После завершения предварительных вычислений каждая команда объявляет о своей доступности пользователям, чтобы каждый пользователь мог соединиться с командой. Затем эти смешанные команды обрабатывают данные пользователей в режиме реального времени. Данные каждого пользователя включаются в \"набор анонимности\", состоящий из 1 000 частей данных других пользователей, которые включают сообщения, платежные инструкции и/или информацию о смарт-контрактах.",
     "src": "trp-machine"
   },
+  "All xx network technology is proudly built by xx labs, our team of cryptography, digital currency, and telecommunication experts spread across the globe. The xx labs team built these platforms, including the xx blockchain and the cMixx mixnet, to be completely decentralized. Today, users from around the globe now oversee the xx network, helping to manage its governance and structure.": {
+    "t": "Мы гордимся тем, что все технологии xx network созданы xx labs — нашей командой экспертов в области криптографии, цифровых валют и телекоммуникаций, работающих по всему миру. Команда xx labs создала эти платформы, включая xx blockchain и микс-сеть cMixx, полностью децентрализованными. Сегодня за работой xx network следят пользователи со всего мира, участвуя в управлении сетью и формировании ее структуры.",
+    "src": "machine"
+  },
   "An introduction to how the cMixx codebase is organized": {
     "t": "Введение в то, как организована кодовая база cMixx",
     "src": "trp-machine"
@@ -286,6 +414,10 @@
   "An unmanipulable and unpredictable node selection process for temporal xx node teams: We randomly select nodes for mixing, endorser, and block producer teams, making it almost impossible for malicious nodes to seize control of these teams.": {
     "t": "Неуправляемый и непредсказуемый процесс выбора узлов для временных команд узлов xx: Мы случайным образом выбираем узлы для команд смешивания, индоссантов и производителей блоков, что делает практически невозможным для вредоносных узлов захватить контроль над этими командами.",
     "src": "trp-machine"
+  },
+  "And don’t forget to check out the xx Foundation’s <1>privacy dApp grants</1> to learn just a little more about how you can help build out the xx network platform!": {
+    "t": "И не забудьте ознакомиться с <1>грантами на создание dApp для конфиденциальности</1> от xx Foundation, чтобы узнать немного больше о том, как вы можете помочь в развитии платформы xx network!",
+    "src": "machine"
   },
   "Android Source Code": {
     "t": "Исходный код Android",
@@ -295,6 +427,10 @@
     "t": "Любой, кто смотрел полицейские сериалы или шпионские драмы, знает этот сценарий: подозреваемого выслеживают не по содержанию его сообщений, а по его телефонной активности и контактам. Информация о том, кому они звонили или с кем общались, когда и как часто - все это метаданные. Многие люди не понимают, что к этим данным зачастую гораздо легче получить доступ и проанализировать их, чем содержание самого сообщения.",
     "src": "trp-machine"
   },
+  "April 2025 — The XX Network is proud to announce the release of its <1>2025 Roadmap</1>, highlighting a series of key advancements aimed at accelerating the development of quantum-secure, privacy-respecting technologies for the decentralized web.": {
+    "t": "Апрель 2025 г. — xx network с гордостью представляет свою <1>дорожную карту на 2025 год</1>, в которой намечен ряд ключевых шагов, направленных на ускорение разработки квантово-защищенных технологий, уважающих конфиденциальность, для децентрализованного веба.",
+    "src": "machine"
+  },
   "As a result of the precomputation phase, the real-time phase of the system is very fast. There is very little latency, two to three seconds at most, in cMixx’s ultimate processing of messages, transactions and data.": {
     "t": "Благодаря фазе предварительных вычислений система в реальном времени работает очень быстро. При конечной обработке сообщений, транзакций и данных в cMixx задержки очень малы, не более двух-трех секунд.",
     "src": "trp-machine"
@@ -302,6 +438,18 @@
   "As privacy becomes an increasing concern in today’s digital age, metadata shredding offers a promising solution to one of the more subtle but serious risks associated with online communication.": {
     "t": "Поскольку в современную цифровую эпоху конфиденциальность становится все более актуальной проблемой, уничтожение метаданных предлагает многообещающее решение одной из наиболее тонких, но серьезных проблем, связанных с общением в Интернете.",
     "src": "trp-machine"
+  },
+  "As the ecosystem has matured, it’s become clear that maintaining too many overlapping markets can work against token health by fragmenting liquidity across venues. When liquidity is spread too thin, order books become shallower, spreads widen, and market-making requirements increase, resulting in higher costs without meaningful benefits to the community.": {
+    "t": "По мере развития экосистемы стало ясно, что поддержка слишком большого числа пересекающихся рынков может вредить состоянию токена, раздробляя ликвидность между площадками. Когда ликвидность распределена слишком тонко, книги заявок становятся менее глубокими, спреды расширяются, а требования к маркетмейкингу растут, что ведет к росту затрат без ощутимой пользы для сообщества.",
+    "src": "machine"
+  },
+  "As we continue to expand our ecosystem and empower developers, users, and partners, the roadmap outlines new features, critical infrastructure upgrades, and global community initiatives.": {
+    "t": "Продолжая расширять экосистему и открывать новые возможности для разработчиков, пользователей и партнеров, мы описываем в дорожной карте новые функции, важнейшие обновления инфраструктуры и глобальные инициативы сообщества.",
+    "src": "machine"
+  },
+  "As with <1>xx cMix</1>, nodes are randomly selected to participate in these temporal consensus teams. After consensus, teams are disbanded, and new consensus teams are selected randomly for later blocks.": {
+    "t": "Как и в случае с <1>xx cMix</1>, узлы для участия в этих временных командах консенсуса выбираются случайным образом. После достижения консенсуса команды распускаются, а для следующих блоков случайным образом выбираются новые команды консенсуса.",
+    "src": "machine"
   },
   "Attention: Legal Department": {
     "t": "Внимание: Юридический отдел",
@@ -314,6 +462,14 @@
   "Authenticated Connection Server": {
     "t": "Сервер аутентифицированного подключения",
     "src": "trp-machine"
+  },
+  "BLOCKCHAIN Substrate Fork": {
+    "t": "БЛОКЧЕЙН Форк Substrate",
+    "src": "machine"
+  },
+  "BLOCKCHAIN xx chain": {
+    "t": "БЛОКЧЕЙН xx chain",
+    "src": "machine"
   },
   "Be a part of building the xx network:": {
     "t": "Примите участие в создании xx network:",
@@ -343,6 +499,10 @@
     "t": "Разработка блокчейна",
     "src": "trp-machine"
   },
+  "Blockchain | xx network Quantum-Resistant-Decentralized-Blockchain": {
+    "t": "Блокчейн | xx network — квантово-устойчивый децентрализованный блокчейн",
+    "src": "machine"
+  },
   "Blog": {
     "t": "Блог",
     "src": "trp-machine"
@@ -362,6 +522,10 @@
   "Building on the pioneering work of others in the blockchain space, the xx network has developed a new consensus protocol, called xxBFT consensus, that achieves linear scalability. xxBFT consensus has quantum resistance, high transaction throughput, and the ability to scale to thousands of nodes.": {
     "t": "Основываясь на новаторских работах других компаний в области блокчейна, xx network разработала новый протокол консенсуса, названный xxBFT consensus, который обеспечивает линейную масштабируемость. xxBFT consensus обладает квантовой устойчивостью, высокой пропускной способностью транзакций и возможностью масштабирования до тысяч узлов.",
     "src": "trp-machine"
+  },
+  "By combining WOTS+ cryptography, cMixx, and cross-chain privacy solutions, the xx network ensures that not just its own native assets but potentially even <1>other blockchain ecosystems can plug into its quantum-safe security</1>. Whether you're a business, an individual user, or a blockchain project, the xx network offers tools that are future-proofing for the quantum era.": {
+    "t": "Сочетая криптографию WOTS+, cMixx и решения для межсетевой конфиденциальности, xx network защищает не только собственные нативные активы: потенциально даже <1>другие блокчейн-экосистемы смогут подключиться к ее квантово-безопасной защите</1>. Будь вы компанией, частным пользователем или блокчейн-проектом, xx network предлагает инструменты, готовые к квантовой эпохе.",
+    "src": "machine"
   },
   "Changes": {
     "t": "Изменения",
@@ -386,6 +550,18 @@
   "Communication is the foundation of the Internet. Social media, news, shopping, and educational platforms are all underpinned by the ability to communicate across the world, at any time, with anyone. We form relationships, we learn, we grow, and we share our lives and our secrets online – and up until now, we’ve done it by selling our identities to the most powerful companies in the world.": {
     "t": "Общение - это основа Интернета. Социальные сети, новостные, торговые и образовательные платформы - все они основаны на возможности общаться по всему миру, в любое время, с кем угодно. Мы формируем отношения, мы учимся, мы растем, мы делимся своей жизнью и своими секретами в Интернете - и до сих пор мы делали это, продавая свои личные данные самым влиятельным компаниям в мире.",
     "src": "trp-machine"
+  },
+  "Communication is the foundation of the Internet. Social media, news, shopping, and educational platforms are all underpinned by the ability to communicate across the world, at any time, with anyone. We form…": {
+    "t": "Коммуникация — основа интернета. Социальные сети, новости, онлайн-торговля и образовательные платформы — все они опираются на возможность общаться по всему миру, в любое время и с кем угодно. Мы строим…",
+    "src": "machine"
+  },
+  "Communication is the foundation of the Internet. Social media, news, shopping, and educational platforms are all underpinned by the ability to communicate across the world. We form relationships, we learn, we grow – and up until now, we’ve done it by selling our identities to the most powerful companies in the world.": {
+    "t": "Коммуникация — основа интернета. Социальные сети, новости, онлайн-торговля и образовательные платформы — все они опираются на возможность общаться по всему миру. Мы строим отношения, учимся, развиваемся — и до сих пор платили за это, продавая свои личные данные самым влиятельным компаниям мира.",
+    "src": "machine"
+  },
+  "Communication is the foundation of the Internet. Social media, news, shopping, and educational platforms are all underpinned by the ability to communicate…": {
+    "t": "Коммуникация — основа интернета. Социальные сети, новости, онлайн-торговля и образовательные платформы — все они опираются на возможность общаться…",
+    "src": "machine"
   },
   "Community": {
     "t": "Сообщество",
@@ -415,6 +591,10 @@
     "t": "Общайтесь с другими участниками сообщества в Telegram",
     "src": "trp-machine"
   },
+  "Connect with the xx community across the web on <1>YouTube</1>, <2>Twitter</2>, <3>Telegram</3>, and <4>Discord</4>. To learn more about xx network, read our whitepapers!": {
+    "t": "Общайтесь с сообществом xx в интернете: на <1>YouTube</1>, в <2>Twitter</2>, <3>Telegram</3> и <4>Discord</4>. Чтобы узнать больше о xx network, читайте наши технические документы!",
+    "src": "machine"
+  },
   "Connect with xx": {
     "t": "Связь с xx",
     "src": "trp-machine"
@@ -431,6 +611,10 @@
     "t": "Консенсус",
     "src": "trp-machine"
   },
+  "Consistently low organic activity on Biconomy relative to our primary venues": {
+    "t": "Стабильно низкая органическая активность на Biconomy по сравнению с нашими основными площадками",
+    "src": "machine"
+  },
   "Constant Number of Endorsers": {
     "t": "Постоянное число сторонников",
     "src": "trp-machine"
@@ -442,6 +626,10 @@
   "Contact Us": {
     "t": "Связаться с нами",
     "src": "trp-machine"
+  },
+  "Contact Us | xx network | Business, Technical Support & Partnerships": {
+    "t": "Связаться с нами | xx network | Деловые вопросы, техническая поддержка и партнерство",
+    "src": "machine"
   },
   "Contact Us!": {
     "t": "Свяжитесь с нами!",
@@ -487,10 +675,6 @@
     "t": "Сообщество разработчиков",
     "src": "trp-machine"
   },
-  "Discord": {
-    "t": "Discord",
-    "src": "trp-machine"
-  },
   "Discord: The best place for all things technical": {
     "t": "Discord: лучшее место для всех технических вещей",
     "src": "trp-human"
@@ -515,13 +699,33 @@
     "t": "Экономика",
     "src": "trp-machine"
   },
+  "Effective December 2026. This policy covers xx.network and xxfoundation.org, which the xx Foundation operates.": {
+    "t": "Действует с декабря 2026 г. Настоящая политика распространяется на сайты xx.network и xxfoundation.org, которыми управляет xx Foundation.",
+    "src": "machine"
+  },
+  "Effective December 2026. This policy covers xx.network and xxfoundation.org, which the xx Foundation operates. What these sites collect Nothing about you…": {
+    "t": "Действует с декабря 2026 г. Настоящая политика распространяется на сайты xx.network и xxfoundation.org, которыми управляет xx Foundation. Что собирают эти сайты. Ничего о вас…",
+    "src": "machine"
+  },
   "Efficiency shouldn’t come at the cost of security. Using quantum cryptography and scalable consensus to provide an efficient decentralized network for developers.": {
     "t": "Эффективность не должна достигаться ценой безопасности. Использование квантовой криптографии и масштабируемого консенсуса для создания эффективной децентрализованной сети для разработчиков.",
     "src": "trp-machine"
   },
+  "Efficiency shouldn’t come at the cost of security. Using quantum cryptography and scalable consensus to provide an efficient decentralized network for…": {
+    "t": "Эффективность не должна достигаться ценой безопасности. Мы используем квантовую криптографию и масштабируемый консенсус, чтобы предоставить эффективную децентрализованную сеть для…",
+    "src": "machine"
+  },
   "Email": {
     "t": "Электронная почта",
     "src": "trp-machine"
+  },
+  "Email: <1>support@xx.network</1>": {
+    "t": "Эл. почта: <1>support@xx.network</1>",
+    "src": "machine"
+  },
+  "Embedded videos": {
+    "t": "Встроенные видео",
+    "src": "machine"
   },
   "End-to-end tests of the entire mixing platform": {
     "t": "Комплексные испытания всей платформы для смешивания",
@@ -538,6 +742,10 @@
   "Existing social media and payment platforms have built their businesses on the monetization of your data, leading to negative outcomes like election manipulation and the selling and leaking of personal data that we regularly see in news headlines. The xx network transforms this narrative by taking away the incentive and ability for centralized organizations to abuse your data.": {
     "t": "Существующие социальные сети и платежные платформы построили свой бизнес на монетизации ваших данных, что привело к таким негативным последствиям, как манипуляции на выборах, продажа и утечка персональных данных, которые мы регулярно видим в заголовках новостей. Система xx network меняет эту картину, лишая централизованные организации стимула и возможности злоупотреблять вашими данными.",
     "src": "trp-machine"
+  },
+  "Explore our <1>documentation</1> or contact us via the social media and email links below.": {
+    "t": "Изучите нашу <1>документацию</1> или свяжитесь с нами через социальные сети или по электронной почте, воспользовавшись ссылками ниже.",
+    "src": "machine"
   },
   "Explore the Blockchain": {
     "t": "Изучите блокчейн",
@@ -571,6 +779,18 @@
     "t": "Следите за @xx_network в Twitter для получения последних новостей",
     "src": "trp-machine"
   },
+  "For all inquiries, please email <1>support@xx.network</1>.": {
+    "t": "По всем вопросам пишите на <1>support@xx.network</1>.",
+    "src": "machine"
+  },
+  "For that reason, the xx Foundation will be consolidating exchange support and ending liquidity support and trading on Biconomy. This decision reflects:": {
+    "t": "Поэтому xx Foundation консолидирует поддержку бирж и прекращает поддержку ликвидности и торговлю на Biconomy. Это решение обусловлено следующими факторами:",
+    "src": "machine"
+  },
+  "For truly robust privacy protection, a more advanced solution is needed: <1>metadata shredding</1>. This approach involves making metadata completely unrecognizable by mixing it into large sets of anonymized data, often referred to as \"anonymity sets.\" By doing this, neither service providers nor third parties can track communication patterns or link senders to receivers.": {
+    "t": "Для по-настоящему надежной защиты конфиденциальности необходимо более совершенное решение — <1>уничтожение метаданных</1>. Этот подход делает метаданные совершенно неузнаваемыми, смешивая их с большими массивами анонимизированных данных, которые часто называют «наборами анонимности». Благодаря этому ни поставщики услуг, ни третьи стороны не могут отслеживать закономерности общения или связывать отправителей с получателями.",
+    "src": "machine"
+  },
   "Forum": {
     "t": "Форум",
     "src": "trp-machine"
@@ -578,6 +798,10 @@
   "Frequently asked questions about the xx network.": {
     "t": "Часто задаваемые вопросы о xx network.",
     "src": "trp-machine"
+  },
+  "Frequently asked questions about the xx network. The best place for all things technical Connect with others in the community xx FAQ What is xx? xx…": {
+    "t": "Часто задаваемые вопросы о xx network. Лучшее место для всех технических вопросов. Общайтесь с другими участниками сообщества. Вопросы и ответы о xx. Что такое xx? xx…",
+    "src": "machine"
   },
   "Furthermore, the use of private communication is crucial in contexts far beyond gaming or casual conversation. It is an essential tool for journalists, human rights activists, whistleblowers, and political dissidents who rely on encrypted communication to expose corruption, advocate for justice, and uphold democratic values. Silencing these voices under the guise of \"national security\" creates an environment where only the state-controlled narrative can thrive.": {
     "t": "Кроме того, использование приватных сообщений имеет огромное значение в контекстах, выходящих далеко за рамки игр или случайных разговоров. Это важнейший инструмент для журналистов, правозащитников, разоблачителей и политических диссидентов, которые с помощью зашифрованных сообщений разоблачают коррупцию, выступают за справедливость и отстаивают демократические ценности. Глушение этих голосов под предлогом \"национальной безопасности\" создает среду, в которой может процветать только контролируемый государством нарратив.",
@@ -599,9 +823,13 @@
     "t": "Гранты",
     "src": "trp-machine"
   },
+  "Grants & Bounties": {
+    "t": "Гранты и вознаграждения",
+    "src": "machine"
+  },
   "Haven: Communication for Freedom and Human Potential": {
-    "t": "Хейвен: Общение во имя свободы и человеческого потенциала",
-    "src": "trp-machine"
+    "t": "Haven: общение ради свободы и человеческого потенциала",
+    "src": "machine"
   },
   "Here's how you can get in touch.": {
     "t": "Вот как вы можете связаться с ним.",
@@ -618,6 +846,14 @@
   "How are nodes rewarded for running the network?": {
     "t": "Как узлы вознаграждаются за работу сети?",
     "src": "trp-machine"
+  },
+  "How cMixx Protects Users and Their Data": {
+    "t": "Как cMixx защищает пользователей и их данные",
+    "src": "machine"
+  },
+  "How cMixx Works": {
+    "t": "Как работает cMixx",
+    "src": "machine"
   },
   "How can I find more information and get involved?": {
     "t": "Как я могу получить дополнительную информацию и принять участие?",
@@ -636,8 +872,12 @@
     "src": "trp-machine"
   },
   "How the xx Network Is Positioned as a Quantum-Resistant Solution": {
-    "t": "Как сеть xx позиционируется в качестве квантово-устойчивого решения",
-    "src": "trp-machine"
+    "t": "Как xx network позиционирует себя в качестве квантово-устойчивого решения",
+    "src": "machine"
+  },
+  "How was cMixx invented?": {
+    "t": "Как был изобретен cMixx?",
+    "src": "machine"
   },
   "However, if nodes do not perform well, they will be penalized and lose some, or all, of the block rewards that they would normally earn.": {
     "t": "Однако, если узлы работают плохо, они будут наказаны и потеряют часть или все вознаграждения за блок, которые они обычно зарабатывают.",
@@ -655,6 +895,22 @@
     "t": "IP-адреса сами по себе являются еще одним источником уязвимости метаданных. Они могут не только раскрыть информацию о том, кто общается, но и дать подсказки о физическом местонахождении пользователя. Это может беспокоить не только поставщиков услуг обмена сообщениями, но и любые третьи стороны, которые могут иметь доступ к этим данным.",
     "src": "trp-machine"
   },
+  "If this policy changes, we will update this page and its date. Questions go to <1>support@xx.network</1>.": {
+    "t": "Если эта политика изменится, мы обновим эту страницу и ее дату. Вопросы направляйте на <1>support@xx.network</1>.",
+    "src": "machine"
+  },
+  "If you believe in the power of private communication and the essential role it plays in freedom and human potential, join us on <1>https://haven.xx.network</1>. Together, we can protect our voices and ensure that communication remains secure and private for all.": {
+    "t": "Если вы верите в силу конфиденциального общения и в его важнейшую роль для свободы и человеческого потенциала, присоединяйтесь к нам на <1>https://haven.xx.network</1>. Вместе мы можем защитить наши голоса и сделать так, чтобы общение оставалось безопасным и конфиденциальным для всех.",
+    "src": "machine"
+  },
+  "If you email us at <1>support@xx.network</1>, we use your address and message only to reply to you.": {
+    "t": "Если вы напишете нам на <1>support@xx.network</1>, мы используем ваш адрес и сообщение только для того, чтобы ответить вам.",
+    "src": "machine"
+  },
+  "Improved capital efficiency, allowing treasury resources to be deployed more effectively": {
+    "t": "Повышение эффективности капитала, позволяющее эффективнее использовать ресурсы казначейства",
+    "src": "machine"
+  },
   "In 2016, Chaum and a team of researchers published a design for an “accelerated” mix net called “cmix”. “Precomputation” was proposed as the solution to the slowness of typical mix nets.": {
     "t": "В 2016 году Чаум и группа исследователей опубликовали проект \"ускоренной\" сети смешивания под названием \"cmix\". \"Предварительные вычисления\" были предложены в качестве решения проблемы медлительности типичных микс-сетей.",
     "src": "trp-machine"
@@ -662,6 +918,10 @@
   "In August 2017, under Chaum’s leadership, a development group began creating a decentralized, secure and scalable implementation called cMixx. The team included pioneers who developed early practical, anonymous, and verifiable cryptographic systems. Its members were among the first to propose and deploy digital currencies, mix networks, un-permissioned cryptography, verifiable voting systems, and many other advances in cryptography.": {
     "t": "В августе 2017 года под руководством Чаума группа разработчиков приступила к созданию децентрализованной, безопасной и масштабируемой реализации под названием cMixx. В состав группы вошли пионеры, разработавшие первые практичные, анонимные и верифицируемые криптографические системы. Ее члены одними из первых предложили и внедрили цифровые валюты, смешанные сети, криптографию без разрешения, верифицируемые системы голосования и многие другие достижения в области криптографии.",
     "src": "trp-machine"
+  },
+  "In discussions around quantum security, experts emphasize the critical role of <1><2>WOTS+</2></1> (Winternitz One-Time Signature) cryptography, which is integrated into the xx network’s <3><4>Sleeve</4></3> wallet generation system. This ensures that users have a clear path to upgrade to quantum-resistant wallets. Unlike other blockchain projects that might implement quantum-safe algorithms reactively, xx network’s Sleeve system allows seamless upgrades, enabling users to transition to quantum-safe wallets without the need for manual asset migration.": {
+    "t": "В дискуссиях о квантовой безопасности эксперты подчеркивают ключевую роль криптографии <1><2>WOTS+</2></1> (одноразовой подписи Винтерница), интегрированной в систему генерации кошельков <3><4>Sleeve</4></3> от xx network. Благодаря этому у пользователей есть понятный путь перехода на квантово-устойчивые кошельки. В отличие от других блокчейн-проектов, которые могут внедрять квантово-безопасные алгоритмы постфактум, система Sleeve от xx network обеспечивает плавное обновление, позволяя пользователям перейти на квантово-безопасные кошельки без необходимости вручную переносить активы.",
+    "src": "machine"
   },
   "In essence, blockchain gives power to the users, removing the incentive and ability of self-interested organizations to take advantage of user data. Blockchain underpins the incentivized governance mechanisms that power decentralization and puts users and other stakeholders in control of the development and operation of the platform.": {
     "t": "По сути, блокчейн дает власть пользователям, устраняя стимул и возможность корыстных организаций воспользоваться данными пользователей. Блокчейн лежит в основе стимулирующих механизмов управления, которые обеспечивают децентрализацию, и дает пользователям и другим заинтересованным сторонам возможность контролировать развитие и работу платформы.",
@@ -700,16 +960,16 @@
     "src": "trp-machine"
   },
   "Incentivization of the xx Network": {
-    "t": "Стимулирование сети xx",
-    "src": "trp-machine"
+    "t": "Система стимулов xx network",
+    "src": "machine"
   },
   "Integration": {
     "t": "Интеграция",
     "src": "trp-machine"
   },
   "Introducing The xx Coin.": {
-    "t": "Представляем вашему вниманию монету xx.",
-    "src": "trp-machine"
+    "t": "Представляем xx coin.",
+    "src": "machine"
   },
   "Introducing a revolutionary metadata shredding technology that obscures information that is typically revealed when messages are sent, payments are made, or data is transferred. cMixx uses unprecedented “precomputation” to prepare teams of nodes before a mix is actually needed. Then user data is aggregated into batches or “anonymity sets”, which are mixed and processed all at once in real time. As a result cMixx denies third parties the ability to analyze activity patterns, preventing them from connecting senders to recipients.": {
     "t": "Представляем революционную технологию уничтожения метаданных, которая скрывает информацию, обычно раскрываемую при отправке сообщений, проведении платежей или передаче данных. cMixx использует беспрецедентные \"предварительные вычисления\" для подготовки групп узлов до того, как потребуется смешивать данные. Затем данные пользователей объединяются в пакеты или \"наборы анонимности\", которые смешиваются и обрабатываются все сразу в режиме реального времени. В результате cMixx лишает третьи стороны возможности анализировать шаблоны активности, не позволяя им связывать отправителей с получателями.",
@@ -719,9 +979,17 @@
     "t": "Существует ли программа вознаграждения?",
     "src": "trp-machine"
   },
+  "Join The Conversation": {
+    "t": "Присоединяйтесь к обсуждению",
+    "src": "machine"
+  },
   "Join Us": {
     "t": "Присоединяйтесь к нам",
     "src": "trp-machine"
+  },
+  "Join our communities on <1>Discord</1>, <2>Telegram</2>, the <3>Technical Forum</3>, and <4>more</4>.": {
+    "t": "Присоединяйтесь к нашим сообществам в <1>Discord</1>, <2>Telegram</2>, на <3>техническом форуме</3> и <4>других площадках</4>.",
+    "src": "machine"
   },
   "Join the fully decentralized xx network with 350+ independently operated nodes across 50+ countries.": {
     "t": "Присоединяйтесь к полностью децентрализованной системе xx network с 350+ независимо управляемыми узлами в 50+ странах.",
@@ -743,6 +1011,14 @@
     "t": "Присоединение к MainNet",
     "src": "trp-machine"
   },
+  "Joining the xx network MainNet requires two computers that meet the minimum required hardware specifications a <1>cMixx node computer</1> and a <2>cMixx gateway computer</2>.": {
+    "t": "Для подключения к MainNet xx network требуются два компьютера, соответствующие минимальным требованиям к оборудованию: <1>компьютер узла cMixx</1> и <2>компьютер шлюза cMixx</2>.",
+    "src": "machine"
+  },
+  "Key Focus Areas Include:": {
+    "t": "Ключевые направления:",
+    "src": "machine"
+  },
   "Learn About cMixx": {
     "t": "Узнать о cMixx",
     "src": "trp-machine"
@@ -754,6 +1030,10 @@
   "Learn how we protect and strengthen digital rights in communications of all kinds": {
     "t": "Узнайте, как мы защищаем и укрепляем цифровые права в коммуникациях всех видов",
     "src": "trp-machine"
+  },
+  "Learn more": {
+    "t": "Подробнее",
+    "src": "machine"
   },
   "Learn more about our open API which allows you to integrate your wallet, exchange, or app with the xx network blockchain.": {
     "t": "Узнайте больше о нашем открытом API, который позволяет интегрировать ваш кошелек, биржу или приложение с блокчейном xx network.",
@@ -771,6 +1051,18 @@
     "t": "Библиотека для iOS, построенная на основе реализации go",
     "src": "trp-machine"
   },
+  "Like any website, the servers that deliver these pages receive your IP address and basic details of each request. The sites are hosted on the Flux network and delivered through Cloudflare, which process this information to serve the pages and to protect them from abuse. We do not use it to identify you.": {
+    "t": "Как и в случае с любым веб-сайтом, серверы, которые доставляют эти страницы, получают ваш IP-адрес и основные сведения о каждом запросе. Сайты размещены в сети Flux и доставляются через Cloudflare; они обрабатывают эту информацию, чтобы отдавать страницы и защищать их от злоупотреблений. Мы не используем ее для того, чтобы установить вашу личность.",
+    "src": "machine"
+  },
+  "Links to other sites": {
+    "t": "Ссылки на другие сайты",
+    "src": "machine"
+  },
+  "Links to other websites, such as the forum, exchanges or code repositories, take you to sites with their own privacy practices.": {
+    "t": "Ссылки на другие веб-сайты, например на форум, биржи или репозитории кода, ведут на сайты с собственными правилами конфиденциальности.",
+    "src": "machine"
+  },
   "Llibrary for Android, built on go implementation": {
     "t": "Библиотека для Android, построенная на реализации go",
     "src": "trp-machine"
@@ -778,6 +1070,10 @@
   "Local testnet": {
     "t": "Локальная тестовая сеть",
     "src": "trp-machine"
+  },
+  "Main": {
+    "t": "Главное меню",
+    "src": "machine"
   },
   "Many believe energy usage of PoW systems such as bitcoin is too extreme, but PoS systems can easily exclude smaller coin-holders from running nodes or earning incentives.": {
     "t": "Многие считают, что энергопотребление систем PoW, таких как биткоин, слишком экстремально, но системы PoS могут легко лишить мелких держателей монет возможности управлять узлами и получать вознаграждение.",
@@ -827,6 +1123,10 @@
     "t": "Новые квантово-безопасные подписи: Новые компактные квантово-защищенные групповые подписи индоссантов, используемые в xx network, делают невозможным для вредоносных узлов контролировать эти подписи путем взлома квантово-защищенного криптографического хэша xx network.",
     "src": "trp-machine"
   },
+  "News and announcements from the xx network.": {
+    "t": "Новости и объявления xx network.",
+    "src": "machine"
+  },
   "Next, in the real-time phase, mix nodes receive messages, activate the encryption and decryption work prepared during precomputation, perform mixing and pass the message on to the next mix node.": {
     "t": "Далее, на этапе реального времени, узлы смешивания получают сообщения, активируют работу по шифрованию и дешифрованию, подготовленную во время предварительных вычислений, выполняют смешивание и передают сообщение следующему узлу смешивания.",
     "src": "trp-machine"
@@ -859,6 +1159,10 @@
     "t": "Узлы должны взять на себя обязательство не манипулируемой, непредсказуемой случайности при присоединении - тем самым жертвуя возможностью контролировать выбор узлов и индоссантов.",
     "src": "trp-machine"
   },
+  "Nothing about you. The sites have no accounts, no forms, no analytics and no advertising, and they set no cookies.": {
+    "t": "Ничего о вас. На сайтах нет учетных записей, форм, аналитики и рекламы, и они не устанавливают файлы cookie.",
+    "src": "machine"
+  },
   "Now that you are ready to get started, download the right library and codebase!": {
     "t": "Теперь, когда вы готовы приступить к работе, загрузите нужную библиотеку и кодовую базу!",
     "src": "trp-machine"
@@ -866,6 +1170,10 @@
   "On top of that, xx coin plays an essential role in incentivizing network participation and decentralized governance through xx network’s multifaceted, tokenized reward structure.": {
     "t": "Кроме того, xx coin играет важную роль в стимулировании участия в сети и децентрализованном управлении благодаря многогранной, токенизированной структуре вознаграждения xx network.",
     "src": "trp-machine"
+  },
+  "Once your node and gateway are live, you can see how your node is doing on the <1>cMixx Dashboard</1>.": {
+    "t": "Когда ваши узел и шлюз заработают, вы сможете следить за работой узла на <1>панели мониторинга cMixx</1>.",
+    "src": "machine"
   },
   "Onwards!": {
     "t": "Вперед!",
@@ -879,6 +1187,10 @@
     "t": "Наша миссия:",
     "src": "trp-machine"
   },
+  "Over the last few years, XX has expanded to multiple trading venues and multiple pairings to support access and price discovery—especially during the period before we had robust bridging and DEX options for wrapped XX. <1>During that phase, we maintained dual listings for XX and WXX to help connect native XX markets with Ethereum-based access and broader DeFi liquidity, while infrastructure matured.</1>": {
+    "t": "За последние несколько лет XX вышел на многие торговые площадки и в многочисленные торговые пары, чтобы обеспечить доступ и формирование цены, — особенно в период, когда у нас еще не было надежных мостов и вариантов DEX для обернутого XX. <1>На этом этапе, пока инфраструктура развивалась, мы поддерживали двойные листинги XX и WXX, чтобы связать рынки нативного XX с доступом через Ethereum и более широкой ликвидностью DeFi.</1>",
+    "src": "machine"
+  },
   "Over the next five years, the essential elements were developed in stealth. In November of 2021, xx Mainnet launched merging these innovations to form the xx network.": {
     "t": "В течение следующих пяти лет основные элементы разрабатывались скрытно. В ноябре 2021 года был запущен xx Mainnet, объединивший эти инновации в xx network.",
     "src": "trp-machine"
@@ -887,9 +1199,33 @@
     "t": "Частью первоначального исследовательского проекта была академическая эталонная реализация, которая послужила доказательством концепции cmix; она включала в себя бэкэнд-команду узлов mix и рудиментарный клиент для смартфона.",
     "src": "trp-machine"
   },
+  "Partners and Collaboration:": {
+    "t": "Партнеры и сотрудничество:",
+    "src": "machine"
+  },
+  "Pioneering Quantum Secure Infrastructure, Privacy Tools, and Cross Chain Innovation April 2025 — The XX Network is proud to announce the release of its 2025 Roadmap , highlighting a series of key advancements aimed at…": {
+    "t": "Новаторская квантово-защищенная инфраструктура, инструменты конфиденциальности и межсетевые инновации. Апрель 2025 г. — xx network с гордостью представляет свою дорожную карту на 2025 год, в которой намечен ряд ключевых шагов, направленных на…",
+    "src": "machine"
+  },
+  "Pioneering Quantum Secure Infrastructure, Privacy Tools, and Cross Chain Innovation April 2025 — The XX Network is proud to announce the release of its…": {
+    "t": "Новаторская квантово-защищенная инфраструктура, инструменты конфиденциальности и межсетевые инновации. Апрель 2025 г. — xx network с гордостью представляет свою…",
+    "src": "machine"
+  },
+  "Pioneering Quantum-Secure Infrastructure, Privacy Tools, and Cross-Chain Innovation": {
+    "t": "Новаторская квантово-защищенная инфраструктура, инструменты конфиденциальности и межсетевые инновации",
+    "src": "machine"
+  },
+  "Please email <1>support@xx.network</1> as soon as you identify a potential security concern. We will try to respond within 24 hours and share whether the issue can be released without danger to the network.": {
+    "t": "Пожалуйста, напишите на <1>support@xx.network</1>, как только обнаружите потенциальную проблему безопасности. Мы постараемся ответить в течение 24 часов и сообщить, можно ли раскрыть информацию о проблеме без угрозы для сети.",
+    "src": "machine"
+  },
   "Please note that, pursuant to 17 U.S.C. § 512(f), any misrepresentation of material fact (falsities) in a written notification automatically subjects the complaining party to liability for any damages, costs and attorney’s fees incurred by us in connection with the written notification and allegation of copyright infringement.": {
     "t": "Обратите внимание, что в соответствии с 17 U.S.C. § 512(f), любое искажение существенного факта (фальшь) в письменном уведомлении автоматически возлагает на подавшую жалобу сторону ответственность за любые убытки, расходы и гонорары адвокатов, понесенные нами в связи с письменным уведомлением и утверждением о нарушении авторских прав.",
     "src": "trp-machine"
+  },
+  "Please visit the <1>xx network Hub</1>.": {
+    "t": "Посетите <1>xx network Hub</1>.",
+    "src": "machine"
   },
   "Precomputation allows mix nodes to execute the time-consuming public key cryptography before the real-time phase of handling messages or data transmission between senders and recipients. The result is a very efficient type of mixnet that allows users to send and receive in real-time without compromising security or privacy.": {
     "t": "Предварительные вычисления позволяют узлам микснета выполнять трудоемкую криптографию с открытым ключом до этапа обработки сообщений или передачи данных между отправителями и получателями в режиме реального времени. В результате получается очень эффективный тип микснета, который позволяет пользователям отправлять и получать сообщения в режиме реального времени без ущерба для безопасности и конфиденциальности.",
@@ -919,9 +1255,21 @@
     "t": "Квантовая шумиха или квантовая надежда? Квантовый вызов и как xx Network решает его.",
     "src": "trp-machine"
   },
+  "Quantum Resistant Decentralized Mixnet with Blockchain": {
+    "t": "Квантово-устойчивая децентрализованная микс-сеть с блокчейном",
+    "src": "machine"
+  },
   "Quantum Secure": {
-    "t": "Quantum Secure",
-    "src": "trp-machine"
+    "t": "Квантовая защищенность",
+    "src": "machine"
+  },
+  "Quantum computers remain limited by environmental factors and hardware restrictions. Breaking widely used cryptographic algorithms like <1><2>RSA</2></1> or <3><4>ECDSA</4></3>, which protects Bitcoin and other blockchains, would require stable, error-corrected quantum computers with estimates between <5>4100-10,000</5> stable logical qubits. We’re still years away from reaching that level of capability.": {
+    "t": "Квантовые компьютеры по-прежнему ограничены факторами окружающей среды и возможностями оборудования. Для взлома широко используемых криптографических алгоритмов, таких как <1><2>RSA</2></1> или <3><4>ECDSA</4></3>, который защищает Bitcoin и другие блокчейны, потребуются стабильные квантовые компьютеры с коррекцией ошибок, имеющие, по оценкам, от <5>4100 до 10 000</5> стабильных логических кубитов. До достижения такого уровня возможностей еще годы.",
+    "src": "machine"
+  },
+  "Quick Start": {
+    "t": "Быстрый старт",
+    "src": "machine"
   },
   "READ MORE ABOUT OUR TECHNOLOGY BELOW": {
     "t": "ПОДРОБНЕЕ О НАШИХ ТЕХНОЛОГИЯХ ЧИТАЙТЕ НИЖЕ",
@@ -951,6 +1299,10 @@
     "t": "Недавние заявления правительств России и Турции о запрете таких коммуникационных платформ, как Discord, свидетельствуют о тревожной тенденции: использование законных проблем, таких как преступность, кибербуллинг и соображения безопасности в военное время, для оправдания лишения обычных граждан их фундаментального права на частное общение. Эти решения, часто объясняемые необходимостью обеспечения национальной безопасности или социальной защиты, в конечном итоге наказывают обычных граждан, ограничивая их возможность свободно общаться, делиться идеями и создавать сообщества.",
     "src": "trp-machine"
   },
+  "Recently, there's been significant buzz about quantum computing potentially breaching cryptographic algorithms, causing concerns about the security of everything from banking to cryptocurrencies. While these developments are noteworthy, the situation is not as immediate or dire as some headlines suggest. Quantum computing is advancing, but it's not yet ready to pose a real threat to modern cryptographic systems. However, <1>the threat is growing</1>, and it's essential to start planning for the post-quantum future.": {
+    "t": "В последнее время много говорят о том, что квантовые вычисления могут взломать криптографические алгоритмы, и это вызывает опасения за безопасность всего — от банковского дела до криптовалют. Хотя эти события заслуживают внимания, ситуация не настолько срочная и серьезная, как утверждают некоторые заголовки. Квантовые вычисления развиваются, но пока не способны представлять реальную угрозу для современных криптографических систем. Тем не менее <1>угроза растет</1>, и уже сейчас важно начинать готовиться к постквантовому будущему.",
+    "src": "machine"
+  },
   "Resistant to Attack": {
     "t": "Устойчивость к атакам",
     "src": "trp-machine"
@@ -959,6 +1311,18 @@
     "t": "Ресурсы для операторов узлов",
     "src": "trp-machine"
   },
+  "Restlike Connection Client": {
+    "t": "Клиент Restlike-подключения",
+    "src": "machine"
+  },
+  "Restlike Connection Server": {
+    "t": "Сервер Restlike-подключения",
+    "src": "machine"
+  },
+  "Restlike Single-Use Client": {
+    "t": "Одноразовый Restlike-клиент",
+    "src": "machine"
+  },
   "Restlike Single-Use Server": {
     "t": "Однопользовательский сервер Restlike",
     "src": "trp-machine"
@@ -966,6 +1330,10 @@
   "Run a Node": {
     "t": "Запуск узла",
     "src": "trp-machine"
+  },
+  "Run a Node on the xx network": {
+    "t": "Запустите узел в xx network",
+    "src": "machine"
   },
   "Run your own local xx network blockchain for the development and testing of our groundbreaking quantum-ready wallets in a nPoS environment.": {
     "t": "Запустите свой собственный локальный блокчейн xx network для разработки и тестирования наших революционных квантовых кошельков в среде nPoS.",
@@ -979,6 +1347,14 @@
     "t": "Запрет Россией и Турцией таких платформ, как Discord, свидетельствует о необходимости безопасного общения. Haven, построенный на базе xx network, обеспечивает конфиденциальность общения.",
     "src": "trp-machine"
   },
+  "SCRIPTS Javascript": {
+    "t": "СКРИПТЫ Javascript",
+    "src": "machine"
+  },
+  "SCRIPTS Python": {
+    "t": "СКРИПТЫ Python",
+    "src": "machine"
+  },
   "SOME JURISDICTIONS DO NOT ALLOW THE EXCLUSION OF IMPLIED WARRANTIES, SO THE ABOVE EXCLUSION MAY NOT APPLY TO YOU. SOME JURISDICTIONS DO NOT ALLOW LIMITATIONS ON HOW LONG AN IMPLIED WARRANTY LASTS, SO THE ABOVE LIMITATION MAY NOT APPLY TO YOU.": {
     "t": "В НЕКОТОРЫХ ЮРИСДИКЦИЯХ НЕ ДОПУСКАЕТСЯ ИСКЛЮЧЕНИЕ ПОДРАЗУМЕВАЕМЫХ ГАРАНТИЙ, ПОЭТОМУ ВЫШЕУКАЗАННОЕ ИСКЛЮЧЕНИЕ МОЖЕТ НЕ РАСПРОСТРАНЯТЬСЯ НА ВАС. В НЕКОТОРЫХ ЮРИСДИКЦИЯХ НЕ ДОПУСКАЕТСЯ ОГРАНИЧЕНИЕ СРОКА ДЕЙСТВИЯ ПОДРАЗУМЕВАЕМОЙ ГАРАНТИИ, ПОЭТОМУ ВЫШЕУКАЗАННОЕ ОГРАНИЧЕНИЕ МОЖЕТ НЕ РАСПРОСТРАНЯТЬСЯ НА ВАС.",
     "src": "trp-machine"
@@ -990,6 +1366,14 @@
   "Search": {
     "t": "Поиск",
     "src": "trp-machine"
+  },
+  "Search the xx network website.": {
+    "t": "Поиск по сайту xx network.",
+    "src": "machine"
+  },
+  "See the <1>existing dApps</1> on xx Hub!": {
+    "t": "Посмотрите <1>существующие dApp</1> в xx Hub!",
+    "src": "machine"
   },
   "Shielded Help - iOS": {
     "t": "Экранированная справка - iOS",
@@ -1015,13 +1399,17 @@
     "t": "Снижает требования к связи/времени, что приводит к линейному масштабированию сети.",
     "src": "trp-machine"
   },
-  "Sleeve": {
-    "t": "Рукав",
-    "src": "trp-machine"
+  "Small teams of nodes are randomly selected from the global population of hundreds of xx nodes to form mixing teams. These teams then precompute the mix and encryption we use for <1>cMix processing</1>.": {
+    "t": "Из сотен узлов xx по всему миру случайным образом выбираются небольшие группы узлов, которые образуют команды смешивания. Затем эти команды выполняют предварительные вычисления для смешивания и шифрования, которые мы используем при <1>обработке cMix</1>.",
+    "src": "machine"
   },
   "Software FAQs": {
     "t": "Вопросы и ответы по программному обеспечению",
     "src": "trp-machine"
+  },
+  "Some pages show YouTube videos in YouTube's privacy-enhanced mode, which YouTube says stores no information about you unless you play the video. Once you play one, YouTube's privacy policy applies.": {
+    "t": "На некоторых страницах видео YouTube показываются в режиме повышенной конфиденциальности, в котором, по заявлению YouTube, никакая информация о вас не сохраняется, пока вы не запустите видео. Как только вы запустите видео, начинает действовать политика конфиденциальности YouTube.",
+    "src": "machine"
   },
   "Start on xx blockchain": {
     "t": "Начните с xx blockchain",
@@ -1030,6 +1418,10 @@
   "Start on xxDK": {
     "t": "Начало на xxDK",
     "src": "trp-machine"
+  },
+  "Start using <1>Haven</1> today and take back your right to secure, private communication.": {
+    "t": "Начните пользоваться <1>Haven</1> уже сегодня и верните себе право на безопасное и конфиденциальное общение.",
+    "src": "machine"
   },
   "Stay in touch with other xx network enthusiasts on our platforms across the web. Connect with the xx community to ensure you never miss exciting announcements, network updates, bug fixes and more.": {
     "t": "Оставайтесь на связи с другими энтузиастами xx network на наших платформах в Интернете. Подключайтесь к сообществу xx, чтобы никогда не пропустить интересные объявления, обновления сети, исправления ошибок и многое другое.",
@@ -1055,17 +1447,29 @@
     "t": "В МАКСИМАЛЬНОЙ СТЕПЕНИ, РАЗРЕШЕННОЙ ЗАКОНОМ, НЕСМОТРЯ НА ЧТО-ЛИБО ПРОТИВОПОЛОЖНОЕ, СОДЕРЖАЩЕЕСЯ В НАСТОЯЩЕМ ДОКУМЕНТЕ, НАША ОТВЕТСТВЕННОСТЬ ПЕРЕД ВАМИ ЗА ЛЮБОЙ УЩЕРБ, ВЫТЕКАЮЩИЙ ИЗ ИЛИ СВЯЗАННЫЙ С НАСТОЯЩИМ СОГЛАШЕНИЕМ (ПО ЛЮБОЙ ПРИЧИНЕ И НЕЗАВИСИМО ОТ ФОРМЫ ИСКА), БУДЕТ В ЛЮБОЕ ВРЕМЯ ОГРАНИЧЕНА МАКСИМАЛЬНОЙ СУММОЙ В ПЯТЬДЕСЯТ ДОЛЛАРОВ США ($50). НАЛИЧИЕ БОЛЕЕ ЧЕМ ОДНОГО ИСКА НЕ УВЕЛИЧИВАЕТ ЭТОТ ПРЕДЕЛ. ВЫ СОГЛАШАЕТЕСЬ С ТЕМ, ЧТО НАШИ ПОСТАВЩИКИ НЕ НЕСУТ НИКАКОЙ ОТВЕТСТВЕННОСТИ ЛЮБОГО РОДА, ВОЗНИКАЮЩЕЙ ИЗ ИЛИ В СВЯЗИ С НАСТОЯЩИМ СОГЛАШЕНИЕМ.",
     "src": "trp-machine"
   },
+  "Tech. & User Docs.": {
+    "t": "Техническая и пользовательская документация",
+    "src": "machine"
+  },
   "Technical Forum": {
     "t": "Технический форум",
-    "src": "trp-machine"
-  },
-  "Telegram": {
-    "t": "Telegram",
     "src": "trp-machine"
   },
   "Terms of Use": {
     "t": "Условия использования",
     "src": "trp-human"
+  },
+  "The <1><2>xx network</2></1>, founded by <3><4>David Chaum</4></3>, the “Godfather of Crypto,” is already building the tools and infrastructure to resist quantum threats. Here’s how:": {
+    "t": "<1><2>xx network</2></1>, основанная <3><4>Дэвидом Чаумом</4></3>, «крестным отцом криптовалют», уже создает инструменты и инфраструктуру для противодействия квантовым угрозам. Вот как это происходит:",
+    "src": "machine"
+  },
+  "The <1>Node Handbook</1> details the procedure and instructions for configuring the OS, installing the required dependencies of the cMixx and xx network chain software, and staking the node.": {
+    "t": "В <1>Руководстве оператора узла</1> подробно описаны порядок действий и инструкции по настройке ОС, установке необходимых зависимостей программного обеспечения cMixx и блокчейна xx network, а также по стейкингу узла.",
+    "src": "machine"
+  },
+  "The <1>xx network Foundation</1> and it's <2>partners</2> are developing additional dApps that will use xx network’s cutting-edge technology to innovate new and exciting sectors. Areas of focus include decentralized fact-checking/content curation, the DeFi market, and better smart contracts.": {
+    "t": "<1>xx network Foundation</1> и его <2>партнеры</2> разрабатывают новые dApp, которые будут использовать передовые технологии xx network для инноваций в новых перспективных отраслях. Приоритетные направления — децентрализованная проверка фактов и курирование контента, рынок DeFi и более совершенные смарт-контракты.",
+    "src": "machine"
   },
   "The Change": {
     "t": "Перемена",
@@ -1080,8 +1484,8 @@
     "src": "trp-machine"
   },
   "The Haven Solution: Privacy Beyond Control": {
-    "t": "Решение \"Хэйвен\": Конфиденциальность вне контроля",
-    "src": "trp-machine"
+    "t": "Решение Haven: конфиденциальность вне чьего-либо контроля",
+    "src": "machine"
   },
   "The Reality": {
     "t": "Реальность",
@@ -1106,6 +1510,10 @@
   "The best place for all things technical": {
     "t": "Лучшее место для всех технических вопросов",
     "src": "trp-machine"
+  },
+  "The cMixx node and gateway computers run the <1>cMixx software</1>. Additionally, each cMixx node computer acts as an <2>xx network chain</2> validator and each cMixx gateway computer acts as an <3>xx network chain</3> node.": {
+    "t": "На компьютерах узла и шлюза cMixx работает <1>программное обеспечение cMixx</1>. Кроме того, каждый компьютер узла cMixx выступает валидатором <2>блокчейна xx network</2>, а каждый компьютер шлюза cMixx — узлом <3>блокчейна xx network</3>.",
+    "src": "machine"
   },
   "The first truly Quantum-Resistant Decentralized Blockchain system.": {
     "t": "Первая по-настоящему квантово-устойчивая децентрализованная блокчейн-система.",
@@ -1135,13 +1543,45 @@
     "t": "Проблема с метаданными",
     "src": "trp-machine"
   },
+  "The problem with metadata Anyone who has seen a police procedural or spy dramas knows the scenario: a suspect is tracked down not by the content of their messages, but by their phone activity and contacts. The…": {
+    "t": "Проблема метаданных. Любой, кто смотрел полицейские или шпионские сериалы, знает этот сценарий: подозреваемого выслеживают не по содержанию его сообщений, а по активности его телефона и контактам. Информация…",
+    "src": "machine"
+  },
+  "The problem with metadata Anyone who has seen a police procedural or spy dramas knows the scenario: a suspect is tracked down not by the content of their…": {
+    "t": "Проблема метаданных. Любой, кто смотрел полицейские или шпионские сериалы, знает этот сценарий: подозреваемого выслеживают не по содержанию его…",
+    "src": "machine"
+  },
   "The problem with metadata is that it accumulates everywhere in the digital world, and it’s difficult to avoid. Simply using a messaging app generates metadata, such as the time and frequency of communications. Even though the content of the message is encrypted, the metadata remains exposed.": {
     "t": "Проблема с метаданными заключается в том, что они накапливаются повсюду в цифровом мире, и их трудно избежать. Простое использование приложений для обмена сообщениями генерирует метаданные, такие как время и частота переписки. Даже если содержимое сообщения зашифровано, метаданные остаются открытыми.",
     "src": "trp-machine"
   },
+  "The protocol can be seamlessly integrated as a Layer-2 privacy solution across various blockchain networks, enhancing security for decentralized applications, businesses, and other digital services. With cMixx, the xx network is building the infrastructure for secure, private, and scalable communication in the digital age.": {
+    "t": "Протокол можно легко интегрировать в различные блокчейн-сети как решение для конфиденциальности второго уровня (Layer-2), повышая безопасность децентрализованных приложений, компаний и других цифровых сервисов. С помощью cMixx xx network создает инфраструктуру для безопасной, конфиденциальной и масштабируемой связи в цифровую эпоху.",
+    "src": "machine"
+  },
+  "The roadmap will evolve over the course of the year as milestones are met and new partnerships take shape.": {
+    "t": "Дорожная карта будет меняться в течение года по мере достижения ключевых этапов и формирования новых партнерств.",
+    "src": "machine"
+  },
+  "The source code can be found at <1>git.xx.network</1>": {
+    "t": "Исходный код доступен на <1>git.xx.network</1>",
+    "src": "machine"
+  },
+  "The websites located at <1>https://xx.network</1>, <2>http://xxfoundation.org</2>, <3>https://xx-coin.io/</3> (the “Sites”) and a mobile app, xx collective (the “App” and together with the Sites, the “Services”) are copyrighted works belonging to xx Foundation (“Company”, “us”, “our”, and “we”). Certain features of the Services may be subject to additional guidelines, terms, or rules, which will be posted on the Sites or App in connection with such features. All such additional terms, guidelines, and rules are incorporated by reference into these Terms.": {
+    "t": "Веб-сайты, расположенные по адресам <1>https://xx.network</1>, <2>http://xxfoundation.org</2>, <3>https://xx-coin.io/</3> (далее — «Сайты»), и мобильное приложение xx collective (далее — «Приложение», а вместе с Сайтами — «Услуги») являются произведениями, охраняемыми авторским правом, и принадлежат xx Foundation (далее — «Компания», «мы», «нас», «наш»). На отдельные функции Услуг могут распространяться дополнительные руководящие принципы, условия или правила, которые будут публиковаться на Сайтах или в Приложении в связи с такими функциями. Все такие дополнительные условия, руководящие принципы и правила включаются в настоящие Условия посредством ссылки.",
+    "src": "machine"
+  },
+  "The websites located at https://xx.network, http://xxfoundation.org, https://xx coin.io/ (the “Sites”) and a mobile app, xx collective (the “App” and…": {
+    "t": "Веб-сайты, расположенные по адресам https://xx.network, http://xxfoundation.org, https://xx coin.io/ (далее — «Сайты»), и мобильное приложение xx collective (далее — «Приложение», а вместе…",
+    "src": "machine"
+  },
   "The xx Coin": {
-    "t": "Монета xx",
-    "src": "trp-machine"
+    "t": "Монета xx coin",
+    "src": "machine"
+  },
+  "The xx blockchain uses a Nominated Proof of Stake (NPoS) protocol to secure the network economically. The network’s decentralized governance mechanisms allow every xx coin holder to propose, second, and vote in the referendums that shape the network. These referendums may modify the code of the network, add new features, change economic structures, and control just about every aspect of the platform.": {
+    "t": "xx blockchain использует протокол Nominated Proof of Stake (NPoS) для экономического обеспечения безопасности сети. Децентрализованные механизмы управления сетью позволяют каждому держателю xx coin предлагать референдумы, определяющие развитие сети, поддерживать их и голосовать в них. Такие референдумы могут изменять код сети, добавлять новые функции, менять экономические структуры и контролировать практически все аспекты платформы.",
+    "src": "machine"
   },
   "The xx chain uses a Nominated Proof of Stake (NPoS) protocol to secure the network economically. The network’s decentralized governance mechanisms allow every xx coin holder to propose, second, and vote in the referendums that shape the network. These referendums may modify the code of the network, add new features, change economic structures, and control just about every aspect of the platform.": {
     "t": "Цепочка xx использует протокол Nominated Proof of Stake (NPoS) для экономической безопасности сети. Децентрализованные механизмы управления сети позволяют каждому владельцу xx coin предлагать, поддерживать и голосовать на референдумах, которые формируют сеть. Эти референдумы могут изменять код сети, добавлять новые функции, изменять экономические структуры и контролировать практически все аспекты платформы.",
@@ -1154,6 +1594,10 @@
   "The xx coin is your way of participating in the xx network. It’s used to incentivize the operation of a cMixx/blockchain node, to back those who do through an incentivized system called Nominated Proof Of Stake (NPOS), to vote and govern the network and to exchange value. The xx coin gives uncensorable access to the most private decentralized communications network in the world.": {
     "t": "xx coin - это ваш способ участия в xx network. Он используется для стимулирования работы узла cMixx/блокчейна, поддержки тех, кто это делает, с помощью системы стимулирования под названием Nominated Proof Of Stake (NPOS), для голосования и управления сетью, а также для обмена ценностями. xx coin предоставляет безвозмездный доступ к самой частной децентрализованной коммуникационной сети в мире.",
     "src": "trp-machine"
+  },
+  "The xx coin represents your voice in the network. It’s used to vote, exchange value, and incentivize you to run a server or node, and it gives uncensorable access to the most private decentralized communications network in the world. The full rundown on <1>the xx network’s tokenomics can be found here</1>, and we’ve put together a high-level overview of the xx coin below for those of you who are interested in helping build a truly protected digital society.": {
+    "t": "xx coin — это ваш голос в сети. Он используется для голосования, обмена ценностями и стимулирования вас к запуску сервера или узла, а также дает защищенный от цензуры доступ к самой конфиденциальной децентрализованной сети связи в мире. <1>Подробное описание токеномики xx network можно найти здесь</1>, а ниже мы подготовили общий обзор xx coin для тех из вас, кто хочет помочь построить по-настоящему защищенное цифровое общество.",
+    "src": "machine"
   },
   "The xx coin: What Is It?": {
     "t": "xx coin: что это такое?",
@@ -1183,6 +1627,10 @@
     "t": "Компания xx network была основана на убеждении, что независимо от того, где вы находитесь в мире, вы должны иметь возможность общаться и совершать частные сделки, не беспокоясь о том, что ваш цифровой след может быть просмотрен или скомпрометирован какой-либо внешней стороной. Именно поэтому наша технология с открытым исходным кодом разработана для обеспечения двух основных функций: частной связи и безопасных платежей. Планируется, что обе эти функции будут опираться на сочетание бесплатной и платной \"почтовой оплаты\" - единицы, которая количественно определяет объем вычислительной мощности и пропускной способности, необходимой для частной передачи данных через xx network.",
     "src": "trp-machine"
   },
+  "The xx network's <1><2>cMixx</2></1> protocol offers quantum-resistant privacy by anonymizing metadata as well as content, making it incredibly difficult, even for quantum computers, to trace or decipher communications. While other blockchains may secure data, the xx network goes further by ensuring that the context of your communications—who you're talking to, when, and where—is also protected.": {
+    "t": "Протокол <1><2>cMixx</2></1> от xx network обеспечивает квантово-устойчивую конфиденциальность, анонимизируя не только содержимое, но и метаданные, поэтому отследить или расшифровать сообщения невероятно сложно даже для квантовых компьютеров. Другие блокчейны могут защищать данные, но xx network идет дальше и защищает также контекст вашего общения — с кем, когда и откуда вы общаетесь.",
+    "src": "machine"
+  },
   "The xx network. A Quantum Resistant Decentralized Mixnet & Blockchain, providing secure, private communication for dApps and businesses.": {
     "t": "xx network. Квантоустойчивый децентрализованный микснет и блокчейн, обеспечивающий безопасную, приватную связь для dApps и бизнеса.",
     "src": "trp-machine"
@@ -1195,9 +1643,17 @@
     "t": "Процесс \"смешивания\" в xx network разрушает связь между отправителями и получателями, гарантируя полную анонимность и делая невозможным отслеживание моделей взаимодействия или идентификацию пользователей. В отличие от традиционных методов связи или передачи данных, которые раскрывают метаданные, такие как IP-адреса и временные метки, cMixx эффективно шифрует и рандомизирует трафик данных, предотвращая любую форму отслеживания. Такой уровень конфиденциальности очень важен для защиты конфиденциальных данных.",
     "src": "trp-machine"
   },
+  "There are already various methods for reducing metadata exposure. One example is <1>Sealed Sending</1>, a technique where messages are sent without revealing the sender’s identity—similar to dropping off a letter at the post office without a return address. However, even this doesn’t fully solve the problem. It’s still possible to infer who is communicating with whom based on the size and timing of the data exchanges. If IP address 1 sends a packet of data to a server and then the server sends an identical packet of data to IP address 2, it’s easy to conclude that IP 1 is communicating with IP 2.": {
+    "t": "Уже существуют различные методы, позволяющие сократить раскрытие метаданных. Один из примеров — <1>Sealed Sending</1>: метод, при котором сообщения отправляются без раскрытия личности отправителя, подобно тому как письмо сдают на почту без обратного адреса. Однако даже это не решает проблему полностью. По-прежнему можно установить, кто с кем общается, исходя из объема и времени обмена данными. Если IP-адрес 1 отправляет пакет данных на сервер, а затем сервер отправляет идентичный пакет данных на IP-адрес 2, легко сделать вывод, что IP 1 общается с IP 2.",
+    "src": "machine"
+  },
   "These Terms of Use (these “Terms”) set forth the legally binding terms and conditions that govern your use of the Services. By accessing or using the Services, you are accepting these Terms (on behalf of yourself or the entity that you represent), and you represent and warrant that you have the right, authority, and capacity to enter into these Terms (on behalf of yourself or the entity that you represent). you may not access or use the Services or accept the Terms if you are not at least 18 years old. If you do not agree with all of the provisions of these Terms, do not access and/or use the Services.": {
     "t": "Настоящие Условия использования (далее \"Условия\") устанавливают юридически обязывающие положения и условия, регулирующие использование вами Услуг. Получая доступ или используя Услуги, вы принимаете настоящие Условия (от своего имени или от имени организации, которую вы представляете), и вы заявляете и гарантируете, что у вас есть право, полномочия и способность заключить настоящие Условия (от своего имени или от имени организации, которую вы представляете). вы не можете получать доступ или использовать Услуги или принимать Условия, если вам не исполнилось 18 лет. Если вы не согласны со всеми положениями настоящих Условий, не заходите и/или не пользуйтесь Услугами.",
     "src": "trp-machine"
+  },
+  "These are some of the reasons why conversations about <1>quantum-safe encryption</1> are more urgent than ever and why forward-thinking projects like the xx network are crucial in the fight against quantum threats.": {
+    "t": "Вот лишь некоторые причины, по которым обсуждение <1>квантово-безопасного шифрования</1> актуально как никогда и почему дальновидные проекты, такие как xx network, играют ключевую роль в борьбе с квантовыми угрозами.",
+    "src": "machine"
   },
   "These mixing teams are “temporal” because each team is disbanded after it processes its assigned batch. Team nodes return to the general node population, where they are randomly selected to process future batches by participating in another temporal team.": {
     "t": "Эти смешанные команды являются \"временными\", потому что каждая команда распускается после обработки назначенной ей партии. Узлы команды возвращаются в общую популяцию узлов, где они случайным образом выбираются для обработки будущих партий путем участия в другой временной команде.",
@@ -1214,6 +1670,10 @@
   "This allotted free postage is sufficient for most users’ day-to-day messaging needs. However, organizations and independent developers who want to deploy and operate dApps and smart contracts on the xx network will need to pay for additional bandwidth using xx coins. In the future, we will roll out additional mechanisms for acquiring and using free postage in order to benefit regular xx users, but the demand for xx coin will continue to grow as more privacy-minded businesses and builders use the xx network to communicate en masse.": {
     "t": "Этого выделенного бесплатного почтового ресурса достаточно для повседневных потребностей большинства пользователей в обмене сообщениями. Однако организациям и независимым разработчикам, которые хотят развернуть и эксплуатировать dApps и смарт-контракты на xx network, придется оплачивать дополнительную пропускную способность с помощью xx coins. В будущем мы внедрим дополнительные механизмы приобретения и использования бесплатной почты, чтобы принести пользу постоянным пользователям xx, но спрос на xx coin будет расти по мере того, как все больше компаний и разработчиков, стремящихся к конфиденциальности, будут массово использовать xx network для общения.",
     "src": "trp-machine"
+  },
+  "This article explores how quantum computing is evolving and why it's important to pay attention. We also explain why the <1><2>xx network</2></1> is positioning itself to provide a proactive, quantum-resistant solution for all.": {
+    "t": "В этой статье рассматривается, как развиваются квантовые вычисления и почему за этим важно следить. Мы также объясняем, почему <1><2>xx network</2></1> стремится предложить всем упреждающее квантово-устойчивое решение.",
+    "src": "machine"
   },
   "This brings us to a powerful alternative that can protect private communication while addressing the challenges posed by crime and warfare: Haven, a groundbreaking social media app built with xx network technology. Haven secures communications between groups and individuals, ensuring that no one can compromise users' privacy. Built on cutting-edge cryptography and the cMixx protocol, Haven guarantees anonymity and security for all interactions, fostering an environment where human potential can flourish without fear of surveillance or censorship.": {
     "t": "В связи с этим у нас появилась мощная альтернатива, способная защитить частную переписку и одновременно решить проблемы, связанные с преступностью и военными действиями: Haven, новаторское приложение для социальных сетей, созданное на основе технологии xx network. Haven обеспечивает безопасность общения между группами и отдельными людьми, гарантируя, что никто не сможет нарушить конфиденциальность пользователей. Созданное на основе передовой криптографии и протокола cMixx, Haven гарантирует анонимность и безопасность всех взаимодействий, способствуя созданию среды, в которой человеческий потенциал может расцвести без страха перед слежкой или цензурой.",
@@ -1235,9 +1695,9 @@
     "t": "Такое \"смешивание\" скрывает метаданные, связанные с действиями пользователей, создавая коммуникационную систему, защищающую конфиденциальность. Метаданные - это сведения о том, кто, что, когда, где и как связан с любым сообщением или действием.",
     "src": "trp-machine"
   },
-  "Twitter": {
-    "t": "Twitter",
-    "src": "trp-machine"
+  "Trading access remains available on our primary venues, including <1>MEXC (XX/USDT), LBANK (XX/USDT), Coinstore(XX/WXX/USDT), and Uniswap (WXX).</1>": {
+    "t": "Торговля по-прежнему доступна на наших основных площадках, включая <1>MEXC (XX/USDT), LBANK (XX/USDT), Coinstore (XX/WXX/USDT) и Uniswap (WXX).</1>",
+    "src": "machine"
   },
   "Unlike existing data transfer and communication software using legacy cryptography, cMixx is quantum-resistant, safeguarding data and content even against future quantum computing threats.": {
     "t": "В отличие от существующего программного обеспечения для передачи данных и связи, использующего устаревшую криптографию, cMixx устойчив к квантовым вычислениям, защищая данные и контент даже от будущих угроз квантовых вычислений.",
@@ -1255,9 +1715,13 @@
     "t": "Посетите приборную панель cMixx, чтобы увидеть узлы, обрабатывающие сообщения в режиме реального времени, и проверить статистику их производительности, времени работы и пропускной способности сети.",
     "src": "trp-machine"
   },
+  "Visit the xx Hub for all of the xx network <1>exchanges</1>, <2>mobile wallets</2>, <3>partners</3> and <4>more</4>!": {
+    "t": "Посетите xx Hub, где собраны все <1>биржи</1>, <2>мобильные кошельки</2>, <3>партнеры</3> xx network и <4>многое другое</4>!",
+    "src": "machine"
+  },
   "Visit the xx Hub!": {
-    "t": "Посетите центр xx!",
-    "src": "trp-machine"
+    "t": "Посетите xx Hub!",
+    "src": "machine"
   },
   "WHITEPAPER": {
     "t": "WHITEPAPER",
@@ -1267,6 +1731,10 @@
     "t": "Генератор кошелька",
     "src": "trp-machine"
   },
+  "Wallets, Exchanges, Etc.": {
+    "t": "Кошельки, биржи и прочее",
+    "src": "machine"
+  },
   "Want to build a privacy dApp or integrate next generation privacy into your app?": {
     "t": "Хотите создать dApp для обеспечения конфиденциальности или интегрировать конфиденциальность нового поколения в свое приложение?",
     "src": "trp-machine"
@@ -1274,6 +1742,10 @@
   "Want to build a privacy dApp or just integrate next generation privacy into your app? Start here.": {
     "t": "Хотите создать dApp для обеспечения конфиденциальности или просто интегрировать конфиденциальность нового поколения в свое приложение? Начните здесь.",
     "src": "trp-machine"
+  },
+  "Want to build a privacy dApp or just integrate next generation privacy into your app? Start here. And don’t forget to check out the xx Foundation’s…": {
+    "t": "Хотите создать dApp для защиты конфиденциальности или просто встроить конфиденциальность нового поколения в свое приложение? Начните здесь. И не забудьте узнать о грантах xx Foundation…",
+    "src": "machine"
   },
   "Want to join the xx network by running an xx blockchain validator and cMix node?": {
     "t": "Хотите присоединиться к xx network, запустив валидатор xx blockchain и узел cMix?",
@@ -1291,6 +1763,14 @@
     "t": "Смотрите видео про xх network c Дэвидом Чаумом и его командой",
     "src": "trp-human"
   },
+  "Watch: the xx network supports decentralized messaging, payments, and dApps, designed in response to metadata harvesting and the threat of quantum computing.": {
+    "t": "Смотрите: xx network поддерживает децентрализованный обмен сообщениями, платежи и dApp и создана в ответ на массовый сбор метаданных и угрозу квантовых вычислений.",
+    "src": "machine"
+  },
+  "Watch: the xx network supports decentralized messaging, payments, and dApps, designed in response to metadata harvesting and the threat of quantum…": {
+    "t": "Смотрите: xx network поддерживает децентрализованный обмен сообщениями, платежи и dApp и создана в ответ на массовый сбор метаданных и угрозу квантовых…",
+    "src": "machine"
+  },
   "We are building a world where your life belongs to you.": {
     "t": "Мы строим мир, в котором ваша жизнь принадлежит вам.",
     "src": "trp-machine"
@@ -1307,6 +1787,14 @@
     "t": "Мы считаем, что ваша финансовая жизнь и деятельность должны обогащаться, а не подвергаться угрозе со стороны технологий, и вся наша экосистема, повышающая конфиденциальность, опирается на xx coin, как в плане управления на цепи, так и в плане разработки и использования dApp. Положительный эффект маховика, ставший возможным благодаря квантово-устойчивым протоколам консенсуса xx network, основанным на колах, обеспечивает рост и масштабирование пользователей, необходимые для создания действительно глобального, действительно децентрализованного сообщества пользователей.",
     "src": "trp-machine"
   },
+  "We recommend joining our community on the <1>MainNet Forum </1>and our <2>Discord</2>.": {
+    "t": "Рекомендуем присоединиться к нашему сообществу на <1>форуме MainNet</1> и в нашем <2>Discord</2>.",
+    "src": "machine"
+  },
+  "We will provide clear timelines for any deposit/withdrawal and trading deadlines on Biconomy.": {
+    "t": "Мы сообщим четкие сроки прекращения ввода/вывода средств и торговли на Biconomy.",
+    "src": "machine"
+  },
   "Web Wallet": {
     "t": "Веб-кошелек",
     "src": "trp-machine"
@@ -1319,9 +1807,17 @@
     "t": "Добро пожаловать в xx network",
     "src": "trp-machine"
   },
+  "We’ll share guidance for users who need to move assets ahead of the transition.": {
+    "t": "Мы опубликуем рекомендации для пользователей, которым нужно перевести активы до перехода.",
+    "src": "machine"
+  },
   "We’re on a mission to make your life genuinely yours, sovereign and protected.": {
     "t": "Наша миссия - сделать вашу жизнь по-настоящему вашей, суверенной и защищенной.",
     "src": "trp-machine"
+  },
+  "We’ve built powerful tools to help you use the xx network. Whether you want to see real time mixnet metrics, access blockchain transaction history, or use your xx coins to stake or vote in the network, we've got you covered.": {
+    "t": "Мы создали мощные инструменты, которые помогут вам пользоваться xx network. Хотите ли вы следить за метриками микс-сети в реальном времени, просматривать историю транзакций в блокчейне или использовать свои xx coin для стейкинга и голосования в сети — у нас есть все необходимое.",
+    "src": "machine"
   },
   "What Is xx coin?": {
     "t": "Что такое xx coin?",
@@ -1363,6 +1859,10 @@
     "t": "Что такое метаданные?",
     "src": "trp-machine"
   },
+  "What is a \"Mixnet\"?": {
+    "t": "Что такое «микс-сеть»?",
+    "src": "machine"
+  },
   "What is cMixx?": {
     "t": "Что такое cMixx?",
     "src": "trp-machine"
@@ -1387,9 +1887,21 @@
     "t": "На каком языке написан код?",
     "src": "trp-machine"
   },
+  "What our hosting providers see": {
+    "t": "Что видят наши хостинг-провайдеры",
+    "src": "machine"
+  },
   "What problems does the xx network address?": {
     "t": "Какие проблемы решает xx network?",
     "src": "trp-machine"
+  },
+  "What these sites collect": {
+    "t": "Что собирают эти сайты",
+    "src": "machine"
+  },
+  "What this means for traders": {
+    "t": "Что это означает для трейдеров",
+    "src": "machine"
   },
   "Where can I find more xx network projects?": {
     "t": "Где можно найти другие проекты xx network?",
@@ -1406,6 +1918,14 @@
   "While Russia and Turkey point to the dangers posed by illegal activities—whether in the context of war, terrorism, or child exploitation—it is misguided to punish millions of law-abiding users for the actions of relatively few individuals. Blocking platforms like Discord not only disrupts social connections and collaborative efforts but also stifles the very creativity that fuels innovation and social progress. By focusing on banning the platform itself, these governments are avoiding the real issue: the need for stronger enforcement and smarter regulation that targets the perpetrators of harmful behavior without infringing on the rights of citizens.": {
     "t": "Хотя Россия и Турция указывают на опасность, которую представляет собой незаконная деятельность - будь то в контексте войны, терроризма или эксплуатации детей, - наказывать миллионы законопослушных пользователей за действия относительно небольшого числа отдельных лиц неправомерно. Блокировка таких платформ, как Discord, не только нарушает социальные связи и совместную работу, но и подавляет творческий потенциал, который способствует инновациям и социальному прогрессу. Сосредоточившись на запрете самой платформы, эти правительства уходят от реальной проблемы: необходимости усиления правоприменения и более разумного регулирования, направленного на борьбу с виновными в пагубном поведении без ущемления прав граждан.",
     "src": "trp-machine"
+  },
+  "While quantum computers are not yet ready to break modern cryptography, the day is coming when they will pose a serious threat. Thankfully, the xx network is positioning itself as a leader in quantum-resistant technologies. With solutions like Sleeve, cMixx, and quantum-safe wallet migrations, the xx network is ready to protect your data and communications in a post-quantum world. As the quantum threat grows, the <1><2>xx network</2></1> offers the proactive, robust security that the next era of the internet will demand.": {
+    "t": "Хотя квантовые компьютеры пока не способны взломать современную криптографию, приближается день, когда они станут серьезной угрозой. К счастью, xx network занимает позицию лидера в области квантово-устойчивых технологий. Благодаря таким решениям, как Sleeve, cMixx и переход на квантово-безопасные кошельки, xx network готова защитить ваши данные и общение в постквантовом мире. По мере роста квантовой угрозы <1><2>xx network</2></1> предлагает упреждающую и надежную защиту, которой потребует следующая эпоха интернета.",
+    "src": "machine"
+  },
+  "While xx network messaging is currently free to use, the xx community may adopt a postage system in which all xx coin holders would have rate-limited access to the network depending on their needs. As envisioned, all xx accounts would automatically accrue free postage gradually over time to ensure that xx network remains universally accessible. Advanced messaging functionality, enterprise adoption, and integration with other blockchains or dApps will require additional postage gained by purchasing xx coins. The xx network’s unique network architecture is structured in a way that enables every new node to provide additional transaction processing power and relay capacity. This means that as the number of xx nodes increases, both security and performance improve. These scaling characteristics thereby enable a virtuous cycle of <1>growth, in which validator revenue increases as network utilization increases, which then allows the network to onboard and support additional nodes and further increase capacity.</1>": {
+    "t": "Хотя обмен сообщениями в xx network сейчас бесплатен, сообщество xx может ввести систему «почтовых марок», при которой все держатели xx coin получат доступ к сети с ограничением скорости в зависимости от своих потребностей. Предполагается, что на все учетные записи xx со временем будут постепенно автоматически начисляться бесплатные «марки», чтобы xx network оставалась общедоступной. Для расширенных функций обмена сообщениями, корпоративного использования и интеграции с другими блокчейнами или dApp потребуются дополнительные «марки», приобретаемые за xx coin. Уникальная архитектура xx network устроена так, что каждый новый узел добавляет вычислительную мощность для обработки транзакций и пропускную способность для ретрансляции. Это означает, что с ростом числа узлов xx повышаются и безопасность, и производительность. Такие характеристики масштабирования создают благотворный цикл <1>роста, в котором доход валидаторов увеличивается по мере роста использования сети, что, в свою очередь, позволяет сети подключать и поддерживать новые узлы и еще больше наращивать пропускную способность.</1>",
+    "src": "machine"
   },
   "While xx network messaging is currently free to use, the xx community may adopt a postage system in which all xx coin holders would have rate-limited access to the network depending on their needs. As envisioned, all xx accounts would automatically accrue free postage gradually over time to ensure that xx network remains universally accessible. Advanced messaging functionality, enterprise adoption, and integration with other blockchains or dApps will require additional postage gained by purchasing xx coins. The xx network’s unique network architecture is structured in a way that enables every new node to provide additional transaction processing power and relay capacity. This means that as the number of xx nodes increases, both security and performance improve. These scaling characteristics thereby enable a virtuous cycle of growth, in which validator revenue increases as network utilization increases, which then allows the network to onboard and support additional nodes and further increase capacity.": {
     "t": "Хотя в настоящее время обмен сообщениями xx network является бесплатным, сообщество xx может принять почтовую систему, при которой все владельцы xx coin будут иметь ограниченный по тарифу доступ к сети в зависимости от своих потребностей. Как предполагается, все учетные записи xx будут автоматически накапливать бесплатную почту постепенно с течением времени, чтобы гарантировать, что xx network остается общедоступной. Расширенная функциональность обмена сообщениями, внедрение на предприятиях и интеграция с другими блокчейнами или dApps потребуют дополнительных почтовых расходов, полученных при покупке xx coin. Уникальная архитектура сети xx network построена таким образом, что каждый новый узел обеспечивает дополнительную мощность обработки транзакций и ретрансляционную способность. Это означает, что с увеличением числа узлов xx повышается как безопасность, так и производительность. Таким образом, эти характеристики масштабирования обеспечивают добродетельный цикл роста, в котором доход валидатора увеличивается по мере роста использования сети, что позволяет сети принимать и поддерживать дополнительные узлы и еще больше увеличивать пропускную способность.",
@@ -1424,8 +1944,8 @@
     "src": "trp-machine"
   },
   "Whitepaper: xxMPC": {
-    "t": "Whitepaper: xxMPC",
-    "src": "trp-machine"
+    "t": "Технический документ: xxMPC",
+    "src": "machine"
   },
   "Whitepapers": {
     "t": "Белые книги",
@@ -1440,8 +1960,28 @@
     "src": "trp-machine"
   },
   "Why the xx Network's Approach Matters": {
-    "t": "Почему подход сети xx имеет значение",
-    "src": "trp-machine"
+    "t": "Почему подход xx network важен",
+    "src": "machine"
+  },
+  "With our <1>Examples</1> repo, you can find examples and documentation of more than a dozen of the countless ways the xxDK can be used for development in the real world. We’ve selected some highlights included below:": {
+    "t": "В нашем репозитории <1>Examples</1> вы найдете примеры и документацию для более чем десятка из бесчисленных способов практического применения xxDK в разработке. Некоторые из них мы выбрали и привели ниже:",
+    "src": "machine"
+  },
+  "XX Exchange Consolidation": {
+    "t": "Консолидация бирж XX",
+    "src": "machine"
+  },
+  "XX Exchange Consolidation Update: Improving Liquidity Efficiency and Market Quality": {
+    "t": "Консолидация бирж XX: повышение эффективности ликвидности и качества рынка",
+    "src": "machine"
+  },
+  "XX Network Unveils 2025 Roadmap": {
+    "t": "xx network представляет дорожную карту на 2025 год",
+    "src": "machine"
+  },
+  "Yes, quantum computing is advancing. Researchers have recently made progress using <1><2>quantum annealing</2></1> to factor a 50-bit number, which is a foundational step toward breaking cryptographic algorithms like RSA. However, despite the hype, this breakthrough is far from compromising the encryption used in today's systems. For comparison, modern cryptography typically relies on 2048-bit encryption, far beyond the capabilities of current quantum computers.": {
+    "t": "Да, квантовые вычисления развиваются. Недавно исследователям удалось с помощью <1><2>квантового отжига</2></1> разложить на множители 50-битное число — это базовый шаг к взлому таких криптографических алгоритмов, как RSA. Однако, несмотря на ажиотаж, этот прорыв еще далек от того, чтобы поставить под угрозу шифрование, используемое в современных системах. Для сравнения: современная криптография обычно использует 2048-битное шифрование, что далеко превосходит возможности нынешних квантовых компьютеров.",
+    "src": "machine"
   },
   "You can configure a node and gateway wrapper script to automatically update.": {
     "t": "Можно настроить автоматическое обновление узла и сценария-обертки шлюза.",
@@ -1451,21 +1991,25 @@
     "t": "Вы можете общаться в режиме реального времени с командой и другими узлами на официальном форуме xx.",
     "src": "trp-machine"
   },
-  "YouTube": {
-    "t": "YouTube",
-    "src": "trp-machine"
+  "You can start a discussion in our software and network-focused communities in the <1>MainNet Forum</1> and <2>Discord</2>. In the event that you discover a critical security flaw, we request that you inform us as soon as possible so that we can correct the problem before it can negatively impact the network.": {
+    "t": "Вы можете начать обсуждение в наших сообществах, посвященных программному обеспечению и сети, — на <1>форуме MainNet</1> и в <2>Discord</2>. Если вы обнаружите критическую уязвимость, просим как можно скорее сообщить нам о ней, чтобы мы могли устранить проблему до того, как она негативно повлияет на сеть.",
+    "src": "machine"
+  },
+  "YouTube video": {
+    "t": "Видео на YouTube",
+    "src": "machine"
   },
   "an endorsing team that checks and confirms results and reaches consensus for each xx block.": {
     "t": "команда одобрения, которая проверяет и подтверждает результаты и достигает консенсуса по каждому блоку xx.",
     "src": "trp-machine"
   },
-  "c/o Hermes Corporate Services Ltd., P.O. Box 31493, George Town, Grand Cayman KY1 1206, Cayman Islands": {
-    "t": "c/o Hermes Corporate Services Ltd., P.O. Box 31493, George Town, Grand Cayman KY1 1206, Каймановы острова",
-    "src": "trp-machine"
-  },
   "cMixx Dashboard": {
     "t": "Приборная панель cMixx",
     "src": "trp-machine"
+  },
+  "cMixx Developers": {
+    "t": "Разработчикам cMixx",
+    "src": "machine"
   },
   "cMixx Is The Thing.": {
     "t": "cMixx - это то, что нужно.",
@@ -1479,21 +2023,37 @@
     "t": "cMixx - это усовершенствованный протокол конфиденциальности xx network, предназначенный для устранения воздействия метаданных при онлайн-взаимодействии между людьми, сетями и предприятиями.",
     "src": "trp-machine"
   },
+  "cMixx is the xx network’s advanced privacy protocol designed to eliminate metadata exposure in online interactions among people, chains, and businesses. Senders query gateways sending their data. Gateways then aggregate the data in anonymity sets. The network routes the data in anonymity sets through a randomly selected team of nodes from the decentralized network. The first node encrypts each piece of data using quantum resistant cryptography while also changing the order of the set. Successive team nodes repeat this process. The last node sends the anonymity set of, now encrypted data, out to a gateway. Recipients then query xx gateways to retrieve their data.<1/><2/>Unlike existing data transfer and communication software using legacy cryptography, cMixx is quantum-resistant, safeguarding your data even against future quantum computing threats.<3/><4/>The \"mixing\" process breaks the link between senders and recipients, guaranteeing total anonymity and making it impossible to track interaction patterns or identify users. <5>Unlike traditional communication methods that expose metadata such as IP addresses and timestamps, cMixx encrypts and randomizes data traffic, effectively preventing any form of tracing. This level of privacy is crucial for securing sensitive data.</5>": {
+    "t": "cMixx — передовой протокол конфиденциальности xx network, созданный для того, чтобы исключить раскрытие метаданных при онлайн-взаимодействии между людьми, блокчейнами и компаниями. Отправители обращаются к шлюзам и отправляют свои данные. Затем шлюзы объединяют данные в наборы анонимности. Сеть направляет наборы анонимности через случайно выбранную команду узлов децентрализованной сети. Первый узел шифрует каждый фрагмент данных с помощью квантово-устойчивой криптографии и одновременно меняет порядок элементов в наборе. Последующие узлы команды повторяют этот процесс. Последний узел отправляет набор анонимности, теперь уже с зашифрованными данными, на шлюз. Затем получатели обращаются к шлюзам xx, чтобы получить свои данные.<1/><2/>В отличие от существующих программ для передачи данных и связи, использующих устаревшую криптографию, cMixx устойчив к квантовым атакам и защищает ваши данные даже от будущих угроз со стороны квантовых вычислений.<3/><4/>Процесс «смешивания» разрывает связь между отправителями и получателями, гарантируя полную анонимность и делая невозможным отслеживание моделей взаимодействия или идентификацию пользователей. <5>В отличие от традиционных средств связи, которые раскрывают такие метаданные, как IP-адреса и временные метки, cMixx шифрует и рандомизирует трафик данных, эффективно предотвращая любое отслеживание. Такой уровень конфиденциальности крайне важен для защиты конфиденциальных данных.</5>",
+    "src": "machine"
+  },
   "iOS Source Code": {
     "t": "Исходный код iOS",
     "src": "trp-machine"
   },
   "xx Coins Secure The Network.": {
-    "t": "Монеты xx обеспечивают безопасность сети.",
-    "src": "trp-machine"
+    "t": "xx coin обеспечивают безопасность сети.",
+    "src": "machine"
+  },
+  "xx Development": {
+    "t": "Разработка xx",
+    "src": "machine"
   },
   "xx FAQ": {
     "t": "xx Вопросы и ответы",
     "src": "trp-machine"
   },
   "xx Foundation Terms of Use 6/10/2022": {
-    "t": "xx Фонд Условия использования 6/10/2022",
-    "src": "trp-machine"
+    "t": "Условия использования xx Foundation от 6/10/2022",
+    "src": "machine"
+  },
+  "xx Foundation is focusing on supporting the venues that deliver the most value, while reducing redundant infrastructure that adds cost and complexity.": {
+    "t": "xx Foundation сосредоточивается на поддержке площадок, приносящих наибольшую пользу, и сокращает избыточную инфраструктуру, которая увеличивает затраты и сложность.",
+    "src": "machine"
+  },
+  "xx Foundation is focusing on supporting the venues that deliver the most value, while reducing redundant infrastructure that adds cost and complexity. We’ll continue to evaluate listings using clear criteria, user access, security posture, transparency, cost/benefit, and organic volume, so that exchange coverage stays strong without diluting liquidity. We’re excited about the road ahead as application development accelerates and adoption continues to mature. This consolidation helps ensure we’re building on a more efficient, resilient market foundation.": {
+    "t": "xx Foundation сосредоточивается на поддержке площадок, приносящих наибольшую пользу, и сокращает избыточную инфраструктуру, которая увеличивает затраты и сложность. Мы продолжим оценивать листинги по четким критериям — доступность для пользователей, уровень безопасности, прозрачность, соотношение затрат и выгод, органический объем, — чтобы охват бирж оставался широким без размывания ликвидности. Мы с воодушевлением смотрим в будущее: разработка приложений ускоряется, а их внедрение продолжает расти. Эта консолидация поможет нам опираться на более эффективную и устойчивую рыночную основу.",
+    "src": "machine"
   },
   "xx Governance & Rewards": {
     "t": "xx Управление и вознаграждения",
@@ -1506,6 +2066,10 @@
   "xx Network offers a tracking-free, spying-free, and advertiser-free platform. Now, no matter where you are in the world, you can communicate and transact securely and with full control of who has access to your data – resting easy that your digital footprint is safe from advertisers and bad actors.": {
     "t": "xx Network предлагает платформу, свободную от слежки, шпионажа и рекламодателей. Теперь, где бы вы ни находились, вы можете безопасно общаться и совершать сделки, полностью контролируя, кто имеет доступ к вашим данным, и быть уверенным, что ваш цифровой след защищен от рекламодателей и недобросовестных участников.",
     "src": "trp-machine"
+  },
+  "xx cMix is the end-to-end encryption tool we use to protect your privacy. It uses a revolutionary metadata shredding technology that obscures the metadata you share when sending messages, making payments, and transferring data. xx cMix does this by mixing all transactions together in batches or “anonymity sets” and processing them simultaneously, which shreds all metadata and prevents third parties from analyzing activity patterns and connecting senders to recipients. Read more about it in the <1>xx cMix whitepaper</1>.": {
+    "t": "xx cMix — инструмент сквозного шифрования, который мы используем для защиты вашей конфиденциальности. Он применяет революционную технологию уничтожения метаданных, скрывающую метаданные, которые вы раскрываете при отправке сообщений, совершении платежей и передаче данных. Для этого xx cMix смешивает все транзакции в пакеты, или «наборы анонимности», и обрабатывает их одновременно; это уничтожает все метаданные и не позволяет третьим сторонам анализировать модели активности и связывать отправителей с получателями. Подробнее читайте в <1>техническом документе по xx cMix</1>.",
+    "src": "machine"
   },
   "xx cMix whitepaper": {
     "t": "Техническое описание xx cMix",
@@ -1531,6 +2095,14 @@
     "t": "xx coin - это родная цифровая валюта xx network. Эта безопасная цифровая валюта может обмениваться между частными лицами и организациями, а во все кошельки xx coin встроены ключи квантовой безопасности, которые защитят ваши активы в случае прорыва квантовых вычислений.",
     "src": "trp-machine"
   },
+  "xx coins are also used to financially commit node runners and node-nominators, ensuring that xx nodes will act honestly and according to the network's rules. If a node behaves maliciously, part or all of the bonded xx coins may be forfeited as a penalty.": {
+    "t": "xx coin также служат финансовым обязательством для операторов узлов и их номинаторов, гарантируя, что узлы xx будут действовать честно и в соответствии с правилами сети. Если узел ведет себя злонамеренно, часть или все внесенные в залог xx coin могут быть изъяты в качестве штрафа.",
+    "src": "machine"
+  },
+  "xx consensus is the unique consensus protocol that protects and secures the xx network blockchain. After transactional data is neutralized through <1>xx cMix</1>, payments are passed to the decentralized xx nodes running the xx consensus protocol. The nodes then confirm transactions and add them to the xx blockchain. Learn more in the <2>xx consensus whitepaper</2>.": {
+    "t": "xx consensus — уникальный протокол консенсуса, который защищает блокчейн xx network и обеспечивает его безопасность. После того как данные транзакций нейтрализуются с помощью <1>xx cMix</1>, платежи передаются децентрализованным узлам xx, на которых работает протокол xx consensus. Затем узлы подтверждают транзакции и добавляют их в xx blockchain. Подробнее читайте в <2>техническом документе по xx consensus</2>.",
+    "src": "machine"
+  },
   "xx consensus whitepaper": {
     "t": "информационный бюллетень о консенсусе xx",
     "src": "trp-machine"
@@ -1547,13 +2119,25 @@
     "t": "FAQ по проектам xx network",
     "src": "trp-machine"
   },
+  "xx network blog": {
+    "t": "Блог xx network",
+    "src": "machine"
+  },
   "xx network does not distribute, offer, solicit sales of, or sell any xx coins in any state or jurisdiction in which such a distribution, offer, solicitation or sale would be unlawful prior to registration or qualification under the securities laws of any such state or jurisdiction.": {
     "t": "xx network не распространяет, не предлагает, не требует продажи каких-либо xx coins в любом штате или юрисдикции, в которых такое распространение, предложение, ходатайство или продажа были бы незаконными до регистрации или квалификации в соответствии с законами о ценных бумагах любого такого штата или юрисдикции.",
     "src": "trp-human"
   },
+  "xx network home": {
+    "t": "Главная страница xx network",
+    "src": "machine"
+  },
   "xx network implements blockchain technology and encryption that obscures metadata to offer a truly private and decentralized messaging and payment platform. With xx network technology, there is no way for any third party — including governments, tech companies, or even the network itself — to see information about the sender or recipient(s) of communications or payments. Plus, the xx network operates seamlessly so that users can send messages and payments just as quickly as they can with any traditional network.": {
     "t": "xx network использует технологию блокчейн и шифрование, скрывающее метаданные, чтобы предложить действительно приватную и децентрализованную платформу для обмена сообщениями и платежей. Благодаря технологии xx network ни одна третья сторона - включая правительства, технологические компании или даже саму сеть - не может получить информацию об отправителе или получателе (получателях) сообщений или платежей. Кроме того, xx network работает бесперебойно, поэтому пользователи могут отправлять сообщения и платежи так же быстро, как и в любой традиционной сети.",
     "src": "trp-machine"
+  },
+  "xx network is the first blockchain to simultaneously achieve decentralization, speed, and privacy while maintaining quantum-secure technology. Rather than using PoS or PoW, xx network uses a <1>novel quantum-resistant consensus protocol</1> that enables maximum performance. Our <2>xx cMix</2> integrates metadata shredding to ensure privacy goes above and beyond simple message encryption.": {
+    "t": "xx network — первый блокчейн, которому удалось одновременно обеспечить децентрализацию, скорость и конфиденциальность, сохраняя при этом квантово-защищенную технологию. Вместо PoS или PoW xx network использует <1>новый квантово-устойчивый протокол консенсуса</1>, обеспечивающий максимальную производительность. Наш <2>xx cMix</2> применяет уничтожение метаданных, благодаря чему конфиденциальность выходит далеко за рамки простого шифрования сообщений.",
+    "src": "machine"
   },
   "xx network is the secure and efficient decentralized ecosystem of the future. The network combines the privacy-protecting cMixx mixnet to power a full suite of cutting-edge tech. The result is the first efficient online platform that supports secure communication and exchange of data and value without revealing associated metadata.": {
     "t": "xx network - это безопасная и эффективная децентрализованная экосистема будущего. Сеть объединяет микснет cMixx, защищающий конфиденциальность, с полным набором передовых технологий. В результате появилась первая эффективная онлайн-платформа, поддерживающая безопасную коммуникацию и обмен данными и ценностями без раскрытия связанных с ними метаданных.",
@@ -1566,6 +2150,10 @@
   "xx network whitepaper": {
     "t": "Технический документ xx network",
     "src": "trp-machine"
+  },
+  "xx nodes also manage and execute <1>xx consensus</1>, where they can play two different roles:": {
+    "t": "Узлы xx также управляют работой <1>xx consensus</1>, в котором они могут выполнять две разные роли:",
+    "src": "machine"
   },
   "xx nodes are essential to the security and core operations of the xx network, and node rewards are composed of a share of the fees paid into the network plus an inflationary reward of newly minted xx coins. That said, we understand that running a full node requires some expertise, time, and money to acquire and maintain the requisite computing hardware and minimum bond amount. That’s why we’ve incorporated node nominations and other reward mechanisms – so every active xx user has the ability to participate in xx network’s governance and development and earn xx coins for their contributions.": {
     "t": "Узлы xx необходимы для обеспечения безопасности и основных операций xx network, а вознаграждение узлов состоит из доли взносов, вносимых в сеть, плюс инфляционное вознаграждение в виде вновь отчеканенных xx coin. При этом мы понимаем, что для запуска полноценного узла требуется определенный опыт, время и деньги для приобретения и обслуживания необходимого вычислительного оборудования и минимальной суммы облигаций. Именно поэтому мы включили номинации узлов и другие механизмы вознаграждения - чтобы каждый активный пользователь xx имел возможность участвовать в управлении и развитии xx network и зарабатывать xx coin за свой вклад.",
@@ -1583,16 +2171,16 @@
     "t": "xx революционизирует платформы, благодаря которым Интернет так широко используется в нашей повседневной жизни.",
     "src": "trp-machine"
   },
+  "xxChain Developers": {
+    "t": "Разработчикам xxChain",
+    "src": "machine"
+  },
   "xxChain Explorer": {
-    "t": "xxChain Explorer",
-    "src": "trp-machine"
+    "t": "Обозреватель xxChain",
+    "src": "machine"
   },
   "xxDK - go library": {
     "t": "xxDK - перейти в библиотеку",
-    "src": "trp-machine"
-  },
-  "xxMPC": {
-    "t": "xxMPC",
     "src": "trp-machine"
   },
   "xxMPC is our approach to multiparty computation, a form of data validation that ensures security and privacy. Unlike traditional smart contracts, xxMPC does not disclose confidential information to undesired parties. Your data has never been safer.": {
@@ -1602,5 +2190,17 @@
   "— An xx node can be selected to participate in": {
     "t": "- Узел xx может быть выбран для участия в",
     "src": "trp-machine"
+  },
+  "— An xx node can be selected to participate in a block producer team that produces each xx block and records it on the xx blockchain.": {
+    "t": "— Узел xx может быть выбран для участия в команде производителей блоков, которая создает каждый блок xx и записывает его в xx blockchain.",
+    "src": "machine"
+  },
+  "“The 2025 roadmap represents the next phase in our mission to deliver real privacy, decentralization, and quantum-ready infrastructure to users around the globe,” said Aaron Welwood - xx Foundation Co-director.”": {
+    "t": "«Дорожная карта на 2025 год — это следующий этап нашей миссии: предоставить пользователям по всему миру реальную конфиденциальность, децентрализацию и инфраструктуру, готовую к квантовой эпохе», — сказал Аарон Уэлвуд, содиректор xx Foundation.",
+    "src": "machine"
+  },
+  "← Blog": {
+    "t": "← Блог",
+    "src": "machine"
   }
 }

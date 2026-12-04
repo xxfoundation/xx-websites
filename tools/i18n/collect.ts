@@ -36,7 +36,7 @@ export function siteKeys(site: SiteId): Map<string, string[]> {
     const html = readFileSync(join(dist, path, 'index.html'), 'utf8');
     const siteName = /<meta property="og:site_name" content="([^"]*)"/.exec(html)?.[1] ?? '';
     for (const { key } of segmentsOf(parseHtml(html), siteName)) {
-      if (!needsTranslation(key, glossary.keep)) continue;
+      if (!needsTranslation(key, glossary.keep, glossary.asIs)) continue;
       keys.set(key, [...(keys.get(key) ?? []), path]);
     }
   }

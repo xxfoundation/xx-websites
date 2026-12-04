@@ -96,3 +96,10 @@ test.skipIf(!dists.length)('built pages survive an identity translation', () => 
     }
   expect(count).toBeGreaterThan(30);
 });
+
+test('leftover WordPress shortcodes and segments kept as written need no translation', () => {
+  expect(needsTranslation('[elementor-template id="21635"]', glossary.keep)).toBe(false);
+  expect(needsTranslation('Suite C2-200, 101 N Indian Hills Blvd, Claremont, CA 91711', glossary.keep, glossary.asIs)).toBe(false);
+  expect(needsTranslation('Send it to Suite C2-200, 101 N Indian Hills Blvd, Claremont, CA 91711', glossary.keep, glossary.asIs)).toBe(true);
+  expect(needsTranslation('xx Collective', glossary.keep)).toBe(false);
+});

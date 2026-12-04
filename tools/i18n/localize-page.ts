@@ -19,6 +19,8 @@ export interface LocalizeContext {
   dict: Dictionary;
   /** Names never translated (glossary). */
   keep: string[];
+  /** Segments kept exactly as written (glossary). */
+  asIs?: string[];
 }
 
 /** A link's address in the locale: only pages that have a translation move; files, other pages and anchors elsewhere stay. */
@@ -52,7 +54,7 @@ export function localizePage(html: string, path: string, ctx: LocalizeContext): 
   }
 
   for (const segment of segmentsOf(doc, ctx.siteName)) {
-    if (!needsTranslation(segment.key, ctx.keep)) continue;
+    if (!needsTranslation(segment.key, ctx.keep, ctx.asIs)) continue;
     const entry = ctx.dict[segment.key];
     if (!entry) { missing.add(segment.key); continue; }
     try {
@@ -80,7 +82,6 @@ export function localizePage(html: string, path: string, ctx: LocalizeContext): 
   const ogLocale = attr(doc, 'meta[property="og:locale"]');
   if (ogLocale) setRawAttribute(ogLocale, 'content', locale.og);
 
-  for (const label of doc.querySelectorAll('[data-lang-current]')) label.set_content(escapeText(locale.name));
   for (const a of doc.querySelectorAll('a[hreflang]')) {
     if (a.getAttribute('hreflang') === locale.lang) setRawAttribute(a, 'aria-current', 'page');
     else if (a.hasAttribute('aria-current')) removeRawAttribute(a, 'aria-current');

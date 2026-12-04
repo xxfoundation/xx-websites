@@ -75,9 +75,8 @@ test('a translation whose placeholders do not fit falls back to English and is r
   expect(missing).toEqual(['Run a <1>node</1>.']);
 });
 
-test('the language switcher shows the current language', () => {
-  const { html } = localizePage(page('<details translate="no"><summary><span data-lang-current>English</span></summary><a href="/nodes/" hreflang="en" aria-current="page">English</a><a href="/de/nodes/" hreflang="de">Deutsch</a></details>'), '/nodes/', ctx());
-  expect(html).toContain('<span data-lang-current>Deutsch</span>');
+test('the language switcher marks the current language', () => {
+  const { html } = localizePage(page('<details><summary aria-label="Language"></summary><ul translate="no"><a href="/nodes/" hreflang="en" aria-current="page">English</a><a href="/de/nodes/" hreflang="de">Deutsch</a></ul></details>'), '/nodes/', ctx());
   expect(html).toContain('<a href="/nodes/" hreflang="en">English</a>');
   expect(html).toContain('<a href="/de/nodes/" hreflang="de" aria-current="page">Deutsch</a>');
 });

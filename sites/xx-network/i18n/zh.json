@@ -12,8 +12,12 @@
     "src": "trp-machine"
   },
   "(b) Notice Requirement and Informal Dispute Resolution. Before either party may seek arbitration, the party must first send to the other party a written Notice of Dispute (“Notice”) describing the nature and basis of the claim or dispute, and the requested relief. A Notice to the Company should be sent to: xx Foundation, ATTN: Legal Department, c/o Hermes Corporate Services Ltd., P.O. Box 31493, George Town, Grand Cayman KY1 1206, Cayman Islands. After the Notice is received, you and the Company may attempt to resolve the claim or dispute informally. If you and the Company do not resolve the claim or dispute within thirty (30) days after the Notice is received, either party may begin an arbitration proceeding. The amount of any settlement offer made by any party may not be disclosed to the arbitrator until after the arbitrator has determined the amount of the award, if any, to which either party is entitled.": {
-    "t": "(b) 通知要求和非正式争端解决。在任何一方寻求仲裁之前，该方必须首先向另一方发出书面的争议通知（\"通知\"），说明索赔或争议的性质和依据，以及要求的救济。给本公司的通知应寄至：xx基金会，ATTN：法律部，c/o Hermes Corporate Services Ltd.，P.O. Box 31493, George Town, Grand Cayman KY1 1206, Cayman Islands。收到通知后，您和公司可尝试以非正式方式解决索赔或争议。如果您和公司在收到通知后三十（30）天内未解决索赔或争议，任何一方均可启动仲裁程序。任何一方提出的任何和解提议的金额不得向仲裁员披露，直到仲裁员确定任何一方有权获得的裁决金额（如有）。",
-    "src": "trp-machine"
+    "t": "(b) 通知要求与非正式争议解决。任何一方在寻求仲裁之前，必须先向另一方发送书面争议通知（以下简称“通知”），说明索赔或争议的性质和依据以及所请求的救济。致公司的通知应寄送至：xx Foundation, ATTN: Legal Department, c/o Hermes Corporate Services Ltd., P.O. Box 31493, George Town, Grand Cayman KY1 1206, Cayman Islands（收件部门：法务部）。收到通知后，您与公司可尝试以非正式方式解决该索赔或争议。如果您与公司在通知收到后三十（30）天内未能解决该索赔或争议，任何一方均可启动仲裁程序。在仲裁员确定任何一方有权获得的裁决金额（如有）之前，任何一方提出的和解要约金额均不得向仲裁员披露。",
+    "src": "machine"
+  },
+  "(c) Arbitration Rules. Arbitration shall be initiated through the American Arbitration Association (“AAA”), an established alternative dispute resolution provider (“ADR Provider”) that offers arbitration as set forth in this section. If AAA is not available to arbitrate, the parties shall agree to select an alternative ADR Provider. The rules of the ADR Provider shall govern all aspects of the arbitration, including but not limited to the method of initiating and/or demanding arbitration, except to the extent such rules are in conflict with the Terms. The AAA Consumer Arbitration Rules (“Arbitration Rules”) governing the arbitration are available online at (<1>www.adr.org</1>) or by calling the AAA at 1-800-778-7879. The arbitration shall be conducted by a single, neutral arbitrator. Any claims or disputes where the total amount of the award sought is less than Ten Thousand U.S. Dollars (US $10,000.00) may be resolved through binding non-appearance-based arbitration, at the option of the party seeking relief. For claims or disputes where the total amount of the award sought is Ten Thousand U.S. Dollars (US $10,000.00) or more, the right to a hearing will be determined by the Arbitration Rules. Any hearing will be held in a location within 100 miles of your residence, unless you reside outside of the United States, and unless the parties agree otherwise. If you reside outside of the U.S., the arbitrator shall give the parties reasonable notice of the date, time and place of any oral hearings. Any judgment on the award rendered by the arbitrator may be entered in any court of competent jurisdiction. If the arbitrator grants you an award that is greater than the last settlement offer that the Company made to you prior to the initiation of arbitration, the Company will pay you the greater of the award or $2,500.00. Each party shall bear its own costs (including attorney’s fees) and disbursements arising out of the arbitration and shall pay an equal share of the fees and costs of the ADR Provider.": {
+    "t": "(c) 仲裁规则。仲裁应通过美国仲裁协会（以下简称“AAA”）启动。AAA 是一家知名的替代性争议解决服务提供者（以下简称“ADR 提供者”），按本节规定提供仲裁服务。如果 AAA 无法进行仲裁，双方应协商选择另一家 ADR 提供者。ADR 提供者的规则适用于仲裁的所有方面，包括但不限于启动和/或要求仲裁的方式，但该等规则与本条款相冲突的除外。适用于本仲裁的《AAA 消费者仲裁规则》（以下简称“仲裁规则”）可在线查阅（<1>www.adr.org</1>），或致电 AAA 获取，电话：1-800-778-7879。仲裁应由一名中立的独任仲裁员进行。对于所寻求的裁决总金额低于一万美元（US $10,000.00）的任何索赔或争议，寻求救济的一方可选择通过具有约束力的非出庭仲裁解决。对于所寻求的裁决总金额为一万美元（US $10,000.00）或以上的索赔或争议，是否举行听证由仲裁规则确定。任何听证均应在距您住所 100 英里范围内的地点举行，除非您居住在美国境外，或双方另有约定。如果您居住在美国境外，仲裁员应就任何口头听证的日期、时间和地点向双方发出合理通知。对仲裁员作出的裁决所作的任何判决，均可在任何有管辖权的法院登记。如果仲裁员裁定给予您的金额高于公司在仲裁启动前向您提出的最后一次和解要约，公司将向您支付裁决金额与 $2,500.00 两者中的较高者。各方应自行承担因仲裁产生的费用（包括律师费）和支出，并平均分摊 ADR 提供者的费用和成本。",
+    "src": "machine"
   },
   "(d) Additional Rules for Non-Appearance Based Arbitration. If non-appearance based arbitration is elected, the arbitration shall be conducted by telephone, online and/or based solely on written submissions; the specific manner shall be chosen by the party initiating the arbitration. The arbitration shall not involve any personal appearance by the parties or witnesses unless otherwise agreed by the parties.": {
     "t": "(d) 不出庭仲裁的附加规则。如果选择不出庭仲裁，仲裁应通过电话、在线和/或仅基于书面材料进行；具体方式应由提起仲裁的一方选择。除非双方当事人另有约定，否则仲裁不应涉及任何当事人或证人的亲自出庭。",
@@ -116,8 +120,8 @@
     "src": "trp-machine"
   },
   "10.7 Copyright/Trademark Information. Copyright ©2022 xx Foundation all rights reserved. All trademarks, logos and service marks (“Marks”) displayed on the Site are our property or the property of other third parties. You are not permitted to use these Marks without our prior written consent or the consent of such third party which may own the Marks.": {
-    "t": "10.7 版权/商标信息。版权©2022年xx基金会保留所有权利。本网站上显示的所有商标、标识和服务标记（\"标记\"）都是我们的财产或其他第三方的财产。未经我们事先书面同意或可能拥有这些标志的第三方的同意，您不得使用这些标志。",
-    "src": "trp-machine"
+    "t": "10.7 版权/商标信息。版权所有 ©2022 xx Foundation，保留所有权利。本网站上展示的所有商标、标识和服务标记（以下简称“标记”）均为我们或其他第三方的财产。未经我们事先书面同意或可能拥有该等标记的第三方同意，您不得使用这些标记。",
+    "src": "machine"
   },
   "10.8 Contact Information:": {
     "t": "10.8 联系信息。",
@@ -243,6 +247,122 @@
     "t": "9.版权政策。",
     "src": "trp-machine"
   },
+  "<1><2>Build an xx app</2></1>: The xx Foundation has launched a special grant initiative to jumpstart the development and deployment of privacy preserving dApps using the xxDK. The program will award individual grants of up to 1,000,000 xx coins for each successful submission, from an initial pool of 10,000,000 xx coins, and the <3>xx Foundation</3> will also be involved as advisors for every grant project accepted at this stage.": {
+    "t": "<1><2>构建 xx 应用</2></1>：xx Foundation 推出了一项专项资助计划，以推动使用 xxDK 开发和部署保护隐私的 dApp。该计划将从初始规模为 10,000,000 枚 xx coin 的资金池中，为每个成功的申请提供最高 1,000,000 枚 xx coin 的单项资助；<3>xx Foundation</3> 还将以顾问身份参与本阶段获批的每一个资助项目。",
+    "src": "machine"
+  },
+  "<1><2>Grow the xx ecosystem</2></1><3>:</3> the xx network’s treasury was created to fund bounties and rewards for ongoing development of the xx ecosystem through activities proposed by the council, the tech committee, or the community at large. Join the xx Discord and Telegram to learn more about new community initiatives and contribute new ideas for how to grow the xx ecosystem.": {
+    "t": "<1><2>发展 xx 生态系统</2></1><3>：</3>xx network 的国库旨在通过理事会、技术委员会或广大社区提议的活动，为 xx 生态系统的持续发展提供赏金和奖励。欢迎加入 xx 的 Discord 和 Telegram，了解社区的新举措，并为发展 xx 生态系统贡献新想法。",
+    "src": "machine"
+  },
+  "<1><2>Nominate an active node</2></1><3>:</3> xx network users who do not want to become validators can stake their coins and nominate validators in order to vote on governance proposals and nominate nodes in the network. These Nominators earn interest on the tokens they have staked on active nodes every “era” according to an interest rate curve and the specific commission and performance of the node. Nominations of active nodes can be manually chosen via the": {
+    "t": "<1><2>提名活跃节点</2></1><3>：</3>不想成为验证人的 xx network 用户可以质押代币并提名验证人，从而对治理提案进行投票并提名网络中的节点。在每个“纪元”（era）中，这些提名人会根据利率曲线以及节点的具体佣金和表现，就其质押在活跃节点上的代币获得利息。活跃节点的提名可以通过以下方式手动选择：",
+    "src": "machine"
+  },
+  "<1><2>Run an active node</2></1>: xx coin holders can become an xx network node operator and earn xx coins in exchange for helping secure the network. Prospective validators must stake a minimum of 1,000 xx coins and attract nominations and stakes from the community to be elected. Once elected, every validator is equal, meaning their xx coin staking rewards are not proportional to the validator’s stake, but rather determined by a point-based system that measures each validator’s relative blockchain performance (uptime, block production, etc.). Today, it takes over 100k xx in nominations to become a node on the xx network blockchain.": {
+    "t": "<1><2>运行活跃节点</2></1>：xx coin 持有者可以成为 xx network 节点运营者，通过协助保障网络安全来赚取 xx coin。候选验证人必须质押至少 1,000 枚 xx coin，并获得社区的提名和质押才能当选。一旦当选，所有验证人地位平等，即其 xx coin 质押奖励并不与验证人的质押额成正比，而是由一套积分制度决定，该制度衡量每个验证人在区块链上的相对表现（在线时间、出块情况等）。目前，需要获得超过 100k xx 的提名，才能成为 xx network 区块链上的节点。",
+    "src": "machine"
+  },
+  "<1><2>Run an active node</2></1>: xx coin holders can become an xx network node operator and earn xx coins in exchange for helping secure the network. Prospective validators must stake xx coins and attract nominations and stakes from the community to be elected. Once elected, every validator is equal, meaning their xx coin staking rewards are not proportional to the validator’s stake, but rather determined by a point-based system that measures each validator’s relative blockchain performance (uptime, block production, etc.). Today, it takes over 100k xx in nominations to become a node on the xx network blockchain.": {
+    "t": "<1><2>运行活跃节点</2></1>：xx coin 持有者可以成为 xx network 节点运营者，通过协助保障网络安全来赚取 xx coin。候选验证人必须质押 xx coin，并获得社区的提名和质押才能当选。一旦当选，所有验证人地位平等，即其 xx coin 质押奖励并不与验证人的质押额成正比，而是由一套积分制度决定，该制度衡量每个验证人在区块链上的相对表现（在线时间、出块情况等）。目前，需要获得超过 100k xx 的提名，才能成为 xx network 区块链上的节点。",
+    "src": "machine"
+  },
+  "<1>Become a Node Runner</1><2>Develop on xx network</2>": {
+    "t": "<1>成为节点运行者</1><2>在 xx network 上开发</2>",
+    "src": "machine"
+  },
+  "<1>Break current cryptographic standards</1>: Quantum computers could bypass encryption used to secure emails, private messages, and cryptocurrency wallets.": {
+    "t": "<1>破解现行密码标准</1>：量子计算机可能绕过用于保护电子邮件、私信和加密货币钱包的加密措施。",
+    "src": "machine"
+  },
+  "<1>Community & Outreach</1>:<2/> The <3>Privacy Podcast Series</3> continues with high-profile guests, alongside an international presence at conferences including Token2049 Dubai, Scytale Lugano, EthDam, and W3PN Amsterdam. Also, Ant Soccer Game will launch its game and an integration of the xx coin into their game is forthcoming after launch.": {
+    "t": "<1>社区与推广</1>：<2/><3>隐私播客系列</3>将继续邀请知名嘉宾，同时我们将亮相多场国际会议，包括迪拜 Token2049、卢加诺 Scytale、EthDam 和阿姆斯特丹 W3PN。此外，Ant Soccer Game 即将上线其游戏，并将在上线后把 xx coin 集成到游戏中。",
+    "src": "machine"
+  },
+  "<1>Compromise Web2 systems</1>: Quantum computing could enable real-time attacks on e-commerce platforms and financial websites, leading to compromised personal information and financial data.": {
+    "t": "<1>攻破 Web2 系统</1>：量子计算可能使针对电子商务平台和金融网站的实时攻击成为可能，导致个人信息和财务数据泄露。",
+    "src": "machine"
+  },
+  "<1>Core infrastructure</1>:<2/> Xx Foundation continues to work on infrastructure efficiency for core infra servers while it also works towards our ultimate goal of full decentralization of xx network.": {
+    "t": "<1>核心基础设施</1>：<2/>xx Foundation 持续提升核心基础设施服务器的效率，同时朝着 xx network 完全去中心化的最终目标迈进。",
+    "src": "machine"
+  },
+  "<1>Doxxier & OpenVoice</1>:<2/> Doxxier, a secure large file transfer solution integrated into the XX mixnet, which will power a future whistleblower dapp.": {
+    "t": "<1>Doxxier 与 OpenVoice</1>：<2/>Doxxier 是集成于 XX 混合网络中的安全大文件传输解决方案，将为未来的举报人 dApp 提供支持。",
+    "src": "machine"
+  },
+  "<1>Ecosystem Partnerships</1>:<2/> Integration with <3>Quip.Network</3>, a cross-chain quantum vault and atomic swap protocol, and <4>Superset.Finance</4>, focused on deep liquidity across chains and quick crypto access.": {
+    "t": "<1>生态系统合作</1>：<2/>与跨链量子金库及原子交换协议 <3>Quip.Network</3>，以及专注于跨链深度流动性和快速获取加密资产的 <4>Superset.Finance</4> 进行集成。",
+    "src": "machine"
+  },
+  "<1>Explore Our Node Network</1><2>Become a Node Runner</2>": {
+    "t": "<1>探索我们的节点网络</1><2>成为节点运行者</2>",
+    "src": "machine"
+  },
+  "<1>Get Nominated</1><2/>Get <3>nominated</3>, which helps maintain the status of an Active Node. Find nominators through the various xx community channels such as our <4>Telegram</4> and <5>Discord</5> channels and the <6>xx network Forum</6>.": {
+    "t": "<1>获得提名</1><2/>获得<3>提名</3>有助于保持活跃节点的状态。您可以通过各种 xx 社区渠道寻找提名人，例如我们的 <4>Telegram</4> 和 <5>Discord</5> 频道以及 <6>xx network 论坛</6>。",
+    "src": "machine"
+  },
+  "<1>Harvest Now Decrypt Later</1>: All of your encrypted data like emails and messages from your favorite messenger that you have sent in your digital lifetime are being stored in data centers, so when the time has arrived adversaries could decrypt ALL of your messages <2><3>retroactively</3></2>. Read more about this chilling revelation <4>here</4>.": {
+    "t": "<1>先收集，后解密</1>：您在数字生活中发送过的所有加密数据，例如电子邮件和常用通讯应用中的消息，都正被存储在数据中心里；一旦时机成熟，攻击者就能<2><3>追溯性地</3></2>解密您的全部消息。关于这一令人不寒而栗的事实，请<4>点击此处</4>了解更多。",
+    "src": "machine"
+  },
+  "<1>Haven Messenger & Browser Extension</1>:<2/> Haven is being architected with a modular messaging SDK, full React integration, and a modernized web app experience. Developers will gain access to a documented, flexible toolkit (xxdk) and a UI layer (xxdk-react) powered by hooks, Wasm, and custom state management. This overhaul positions Haven for long-term multi-platform support and privacy-first messaging. Haven’s PWA will also see a new ID system which uses a browser extension app for a more secure and convenient user experience.": {
+    "t": "<1>Haven 通讯应用与浏览器扩展</1>：<2/>Haven 正在围绕模块化消息 SDK、完整的 React 集成和现代化的 Web 应用体验进行架构设计。开发者将能够使用一套文档完善、灵活的工具包（xxdk），以及一个由 hooks、Wasm 和自定义状态管理驱动的 UI 层（xxdk-react）。这次全面改造为 Haven 的长期多平台支持和隐私优先的消息通信奠定了基础。Haven 的 PWA 还将推出新的身份系统，借助浏览器扩展应用带来更安全、更便捷的用户体验。",
+    "src": "machine"
+  },
+  "<1>Privacy Policy</1> | <2>Terms of Use</2>": {
+    "t": "<1>隐私政策</1> | <2>使用条款</2>",
+    "src": "machine"
+  },
+  "<1>Private communications:</1> Usage of the xx network’s private communication layer is designed to be accessible to anyone with a suitable mobile phone. The system is currently designed to be free to use for xx user accounts up to a predetermined volume per day.": {
+    "t": "<1>私密通信：</1>xx network 的私密通信层旨在让任何拥有合适手机的人都能使用。按照目前的设计，xx 用户账户在每日预定用量以内可免费使用该系统。",
+    "src": "machine"
+  },
+  "<1>Private communications:</1> Usage of the xx network’s private communication layer is designed to be accessible to anyone with a suitable mobile phone. The system is currently designed to be free to use for xx user accounts who stake or burn a small number of xx coins in order to acquire free postage.": {
+    "t": "<1>私密通信：</1>xx network 的私密通信层旨在让任何拥有合适手机的人都能使用。按照目前的设计，xx 用户账户只需质押或销毁少量 xx coin 以获取免费邮资，即可免费使用该系统。",
+    "src": "machine"
+  },
+  "<1>Quantum XX Wallet</1>:<2/> Incorporating WOTS+ cryptography for next-generation, quantum-resistant transactions.": {
+    "t": "<1>量子 XX Wallet</1>：<2/>采用 WOTS+ 密码学，实现新一代抗量子交易。",
+    "src": "machine"
+  },
+  "<1>Secure payments: </1>Every xx coin on the network is held in an account or wallet that is seeded with the strongest type of quantum-secure cryptography known. This ensures that, unlike traditional banking or other cryptocurrencies, not only are your individual coins protected from the rapid development of quantum computers, but just as importantly the infrastructure securing your coins is protected from systemic risk.": {
+    "t": "<1>安全支付：</1>网络上的每一枚 xx coin 都存放在以已知最强的量子安全密码学生成种子的账户或钱包中。这确保了与传统银行或其他加密货币不同，不仅您的每一枚代币都能抵御量子计算机快速发展带来的威胁，而且同样重要的是，保障您代币安全的基础设施也能免受系统性风险的影响。",
+    "src": "machine"
+  },
+  "<1>Secure payments:</1> Every xx coin on the network is held in an account or wallet that is seeded with the strongest type of quantum-secure cryptography known. This ensures that, unlike traditional banking or other cryptocurrencies, not only are your individual coins protected from the rapid development of quantum computers, but just as importantly the infrastructure securing your coins is protected from systemic risk.": {
+    "t": "<1>安全支付：</1>网络上的每一枚 xx coin 都存放在以已知最强的量子安全密码学生成种子的账户或钱包中。这确保了与传统银行或其他加密货币不同，不仅您的每一枚代币都能抵御量子计算机快速发展带来的威胁，而且同样重要的是，保障您代币安全的基础设施也能免受系统性风险的影响。",
+    "src": "machine"
+  },
+  "<1>Stake</1><2/>Staking requires a native <3>xx network wallet</3> for the stash and controller accounts to <4>stake the node</4> with the minimum stake (15,000 xx) through the <5>xx network wallet</5>.": {
+    "t": "<1>质押</1><2/>质押需要一个原生 <3>xx network 钱包</3>，用于设置 stash 账户和 controller 账户，以便通过 <5>xx network 钱包</5>以最低质押额（15,000 xx）<4>为节点质押</4>。",
+    "src": "machine"
+  },
+  "<1>Undermine blockchain security</1>: Blockchains rely on cryptography for security. Quantum computers could break this encryption, exposing entire networks to theft and manipulation.": {
+    "t": "<1>削弱区块链安全</1>：区块链依靠密码学保障安全。量子计算机可能破解这种加密，使整个网络面临盗窃和操纵的风险。",
+    "src": "machine"
+  },
+  "<1>xx Messenger</1> is a decentralized encrypted instant messaging service for mobile devices that was developed by PrivaTegrity Corporation. PrivaTegrity Corporation ceased development of the xx Messenger in 2023.": {
+    "t": "<1>xx Messenger</1> 是由 PrivaTegrity Corporation 开发的一款面向移动设备的去中心化加密即时通讯服务。PrivaTegrity Corporation 已于 2023 年停止开发 xx Messenger。",
+    "src": "machine"
+  },
+  "<1>xx network’s economic model</1> is designed to accelerate the inherent utility of a scalable, quantum-secure coin and leverage the growth and versatility of the platform’s native private messaging functionalities. In that respect, we believe the xx coin is essential to the future of online privacy.": {
+    "t": "<1>xx network 的经济模型</1>旨在增强一种可扩展、量子安全的代币的内在效用，并充分利用平台原生私密消息功能的发展与多样性。就此而言，我们相信 xx coin 对网络隐私的未来至关重要。",
+    "src": "machine"
+  },
+  "<1>xxDK Upgrades</1>:<2/> Expanded support for React, React Native, Rust, and C to streamline development across platforms.": {
+    "t": "<1>xxDK 升级</1>：<2/>扩展对 React、React Native、Rust 和 C 的支持，简化跨平台开发。",
+    "src": "machine"
+  },
+  "<1>“It is imperative for all organizations, especially critical infrastructure, to begin preparing now for migration to post-quantum cryptography.”</1> <2><3>–</3></2> <4>Jen Easterly, Director of the US Cybersecurity & Infrastructure Security Agency (CISA)</4>": {
+    "t": "<1>“所有组织，尤其是关键基础设施，都必须立即着手准备向后量子密码迁移。”</1> <2><3>——</3></2> <4>Jen Easterly，美国网络安全和基础设施安全局（CISA）局长</4>",
+    "src": "machine"
+  },
+  "A commitment to deeper liquidity and better price execution where the majority of trading already occurs": {
+    "t": "致力于在大部分交易已集中发生的场所提供更深的流动性和更优的价格执行",
+    "src": "machine"
+  },
   "A guide on the basics of using the xxDK.": {
     "t": "关于使用xxDK的基础知识的指南。",
     "src": "trp-machine"
@@ -263,9 +383,13 @@
     "t": "一个没有私人通信的世界就是一个没有自由的世界。当各国政府开始打击私人通信工具时，我们必须记住，这种审查不仅会影响那些直接的目标--还会影响更广泛的创造、创新和自由生态系统。",
     "src": "trp-machine"
   },
+  "About XX": {
+    "t": "关于 XX",
+    "src": "machine"
+  },
   "About xx Messenger": {
-    "t": "关于 xx 信使",
-    "src": "trp-machine"
+    "t": "关于 xx Messenger",
+    "src": "machine"
   },
   "Address:": {
     "t": "地址。",
@@ -279,6 +403,10 @@
     "t": "在完成预计算后，每个团队向用户宣传他们的可用性，以便每个用户可以与一个团队连接。 这些混合团队然后实时处理用户数据。每个用户的数据都包括在一个 \"匿名集 \"中，该 \"匿名集 \"由1000个来自其他用户的数据组成，其中包括消息、支付指令和/或智能合约信息。",
     "src": "trp-machine"
   },
+  "All xx network technology is proudly built by xx labs, our team of cryptography, digital currency, and telecommunication experts spread across the globe. The xx labs team built these platforms, including the xx blockchain and the cMixx mixnet, to be completely decentralized. Today, users from around the globe now oversee the xx network, helping to manage its governance and structure.": {
+    "t": "所有 xx network 技术均由 xx labs 倾力打造，这是一支由分布在全球各地的密码学、数字货币和电信专家组成的团队。xx labs 团队将包括 xx blockchain 和 cMixx 混合网络在内的这些平台构建为完全去中心化的系统。如今，来自全球各地的用户共同监督 xx network，参与管理其治理和架构。",
+    "src": "machine"
+  },
   "An introduction to how the cMixx codebase is organized": {
     "t": "cMixx 代码库组织方式介绍",
     "src": "trp-machine"
@@ -286,6 +414,10 @@
   "An unmanipulable and unpredictable node selection process for temporal xx node teams: We randomly select nodes for mixing, endorser, and block producer teams, making it almost impossible for malicious nodes to seize control of these teams.": {
     "t": "一个不可操纵和不可预测的节点选择过程，用于临时性的XX节点团队。我们为混合、代言人和区块生产者团队随机选择节点，使得恶意节点几乎不可能夺取这些团队的控制权。",
     "src": "trp-machine"
+  },
+  "And don’t forget to check out the xx Foundation’s <1>privacy dApp grants</1> to learn just a little more about how you can help build out the xx network platform!": {
+    "t": "别忘了查看 xx Foundation 的<1>隐私 dApp 资助</1>，进一步了解您可以如何帮助建设 xx network 平台！",
+    "src": "machine"
   },
   "Android Source Code": {
     "t": "Android源代码",
@@ -295,6 +427,10 @@
     "t": "看过警匪片或谍战剧的人都知道这样的情节：追踪嫌疑人不是通过他们的信息内容，而是通过他们的电话活动和联系人。他们与谁通话或通信、何时通话、通话频率如何，这些都是元数据。很多人没有意识到的是，这类数据往往比通信内容本身更容易获取和分析。",
     "src": "trp-machine"
   },
+  "April 2025 — The XX Network is proud to announce the release of its <1>2025 Roadmap</1>, highlighting a series of key advancements aimed at accelerating the development of quantum-secure, privacy-respecting technologies for the decentralized web.": {
+    "t": "2025年四月——XX Network 自豪地宣布发布其 <1>2025 年路线图</1>，重点介绍一系列关键进展，旨在加快面向去中心化网络的量子安全、尊重隐私的技术的发展。",
+    "src": "machine"
+  },
   "As a result of the precomputation phase, the real-time phase of the system is very fast. There is very little latency, two to three seconds at most, in cMixx’s ultimate processing of messages, transactions and data.": {
     "t": "由于有了预计算阶段，系统的实时阶段非常快。 cMixx 最终处理信息、事务和数据的延迟时间非常短，最多只有两到三秒钟。",
     "src": "trp-machine"
@@ -302,6 +438,18 @@
   "As privacy becomes an increasing concern in today’s digital age, metadata shredding offers a promising solution to one of the more subtle but serious risks associated with online communication.": {
     "t": "在当今的数字时代，隐私问题日益受到关注，元数据粉碎为解决与网络通信相关的一个更微妙但更严重的风险提供了一个很有前景的解决方案。",
     "src": "trp-machine"
+  },
+  "As the ecosystem has matured, it’s become clear that maintaining too many overlapping markets can work against token health by fragmenting liquidity across venues. When liquidity is spread too thin, order books become shallower, spreads widen, and market-making requirements increase, resulting in higher costs without meaningful benefits to the community.": {
+    "t": "随着生态系统日趋成熟，事实已经表明，维持过多相互重叠的市场会使流动性分散到各个交易场所，从而损害代币的健康。当流动性过于分散时，订单簿深度变浅、买卖价差扩大、做市要求提高，导致成本上升，却不能为社区带来实际益处。",
+    "src": "machine"
+  },
+  "As we continue to expand our ecosystem and empower developers, users, and partners, the roadmap outlines new features, critical infrastructure upgrades, and global community initiatives.": {
+    "t": "随着我们不断扩展生态系统，并为开发者、用户和合作伙伴赋能，该路线图概述了新功能、关键基础设施升级以及全球社区计划。",
+    "src": "machine"
+  },
+  "As with <1>xx cMix</1>, nodes are randomly selected to participate in these temporal consensus teams. After consensus, teams are disbanded, and new consensus teams are selected randomly for later blocks.": {
+    "t": "与 <1>xx cMix</1> 一样，参与这些临时共识团队的节点也是随机选出的。达成共识后，团队即解散，并为后续区块随机选出新的共识团队。",
+    "src": "machine"
   },
   "Attention: Legal Department": {
     "t": "请注意。法律部",
@@ -314,6 +462,14 @@
   "Authenticated Connection Server": {
     "t": "认证的连接服务器",
     "src": "trp-machine"
+  },
+  "BLOCKCHAIN Substrate Fork": {
+    "t": "区块链 Substrate 分叉",
+    "src": "machine"
+  },
+  "BLOCKCHAIN xx chain": {
+    "t": "区块链 xx chain",
+    "src": "machine"
   },
   "Be a part of building the xx network:": {
     "t": "成为建设xx network的一部分。",
@@ -343,6 +499,10 @@
     "t": "区块链开发",
     "src": "trp-machine"
   },
+  "Blockchain | xx network Quantum-Resistant-Decentralized-Blockchain": {
+    "t": "区块链 | xx network 抗量子去中心化区块链",
+    "src": "machine"
+  },
   "Blog": {
     "t": "博客",
     "src": "trp-machine"
@@ -362,6 +522,10 @@
   "Building on the pioneering work of others in the blockchain space, the xx network has developed a new consensus protocol, called xxBFT consensus, that achieves linear scalability. xxBFT consensus has quantum resistance, high transaction throughput, and the ability to scale to thousands of nodes.": {
     "t": "在区块链领域其他开创性工作的基础上，xx network 开发了一种名为 xxBFT 共识的新共识协议，实现了线性可扩展性。",
     "src": "trp-machine"
+  },
+  "By combining WOTS+ cryptography, cMixx, and cross-chain privacy solutions, the xx network ensures that not just its own native assets but potentially even <1>other blockchain ecosystems can plug into its quantum-safe security</1>. Whether you're a business, an individual user, or a blockchain project, the xx network offers tools that are future-proofing for the quantum era.": {
+    "t": "通过结合 WOTS+ 密码学、cMixx 和跨链隐私解决方案，xx network 不仅能保障其自身的原生资产，甚至有望让<1>其他区块链生态系统接入其量子安全防护</1>。无论您是企业、个人用户还是区块链项目，xx network 都能提供面向量子时代、经得起未来考验的工具。",
+    "src": "machine"
   },
   "Changes": {
     "t": "变化",
@@ -386,6 +550,18 @@
   "Communication is the foundation of the Internet. Social media, news, shopping, and educational platforms are all underpinned by the ability to communicate across the world, at any time, with anyone. We form relationships, we learn, we grow, and we share our lives and our secrets online – and up until now, we’ve done it by selling our identities to the most powerful companies in the world.": {
     "t": "沟通是互联网的基础。社交媒体、新闻、购物和教育平台都是由在世界各地、任何时候、与任何人沟通的能力所支撑的。我们形成关系，我们学习，我们成长，我们在网上分享我们的生活和我们的秘密--到现在为止，我们是通过向世界上最强大的公司出售我们的身份来实现的。",
     "src": "trp-machine"
+  },
+  "Communication is the foundation of the Internet. Social media, news, shopping, and educational platforms are all underpinned by the ability to communicate across the world, at any time, with anyone. We form…": {
+    "t": "通信是互联网的基础。社交媒体、新闻、购物和教育平台，都建立在随时随地与任何人跨越全球进行通信的能力之上。我们……",
+    "src": "machine"
+  },
+  "Communication is the foundation of the Internet. Social media, news, shopping, and educational platforms are all underpinned by the ability to communicate across the world. We form relationships, we learn, we grow – and up until now, we’ve done it by selling our identities to the most powerful companies in the world.": {
+    "t": "通信是互联网的基础。社交媒体、新闻、购物和教育平台，都建立在跨越全球进行通信的能力之上。我们借此建立关系、学习、成长——而直到今天，我们一直是以向世界上最强大的公司出卖自己的身份为代价做到这一切的。",
+    "src": "machine"
+  },
+  "Communication is the foundation of the Internet. Social media, news, shopping, and educational platforms are all underpinned by the ability to communicate…": {
+    "t": "通信是互联网的基础。社交媒体、新闻、购物和教育平台，都建立在通信能力之上……",
+    "src": "machine"
   },
   "Community": {
     "t": "社区",
@@ -415,6 +591,10 @@
     "t": "在Telegram上与社区中的其他人联系",
     "src": "trp-machine"
   },
+  "Connect with the xx community across the web on <1>YouTube</1>, <2>Twitter</2>, <3>Telegram</3>, and <4>Discord</4>. To learn more about xx network, read our whitepapers!": {
+    "t": "欢迎在 <1>YouTube</1>、<2>Twitter</2>、<3>Telegram</3> 和 <4>Discord</4> 上与 xx 社区交流。如需进一步了解 xx network，请阅读我们的白皮书！",
+    "src": "machine"
+  },
   "Connect with xx": {
     "t": "与 xx 联系",
     "src": "trp-machine"
@@ -431,6 +611,10 @@
     "t": "共识",
     "src": "trp-machine"
   },
+  "Consistently low organic activity on Biconomy relative to our primary venues": {
+    "t": "与我们的主要交易场所相比，Biconomy 上的自然交易活动一直处于低位",
+    "src": "machine"
+  },
   "Constant Number of Endorsers": {
     "t": "赞成者人数不变",
     "src": "trp-machine"
@@ -442,6 +626,10 @@
   "Contact Us": {
     "t": "联系我们",
     "src": "trp-machine"
+  },
+  "Contact Us | xx network | Business, Technical Support & Partnerships": {
+    "t": "联系我们 | xx network | 商务、技术支持与合作",
+    "src": "machine"
   },
   "Contact Us!": {
     "t": "联系我们！",
@@ -487,10 +675,6 @@
     "t": "开发者社区",
     "src": "trp-machine"
   },
-  "Discord": {
-    "t": "纪元",
-    "src": "trp-machine"
-  },
   "Discord: The best place for all things technical": {
     "t": "Discord。处理所有技术问题的最佳场所",
     "src": "trp-machine"
@@ -515,13 +699,33 @@
     "t": "经济学",
     "src": "trp-machine"
   },
+  "Effective December 2026. This policy covers xx.network and xxfoundation.org, which the xx Foundation operates.": {
+    "t": "自2026年十二月起生效。本政策适用于 xx Foundation 运营的 xx.network 和 xxfoundation.org。",
+    "src": "machine"
+  },
+  "Effective December 2026. This policy covers xx.network and xxfoundation.org, which the xx Foundation operates. What these sites collect Nothing about you…": {
+    "t": "自2026年十二月起生效。本政策适用于 xx Foundation 运营的 xx.network 和 xxfoundation.org。这些网站收集哪些信息 不收集任何关于您的信息……",
+    "src": "machine"
+  },
   "Efficiency shouldn’t come at the cost of security. Using quantum cryptography and scalable consensus to provide an efficient decentralized network for developers.": {
     "t": "效率不应该以安全为代价。使用量子密码学和可扩展的共识，为开发者提供一个高效的去中心化网络。",
     "src": "trp-machine"
   },
+  "Efficiency shouldn’t come at the cost of security. Using quantum cryptography and scalable consensus to provide an efficient decentralized network for…": {
+    "t": "效率不应以牺牲安全为代价。借助量子密码学和可扩展的共识机制，提供高效的去中心化网络……",
+    "src": "machine"
+  },
   "Email": {
     "t": "电子邮件",
     "src": "trp-machine"
+  },
+  "Email: <1>support@xx.network</1>": {
+    "t": "电子邮件：<1>support@xx.network</1>",
+    "src": "machine"
+  },
+  "Embedded videos": {
+    "t": "嵌入式视频",
+    "src": "machine"
   },
   "End-to-end tests of the entire mixing platform": {
     "t": "对整个混合平台进行端对端测试",
@@ -538,6 +742,10 @@
   "Existing social media and payment platforms have built their businesses on the monetization of your data, leading to negative outcomes like election manipulation and the selling and leaking of personal data that we regularly see in news headlines. The xx network transforms this narrative by taking away the incentive and ability for centralized organizations to abuse your data.": {
     "t": "现有的社交媒体和支付平台将其业务建立在你的数据的货币化上，导致了我们经常在新闻头条上看到的选举操纵和个人数据的出售和泄露等负面结果。xx network通过消除中心化组织滥用你的数据的动机和能力，改变了这种说法。",
     "src": "trp-machine"
+  },
+  "Explore our <1>documentation</1> or contact us via the social media and email links below.": {
+    "t": "浏览我们的<1>文档</1>，或通过下方的社交媒体和电子邮件链接与我们联系。",
+    "src": "machine"
   },
   "Explore the Blockchain": {
     "t": "探索区块链",
@@ -571,6 +779,18 @@
     "t": "在Twitter上关注@xx_network，了解最新信息",
     "src": "trp-machine"
   },
+  "For all inquiries, please email <1>support@xx.network</1>.": {
+    "t": "如有任何咨询，请发送电子邮件至 <1>support@xx.network</1>。",
+    "src": "machine"
+  },
+  "For that reason, the xx Foundation will be consolidating exchange support and ending liquidity support and trading on Biconomy. This decision reflects:": {
+    "t": "因此，xx Foundation 将整合对交易所的支持，并终止在 Biconomy 上的流动性支持和交易。这一决定基于以下考虑：",
+    "src": "machine"
+  },
+  "For truly robust privacy protection, a more advanced solution is needed: <1>metadata shredding</1>. This approach involves making metadata completely unrecognizable by mixing it into large sets of anonymized data, often referred to as \"anonymity sets.\" By doing this, neither service providers nor third parties can track communication patterns or link senders to receivers.": {
+    "t": "要实现真正可靠的隐私保护，需要一种更先进的解决方案：<1>元数据粉碎</1>。这种方法将元数据混入大量匿名化数据集合（通常称为“匿名集”）中，使其完全无法辨认。如此一来，无论是服务提供商还是第三方，都无法追踪通信模式，也无法将发送者与接收者关联起来。",
+    "src": "machine"
+  },
   "Forum": {
     "t": "论坛",
     "src": "trp-machine"
@@ -578,6 +798,10 @@
   "Frequently asked questions about the xx network.": {
     "t": "关于xx network的常问问题。",
     "src": "trp-machine"
+  },
+  "Frequently asked questions about the xx network. The best place for all things technical Connect with others in the community xx FAQ What is xx? xx…": {
+    "t": "关于 xx network 的常见问题。技术问题的最佳交流场所 与社区中的其他人交流 xx 常见问题 什么是 xx？xx……",
+    "src": "machine"
   },
   "Furthermore, the use of private communication is crucial in contexts far beyond gaming or casual conversation. It is an essential tool for journalists, human rights activists, whistleblowers, and political dissidents who rely on encrypted communication to expose corruption, advocate for justice, and uphold democratic values. Silencing these voices under the guise of \"national security\" creates an environment where only the state-controlled narrative can thrive.": {
     "t": "此外，私人通信的使用在游戏或闲聊之外的场合也至关重要。它是记者、人权活动家、举报人和持不同政见者的重要工具，他们依靠加密通信来揭露腐败、倡导正义和维护民主价值观。以 \"国家安全 \"为幌子压制这些声音，会造成只有国家控制的叙事才能蓬勃发展的环境。",
@@ -599,9 +823,13 @@
     "t": "赠款",
     "src": "trp-machine"
   },
+  "Grants & Bounties": {
+    "t": "资助与赏金",
+    "src": "machine"
+  },
   "Haven: Communication for Freedom and Human Potential": {
-    "t": "避风港为自由和人类潜能而交流",
-    "src": "trp-machine"
+    "t": "Haven：为自由与人类潜能而生的通信",
+    "src": "machine"
   },
   "Here's how you can get in touch.": {
     "t": "您可以通过以下方式与我们取得联系。",
@@ -618,6 +846,14 @@
   "How are nodes rewarded for running the network?": {
     "t": "运行网络的节点是如何得到奖励的？",
     "src": "trp-machine"
+  },
+  "How cMixx Protects Users and Their Data": {
+    "t": "cMixx 如何保护用户及其数据",
+    "src": "machine"
+  },
+  "How cMixx Works": {
+    "t": "cMixx 的工作原理",
+    "src": "machine"
   },
   "How can I find more information and get involved?": {
     "t": "我怎样才能找到更多信息并参与其中？",
@@ -636,8 +872,12 @@
     "src": "trp-machine"
   },
   "How the xx Network Is Positioned as a Quantum-Resistant Solution": {
-    "t": "xx 网络如何定位为抗量子解决方案",
-    "src": "trp-machine"
+    "t": "xx Network 如何定位为抗量子解决方案",
+    "src": "machine"
+  },
+  "How was cMixx invented?": {
+    "t": "cMixx 是如何发明的？",
+    "src": "machine"
   },
   "However, if nodes do not perform well, they will be penalized and lose some, or all, of the block rewards that they would normally earn.": {
     "t": "然而，如果节点表现不佳，它们将受到惩罚，失去它们通常会获得的部分或全部区块奖励。",
@@ -655,9 +895,33 @@
     "t": "IP 地址本身是元数据漏洞的另一个来源。它们不仅能揭示谁在通信，还能提供用户物理位置的线索。这不仅会让信息服务提供商担心，也会让可能访问这些数据的任何第三方担心。",
     "src": "trp-machine"
   },
+  "If this policy changes, we will update this page and its date. Questions go to <1>support@xx.network</1>.": {
+    "t": "如本政策有所变更，我们将更新本页面及其日期。如有疑问，请联系 <1>support@xx.network</1>。",
+    "src": "machine"
+  },
+  "If you believe in the power of private communication and the essential role it plays in freedom and human potential, join us on <1>https://haven.xx.network</1>. Together, we can protect our voices and ensure that communication remains secure and private for all.": {
+    "t": "如果您相信私密通信的力量，并认同它对自由与人类潜能所发挥的关键作用，欢迎通过 <1>https://haven.xx.network</1> 加入我们。让我们携手守护自己的声音，确保所有人的通信始终安全、私密。",
+    "src": "machine"
+  },
+  "If you email us at <1>support@xx.network</1>, we use your address and message only to reply to you.": {
+    "t": "如果您发送电子邮件至 <1>support@xx.network</1>，我们仅会将您的邮箱地址和邮件内容用于回复您。",
+    "src": "machine"
+  },
+  "Improved capital efficiency, allowing treasury resources to be deployed more effectively": {
+    "t": "提高资本效率，使国库资源得到更有效的配置",
+    "src": "machine"
+  },
   "In 2016, Chaum and a team of researchers published a design for an “accelerated” mix net called “cmix”. “Precomputation” was proposed as the solution to the slowness of typical mix nets.": {
     "t": "2016 年，Chaum 和一个研究团队发表了一项名为 \"cmix \"的 \"加速 \"混合网设计。 他们提出用 \"预计算 \"来解决典型混合网速度慢的问题。",
     "src": "trp-machine"
+  },
+  "In August 2017, under Chaum’s leadership, a development group began creating a decentralized, secure and scalable implementation called cMixx. The team included pioneers who developed early practical, anonymous, and verifiable cryptographic systems. Its members were among the first to propose and deploy digital currencies, mix networks, un-permissioned cryptography, verifiable voting systems, and many other advances in cryptography.": {
+    "t": "2017年八月，在 Chaum 的领导下，一个开发团队开始打造一种去中心化、安全且可扩展的实现，命名为 cMixx。团队成员中不乏开拓者，他们开发了早期实用、匿名且可验证的密码系统。其成员率先提出并部署了数字货币、混合网络、无需许可的密码学、可验证投票系统以及密码学领域的许多其他成果。",
+    "src": "machine"
+  },
+  "In discussions around quantum security, experts emphasize the critical role of <1><2>WOTS+</2></1> (Winternitz One-Time Signature) cryptography, which is integrated into the xx network’s <3><4>Sleeve</4></3> wallet generation system. This ensures that users have a clear path to upgrade to quantum-resistant wallets. Unlike other blockchain projects that might implement quantum-safe algorithms reactively, xx network’s Sleeve system allows seamless upgrades, enabling users to transition to quantum-safe wallets without the need for manual asset migration.": {
+    "t": "在有关量子安全的讨论中，专家们强调 <1><2>WOTS+</2></1>（Winternitz 一次性签名）密码学的关键作用，该技术已集成到 xx network 的 <3><4>Sleeve</4></3> 钱包生成系统中。这确保用户拥有升级到抗量子钱包的清晰路径。其他区块链项目可能只是被动地部署量子安全算法，而 xx network 的 Sleeve 系统支持无缝升级，使用户无需手动迁移资产即可过渡到量子安全钱包。",
+    "src": "machine"
   },
   "In essence, blockchain gives power to the users, removing the incentive and ability of self-interested organizations to take advantage of user data. Blockchain underpins the incentivized governance mechanisms that power decentralization and puts users and other stakeholders in control of the development and operation of the platform.": {
     "t": "从本质上讲，区块链把权力交给了用户，消除了自利组织利用用户数据的动机和能力。区块链支撑了激励性的治理机制，为去中心化提供了动力，并使用户和其他利益相关者控制了平台的发展和运作。",
@@ -696,16 +960,16 @@
     "src": "trp-machine"
   },
   "Incentivization of the xx Network": {
-    "t": "xx 网络的激励机制",
-    "src": "trp-machine"
+    "t": "xx Network 的激励机制",
+    "src": "machine"
   },
   "Integration": {
     "t": "融合",
     "src": "trp-machine"
   },
   "Introducing The xx Coin.": {
-    "t": "介绍 xx 硬币。",
-    "src": "trp-machine"
+    "t": "xx Coin 简介",
+    "src": "machine"
   },
   "Introducing a revolutionary metadata shredding technology that obscures information that is typically revealed when messages are sent, payments are made, or data is transferred. cMixx uses unprecedented “precomputation” to prepare teams of nodes before a mix is actually needed. Then user data is aggregated into batches or “anonymity sets”, which are mixed and processed all at once in real time. As a result cMixx denies third parties the ability to analyze activity patterns, preventing them from connecting senders to recipients.": {
     "t": "推出革命性的元数据粉碎技术，可掩盖通常在发送信息、付款或传输数据时泄露的信息。cMixx 采用前所未有的 \"预计算 \"技术，在实际需要混合之前就为节点团队做好准备。然后，将用户数据汇总到批次或 \"匿名集 \"中，一次性实时混合和处理。因此，cMixx 使第三方无法分析活动模式，无法将发送方与接收方联系起来。",
@@ -715,9 +979,17 @@
     "t": "是否有赏金计划？",
     "src": "trp-machine"
   },
+  "Join The Conversation": {
+    "t": "加入讨论",
+    "src": "machine"
+  },
   "Join Us": {
     "t": "加入我们",
     "src": "trp-machine"
+  },
+  "Join our communities on <1>Discord</1>, <2>Telegram</2>, the <3>Technical Forum</3>, and <4>more</4>.": {
+    "t": "欢迎加入我们在 <1>Discord</1>、<2>Telegram</2>、<3>技术论坛</3>及<4>其他平台</4>上的社区。",
+    "src": "machine"
   },
   "Join the fully decentralized xx network with 350+ independently operated nodes across 50+ countries.": {
     "t": "加入完全去中心化的 xx network，在 50 多个国家拥有 350 多个独立运营的节点。",
@@ -739,6 +1011,14 @@
     "t": "加入MainNet",
     "src": "trp-machine"
   },
+  "Joining the xx network MainNet requires two computers that meet the minimum required hardware specifications a <1>cMixx node computer</1> and a <2>cMixx gateway computer</2>.": {
+    "t": "加入 xx network MainNet 需要两台满足最低硬件规格要求的计算机：一台 <1>cMixx 节点计算机</1>和一台 <2>cMixx 网关计算机</2>。",
+    "src": "machine"
+  },
+  "Key Focus Areas Include:": {
+    "t": "重点领域包括：",
+    "src": "machine"
+  },
   "Learn About cMixx": {
     "t": "了解 cMixx",
     "src": "trp-machine"
@@ -750,6 +1030,10 @@
   "Learn how we protect and strengthen digital rights in communications of all kinds": {
     "t": "了解我们如何在各种通信中保护和加强数字权利",
     "src": "trp-machine"
+  },
+  "Learn more": {
+    "t": "了解更多",
+    "src": "machine"
   },
   "Learn more about our open API which allows you to integrate your wallet, exchange, or app with the xx network blockchain.": {
     "t": "了解更多关于我们的开放API，它允许你将你的钱包、交易所或应用程序与xx network区块链集成。",
@@ -767,6 +1051,18 @@
     "t": "用于iOS的库，建立在Go实现之上",
     "src": "trp-machine"
   },
+  "Like any website, the servers that deliver these pages receive your IP address and basic details of each request. The sites are hosted on the Flux network and delivered through Cloudflare, which process this information to serve the pages and to protect them from abuse. We do not use it to identify you.": {
+    "t": "与任何网站一样，提供这些页面的服务器会接收您的 IP 地址以及每次请求的基本信息。这些网站托管在 Flux 网络上，并通过 Cloudflare 分发；二者会处理这些信息，以提供页面并防止滥用。我们不会利用这些信息识别您的身份。",
+    "src": "machine"
+  },
+  "Links to other sites": {
+    "t": "指向其他网站的链接",
+    "src": "machine"
+  },
+  "Links to other websites, such as the forum, exchanges or code repositories, take you to sites with their own privacy practices.": {
+    "t": "指向其他网站（例如论坛、交易所或代码库）的链接会将您带往拥有各自隐私惯例的网站。",
+    "src": "machine"
+  },
   "Llibrary for Android, built on go implementation": {
     "t": "用于Android的Llibrary，建立在Go实现之上",
     "src": "trp-machine"
@@ -774,6 +1070,10 @@
   "Local testnet": {
     "t": "本地测试网",
     "src": "trp-machine"
+  },
+  "Main": {
+    "t": "主导航",
+    "src": "machine"
   },
   "Many believe energy usage of PoW systems such as bitcoin is too extreme, but PoS systems can easily exclude smaller coin-holders from running nodes or earning incentives.": {
     "t": "许多人认为，比特币等 PoW 系统的能源消耗过于极端，但 PoS 系统很容易将较小的持币者排除在外，使其无法运行节点或获得奖励。",
@@ -823,6 +1123,10 @@
     "t": "新的量子安全签名。xx network使用的新的紧凑、量子安全的背书人组签名，使得恶意节点不可能通过破坏xx network基于哈希的量子安全密码来控制这些签名。",
     "src": "trp-machine"
   },
+  "News and announcements from the xx network.": {
+    "t": "来自 xx network 的新闻与公告。",
+    "src": "machine"
+  },
   "Next, in the real-time phase, mix nodes receive messages, activate the encryption and decryption work prepared during precomputation, perform mixing and pass the message on to the next mix node.": {
     "t": "接下来，在实时阶段，混合节点接收信息，启动在预计算期间准备好的加密和解密工作，执行混合，并将信息传递给下一个混合节点。",
     "src": "trp-machine"
@@ -855,6 +1159,10 @@
     "t": "节点在加入时必须承诺不可操纵的、不可预测的随机性--从而牺牲了控制节点和代言人选择的能力。",
     "src": "trp-machine"
   },
+  "Nothing about you. The sites have no accounts, no forms, no analytics and no advertising, and they set no cookies.": {
+    "t": "不收集任何关于您的信息。这些网站没有账户、表单、分析工具或广告，也不设置任何 Cookie。",
+    "src": "machine"
+  },
   "Now that you are ready to get started, download the right library and codebase!": {
     "t": "现在你已经准备好开始了，请下载合适的库和代码库吧",
     "src": "trp-machine"
@@ -862,6 +1170,10 @@
   "On top of that, xx coin plays an essential role in incentivizing network participation and decentralized governance through xx network’s multifaceted, tokenized reward structure.": {
     "t": "在此基础上，xx coin通过xx network多方面的代币化奖励结构，在激励网络参与和去中心化治理方面发挥了重要作用。",
     "src": "trp-machine"
+  },
+  "Once your node and gateway are live, you can see how your node is doing on the <1>cMixx Dashboard</1>.": {
+    "t": "节点和网关上线后，您可以在 <1>cMixx 仪表板</1>上查看节点的运行情况。",
+    "src": "machine"
   },
   "Onwards!": {
     "t": "前进！",
@@ -875,13 +1187,45 @@
     "t": "我们的使命。",
     "src": "trp-machine"
   },
+  "Over the last few years, XX has expanded to multiple trading venues and multiple pairings to support access and price discovery—especially during the period before we had robust bridging and DEX options for wrapped XX. <1>During that phase, we maintained dual listings for XX and WXX to help connect native XX markets with Ethereum-based access and broader DeFi liquidity, while infrastructure matured.</1>": {
+    "t": "过去几年，XX 已扩展至多个交易场所和多个交易对，以便利用户进入市场并支持价格发现——尤其是在封装 XX 尚无可靠的跨链桥和 DEX 选项的时期。<1>在那个阶段，我们为 XX 和 WXX 维持双重上市，以便在基础设施逐步成熟期间，将原生 XX 市场与基于以太坊的访问渠道及更广泛的 DeFi 流动性连接起来。</1>",
+    "src": "machine"
+  },
+  "Over the next five years, the essential elements were developed in stealth. In November of 2021, xx Mainnet launched merging these innovations to form the xx network.": {
+    "t": "在随后的五年里，各项核心要素在保密状态下完成开发。2021年十一月，xx Mainnet 正式上线，将这些创新融为一体，构成了 xx network。",
+    "src": "machine"
+  },
   "Part of the initial research project was an academic reference implementation that served as a proof of concept for cmix; it included a backend team of mix nodes and a rudimentary smartphone client.": {
     "t": "最初研究项目的一部分是作为 cmix 概念验证的学术参考实施方案；它包括一个混合节点后台团队和一个基本的智能手机客户端。",
     "src": "trp-machine"
   },
+  "Partners and Collaboration:": {
+    "t": "合作伙伴与协作：",
+    "src": "machine"
+  },
+  "Pioneering Quantum Secure Infrastructure, Privacy Tools, and Cross Chain Innovation April 2025 — The XX Network is proud to announce the release of its 2025 Roadmap , highlighting a series of key advancements aimed at…": {
+    "t": "开创量子安全基础设施、隐私工具与跨链创新 2025年四月——XX Network 自豪地宣布发布其 2025 年路线图，重点介绍一系列关键进展，旨在……",
+    "src": "machine"
+  },
+  "Pioneering Quantum Secure Infrastructure, Privacy Tools, and Cross Chain Innovation April 2025 — The XX Network is proud to announce the release of its…": {
+    "t": "开创量子安全基础设施、隐私工具与跨链创新 2025年四月——XX Network 自豪地宣布发布其……",
+    "src": "machine"
+  },
+  "Pioneering Quantum-Secure Infrastructure, Privacy Tools, and Cross-Chain Innovation": {
+    "t": "开创量子安全基础设施、隐私工具与跨链创新",
+    "src": "machine"
+  },
+  "Please email <1>support@xx.network</1> as soon as you identify a potential security concern. We will try to respond within 24 hours and share whether the issue can be released without danger to the network.": {
+    "t": "一旦发现潜在的安全隐患，请立即发送电子邮件至 <1>support@xx.network</1>。我们将尽力在 24 小时内回复，并告知该问题能否在不危及网络的情况下公开。",
+    "src": "machine"
+  },
   "Please note that, pursuant to 17 U.S.C. § 512(f), any misrepresentation of material fact (falsities) in a written notification automatically subjects the complaining party to liability for any damages, costs and attorney’s fees incurred by us in connection with the written notification and allegation of copyright infringement.": {
     "t": "请注意，根据17 U.S.C. § 512(f)，书面通知中任何重大事实的失实陈述（虚假）都会使投诉方自动承担我们因书面通知和版权侵权指控而产生的任何损失、费用和律师费。",
     "src": "trp-machine"
+  },
+  "Please visit the <1>xx network Hub</1>.": {
+    "t": "请访问 <1>xx network Hub</1>。",
+    "src": "machine"
   },
   "Precomputation allows mix nodes to execute the time-consuming public key cryptography before the real-time phase of handling messages or data transmission between senders and recipients. The result is a very efficient type of mixnet that allows users to send and receive in real-time without compromising security or privacy.": {
     "t": "预计算允许混合节点在实时处理发送方和接收方之间的信息或数据传输阶段之前执行耗时的公钥加密。这样就产生了一种非常高效的混合网络，允许用户在不影响安全或隐私的情况下实时发送和接收信息。",
@@ -908,12 +1252,24 @@
     "src": "trp-machine"
   },
   "Quantum Hype or Quantum Hope? The Quantum Challenge and How xx Network Is Solving It.": {
-    "t": "量子炒作还是量子希望？量子挑战和 xx 网络如何解决这一问题》。",
-    "src": "trp-machine"
+    "t": "量子炒作还是量子希望？量子挑战以及 xx Network 的应对之道",
+    "src": "machine"
+  },
+  "Quantum Resistant Decentralized Mixnet with Blockchain": {
+    "t": "结合区块链的抗量子去中心化混合网络",
+    "src": "machine"
   },
   "Quantum Secure": {
     "t": "量子安全",
     "src": "trp-machine"
+  },
+  "Quantum computers remain limited by environmental factors and hardware restrictions. Breaking widely used cryptographic algorithms like <1><2>RSA</2></1> or <3><4>ECDSA</4></3>, which protects Bitcoin and other blockchains, would require stable, error-corrected quantum computers with estimates between <5>4100-10,000</5> stable logical qubits. We’re still years away from reaching that level of capability.": {
+    "t": "量子计算机仍受环境因素和硬件条件的限制。要破解 <1><2>RSA</2></1> 或 <3><4>ECDSA</4></3>（后者保护着比特币和其他区块链）等广泛使用的密码算法，需要稳定且经过纠错的量子计算机，据估计需具备 <5>4100-10,000</5> 个稳定逻辑量子比特。距离达到这一能力水平，我们仍有数年之遥。",
+    "src": "machine"
+  },
+  "Quick Start": {
+    "t": "快速入门",
+    "src": "machine"
   },
   "READ MORE ABOUT OUR TECHNOLOGY BELOW": {
     "t": "阅读更多关于我们的技术",
@@ -943,6 +1299,10 @@
     "t": "俄罗斯和土耳其政府最近宣布禁止使用 Discord 等通讯平台，这凸显了一个令人担忧的趋势：利用犯罪、网络欺凌和战时安全问题等合法挑战，为剥夺普通公民的基本私人通讯权辩护。这些决定往往被冠以国家安全或社会保护的需要，但最终却惩罚了普通公民，限制了他们自由交流、分享想法和建立社区的能力。",
     "src": "trp-machine"
   },
+  "Recently, there's been significant buzz about quantum computing potentially breaching cryptographic algorithms, causing concerns about the security of everything from banking to cryptocurrencies. While these developments are noteworthy, the situation is not as immediate or dire as some headlines suggest. Quantum computing is advancing, but it's not yet ready to pose a real threat to modern cryptographic systems. However, <1>the threat is growing</1>, and it's essential to start planning for the post-quantum future.": {
+    "t": "近来，关于量子计算可能攻破密码算法的讨论甚嚣尘上，引发了人们对从银行业到加密货币等各个领域安全性的担忧。这些进展固然值得关注，但形势并不像某些新闻标题所渲染的那样迫在眉睫或严峻。量子计算正在进步，但尚不足以对现代密码系统构成真正的威胁。然而，<1>威胁正在加剧</1>，现在就着手为后量子时代做规划至关重要。",
+    "src": "machine"
+  },
   "Resistant to Attack": {
     "t": "抗攻击性",
     "src": "trp-machine"
@@ -971,6 +1331,10 @@
     "t": "运行一个节点",
     "src": "trp-machine"
   },
+  "Run a Node on the xx network": {
+    "t": "在 xx network 上运行节点",
+    "src": "machine"
+  },
   "Run your own local xx network blockchain for the development and testing of our groundbreaking quantum-ready wallets in a nPoS environment.": {
     "t": "运行您自己的本地xx network区块链，以便在nPoS环境中开发和测试我们的突破性量子就绪钱包。",
     "src": "trp-machine"
@@ -983,6 +1347,14 @@
     "t": "俄罗斯和土耳其对 Discord 等平台的禁令表明了对安全通信的需求。基于 xx network 的 Haven 可确保通信的私密性。",
     "src": "trp-machine"
   },
+  "SCRIPTS Javascript": {
+    "t": "脚本 Javascript",
+    "src": "machine"
+  },
+  "SCRIPTS Python": {
+    "t": "脚本 Python",
+    "src": "machine"
+  },
   "SOME JURISDICTIONS DO NOT ALLOW THE EXCLUSION OF IMPLIED WARRANTIES, SO THE ABOVE EXCLUSION MAY NOT APPLY TO YOU. SOME JURISDICTIONS DO NOT ALLOW LIMITATIONS ON HOW LONG AN IMPLIED WARRANTY LASTS, SO THE ABOVE LIMITATION MAY NOT APPLY TO YOU.": {
     "t": "某些司法管辖区不允许排除默示保证，因此上述排除条款可能不适用于您。一些司法管辖区不允许限制默示保证的持续时间，因此上述限制可能不适用于您。",
     "src": "trp-machine"
@@ -994,6 +1366,14 @@
   "Search": {
     "t": "搜索",
     "src": "trp-machine"
+  },
+  "Search the xx network website.": {
+    "t": "搜索 xx network 网站。",
+    "src": "machine"
+  },
+  "See the <1>existing dApps</1> on xx Hub!": {
+    "t": "在 xx Hub 上查看<1>现有的 dApp</1>！",
+    "src": "machine"
   },
   "Shielded Help - iOS": {
     "t": "屏蔽帮助 - iOS",
@@ -1019,13 +1399,17 @@
     "t": "削减通信/时间要求，导致网络的线性扩展。",
     "src": "trp-machine"
   },
-  "Sleeve": {
-    "t": "袖子",
-    "src": "trp-machine"
+  "Small teams of nodes are randomly selected from the global population of hundreds of xx nodes to form mixing teams. These teams then precompute the mix and encryption we use for <1>cMix processing</1>.": {
+    "t": "系统从全球数百个 xx 节点中随机选出若干节点，组成小型混合团队。这些团队随后对我们在 <1>cMix 处理</1>中使用的混合与加密进行预计算。",
+    "src": "machine"
   },
   "Software FAQs": {
     "t": "软件常见问题",
     "src": "trp-machine"
+  },
+  "Some pages show YouTube videos in YouTube's privacy-enhanced mode, which YouTube says stores no information about you unless you play the video. Once you play one, YouTube's privacy policy applies.": {
+    "t": "部分页面以 YouTube 的隐私增强模式显示 YouTube 视频；据 YouTube 称，除非您播放视频，否则该模式不会存储任何关于您的信息。一旦您播放视频，即适用 YouTube 的隐私政策。",
+    "src": "machine"
   },
   "Start on xx blockchain": {
     "t": "从xx blockchain开始",
@@ -1034,6 +1418,10 @@
   "Start on xxDK": {
     "t": "从xxDK开始",
     "src": "trp-machine"
+  },
+  "Start using <1>Haven</1> today and take back your right to secure, private communication.": {
+    "t": "立即开始使用 <1>Haven</1>，夺回您进行安全、私密通信的权利。",
+    "src": "machine"
   },
   "Stay in touch with other xx network enthusiasts on our platforms across the web. Connect with the xx community to ensure you never miss exciting announcements, network updates, bug fixes and more.": {
     "t": "在我们的网络平台上与其他xx network爱好者保持联系。与xx社区联系，确保你不会错过令人兴奋的公告、网络更新、错误修复和更多。",
@@ -1055,17 +1443,33 @@
     "t": "在法律允许的最大范围内，在任何情况下，公司（或我们的供应商）都不对您或任何第三方的任何利润损失、数据丢失、采购替代产品的费用，或任何间接的、后果性的、惩戒性的、偶然的、特殊的或惩罚性的损害负责，这些条款或您使用或无法使用服务所引起的，即使公司已被告知此类损害的可能性。访问和使用服务是您自己的决定和风险，您将对您的设备或计算机系统的任何损坏或由此造成的数据丢失负全责。",
     "src": "trp-machine"
   },
+  "TO THE MAXIMUM EXTENT PERMITTED BY LAW, NOTWITHSTANDING ANYTHING TO THE CONTRARY CONTAINED HEREIN, OUR LIABILITY TO YOU FOR ANY DAMAGES ARISING FROM OR RELATED TO THIS AGREEMENT (FOR ANY CAUSE WHATSOEVER AND REGARDLESS OF THE FORM OF THE ACTION), WILL AT ALL TIMES BE LIMITED TO A MAXIMUM OF FIFTY US DOLLARS (U.S. $50). THE EXISTENCE OF MORE THAN ONE CLAIM WILL NOT ENLARGE THIS LIMIT. YOU AGREE THAT OUR SUPPLIERS WILL HAVE NO LIABILITY OF ANY KIND ARISING FROM OR RELATING TO THIS AGREEMENT.": {
+    "t": "在法律允许的最大范围内，尽管本协议中有任何相反规定，对于因本协议引起或与本协议相关的任何损害（无论出于何种原因，也无论诉讼形式如何），我们对您承担的责任在任何情况下均以五十美元（U.S. $50）为上限。存在多项索赔亦不会提高此上限。您同意，我们的供应商不对因本协议引起或与本协议相关的任何事项承担任何形式的责任。",
+    "src": "machine"
+  },
+  "Tech. & User Docs.": {
+    "t": "技术与用户文档",
+    "src": "machine"
+  },
   "Technical Forum": {
     "t": "技术论坛",
-    "src": "trp-machine"
-  },
-  "Telegram": {
-    "t": "电报",
     "src": "trp-machine"
   },
   "Terms of Use": {
     "t": "使用条款",
     "src": "trp-machine"
+  },
+  "The <1><2>xx network</2></1>, founded by <3><4>David Chaum</4></3>, the “Godfather of Crypto,” is already building the tools and infrastructure to resist quantum threats. Here’s how:": {
+    "t": "由“加密货币教父”<3><4>David Chaum</4></3> 创立的 <1><2>xx network</2></1> 已在构建抵御量子威胁的工具和基础设施。具体做法如下：",
+    "src": "machine"
+  },
+  "The <1>Node Handbook</1> details the procedure and instructions for configuring the OS, installing the required dependencies of the cMixx and xx network chain software, and staking the node.": {
+    "t": "<1>节点手册</1>详细介绍了配置操作系统、安装 cMixx 和 xx network 链软件所需依赖项以及为节点质押的流程和说明。",
+    "src": "machine"
+  },
+  "The <1>xx network Foundation</1> and it's <2>partners</2> are developing additional dApps that will use xx network’s cutting-edge technology to innovate new and exciting sectors. Areas of focus include decentralized fact-checking/content curation, the DeFi market, and better smart contracts.": {
+    "t": "<1>xx network Foundation</1> 及其<2>合作伙伴</2>正在开发更多 dApp，利用 xx network 的前沿技术在令人振奋的新领域进行创新。重点领域包括去中心化事实核查/内容策展、DeFi 市场以及更完善的智能合约。",
+    "src": "machine"
   },
   "The Change": {
     "t": "变化",
@@ -1080,8 +1484,8 @@
     "src": "trp-machine"
   },
   "The Haven Solution: Privacy Beyond Control": {
-    "t": "避风港解决方案：超越控制的隐私",
-    "src": "trp-machine"
+    "t": "Haven 的解决方案：超越控制的隐私",
+    "src": "machine"
   },
   "The Reality": {
     "t": "现实",
@@ -1106,6 +1510,10 @@
   "The best place for all things technical": {
     "t": "所有技术问题的最佳场所",
     "src": "trp-machine"
+  },
+  "The cMixx node and gateway computers run the <1>cMixx software</1>. Additionally, each cMixx node computer acts as an <2>xx network chain</2> validator and each cMixx gateway computer acts as an <3>xx network chain</3> node.": {
+    "t": "cMixx 节点计算机和网关计算机运行 <1>cMixx 软件</1>。此外，每台 cMixx 节点计算机同时充当 <2>xx network 链</2>的验证人，每台 cMixx 网关计算机则充当 <3>xx network 链</3>的节点。",
+    "src": "machine"
   },
   "The first truly Quantum-Resistant Decentralized Blockchain system.": {
     "t": "首个真正意义上的抗量子去中心化区块链系统。",
@@ -1135,6 +1543,14 @@
     "t": "元数据的问题",
     "src": "trp-machine"
   },
+  "The problem with metadata Anyone who has seen a police procedural or spy dramas knows the scenario: a suspect is tracked down not by the content of their messages, but by their phone activity and contacts. The…": {
+    "t": "元数据的问题 看过警匪剧或谍战剧的人都熟悉这样的情节：嫌疑人之所以被追踪到，并非因为其消息内容，而是因为其电话活动和联系人。……",
+    "src": "machine"
+  },
+  "The problem with metadata Anyone who has seen a police procedural or spy dramas knows the scenario: a suspect is tracked down not by the content of their…": {
+    "t": "元数据的问题 看过警匪剧或谍战剧的人都熟悉这样的情节：嫌疑人之所以被追踪到，并非因为其……",
+    "src": "machine"
+  },
   "The problem with metadata is that it accumulates everywhere in the digital world, and it’s difficult to avoid. Simply using a messaging app generates metadata, such as the time and frequency of communications. Even though the content of the message is encrypted, the metadata remains exposed.": {
     "t": "元数据的问题在于，它在数字世界中无处不在，而且难以避免。只要使用信息应用程序就会产生元数据，例如通信的时间和频率。即使信息内容已经加密，元数据仍然会暴露出来。",
     "src": "trp-machine"
@@ -1143,9 +1559,29 @@
     "t": "该协议可作为第 2 层隐私解决方案无缝集成到各种区块链网络中，从而增强去中心化应用、企业和其他数字服务的安全性。通过 cMixx，xx network 正在为数字时代的安全、隐私和可扩展通信构建基础设施。",
     "src": "trp-machine"
   },
+  "The roadmap will evolve over the course of the year as milestones are met and new partnerships take shape.": {
+    "t": "随着各项里程碑的达成和新合作关系的形成，该路线图将在年内不断更新。",
+    "src": "machine"
+  },
+  "The source code can be found at <1>git.xx.network</1>": {
+    "t": "源代码可在 <1>git.xx.network</1> 获取。",
+    "src": "machine"
+  },
+  "The websites located at <1>https://xx.network</1>, <2>http://xxfoundation.org</2>, <3>https://xx-coin.io/</3> (the “Sites”) and a mobile app, xx collective (the “App” and together with the Sites, the “Services”) are copyrighted works belonging to xx Foundation (“Company”, “us”, “our”, and “we”). Certain features of the Services may be subject to additional guidelines, terms, or rules, which will be posted on the Sites or App in connection with such features. All such additional terms, guidelines, and rules are incorporated by reference into these Terms.": {
+    "t": "位于 <1>https://xx.network</1>、<2>http://xxfoundation.org</2>、<3>https://xx-coin.io/</3> 的网站（以下简称“网站”）以及移动应用 xx collective（以下简称“应用”，与网站合称“服务”）均为 xx Foundation（以下简称“公司”“我们”或“我们的”）所拥有的受版权保护的作品。服务的某些功能可能受附加准则、条款或规则的约束，这些内容将结合相关功能发布在网站或应用上。所有此类附加条款、准则和规则均通过引用纳入本条款。",
+    "src": "machine"
+  },
+  "The websites located at https://xx.network, http://xxfoundation.org, https://xx coin.io/ (the “Sites”) and a mobile app, xx collective (the “App” and…": {
+    "t": "位于 https://xx.network, http://xxfoundation.org, https://xx coin.io/ 的网站（以下简称“网站”）以及移动应用 xx collective（以下简称“应用”，与……",
+    "src": "machine"
+  },
   "The xx Coin": {
-    "t": "xx 硬币",
-    "src": "trp-machine"
+    "t": "关于 xx Coin",
+    "src": "machine"
+  },
+  "The xx blockchain uses a Nominated Proof of Stake (NPoS) protocol to secure the network economically. The network’s decentralized governance mechanisms allow every xx coin holder to propose, second, and vote in the referendums that shape the network. These referendums may modify the code of the network, add new features, change economic structures, and control just about every aspect of the platform.": {
+    "t": "xx blockchain 采用提名权益证明（NPoS）协议，从经济层面保障网络安全。网络的去中心化治理机制允许每一位 xx coin 持有者对塑造网络的公投进行提议、附议和投票。这些公投可以修改网络代码、添加新功能、改变经济结构，几乎能够决定平台的方方面面。",
+    "src": "machine"
   },
   "The xx chain uses a Nominated Proof of Stake (NPoS) protocol to secure the network economically. The network’s decentralized governance mechanisms allow every xx coin holder to propose, second, and vote in the referendums that shape the network. These referendums may modify the code of the network, add new features, change economic structures, and control just about every aspect of the platform.": {
     "t": "xx链使用提名股权证明（NPoS）协议来保证网络的经济性。该网络的去中心化治理机制允许每个xx coin持有者在塑造网络的公投中提出、附议和投票。这些公投可以修改网络的代码，增加新的功能，改变经济结构，并控制平台的几乎所有方面。",
@@ -1158,6 +1594,10 @@
   "The xx coin is your way of participating in the xx network. It’s used to incentivize the operation of a cMixx/blockchain node, to back those who do through an incentivized system called Nominated Proof Of Stake (NPOS), to vote and govern the network and to exchange value. The xx coin gives uncensorable access to the most private decentralized communications network in the world.": {
     "t": "xx coin 是您参与 xx network 的方式。它用于激励cMixx/区块链节点的运行，通过一个名为 \"提名权益证明（NPOS）\"的激励系统来支持那些运行节点的人，投票和管理网络以及交换价值。xx coin可以让人们以无条件的方式访问世界上最私密的去中心化通信网络。",
     "src": "trp-machine"
+  },
+  "The xx coin represents your voice in the network. It’s used to vote, exchange value, and incentivize you to run a server or node, and it gives uncensorable access to the most private decentralized communications network in the world. The full rundown on <1>the xx network’s tokenomics can be found here</1>, and we’ve put together a high-level overview of the xx coin below for those of you who are interested in helping build a truly protected digital society.": {
+    "t": "xx coin 代表您在网络中的话语权。它可用于投票、交换价值，并激励您运行服务器或节点；它还让您能够不受审查地访问全球最私密的去中心化通信网络。<1>有关 xx network 代币经济学的完整介绍请见此处</1>。我们还在下方整理了 xx coin 的概要介绍，供有志于共同建设真正受保护的数字社会的各位参考。",
+    "src": "machine"
   },
   "The xx coin: What Is It?": {
     "t": "xx coin：它是什么？",
@@ -1187,6 +1627,10 @@
     "t": "xx network建立在这样一个信念上：无论你在世界哪个地方，你都应该能够进行私下交流和交易，而不必担心你的数字足迹是否会被任何外部方查看或破坏。这就是为什么我们的开源技术旨在实现两个主要功能：私人通信和安全支付，这两个功能都计划依靠免费和付费的 \"邮费 \"组合，邮费是量化在xx network上私人传输数据所需的计算能力和带宽数量的单位。",
     "src": "trp-machine"
   },
+  "The xx network's <1><2>cMixx</2></1> protocol offers quantum-resistant privacy by anonymizing metadata as well as content, making it incredibly difficult, even for quantum computers, to trace or decipher communications. While other blockchains may secure data, the xx network goes further by ensuring that the context of your communications—who you're talking to, when, and where—is also protected.": {
+    "t": "xx network 的 <1><2>cMixx</2></1> 协议对内容和元数据同时进行匿名化处理，从而提供抗量子的隐私保护，即便是量子计算机也极难追踪或破译通信。其他区块链或许能够保护数据，而 xx network 更进一步，确保您通信的背景信息——与谁交谈、何时、何地——同样受到保护。",
+    "src": "machine"
+  },
   "The xx network. A Quantum Resistant Decentralized Mixnet & Blockchain, providing secure, private communication for dApps and businesses.": {
     "t": "xx network.抗量子的去中心化混合网络和区块链，为 dApp 和企业提供安全、私密的通信。",
     "src": "trp-machine"
@@ -1199,9 +1643,17 @@
     "t": "xx network 的 \"混合 \"过程切断了发送方和接收方之间的联系，保证了完全匿名性，无法跟踪交互模式或识别用户。与暴露 IP 地址和时间戳等元数据的传统通信或数据传输方法不同，cMixx 能有效地对数据流量进行加密和随机化，从而防止任何形式的跟踪。这种隐私级别对于确保敏感数据的安全至关重要。",
     "src": "trp-machine"
   },
+  "There are already various methods for reducing metadata exposure. One example is <1>Sealed Sending</1>, a technique where messages are sent without revealing the sender’s identity—similar to dropping off a letter at the post office without a return address. However, even this doesn’t fully solve the problem. It’s still possible to infer who is communicating with whom based on the size and timing of the data exchanges. If IP address 1 sends a packet of data to a server and then the server sends an identical packet of data to IP address 2, it’s easy to conclude that IP 1 is communicating with IP 2.": {
+    "t": "目前已有多种减少元数据暴露的方法。其中一例是<1>密封发送</1>（Sealed Sending），这种技术在发送消息时不透露发送者的身份——类似于把一封没有写回信地址的信投进邮局。然而，即便如此也无法彻底解决问题。根据数据交换的大小和时间，仍然可以推断出谁在与谁通信。如果 IP 地址 1 向服务器发送了一个数据包，随后服务器又向 IP 地址 2 发送了一个相同的数据包，就很容易得出 IP 1 正在与 IP 2 通信的结论。",
+    "src": "machine"
+  },
   "These Terms of Use (these “Terms”) set forth the legally binding terms and conditions that govern your use of the Services. By accessing or using the Services, you are accepting these Terms (on behalf of yourself or the entity that you represent), and you represent and warrant that you have the right, authority, and capacity to enter into these Terms (on behalf of yourself or the entity that you represent). you may not access or use the Services or accept the Terms if you are not at least 18 years old. If you do not agree with all of the provisions of these Terms, do not access and/or use the Services.": {
     "t": "这些使用条款（以下简称 \"条款\"）规定了对您使用服务的具有法律约束力的条款和条件。通过访问或使用服务，您（代表您自己或您所代表的实体）接受这些条款，并且您声明和保证您有权利、权力和能力（代表您自己或您所代表的实体）签订这些条款。如果您未满18岁，您不得访问或使用服务或接受这些条款。如果您不同意这些条款的所有规定，请不要访问和/或使用服务。",
     "src": "trp-machine"
+  },
+  "These are some of the reasons why conversations about <1>quantum-safe encryption</1> are more urgent than ever and why forward-thinking projects like the xx network are crucial in the fight against quantum threats.": {
+    "t": "正因如此，关于<1>量子安全加密</1>的讨论比以往任何时候都更加紧迫，而 xx network 这样具有前瞻性的项目在应对量子威胁方面也至关重要。",
+    "src": "machine"
   },
   "These mixing teams are “temporal” because each team is disbanded after it processes its assigned batch. Team nodes return to the general node population, where they are randomly selected to process future batches by participating in another temporal team.": {
     "t": "这些混合团队是 \"暂时的\"，因为每个团队在处理完其分配的批次后就会被解散。团队节点返回到一般的节点群中，在那里他们被随机选择，通过参加另一个临时团队来处理未来的批次。",
@@ -1218,6 +1670,10 @@
   "This allotted free postage is sufficient for most users’ day-to-day messaging needs. However, organizations and independent developers who want to deploy and operate dApps and smart contracts on the xx network will need to pay for additional bandwidth using xx coins. In the future, we will roll out additional mechanisms for acquiring and using free postage in order to benefit regular xx users, but the demand for xx coin will continue to grow as more privacy-minded businesses and builders use the xx network to communicate en masse.": {
     "t": "这种分配的免费邮资足以满足大多数用户的日常信息传递需求。然而，想要在xx network上部署和操作dApps和智能合约的组织和独立开发者，需要使用xx coin支付额外的带宽。在未来，我们将推出更多获取和使用免费邮资的机制，以使普通XX用户受益，但随着更多具有隐私意识的企业和建设者使用xx network进行大规模通信，对xx coin的需求将继续增长。",
     "src": "trp-machine"
+  },
+  "This article explores how quantum computing is evolving and why it's important to pay attention. We also explain why the <1><2>xx network</2></1> is positioning itself to provide a proactive, quantum-resistant solution for all.": {
+    "t": "本文探讨量子计算的发展态势，以及为何值得关注。我们还将说明，<1><2>xx network</2></1> 为何致力于为所有人提供一种前瞻性的抗量子解决方案。",
+    "src": "machine"
   },
   "This brings us to a powerful alternative that can protect private communication while addressing the challenges posed by crime and warfare: Haven, a groundbreaking social media app built with xx network technology. Haven secures communications between groups and individuals, ensuring that no one can compromise users' privacy. Built on cutting-edge cryptography and the cMixx protocol, Haven guarantees anonymity and security for all interactions, fostering an environment where human potential can flourish without fear of surveillance or censorship.": {
     "t": "这就为我们带来了一个既能保护私人通信，又能应对犯罪和战争带来的挑战的强大替代方案：Haven，一个采用 xx network 技术打造的开创性社交媒体应用程序。Haven 保护团体和个人之间的通信安全，确保任何人都无法泄露用户的隐私。Haven 基于最先进的加密技术和 cMixx 协议，保证了所有互动的匿名性和安全性，为人类潜能的发挥创造了一个无须担心监视或审查的环境。",
@@ -1239,9 +1695,9 @@
     "t": "这种 \"混合 \"掩盖了与用户活动相关的元数据，从而创建了一个保护隐私的通信系统。元数据是指与任何信息或活动相关的人员、内容、时间、地点和方式等详细信息。",
     "src": "trp-machine"
   },
-  "Twitter": {
-    "t": "推特",
-    "src": "trp-machine"
+  "Trading access remains available on our primary venues, including <1>MEXC (XX/USDT), LBANK (XX/USDT), Coinstore(XX/WXX/USDT), and Uniswap (WXX).</1>": {
+    "t": "我们的主要交易场所仍可正常交易，包括 <1>MEXC（XX/USDT）、LBANK（XX/USDT）、Coinstore（XX/WXX/USDT）以及 Uniswap（WXX）。</1>",
+    "src": "machine"
   },
   "Unlike existing data transfer and communication software using legacy cryptography, cMixx is quantum-resistant, safeguarding data and content even against future quantum computing threats.": {
     "t": "与使用传统加密技术的现有数据传输和通信软件不同，cMixx 具有量子抗扰性，即使面对未来的量子计算威胁，也能保护数据和内容的安全。",
@@ -1259,6 +1715,10 @@
     "t": "访问 cMixx 控制面板，查看节点实时处理报文的情况，同时检查有关节点性能、正常运行时间和网络吞吐量的统计数据。",
     "src": "trp-machine"
   },
+  "Visit the xx Hub for all of the xx network <1>exchanges</1>, <2>mobile wallets</2>, <3>partners</3> and <4>more</4>!": {
+    "t": "访问 xx Hub，查看 xx network 的全部<1>交易所</1>、<2>移动钱包</2>、<3>合作伙伴</3>及<4>更多内容</4>！",
+    "src": "machine"
+  },
   "Visit the xx Hub!": {
     "t": "访问 xx Hub！",
     "src": "trp-machine"
@@ -1271,6 +1731,10 @@
     "t": "钱包生成器",
     "src": "trp-machine"
   },
+  "Wallets, Exchanges, Etc.": {
+    "t": "钱包、交易所等",
+    "src": "machine"
+  },
   "Want to build a privacy dApp or integrate next generation privacy into your app?": {
     "t": "想建立一个隐私DApp或将下一代隐私整合到你的应用程序中？",
     "src": "trp-machine"
@@ -1278,6 +1742,10 @@
   "Want to build a privacy dApp or just integrate next generation privacy into your app? Start here.": {
     "t": "想建立一个隐私dApp或只是将下一代隐私整合到你的应用程序中？从这里开始。",
     "src": "trp-machine"
+  },
+  "Want to build a privacy dApp or just integrate next generation privacy into your app? Start here. And don’t forget to check out the xx Foundation’s…": {
+    "t": "想要构建隐私 dApp，或只是想将新一代隐私保护集成到您的应用中？请从这里开始。别忘了查看 xx Foundation 的……",
+    "src": "machine"
   },
   "Want to join the xx network by running an xx blockchain validator and cMix node?": {
     "t": "想通过运行xx blockchain验证器和cMix节点加入xx network吗？",
@@ -1295,6 +1763,14 @@
     "t": "观看大卫-乔姆和团队对XX的分解",
     "src": "trp-machine"
   },
+  "Watch: the xx network supports decentralized messaging, payments, and dApps, designed in response to metadata harvesting and the threat of quantum computing.": {
+    "t": "观看：xx network 支持去中心化消息、支付和 dApp，其设计旨在应对元数据收集和量子计算的威胁。",
+    "src": "machine"
+  },
+  "Watch: the xx network supports decentralized messaging, payments, and dApps, designed in response to metadata harvesting and the threat of quantum…": {
+    "t": "观看：xx network 支持去中心化消息、支付和 dApp，其设计旨在应对元数据收集以及量子……",
+    "src": "machine"
+  },
   "We are building a world where your life belongs to you.": {
     "t": "我们正在建立一个你的生活属于你的世界。",
     "src": "trp-machine"
@@ -1311,6 +1787,14 @@
     "t": "我们相信，你的金融生活和活动应该是丰富的，而不是受到技术的威胁，我们整个增强隐私的生态系统是由xx coin支撑的，在链上治理和dApp开发和使用方面都是如此。通过xx network的抗量子、基于桩的共识协议所产生的积极的飞轮效应，使用户的增长和规模成为可能，以创建一个真正的全球、真正的去中心化的用户社区。",
     "src": "trp-machine"
   },
+  "We recommend joining our community on the <1>MainNet Forum </1>and our <2>Discord</2>.": {
+    "t": "我们建议您加入我们在 <1>MainNet 论坛</1>和 <2>Discord</2> 上的社区。",
+    "src": "machine"
+  },
+  "We will provide clear timelines for any deposit/withdrawal and trading deadlines on Biconomy.": {
+    "t": "我们将就 Biconomy 上的充值/提现和交易截止日期提供明确的时间安排。",
+    "src": "machine"
+  },
   "Web Wallet": {
     "t": "网络钱包",
     "src": "trp-machine"
@@ -1323,9 +1807,17 @@
     "t": "欢迎来到xx network",
     "src": "trp-machine"
   },
+  "We’ll share guidance for users who need to move assets ahead of the transition.": {
+    "t": "我们将为需要在过渡前转移资产的用户提供指引。",
+    "src": "machine"
+  },
   "We’re on a mission to make your life genuinely yours, sovereign and protected.": {
     "t": "我们的使命是让您的生活真正属于您、拥有主权并受到保护。",
     "src": "trp-machine"
+  },
+  "We’ve built powerful tools to help you use the xx network. Whether you want to see real time mixnet metrics, access blockchain transaction history, or use your xx coins to stake or vote in the network, we've got you covered.": {
+    "t": "我们打造了强大的工具，帮助您使用 xx network。无论您是想查看混合网络的实时指标、访问区块链交易历史，还是使用您的 xx coin 在网络中质押或投票，我们都能满足您的需求。",
+    "src": "machine"
   },
   "What Is xx coin?": {
     "t": "什么是 xx coin？",
@@ -1367,6 +1859,10 @@
     "t": "什么是元数据？",
     "src": "trp-machine"
   },
+  "What is a \"Mixnet\"?": {
+    "t": "什么是“混合网络”（Mixnet）？",
+    "src": "machine"
+  },
   "What is cMixx?": {
     "t": "什么是 cMixx？",
     "src": "trp-machine"
@@ -1391,9 +1887,21 @@
     "t": "代码是用什么语言写的？",
     "src": "trp-machine"
   },
+  "What our hosting providers see": {
+    "t": "我们的托管服务商能看到什么",
+    "src": "machine"
+  },
   "What problems does the xx network address?": {
     "t": "xx network解决了哪些问题？",
     "src": "trp-machine"
+  },
+  "What these sites collect": {
+    "t": "这些网站收集哪些信息",
+    "src": "machine"
+  },
+  "What this means for traders": {
+    "t": "这对交易者意味着什么",
+    "src": "machine"
   },
   "Where can I find more xx network projects?": {
     "t": "在哪里可以找到更多 xx network 项目？",
@@ -1410,6 +1918,14 @@
   "While Russia and Turkey point to the dangers posed by illegal activities—whether in the context of war, terrorism, or child exploitation—it is misguided to punish millions of law-abiding users for the actions of relatively few individuals. Blocking platforms like Discord not only disrupts social connections and collaborative efforts but also stifles the very creativity that fuels innovation and social progress. By focusing on banning the platform itself, these governments are avoiding the real issue: the need for stronger enforcement and smarter regulation that targets the perpetrators of harmful behavior without infringing on the rights of citizens.": {
     "t": "虽然俄罗斯和土耳其指出了非法活动带来的危险--无论是在战争、恐怖主义还是剥削儿童的背景下--但为相对少数人的行为惩罚数百万守法用户的做法是错误的。封禁 Discord 等平台不仅会破坏社交联系和协作努力，还会扼杀推动创新和社会进步的创造力。这些国家的政府只关注禁止平台本身，回避了真正的问题：需要更有力的执法和更明智的监管，在不侵犯公民权利的前提下打击有害行为的实施者。",
     "src": "trp-machine"
+  },
+  "While quantum computers are not yet ready to break modern cryptography, the day is coming when they will pose a serious threat. Thankfully, the xx network is positioning itself as a leader in quantum-resistant technologies. With solutions like Sleeve, cMixx, and quantum-safe wallet migrations, the xx network is ready to protect your data and communications in a post-quantum world. As the quantum threat grows, the <1><2>xx network</2></1> offers the proactive, robust security that the next era of the internet will demand.": {
+    "t": "尽管量子计算机尚不足以破解现代密码学，但它们构成严重威胁的那一天终将到来。所幸，xx network 正致力于成为抗量子技术的引领者。凭借 Sleeve、cMixx 和量子安全钱包迁移等解决方案，xx network 已做好准备，在后量子世界中保护您的数据和通信。随着量子威胁不断加剧，<1><2>xx network</2></1> 提供了下一个互联网时代所需的前瞻性、强健的安全保障。",
+    "src": "machine"
+  },
+  "While xx network messaging is currently free to use, the xx community may adopt a postage system in which all xx coin holders would have rate-limited access to the network depending on their needs. As envisioned, all xx accounts would automatically accrue free postage gradually over time to ensure that xx network remains universally accessible. Advanced messaging functionality, enterprise adoption, and integration with other blockchains or dApps will require additional postage gained by purchasing xx coins. The xx network’s unique network architecture is structured in a way that enables every new node to provide additional transaction processing power and relay capacity. This means that as the number of xx nodes increases, both security and performance improve. These scaling characteristics thereby enable a virtuous cycle of <1>growth, in which validator revenue increases as network utilization increases, which then allows the network to onboard and support additional nodes and further increase capacity.</1>": {
+    "t": "尽管 xx network 的消息服务目前可免费使用，但 xx 社区未来可能会采用一种邮资制度，让所有 xx coin 持有者根据自身需求以限速方式访问网络。按照设想，所有 xx 账户都会随着时间推移自动逐步累积免费邮资，以确保 xx network 始终对所有人开放。高级消息功能、企业级应用以及与其他区块链或 dApp 的集成，则需要通过购买 xx coin 来获取额外邮资。xx network 独特的网络架构使每个新加入的节点都能提供额外的交易处理能力和中继容量。这意味着，随着 xx 节点数量的增加，安全性和性能都会随之提升。这些扩展特性由此形成一个良性<1>增长循环：验证人收入随网络使用率的提高而增加，进而使网络能够接纳和支持更多节点，并进一步提升容量。</1>",
+    "src": "machine"
   },
   "While xx network messaging is currently free to use, the xx community may adopt a postage system in which all xx coin holders would have rate-limited access to the network depending on their needs. As envisioned, all xx accounts would automatically accrue free postage gradually over time to ensure that xx network remains universally accessible. Advanced messaging functionality, enterprise adoption, and integration with other blockchains or dApps will require additional postage gained by purchasing xx coins. The xx network’s unique network architecture is structured in a way that enables every new node to provide additional transaction processing power and relay capacity. This means that as the number of xx nodes increases, both security and performance improve. These scaling characteristics thereby enable a virtuous cycle of growth, in which validator revenue increases as network utilization increases, which then allows the network to onboard and support additional nodes and further increase capacity.": {
     "t": "虽然xx network消息目前是免费使用的，但xx社区可能会采用一个邮资系统，所有xx coin的持有者将根据他们的需要，对网络进行限价访问。按照设想，所有的xx账户将随着时间的推移自动累积免费的邮资，以确保xx network保持普遍的访问。先进的信息传递功能，企业采用，以及与其他区块链或dApps的整合将需要通过购买xx coin获得额外的邮资。xx network独特的网络架构的结构，使每一个新节点都能提供额外的交易处理能力和中继能力。这意味着，随着XX节点数量的增加，安全性和性能都会提高。这些扩展特性从而实现了一个良性的增长循环，即验证人的收入随着网络利用率的提高而增加，然后使网络能够加入并支持更多的节点，并进一步提高容量。",
@@ -1444,8 +1960,28 @@
     "src": "trp-machine"
   },
   "Why the xx Network's Approach Matters": {
-    "t": "xx 网络的方法为何重要",
-    "src": "trp-machine"
+    "t": "为何 xx Network 的方法至关重要",
+    "src": "machine"
+  },
+  "With our <1>Examples</1> repo, you can find examples and documentation of more than a dozen of the countless ways the xxDK can be used for development in the real world. We’ve selected some highlights included below:": {
+    "t": "在我们的<1>示例</1>代码库中，您可以找到 xxDK 在实际开发中众多用法里十余种的示例和文档。我们在下方精选了部分亮点：",
+    "src": "machine"
+  },
+  "XX Exchange Consolidation": {
+    "t": "XX 交易所整合",
+    "src": "machine"
+  },
+  "XX Exchange Consolidation Update: Improving Liquidity Efficiency and Market Quality": {
+    "t": "XX 交易所整合最新进展：提升流动性效率与市场质量",
+    "src": "machine"
+  },
+  "XX Network Unveils 2025 Roadmap": {
+    "t": "XX Network 发布 2025 年路线图",
+    "src": "machine"
+  },
+  "Yes, quantum computing is advancing. Researchers have recently made progress using <1><2>quantum annealing</2></1> to factor a 50-bit number, which is a foundational step toward breaking cryptographic algorithms like RSA. However, despite the hype, this breakthrough is far from compromising the encryption used in today's systems. For comparison, modern cryptography typically relies on 2048-bit encryption, far beyond the capabilities of current quantum computers.": {
+    "t": "是的，量子计算正在进步。研究人员最近利用<1><2>量子退火</2></1>成功分解了一个 50 位的数，这是迈向破解 RSA 等密码算法的基础性一步。然而，尽管舆论热烈，这一突破距离攻破当今系统所用的加密仍相去甚远。相比之下，现代密码学通常依赖 2048 位加密，远远超出了当前量子计算机的能力。",
+    "src": "machine"
   },
   "You can configure a node and gateway wrapper script to automatically update.": {
     "t": "你可以配置一个节点和网关包装脚本来自动更新。",
@@ -1455,9 +1991,13 @@
     "t": "你可以在xx官方论坛上与团队和其他节点实时联系。",
     "src": "trp-machine"
   },
-  "YouTube": {
-    "t": "录像带",
-    "src": "trp-machine"
+  "You can start a discussion in our software and network-focused communities in the <1>MainNet Forum</1> and <2>Discord</2>. In the event that you discover a critical security flaw, we request that you inform us as soon as possible so that we can correct the problem before it can negatively impact the network.": {
+    "t": "您可以在 <1>MainNet 论坛</1>和 <2>Discord</2> 上专注于软件和网络的社区中发起讨论。如果您发现了严重的安全漏洞，请尽快告知我们，以便我们在问题对网络造成负面影响之前予以修复。",
+    "src": "machine"
+  },
+  "YouTube video": {
+    "t": "YouTube 视频",
+    "src": "machine"
   },
   "an endorsing team that checks and confirms results and reaches consensus for each xx block.": {
     "t": "一个核可小组，检查和确认结果，并就每个XX区块达成共识。",
@@ -1466,6 +2006,10 @@
   "cMixx Dashboard": {
     "t": "cMixx 仪表板",
     "src": "trp-machine"
+  },
+  "cMixx Developers": {
+    "t": "cMixx 开发者",
+    "src": "machine"
   },
   "cMixx Is The Thing.": {
     "t": "cMixx 就是这样",
@@ -1479,21 +2023,37 @@
     "t": "cMixx 是 xx network 的高级隐私协议，旨在消除人、链和企业之间在线互动中的元数据暴露。",
     "src": "trp-machine"
   },
+  "cMixx is the xx network’s advanced privacy protocol designed to eliminate metadata exposure in online interactions among people, chains, and businesses. Senders query gateways sending their data. Gateways then aggregate the data in anonymity sets. The network routes the data in anonymity sets through a randomly selected team of nodes from the decentralized network. The first node encrypts each piece of data using quantum resistant cryptography while also changing the order of the set. Successive team nodes repeat this process. The last node sends the anonymity set of, now encrypted data, out to a gateway. Recipients then query xx gateways to retrieve their data.<1/><2/>Unlike existing data transfer and communication software using legacy cryptography, cMixx is quantum-resistant, safeguarding your data even against future quantum computing threats.<3/><4/>The \"mixing\" process breaks the link between senders and recipients, guaranteeing total anonymity and making it impossible to track interaction patterns or identify users. <5>Unlike traditional communication methods that expose metadata such as IP addresses and timestamps, cMixx encrypts and randomizes data traffic, effectively preventing any form of tracing. This level of privacy is crucial for securing sensitive data.</5>": {
+    "t": "cMixx 是 xx network 的先进隐私协议，旨在消除人、链和企业之间在线交互中的元数据暴露。发送者向网关发起查询并发送数据。网关随后将数据汇聚为匿名集。网络将匿名集中的数据路由经过从去中心化网络中随机选出的一组节点。第一个节点使用抗量子密码学对每条数据进行加密，同时打乱数据集的顺序。后续的团队节点重复这一过程。最后一个节点将已加密的匿名集发送至网关。接收者随后向 xx 网关发起查询，以获取各自的数据。<1/><2/>与使用传统密码学的现有数据传输和通信软件不同，cMixx 具备抗量子能力，即使面对未来的量子计算威胁也能保护您的数据。<3/><4/>“混合”过程切断了发送者与接收者之间的关联，保证完全匿名，使交互模式无从追踪，用户身份无从识别。<5>传统通信方式会暴露 IP 地址和时间戳等元数据，而 cMixx 对数据流量进行加密和随机化处理，能够有效防止任何形式的追踪。这种级别的隐私对于保护敏感数据至关重要。</5>",
+    "src": "machine"
+  },
   "iOS Source Code": {
     "t": "iOS源代码",
     "src": "trp-machine"
   },
   "xx Coins Secure The Network.": {
-    "t": "xx 硬币确保网络安全。",
-    "src": "trp-machine"
+    "t": "xx Coin 保障网络安全",
+    "src": "machine"
+  },
+  "xx Development": {
+    "t": "xx 开发",
+    "src": "machine"
   },
   "xx FAQ": {
     "t": "xx 常见问题",
     "src": "trp-machine"
   },
   "xx Foundation Terms of Use 6/10/2022": {
-    "t": "xx基金会使用条款 6/10/2022",
-    "src": "trp-machine"
+    "t": "xx Foundation 使用条款 6/10/2022",
+    "src": "machine"
+  },
+  "xx Foundation is focusing on supporting the venues that deliver the most value, while reducing redundant infrastructure that adds cost and complexity.": {
+    "t": "xx Foundation 正集中力量支持能够创造最大价值的交易场所，同时精简会增加成本和复杂性的冗余基础设施。",
+    "src": "machine"
+  },
+  "xx Foundation is focusing on supporting the venues that deliver the most value, while reducing redundant infrastructure that adds cost and complexity. We’ll continue to evaluate listings using clear criteria, user access, security posture, transparency, cost/benefit, and organic volume, so that exchange coverage stays strong without diluting liquidity. We’re excited about the road ahead as application development accelerates and adoption continues to mature. This consolidation helps ensure we’re building on a more efficient, resilient market foundation.": {
+    "t": "xx Foundation 正集中力量支持能够创造最大价值的交易场所，同时精简会增加成本和复杂性的冗余基础设施。我们将继续依据明确的标准评估上市情况，包括用户可及性、安全状况、透明度、成本效益和自然交易量，从而在不稀释流动性的前提下保持充分的交易所覆盖。随着应用开发不断加速、采用率持续提升，我们对未来的发展充满期待。此次整合有助于确保我们在更高效、更具韧性的市场基础上不断发展。",
+    "src": "machine"
   },
   "xx Governance & Rewards": {
     "t": "xx 治理和奖励",
@@ -1506,6 +2066,10 @@
   "xx Network offers a tracking-free, spying-free, and advertiser-free platform. Now, no matter where you are in the world, you can communicate and transact securely and with full control of who has access to your data – resting easy that your digital footprint is safe from advertisers and bad actors.": {
     "t": "xx Network 提供无跟踪、无间谍、无广告的平台。现在，无论您身处世界何处，您都可以安全地进行通信和交易，并完全控制谁可以访问您的数据--您的数字足迹不会受到广告商和不良行为者的侵害，让您高枕无忧。",
     "src": "trp-machine"
+  },
+  "xx cMix is the end-to-end encryption tool we use to protect your privacy. It uses a revolutionary metadata shredding technology that obscures the metadata you share when sending messages, making payments, and transferring data. xx cMix does this by mixing all transactions together in batches or “anonymity sets” and processing them simultaneously, which shreds all metadata and prevents third parties from analyzing activity patterns and connecting senders to recipients. Read more about it in the <1>xx cMix whitepaper</1>.": {
+    "t": "xx cMix 是我们用来保护您隐私的端到端加密工具。它采用革命性的元数据粉碎技术，隐藏您在发送消息、付款和传输数据时所暴露的元数据。xx cMix 将所有交易分批混合成“匿名集”并同时处理，从而粉碎全部元数据，防止第三方分析活动模式、将发送者与接收者关联起来。详情请参阅<1>xx cMix 白皮书</1>。",
+    "src": "machine"
   },
   "xx cMix whitepaper": {
     "t": "xx cMix白皮书",
@@ -1531,6 +2095,14 @@
     "t": "xx coin是xx network的原生数字货币。这种安全的数字货币可以在个人和机构之间进行交易，所有的xx coin钱包都嵌入了量子安全密钥，在量子计算突破的情况下可以保护你的资产。",
     "src": "trp-machine"
   },
+  "xx coins are also used to financially commit node runners and node-nominators, ensuring that xx nodes will act honestly and according to the network's rules. If a node behaves maliciously, part or all of the bonded xx coins may be forfeited as a penalty.": {
+    "t": "xx coin 还用于让节点运行者和节点提名人作出经济承诺，以确保 xx 节点诚实行事并遵守网络规则。如果某个节点出现恶意行为，其绑定的 xx coin 可能会被部分或全部罚没。",
+    "src": "machine"
+  },
+  "xx consensus is the unique consensus protocol that protects and secures the xx network blockchain. After transactional data is neutralized through <1>xx cMix</1>, payments are passed to the decentralized xx nodes running the xx consensus protocol. The nodes then confirm transactions and add them to the xx blockchain. Learn more in the <2>xx consensus whitepaper</2>.": {
+    "t": "xx 共识是保护 xx network 区块链安全的独特共识协议。交易数据经 <1>xx cMix</1> 处理、去除可识别信息后，支付会被传递给运行 xx 共识协议的去中心化 xx 节点。节点随后确认交易，并将其添加到 xx blockchain 上。详情请参阅<2>xx 共识白皮书</2>。",
+    "src": "machine"
+  },
   "xx consensus whitepaper": {
     "t": "xx共识白皮书",
     "src": "trp-machine"
@@ -1547,13 +2119,25 @@
     "t": "xx network项目常见问题",
     "src": "trp-machine"
   },
+  "xx network blog": {
+    "t": "xx network 博客",
+    "src": "machine"
+  },
   "xx network does not distribute, offer, solicit sales of, or sell any xx coins in any state or jurisdiction in which such a distribution, offer, solicitation or sale would be unlawful prior to registration or qualification under the securities laws of any such state or jurisdiction.": {
     "t": "xx network不在任何国家或司法管辖区分发、提供、招揽销售或出售任何xx coin，因为在这些国家或司法管辖区的证券法规定的注册或资格之前，这种分发、提供、招揽或出售是非法的。",
     "src": "trp-machine"
   },
+  "xx network home": {
+    "t": "xx network 首页",
+    "src": "machine"
+  },
   "xx network implements blockchain technology and encryption that obscures metadata to offer a truly private and decentralized messaging and payment platform. With xx network technology, there is no way for any third party — including governments, tech companies, or even the network itself — to see information about the sender or recipient(s) of communications or payments. Plus, the xx network operates seamlessly so that users can send messages and payments just as quickly as they can with any traditional network.": {
     "t": "xx network实施了区块链技术和加密技术，掩盖了元数据，提供了一个真正私密和去中心化的消息和支付平台。有了xx network技术，任何第三方--包括政府、科技公司，甚至是网络本身--都无法看到通信或支付的发送方或接收方的信息。此外，xx network的运行是无缝的，因此用户可以像使用任何传统网络一样快速发送信息和付款。",
     "src": "trp-machine"
+  },
+  "xx network is the first blockchain to simultaneously achieve decentralization, speed, and privacy while maintaining quantum-secure technology. Rather than using PoS or PoW, xx network uses a <1>novel quantum-resistant consensus protocol</1> that enables maximum performance. Our <2>xx cMix</2> integrates metadata shredding to ensure privacy goes above and beyond simple message encryption.": {
+    "t": "xx network 是首个在保持量子安全技术的同时兼顾去中心化、速度和隐私的区块链。xx network 没有采用 PoS 或 PoW，而是采用了一种<1>新颖的抗量子共识协议</1>，以实现最高性能。我们的 <2>xx cMix</2> 集成了元数据粉碎技术，确保隐私保护远远超出简单的消息加密。",
+    "src": "machine"
   },
   "xx network is the secure and efficient decentralized ecosystem of the future. The network combines the privacy-protecting cMixx mixnet to power a full suite of cutting-edge tech. The result is the first efficient online platform that supports secure communication and exchange of data and value without revealing associated metadata.": {
     "t": "xx network 是未来安全高效的去中心化生态系统。该网络结合了保护隐私的 cMixx 混合网络，为一整套尖端技术提供动力。它是首个高效的在线平台，支持数据和价值的安全通信和交换，同时不会泄露相关元数据。",
@@ -1566,6 +2150,10 @@
   "xx network whitepaper": {
     "t": "xx network白皮书",
     "src": "trp-machine"
+  },
+  "xx nodes also manage and execute <1>xx consensus</1>, where they can play two different roles:": {
+    "t": "xx 节点还负责管理和执行 <1>xx 共识</1>，并可在其中担任两种不同的角色：",
+    "src": "machine"
   },
   "xx nodes are essential to the security and core operations of the xx network, and node rewards are composed of a share of the fees paid into the network plus an inflationary reward of newly minted xx coins. That said, we understand that running a full node requires some expertise, time, and money to acquire and maintain the requisite computing hardware and minimum bond amount. That’s why we’ve incorporated node nominations and other reward mechanisms – so every active xx user has the ability to participate in xx network’s governance and development and earn xx coins for their contributions.": {
     "t": "xx节点对xx network的安全和核心运作至关重要，节点的奖励由支付给网络的费用份额加上新铸的xx coin的通货膨胀奖励组成。也就是说，我们明白，运行一个完整的节点需要一些专业知识、时间和金钱来获取和维护必要的计算硬件和最低保证金数额。这就是为什么我们加入了节点提名和其他奖励机制--所以每个活跃的XX用户都有能力参与xx network的管理和发展，并为他们的贡献赢得xx coin。",
@@ -1583,16 +2171,16 @@
     "t": "xx 彻底改变了使互联网在我们日常生活中无处不在的平台。",
     "src": "trp-machine"
   },
+  "xxChain Developers": {
+    "t": "xxChain 开发者",
+    "src": "machine"
+  },
   "xxChain Explorer": {
     "t": "xx 链资源管理器",
     "src": "trp-machine"
   },
   "xxDK - go library": {
     "t": "xxDK - 去图书馆",
-    "src": "trp-machine"
-  },
-  "xxMPC": {
-    "t": "xxMPC",
     "src": "trp-machine"
   },
   "xxMPC is our approach to multiparty computation, a form of data validation that ensures security and privacy. Unlike traditional smart contracts, xxMPC does not disclose confidential information to undesired parties. Your data has never been safer.": {
@@ -1602,5 +2190,17 @@
   "— An xx node can be selected to participate in": {
     "t": "- 可以选择一个xx节点来参加",
     "src": "trp-machine"
+  },
+  "— An xx node can be selected to participate in a block producer team that produces each xx block and records it on the xx blockchain.": {
+    "t": "—— xx 节点可被选入出块团队，负责生成每个 xx 区块并将其记录在 xx blockchain 上。",
+    "src": "machine"
+  },
+  "“The 2025 roadmap represents the next phase in our mission to deliver real privacy, decentralization, and quantum-ready infrastructure to users around the globe,” said Aaron Welwood - xx Foundation Co-director.”": {
+    "t": "“2025 年路线图标志着我们使命的下一阶段：为全球用户提供真正的隐私、去中心化以及为量子时代做好准备的基础设施。”xx Foundation 联合负责人 Aaron Welwood 表示。",
+    "src": "machine"
+  },
+  "← Blog": {
+    "t": "← 博客",
+    "src": "machine"
   }
 }

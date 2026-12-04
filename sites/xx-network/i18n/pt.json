@@ -15,6 +15,10 @@
     "t": "(b) Notificação e Resolução Informal de Disputas. Antes que qualquer uma das partes possa requerer arbitragem, a parte deve primeiro enviar à outra parte uma Notificação de Disputa por escrito (\"Notificação\") descrevendo a natureza e a base da reivindicação ou disputa, e a reparação solicitada. Um Aviso à Empresa deve ser enviado para: xx Foundation, ATTN: Legal Department, c/o Hermes Corporate Services Ltd., P.O. Box 31493, George Town, Grand Cayman KY1 1206, Cayman Islands. Após o recebimento da Notificação, você e a Empresa podem tentar resolver a reclamação ou disputa informalmente. Se você e a Companhia não resolverem a reclamação ou disputa dentro de trinta (30) dias após o recebimento da Notificação, qualquer uma das partes poderá iniciar um processo de arbitragem. O valor de qualquer oferta de acordo feita por qualquer parte não poderá ser divulgado ao árbitro até que este tenha determinado o valor da sentença, se houver, a qual qualquer uma das partes tem direito.",
     "src": "trp-machine"
   },
+  "(c) Arbitration Rules. Arbitration shall be initiated through the American Arbitration Association (“AAA”), an established alternative dispute resolution provider (“ADR Provider”) that offers arbitration as set forth in this section. If AAA is not available to arbitrate, the parties shall agree to select an alternative ADR Provider. The rules of the ADR Provider shall govern all aspects of the arbitration, including but not limited to the method of initiating and/or demanding arbitration, except to the extent such rules are in conflict with the Terms. The AAA Consumer Arbitration Rules (“Arbitration Rules”) governing the arbitration are available online at (<1>www.adr.org</1>) or by calling the AAA at 1-800-778-7879. The arbitration shall be conducted by a single, neutral arbitrator. Any claims or disputes where the total amount of the award sought is less than Ten Thousand U.S. Dollars (US $10,000.00) may be resolved through binding non-appearance-based arbitration, at the option of the party seeking relief. For claims or disputes where the total amount of the award sought is Ten Thousand U.S. Dollars (US $10,000.00) or more, the right to a hearing will be determined by the Arbitration Rules. Any hearing will be held in a location within 100 miles of your residence, unless you reside outside of the United States, and unless the parties agree otherwise. If you reside outside of the U.S., the arbitrator shall give the parties reasonable notice of the date, time and place of any oral hearings. Any judgment on the award rendered by the arbitrator may be entered in any court of competent jurisdiction. If the arbitrator grants you an award that is greater than the last settlement offer that the Company made to you prior to the initiation of arbitration, the Company will pay you the greater of the award or $2,500.00. Each party shall bear its own costs (including attorney’s fees) and disbursements arising out of the arbitration and shall pay an equal share of the fees and costs of the ADR Provider.": {
+    "t": "(c) Regras de Arbitragem. A arbitragem será iniciada por meio da American Arbitration Association (“AAA”), um provedor estabelecido de resolução alternativa de disputas (“Provedor de RAD”) que oferece arbitragem conforme estabelecido nesta seção. Se a AAA não estiver disponível para arbitrar, as partes deverão concordar em selecionar um Provedor de RAD alternativo. As regras do Provedor de RAD regerão todos os aspectos da arbitragem, incluindo, entre outros, o método de iniciar e/ou requerer a arbitragem, exceto na medida em que tais regras conflitem com os Termos. As Regras de Arbitragem do Consumidor da AAA (“Regras de Arbitragem”) que regem a arbitragem estão disponíveis on-line em (<1>www.adr.org</1>) ou pelo telefone da AAA 1-800-778-7879. A arbitragem será conduzida por um único árbitro neutro. Quaisquer reivindicações ou disputas em que o valor total da indenização pleiteada seja inferior a dez mil dólares americanos (US$ 10.000,00) poderão ser resolvidas por meio de arbitragem vinculante sem comparecimento pessoal, a critério da parte que busca a reparação. Para reivindicações ou disputas em que o valor total da indenização pleiteada seja de dez mil dólares americanos (US$ 10.000,00) ou mais, o direito a uma audiência será determinado pelas Regras de Arbitragem. Qualquer audiência será realizada em um local a até 100 milhas da sua residência, a menos que você resida fora dos Estados Unidos e salvo acordo em contrário entre as partes. Se você residir fora dos EUA, o árbitro deverá notificar as partes, com antecedência razoável, sobre a data, o horário e o local de quaisquer audiências orais. Qualquer decisão sobre a sentença arbitral proferida pelo árbitro poderá ser registrada em qualquer tribunal competente. Se o árbitro lhe conceder uma indenização superior à última oferta de acordo que a Empresa lhe fez antes do início da arbitragem, a Empresa lhe pagará o maior valor entre a indenização e US$ 2.500,00. Cada parte arcará com seus próprios custos (incluindo honorários advocatícios) e despesas decorrentes da arbitragem e pagará uma parte igual das taxas e custos do Provedor de RAD.",
+    "src": "machine"
+  },
   "(d) Additional Rules for Non-Appearance Based Arbitration. If non-appearance based arbitration is elected, the arbitration shall be conducted by telephone, online and/or based solely on written submissions; the specific manner shall be chosen by the party initiating the arbitration. The arbitration shall not involve any personal appearance by the parties or witnesses unless otherwise agreed by the parties.": {
     "t": "(d) Regras Adicionais para Arbitragem Não Baseada em Aparência. Se for eleita arbitragem por não-aparência, a arbitragem deverá ser conduzida por telefone, on-line e/ou baseada exclusivamente em observações escritas; a maneira específica deverá ser escolhida pela parte que inicia a arbitragem. A arbitragem não deverá envolver nenhuma aparição pessoal das partes ou testemunhas, a menos que as partes acordem de outra forma.",
     "src": "trp-machine"
@@ -116,8 +120,8 @@
     "src": "trp-machine"
   },
   "10.7 Copyright/Trademark Information. Copyright ©2022 xx Foundation all rights reserved. All trademarks, logos and service marks (“Marks”) displayed on the Site are our property or the property of other third parties. You are not permitted to use these Marks without our prior written consent or the consent of such third party which may own the Marks.": {
-    "t": "10.7 Direitos autorais/Informações sobre a marca registrada. Copyright ©2022 xx Fundação todos os direitos reservados. Todas as marcas, logotipos e marcas de serviço (\"Marcas\") exibidas no Site são de nossa propriedade ou de propriedade de terceiros. Você não está autorizado a usar estas Marcas sem nosso consentimento prévio por escrito ou o consentimento de tais terceiros que possam ser proprietários das Marcas.",
-    "src": "trp-machine"
+    "t": "10.7 Informações sobre direitos autorais e marcas registradas. Copyright ©2022 xx Foundation, todos os direitos reservados. Todas as marcas registradas, logotipos e marcas de serviço (“Marcas”) exibidos no Site são de nossa propriedade ou de propriedade de terceiros. Você não tem permissão para usar essas Marcas sem o nosso consentimento prévio por escrito ou o consentimento do terceiro que possa ser proprietário das Marcas.",
+    "src": "machine"
   },
   "10.8 Contact Information:": {
     "t": "10.8 Informações de contato:",
@@ -243,6 +247,122 @@
     "t": "9. Política de direitos autorais.",
     "src": "trp-machine"
   },
+  "<1><2>Build an xx app</2></1>: The xx Foundation has launched a special grant initiative to jumpstart the development and deployment of privacy preserving dApps using the xxDK. The program will award individual grants of up to 1,000,000 xx coins for each successful submission, from an initial pool of 10,000,000 xx coins, and the <3>xx Foundation</3> will also be involved as advisors for every grant project accepted at this stage.": {
+    "t": "<1><2>Criar um app xx</2></1>: a xx Foundation lançou uma iniciativa especial de subsídios para impulsionar o desenvolvimento e a implantação de dApps que preservam a privacidade usando o xxDK. O programa concederá subsídios individuais de até 1.000.000 de xx coins para cada proposta aprovada, de um fundo inicial de 10.000.000 de xx coins, e a <3>xx Foundation</3> também atuará como consultora em todos os projetos de subsídio aceitos nesta fase.",
+    "src": "machine"
+  },
+  "<1><2>Grow the xx ecosystem</2></1><3>:</3> the xx network’s treasury was created to fund bounties and rewards for ongoing development of the xx ecosystem through activities proposed by the council, the tech committee, or the community at large. Join the xx Discord and Telegram to learn more about new community initiatives and contribute new ideas for how to grow the xx ecosystem.": {
+    "t": "<1><2>Expandir o ecossistema xx</2></1><3>:</3> a tesouraria do xx network foi criada para financiar bounties e recompensas para o desenvolvimento contínuo do ecossistema xx, por meio de atividades propostas pelo conselho, pelo comitê técnico ou pela comunidade em geral. Participe do Discord e do Telegram do xx para saber mais sobre as novas iniciativas da comunidade e contribuir com novas ideias para expandir o ecossistema xx.",
+    "src": "machine"
+  },
+  "<1><2>Nominate an active node</2></1><3>:</3> xx network users who do not want to become validators can stake their coins and nominate validators in order to vote on governance proposals and nominate nodes in the network. These Nominators earn interest on the tokens they have staked on active nodes every “era” according to an interest rate curve and the specific commission and performance of the node. Nominations of active nodes can be manually chosen via the": {
+    "t": "<1><2>Nomear um nó ativo</2></1><3>:</3> usuários do xx network que não querem se tornar validadores podem fazer staking de suas moedas e nomear validadores para votar em propostas de governança e nomear nós na rede. Esses nomeadores recebem juros sobre os tokens em staking em nós ativos a cada “era”, de acordo com uma curva de taxa de juros e com a comissão e o desempenho específicos do nó. As nomeações de nós ativos podem ser escolhidas manualmente via",
+    "src": "machine"
+  },
+  "<1><2>Run an active node</2></1>: xx coin holders can become an xx network node operator and earn xx coins in exchange for helping secure the network. Prospective validators must stake a minimum of 1,000 xx coins and attract nominations and stakes from the community to be elected. Once elected, every validator is equal, meaning their xx coin staking rewards are not proportional to the validator’s stake, but rather determined by a point-based system that measures each validator’s relative blockchain performance (uptime, block production, etc.). Today, it takes over 100k xx in nominations to become a node on the xx network blockchain.": {
+    "t": "<1><2>Operar um nó ativo</2></1>: quem possui xx coins pode se tornar operador de nó do xx network e ganhar xx coins em troca de ajudar a proteger a rede. Os candidatos a validador precisam fazer staking de no mínimo 1.000 xx coins e atrair nomeações e stakes da comunidade para serem eleitos. Uma vez eleitos, todos os validadores são iguais, ou seja, suas recompensas de staking em xx coins não são proporcionais ao stake do validador, mas determinadas por um sistema de pontos que mede o desempenho relativo de cada validador na blockchain (tempo de atividade, produção de blocos etc.). Hoje, são necessários mais de 100 mil xx em nomeações para se tornar um nó na blockchain do xx network.",
+    "src": "machine"
+  },
+  "<1><2>Run an active node</2></1>: xx coin holders can become an xx network node operator and earn xx coins in exchange for helping secure the network. Prospective validators must stake xx coins and attract nominations and stakes from the community to be elected. Once elected, every validator is equal, meaning their xx coin staking rewards are not proportional to the validator’s stake, but rather determined by a point-based system that measures each validator’s relative blockchain performance (uptime, block production, etc.). Today, it takes over 100k xx in nominations to become a node on the xx network blockchain.": {
+    "t": "<1><2>Operar um nó ativo</2></1>: quem possui xx coins pode se tornar operador de nó do xx network e ganhar xx coins em troca de ajudar a proteger a rede. Os candidatos a validador precisam fazer staking de xx coins e atrair nomeações e stakes da comunidade para serem eleitos. Uma vez eleitos, todos os validadores são iguais, ou seja, suas recompensas de staking em xx coins não são proporcionais ao stake do validador, mas determinadas por um sistema de pontos que mede o desempenho relativo de cada validador na blockchain (tempo de atividade, produção de blocos etc.). Hoje, são necessários mais de 100 mil xx em nomeações para se tornar um nó na blockchain do xx network.",
+    "src": "machine"
+  },
+  "<1>Become a Node Runner</1><2>Develop on xx network</2>": {
+    "t": "<1>Torne-se operador de nó</1><2>Desenvolva no xx network</2>",
+    "src": "machine"
+  },
+  "<1>Break current cryptographic standards</1>: Quantum computers could bypass encryption used to secure emails, private messages, and cryptocurrency wallets.": {
+    "t": "<1>Quebrar os padrões criptográficos atuais</1>: os computadores quânticos poderiam contornar a criptografia usada para proteger e-mails, mensagens privadas e carteiras de criptomoedas.",
+    "src": "machine"
+  },
+  "<1>Community & Outreach</1>:<2/> The <3>Privacy Podcast Series</3> continues with high-profile guests, alongside an international presence at conferences including Token2049 Dubai, Scytale Lugano, EthDam, and W3PN Amsterdam. Also, Ant Soccer Game will launch its game and an integration of the xx coin into their game is forthcoming after launch.": {
+    "t": "<1>Comunidade e divulgação</1>:<2/> a <3>Privacy Podcast Series</3> continua com convidados de destaque, além de uma presença internacional em conferências como Token2049 Dubai, Scytale Lugano, EthDam e W3PN Amsterdam. Além disso, a Ant Soccer Game lançará seu jogo, e a integração da xx coin ao jogo virá após o lançamento.",
+    "src": "machine"
+  },
+  "<1>Compromise Web2 systems</1>: Quantum computing could enable real-time attacks on e-commerce platforms and financial websites, leading to compromised personal information and financial data.": {
+    "t": "<1>Comprometer sistemas Web2</1>: a computação quântica poderia permitir ataques em tempo real a plataformas de comércio eletrônico e sites financeiros, comprometendo informações pessoais e dados financeiros.",
+    "src": "machine"
+  },
+  "<1>Core infrastructure</1>:<2/> Xx Foundation continues to work on infrastructure efficiency for core infra servers while it also works towards our ultimate goal of full decentralization of xx network.": {
+    "t": "<1>Infraestrutura central</1>:<2/> a Xx Foundation continua trabalhando na eficiência dos servidores da infraestrutura central, ao mesmo tempo em que avança rumo ao nosso objetivo final: a descentralização completa do xx network.",
+    "src": "machine"
+  },
+  "<1>Doxxier & OpenVoice</1>:<2/> Doxxier, a secure large file transfer solution integrated into the XX mixnet, which will power a future whistleblower dapp.": {
+    "t": "<1>Doxxier e OpenVoice</1>:<2/> o Doxxier, uma solução segura para transferência de arquivos grandes integrada à mixnet do XX, servirá de base para um futuro dapp para denunciantes.",
+    "src": "machine"
+  },
+  "<1>Ecosystem Partnerships</1>:<2/> Integration with <3>Quip.Network</3>, a cross-chain quantum vault and atomic swap protocol, and <4>Superset.Finance</4>, focused on deep liquidity across chains and quick crypto access.": {
+    "t": "<1>Parcerias no ecossistema</1>:<2/> integração com a <3>Quip.Network</3>, um protocolo cross-chain de cofre quântico e atomic swap, e com a <4>Superset.Finance</4>, focada em liquidez profunda entre blockchains e acesso rápido a criptomoedas.",
+    "src": "machine"
+  },
+  "<1>Explore Our Node Network</1><2>Become a Node Runner</2>": {
+    "t": "<1>Explore nossa rede de nós</1><2>Torne-se operador de nó</2>",
+    "src": "machine"
+  },
+  "<1>Get Nominated</1><2/>Get <3>nominated</3>, which helps maintain the status of an Active Node. Find nominators through the various xx community channels such as our <4>Telegram</4> and <5>Discord</5> channels and the <6>xx network Forum</6>.": {
+    "t": "<1>Obtenha nomeações</1><2/>Seja <3>nomeado</3>, o que ajuda a manter o status de nó ativo. Encontre nomeadores nos vários canais da comunidade xx, como nossos canais no <4>Telegram</4> e no <5>Discord</5> e o <6>Fórum do xx network</6>.",
+    "src": "machine"
+  },
+  "<1>Harvest Now Decrypt Later</1>: All of your encrypted data like emails and messages from your favorite messenger that you have sent in your digital lifetime are being stored in data centers, so when the time has arrived adversaries could decrypt ALL of your messages <2><3>retroactively</3></2>. Read more about this chilling revelation <4>here</4>.": {
+    "t": "<1>Coletar agora, descriptografar depois (Harvest Now, Decrypt Later)</1>: todos os seus dados criptografados, como os e-mails e as mensagens do seu mensageiro favorito que você enviou ao longo da sua vida digital, estão sendo armazenados em data centers; assim, quando chegar a hora, adversários poderão descriptografar TODAS as suas mensagens <2><3>retroativamente</3></2>. Leia mais sobre essa revelação assustadora <4>aqui</4>.",
+    "src": "machine"
+  },
+  "<1>Haven Messenger & Browser Extension</1>:<2/> Haven is being architected with a modular messaging SDK, full React integration, and a modernized web app experience. Developers will gain access to a documented, flexible toolkit (xxdk) and a UI layer (xxdk-react) powered by hooks, Wasm, and custom state management. This overhaul positions Haven for long-term multi-platform support and privacy-first messaging. Haven’s PWA will also see a new ID system which uses a browser extension app for a more secure and convenient user experience.": {
+    "t": "<1>Haven Messenger e extensão de navegador</1>:<2/> o Haven está sendo arquitetado com um SDK de mensagens modular, integração completa com React e uma experiência de aplicativo web modernizada. Os desenvolvedores terão acesso a um kit de ferramentas documentado e flexível (xxdk) e a uma camada de UI (xxdk-react) baseada em hooks, Wasm e gerenciamento de estado personalizado. Essa reformulação prepara o Haven para o suporte multiplataforma de longo prazo e para mensagens com foco em privacidade. O PWA do Haven também ganhará um novo sistema de identidade que usa uma extensão de navegador, para uma experiência mais segura e conveniente.",
+    "src": "machine"
+  },
+  "<1>Privacy Policy</1> | <2>Terms of Use</2>": {
+    "t": "<1>Política de Privacidade</1> | <2>Termos de Uso</2>",
+    "src": "machine"
+  },
+  "<1>Private communications:</1> Usage of the xx network’s private communication layer is designed to be accessible to anyone with a suitable mobile phone. The system is currently designed to be free to use for xx user accounts up to a predetermined volume per day.": {
+    "t": "<1>Comunicações privadas:</1> a camada de comunicação privada do xx network foi projetada para ser acessível a qualquer pessoa com um celular adequado. Atualmente, o sistema foi projetado para ser gratuito para as contas de usuário xx até um volume diário predeterminado.",
+    "src": "machine"
+  },
+  "<1>Private communications:</1> Usage of the xx network’s private communication layer is designed to be accessible to anyone with a suitable mobile phone. The system is currently designed to be free to use for xx user accounts who stake or burn a small number of xx coins in order to acquire free postage.": {
+    "t": "<1>Comunicações privadas:</1> a camada de comunicação privada do xx network foi projetada para ser acessível a qualquer pessoa com um celular adequado. Atualmente, o sistema foi projetado para ser gratuito para as contas de usuário xx que fazem staking ou queimam uma pequena quantidade de xx coins para obter créditos de envio gratuitos.",
+    "src": "machine"
+  },
+  "<1>Quantum XX Wallet</1>:<2/> Incorporating WOTS+ cryptography for next-generation, quantum-resistant transactions.": {
+    "t": "<1>Quantum XX Wallet</1>:<2/> incorpora a criptografia WOTS+ para transações de nova geração resistentes à computação quântica.",
+    "src": "machine"
+  },
+  "<1>Secure payments: </1>Every xx coin on the network is held in an account or wallet that is seeded with the strongest type of quantum-secure cryptography known. This ensures that, unlike traditional banking or other cryptocurrencies, not only are your individual coins protected from the rapid development of quantum computers, but just as importantly the infrastructure securing your coins is protected from systemic risk.": {
+    "t": "<1>Pagamentos seguros: </1>cada xx coin na rede fica em uma conta ou carteira gerada com o tipo mais forte de criptografia com segurança quântica que se conhece. Isso garante que, ao contrário do sistema bancário tradicional ou de outras criptomoedas, não apenas suas moedas estejam protegidas contra o rápido desenvolvimento dos computadores quânticos, mas também, e não menos importante, que a infraestrutura que protege suas moedas esteja protegida contra o risco sistêmico.",
+    "src": "machine"
+  },
+  "<1>Secure payments:</1> Every xx coin on the network is held in an account or wallet that is seeded with the strongest type of quantum-secure cryptography known. This ensures that, unlike traditional banking or other cryptocurrencies, not only are your individual coins protected from the rapid development of quantum computers, but just as importantly the infrastructure securing your coins is protected from systemic risk.": {
+    "t": "<1>Pagamentos seguros:</1> cada xx coin na rede fica em uma conta ou carteira gerada com o tipo mais forte de criptografia com segurança quântica que se conhece. Isso garante que, ao contrário do sistema bancário tradicional ou de outras criptomoedas, não apenas suas moedas estejam protegidas contra o rápido desenvolvimento dos computadores quânticos, mas também, e não menos importante, que a infraestrutura que protege suas moedas esteja protegida contra o risco sistêmico.",
+    "src": "machine"
+  },
+  "<1>Stake</1><2/>Staking requires a native <3>xx network wallet</3> for the stash and controller accounts to <4>stake the node</4> with the minimum stake (15,000 xx) through the <5>xx network wallet</5>.": {
+    "t": "<1>Staking</1><2/>O staking exige uma <3>carteira do xx network</3> nativa para as contas stash e controller, a fim de <4>fazer o staking do nó</4> com o stake mínimo (15.000 xx) pela <5>carteira do xx network</5>.",
+    "src": "machine"
+  },
+  "<1>Undermine blockchain security</1>: Blockchains rely on cryptography for security. Quantum computers could break this encryption, exposing entire networks to theft and manipulation.": {
+    "t": "<1>Minar a segurança das blockchains</1>: as blockchains dependem da criptografia para sua segurança. Os computadores quânticos poderiam quebrar essa criptografia, expondo redes inteiras a roubo e manipulação.",
+    "src": "machine"
+  },
+  "<1>xx Messenger</1> is a decentralized encrypted instant messaging service for mobile devices that was developed by PrivaTegrity Corporation. PrivaTegrity Corporation ceased development of the xx Messenger in 2023.": {
+    "t": "O <1>xx Messenger</1> é um serviço descentralizado de mensagens instantâneas criptografadas para dispositivos móveis, desenvolvido pela PrivaTegrity Corporation. A PrivaTegrity Corporation encerrou o desenvolvimento do xx Messenger em 2023.",
+    "src": "machine"
+  },
+  "<1>xx network’s economic model</1> is designed to accelerate the inherent utility of a scalable, quantum-secure coin and leverage the growth and versatility of the platform’s native private messaging functionalities. In that respect, we believe the xx coin is essential to the future of online privacy.": {
+    "t": "<1>O modelo econômico do xx network</1> foi projetado para acelerar a utilidade inerente de uma moeda escalável e com segurança quântica e para aproveitar o crescimento e a versatilidade das funcionalidades nativas de mensagens privadas da plataforma. Nesse sentido, acreditamos que a xx coin é essencial para o futuro da privacidade on-line.",
+    "src": "machine"
+  },
+  "<1>xxDK Upgrades</1>:<2/> Expanded support for React, React Native, Rust, and C to streamline development across platforms.": {
+    "t": "<1>Atualizações do xxDK</1>:<2/> suporte ampliado a React, React Native, Rust e C para agilizar o desenvolvimento em várias plataformas.",
+    "src": "machine"
+  },
+  "<1>“It is imperative for all organizations, especially critical infrastructure, to begin preparing now for migration to post-quantum cryptography.”</1> <2><3>–</3></2> <4>Jen Easterly, Director of the US Cybersecurity & Infrastructure Security Agency (CISA)</4>": {
+    "t": "<1>“É imperativo que todas as organizações, especialmente as de infraestrutura crítica, comecem desde já a se preparar para a migração para a criptografia pós-quântica.”</1> <2><3>–</3></2> <4>Jen Easterly, diretora da Agência de Segurança Cibernética e de Infraestrutura dos EUA (CISA)</4>",
+    "src": "machine"
+  },
+  "A commitment to deeper liquidity and better price execution where the majority of trading already occurs": {
+    "t": "O compromisso com uma liquidez mais profunda e uma melhor execução de preços onde já ocorre a maior parte das negociações",
+    "src": "machine"
+  },
   "A guide on the basics of using the xxDK.": {
     "t": "Um guia sobre os princípios básicos do uso do xxDK.",
     "src": "trp-machine"
@@ -263,6 +383,10 @@
     "t": "Um mundo sem comunicação privada é um mundo sem liberdade. E, à medida que os governos começam a reprimir as ferramentas de comunicação privada, é essencial lembrar que esse tipo de censura não afeta apenas as pessoas diretamente visadas - afeta o ecossistema mais amplo de criatividade, inovação e liberdade.",
     "src": "trp-machine"
   },
+  "About XX": {
+    "t": "Sobre o XX",
+    "src": "machine"
+  },
   "About xx Messenger": {
     "t": "Sobre o xx Messenger",
     "src": "trp-machine"
@@ -279,6 +403,10 @@
     "t": "Após completar a pré-computação, cada equipe anuncia sua disponibilidade aos usuários para que cada usuário possa se conectar com uma equipe. Estas equipes de mistura então processam os dados dos usuários em tempo real. Os dados de cada usuário são incluídos em um \"conjunto de anonimato\" que consiste em 1.000 peças de dados de outros usuários que incluem mensagens, instruções de pagamento e/ou informações inteligentes sobre contratos.",
     "src": "trp-machine"
   },
+  "All xx network technology is proudly built by xx labs, our team of cryptography, digital currency, and telecommunication experts spread across the globe. The xx labs team built these platforms, including the xx blockchain and the cMixx mixnet, to be completely decentralized. Today, users from around the globe now oversee the xx network, helping to manage its governance and structure.": {
+    "t": "Toda a tecnologia do xx network é desenvolvida com orgulho pela xx labs, nossa equipe de especialistas em criptografia, moedas digitais e telecomunicações espalhada pelo mundo. A equipe da xx labs criou essas plataformas, incluindo a xx blockchain e a mixnet cMixx, para serem completamente descentralizadas. Hoje, usuários de todo o mundo supervisionam o xx network e ajudam a gerir sua governança e estrutura.",
+    "src": "machine"
+  },
   "An introduction to how the cMixx codebase is organized": {
     "t": "Uma introdução sobre como a base de código do cMixx está organizada",
     "src": "trp-machine"
@@ -286,6 +414,10 @@
   "An unmanipulable and unpredictable node selection process for temporal xx node teams: We randomly select nodes for mixing, endorser, and block producer teams, making it almost impossible for malicious nodes to seize control of these teams.": {
     "t": "Um processo de seleção de nódulo intransponível e imprevisível para equipes de nódulos temporais: Selecionamos aleatoriamente os nós para misturar, endossar e bloquear as equipes de produtores, tornando quase impossível que nós maliciosos assumam o controle dessas equipes.",
     "src": "trp-machine"
+  },
+  "And don’t forget to check out the xx Foundation’s <1>privacy dApp grants</1> to learn just a little more about how you can help build out the xx network platform!": {
+    "t": "E não deixe de conferir os <1>subsídios para dApps de privacidade</1> da xx Foundation para saber um pouco mais sobre como você pode ajudar a construir a plataforma do xx network!",
+    "src": "machine"
   },
   "Android Source Code": {
     "t": "Android Código fonte",
@@ -295,6 +427,10 @@
     "t": "Qualquer pessoa que tenha assistido a um procedimento policial ou a um drama de espionagem conhece o cenário: um suspeito é rastreado não pelo conteúdo de suas mensagens, mas pela atividade e pelos contatos do telefone. As informações sobre para quem ele ligou ou com quem se comunicou, quando o fez e com que frequência - tudo isso são metadados. O que muitas pessoas não percebem é que esse tipo de dados geralmente é muito mais fácil de acessar e analisar do que o conteúdo da comunicação em si.",
     "src": "trp-machine"
   },
+  "April 2025 — The XX Network is proud to announce the release of its <1>2025 Roadmap</1>, highlighting a series of key advancements aimed at accelerating the development of quantum-secure, privacy-respecting technologies for the decentralized web.": {
+    "t": "Abril de 2025 — O XX Network tem o orgulho de anunciar a publicação do seu <1>Roadmap 2025</1>, que destaca uma série de avanços importantes voltados a acelerar o desenvolvimento de tecnologias com segurança quântica e que respeitam a privacidade para a web descentralizada.",
+    "src": "machine"
+  },
   "As a result of the precomputation phase, the real-time phase of the system is very fast. There is very little latency, two to three seconds at most, in cMixx’s ultimate processing of messages, transactions and data.": {
     "t": "Como resultado da fase de pré-computação, a fase em tempo real do sistema é muito rápida. Há muito pouca latência, de dois a três segundos no máximo, no processamento final de mensagens, transações e dados do cMixx.",
     "src": "trp-machine"
@@ -302,6 +438,18 @@
   "As privacy becomes an increasing concern in today’s digital age, metadata shredding offers a promising solution to one of the more subtle but serious risks associated with online communication.": {
     "t": "Como a privacidade se torna uma preocupação cada vez maior na era digital atual, a fragmentação de metadados oferece uma solução promissora para um dos riscos mais sutis, porém graves, associados à comunicação on-line.",
     "src": "trp-machine"
+  },
+  "As the ecosystem has matured, it’s become clear that maintaining too many overlapping markets can work against token health by fragmenting liquidity across venues. When liquidity is spread too thin, order books become shallower, spreads widen, and market-making requirements increase, resulting in higher costs without meaningful benefits to the community.": {
+    "t": "À medida que o ecossistema amadureceu, ficou claro que manter muitos mercados sobrepostos pode prejudicar a saúde do token, ao fragmentar a liquidez entre plataformas. Quando a liquidez fica muito dispersa, os livros de ofertas ficam mais rasos, os spreads aumentam e as exigências de formação de mercado (market making) crescem, o que resulta em custos mais altos sem benefícios significativos para a comunidade.",
+    "src": "machine"
+  },
+  "As we continue to expand our ecosystem and empower developers, users, and partners, the roadmap outlines new features, critical infrastructure upgrades, and global community initiatives.": {
+    "t": "À medida que continuamos a expandir nosso ecossistema e a capacitar desenvolvedores, usuários e parceiros, o roadmap apresenta novos recursos, atualizações críticas de infraestrutura e iniciativas para a comunidade global.",
+    "src": "machine"
+  },
+  "As with <1>xx cMix</1>, nodes are randomly selected to participate in these temporal consensus teams. After consensus, teams are disbanded, and new consensus teams are selected randomly for later blocks.": {
+    "t": "Assim como no <1>xx cMix</1>, os nós são selecionados aleatoriamente para participar dessas equipes temporárias de consenso. Após o consenso, as equipes são desfeitas, e novas equipes de consenso são selecionadas aleatoriamente para os blocos seguintes.",
+    "src": "machine"
   },
   "Attention: Legal Department": {
     "t": "Atenção: Departamento Jurídico",
@@ -314,6 +462,14 @@
   "Authenticated Connection Server": {
     "t": "Servidor de Conexão Autenticado",
     "src": "trp-machine"
+  },
+  "BLOCKCHAIN Substrate Fork": {
+    "t": "BLOCKCHAIN Fork do Substrate",
+    "src": "machine"
+  },
+  "BLOCKCHAIN xx chain": {
+    "t": "BLOCKCHAIN xx chain",
+    "src": "machine"
   },
   "Be a part of building the xx network:": {
     "t": "Faça parte da construção do xx network:",
@@ -343,6 +499,10 @@
     "t": "Desvio da cadeia de bloqueios",
     "src": "trp-machine"
   },
+  "Blockchain | xx network Quantum-Resistant-Decentralized-Blockchain": {
+    "t": "Blockchain | xx network Blockchain descentralizada resistente à computação quântica",
+    "src": "machine"
+  },
   "Blog": {
     "t": "Blog",
     "src": "trp-machine"
@@ -362,6 +522,10 @@
   "Building on the pioneering work of others in the blockchain space, the xx network has developed a new consensus protocol, called xxBFT consensus, that achieves linear scalability. xxBFT consensus has quantum resistance, high transaction throughput, and the ability to scale to thousands of nodes.": {
     "t": "Com base no trabalho pioneiro de outras pessoas no espaço do blockchain, o xx network desenvolveu um novo protocolo de consenso, chamado consenso xxBFT, que alcança escalabilidade linear. O consenso xxBFT tem resistência quântica, alta taxa de transferência de transações e a capacidade de escalar para milhares de nós.",
     "src": "trp-machine"
+  },
+  "By combining WOTS+ cryptography, cMixx, and cross-chain privacy solutions, the xx network ensures that not just its own native assets but potentially even <1>other blockchain ecosystems can plug into its quantum-safe security</1>. Whether you're a business, an individual user, or a blockchain project, the xx network offers tools that are future-proofing for the quantum era.": {
+    "t": "Ao combinar a criptografia WOTS+, o cMixx e soluções de privacidade cross-chain, o xx network garante que não apenas seus próprios ativos nativos, mas potencialmente até <1>outros ecossistemas de blockchain possam se conectar à sua segurança contra a computação quântica</1>. Seja você uma empresa, um usuário individual ou um projeto de blockchain, o xx network oferece ferramentas que preparam você para a era quântica.",
+    "src": "machine"
   },
   "Changes": {
     "t": "Mudanças",
@@ -386,6 +550,18 @@
   "Communication is the foundation of the Internet. Social media, news, shopping, and educational platforms are all underpinned by the ability to communicate across the world, at any time, with anyone. We form relationships, we learn, we grow, and we share our lives and our secrets online – and up until now, we’ve done it by selling our identities to the most powerful companies in the world.": {
     "t": "A comunicação é a base da Internet. Mídias sociais, notícias, compras e plataformas educacionais são todas sustentadas pela capacidade de se comunicar em todo o mundo, a qualquer hora, com qualquer pessoa. Formamos relacionamentos, aprendemos, crescemos e compartilhamos nossas vidas e nossos segredos on-line - e até agora, o fizemos vendendo nossas identidades para as empresas mais poderosas do mundo.",
     "src": "trp-machine"
+  },
+  "Communication is the foundation of the Internet. Social media, news, shopping, and educational platforms are all underpinned by the ability to communicate across the world, at any time, with anyone. We form…": {
+    "t": "A comunicação é a base da Internet. Redes sociais, notícias, compras e plataformas educacionais dependem da capacidade de se comunicar com o mundo todo, a qualquer hora, com qualquer pessoa. Criamos…",
+    "src": "machine"
+  },
+  "Communication is the foundation of the Internet. Social media, news, shopping, and educational platforms are all underpinned by the ability to communicate across the world. We form relationships, we learn, we grow – and up until now, we’ve done it by selling our identities to the most powerful companies in the world.": {
+    "t": "A comunicação é a base da Internet. Redes sociais, notícias, compras e plataformas educacionais dependem da capacidade de se comunicar com o mundo todo. Criamos relacionamentos, aprendemos, crescemos – e, até agora, fizemos isso vendendo nossas identidades às empresas mais poderosas do mundo.",
+    "src": "machine"
+  },
+  "Communication is the foundation of the Internet. Social media, news, shopping, and educational platforms are all underpinned by the ability to communicate…": {
+    "t": "A comunicação é a base da Internet. Redes sociais, notícias, compras e plataformas educacionais dependem da capacidade de se comunicar…",
+    "src": "machine"
   },
   "Community": {
     "t": "Comunidade",
@@ -415,6 +591,10 @@
     "t": "Conecte-se com outras pessoas da comunidade em Telegrama",
     "src": "trp-machine"
   },
+  "Connect with the xx community across the web on <1>YouTube</1>, <2>Twitter</2>, <3>Telegram</3>, and <4>Discord</4>. To learn more about xx network, read our whitepapers!": {
+    "t": "Conecte-se com a comunidade xx na web pelo <1>YouTube</1>, <2>Twitter</2>, <3>Telegram</3> e <4>Discord</4>. Para saber mais sobre o xx network, leia nossos whitepapers!",
+    "src": "machine"
+  },
   "Connect with xx": {
     "t": "Conecte-se com xx",
     "src": "trp-machine"
@@ -431,6 +611,10 @@
     "t": "Consenso",
     "src": "trp-machine"
   },
+  "Consistently low organic activity on Biconomy relative to our primary venues": {
+    "t": "A atividade orgânica consistentemente baixa na Biconomy em comparação com nossas principais plataformas",
+    "src": "machine"
+  },
   "Constant Number of Endorsers": {
     "t": "Número constante de endossadores",
     "src": "trp-machine"
@@ -442,6 +626,10 @@
   "Contact Us": {
     "t": "Contate-nos",
     "src": "trp-machine"
+  },
+  "Contact Us | xx network | Business, Technical Support & Partnerships": {
+    "t": "Contato | xx network | Negócios, suporte técnico e parcerias",
+    "src": "machine"
   },
   "Contact Us!": {
     "t": "Entre em contato conosco!",
@@ -487,10 +675,6 @@
     "t": "Comunidade de desenvolvedores",
     "src": "trp-machine"
   },
-  "Discord": {
-    "t": "Discórdia",
-    "src": "trp-machine"
-  },
   "Discord: The best place for all things technical": {
     "t": "Discórdia: O melhor lugar para todas as coisas técnicas",
     "src": "trp-machine"
@@ -515,13 +699,33 @@
     "t": "Economia",
     "src": "trp-machine"
   },
+  "Effective December 2026. This policy covers xx.network and xxfoundation.org, which the xx Foundation operates.": {
+    "t": "Em vigor a partir de dezembro de 2026. Esta política abrange os sites xx.network e xxfoundation.org, operados pela xx Foundation.",
+    "src": "machine"
+  },
+  "Effective December 2026. This policy covers xx.network and xxfoundation.org, which the xx Foundation operates. What these sites collect Nothing about you…": {
+    "t": "Em vigor a partir de dezembro de 2026. Esta política abrange os sites xx.network e xxfoundation.org, operados pela xx Foundation. O que estes sites coletam Nada sobre você…",
+    "src": "machine"
+  },
   "Efficiency shouldn’t come at the cost of security. Using quantum cryptography and scalable consensus to provide an efficient decentralized network for developers.": {
     "t": "A eficiência não deve vir à custa da segurança. Usando criptografia quântica e consenso escalável para fornecer uma rede descentralizada eficiente para os desenvolvedores.",
     "src": "trp-machine"
   },
+  "Efficiency shouldn’t come at the cost of security. Using quantum cryptography and scalable consensus to provide an efficient decentralized network for…": {
+    "t": "A eficiência não deve custar a segurança. Usamos criptografia quântica e consenso escalável para oferecer uma rede descentralizada eficiente para…",
+    "src": "machine"
+  },
   "Email": {
     "t": "Email",
     "src": "trp-machine"
+  },
+  "Email: <1>support@xx.network</1>": {
+    "t": "E-mail: <1>support@xx.network</1>",
+    "src": "machine"
+  },
+  "Embedded videos": {
+    "t": "Vídeos incorporados",
+    "src": "machine"
   },
   "End-to-end tests of the entire mixing platform": {
     "t": "Testes de ponta a ponta de toda a plataforma de mistura",
@@ -538,6 +742,10 @@
   "Existing social media and payment platforms have built their businesses on the monetization of your data, leading to negative outcomes like election manipulation and the selling and leaking of personal data that we regularly see in news headlines. The xx network transforms this narrative by taking away the incentive and ability for centralized organizations to abuse your data.": {
     "t": "As redes sociais e plataformas de pagamento existentes construíram seus negócios sobre a monetização de seus dados, levando a resultados negativos como a manipulação eleitoral e a venda e vazamento de dados pessoais que vemos regularmente nas manchetes das notícias. O xx network transforma esta narrativa, tirando o incentivo e a capacidade das organizações centralizadas de abusar de seus dados.",
     "src": "trp-machine"
+  },
+  "Explore our <1>documentation</1> or contact us via the social media and email links below.": {
+    "t": "Explore nossa <1>documentação</1> ou entre em contato conosco pelos links de redes sociais e de e-mail abaixo.",
+    "src": "machine"
   },
   "Explore the Blockchain": {
     "t": "Explore a Blockchain",
@@ -571,6 +779,18 @@
     "t": "Siga a @xx_network no Twitter para obter as últimas notícias",
     "src": "trp-machine"
   },
+  "For all inquiries, please email <1>support@xx.network</1>.": {
+    "t": "Para qualquer assunto, envie um e-mail para <1>support@xx.network</1>.",
+    "src": "machine"
+  },
+  "For that reason, the xx Foundation will be consolidating exchange support and ending liquidity support and trading on Biconomy. This decision reflects:": {
+    "t": "Por esse motivo, a xx Foundation vai consolidar seu apoio às corretoras e encerrar o suporte de liquidez e a negociação na Biconomy. Essa decisão reflete:",
+    "src": "machine"
+  },
+  "For truly robust privacy protection, a more advanced solution is needed: <1>metadata shredding</1>. This approach involves making metadata completely unrecognizable by mixing it into large sets of anonymized data, often referred to as \"anonymity sets.\" By doing this, neither service providers nor third parties can track communication patterns or link senders to receivers.": {
+    "t": "Para uma proteção de privacidade realmente robusta, é necessária uma solução mais avançada: a <1>fragmentação de metadados</1>. Essa abordagem consiste em tornar os metadados completamente irreconhecíveis, misturando-os a grandes conjuntos de dados anonimizados, muitas vezes chamados de \"conjuntos de anonimato\". Assim, nem os provedores de serviço nem terceiros conseguem rastrear padrões de comunicação ou associar remetentes a destinatários.",
+    "src": "machine"
+  },
   "Forum": {
     "t": "Fórum",
     "src": "trp-machine"
@@ -578,6 +798,10 @@
   "Frequently asked questions about the xx network.": {
     "t": "Perguntas mais freqüentes sobre o xx network.",
     "src": "trp-machine"
+  },
+  "Frequently asked questions about the xx network. The best place for all things technical Connect with others in the community xx FAQ What is xx? xx…": {
+    "t": "Perguntas frequentes sobre o xx network. O melhor lugar para tudo o que é técnico Conecte-se com outras pessoas da comunidade Perguntas frequentes do xx O que é o xx? O xx…",
+    "src": "machine"
   },
   "Furthermore, the use of private communication is crucial in contexts far beyond gaming or casual conversation. It is an essential tool for journalists, human rights activists, whistleblowers, and political dissidents who rely on encrypted communication to expose corruption, advocate for justice, and uphold democratic values. Silencing these voices under the guise of \"national security\" creates an environment where only the state-controlled narrative can thrive.": {
     "t": "Além disso, o uso da comunicação privada é fundamental em contextos que vão muito além de jogos ou conversas casuais. É uma ferramenta essencial para jornalistas, ativistas de direitos humanos, denunciantes e dissidentes políticos que dependem da comunicação criptografada para expor a corrupção, defender a justiça e defender os valores democráticos. Silenciar essas vozes sob o pretexto de \"segurança nacional\" cria um ambiente em que apenas a narrativa controlada pelo Estado pode prosperar.",
@@ -599,6 +823,10 @@
     "t": "Subsídios",
     "src": "trp-machine"
   },
+  "Grants & Bounties": {
+    "t": "Subsídios e bounties",
+    "src": "machine"
+  },
   "Haven: Communication for Freedom and Human Potential": {
     "t": "Haven: Comunicação para a liberdade e o potencial humano",
     "src": "trp-machine"
@@ -619,6 +847,14 @@
     "t": "Como são recompensados os nós por administrar a rede?",
     "src": "trp-machine"
   },
+  "How cMixx Protects Users and Their Data": {
+    "t": "Como o cMixx protege os usuários e seus dados",
+    "src": "machine"
+  },
+  "How cMixx Works": {
+    "t": "Como o cMixx funciona",
+    "src": "machine"
+  },
   "How can I find more information and get involved?": {
     "t": "Como posso encontrar mais informações e me envolver?",
     "src": "trp-machine"
@@ -636,8 +872,12 @@
     "src": "trp-machine"
   },
   "How the xx Network Is Positioned as a Quantum-Resistant Solution": {
-    "t": "Como a rede xx está posicionada como uma solução resistente a quantum",
-    "src": "trp-machine"
+    "t": "Como o xx Network se posiciona como uma solução resistente à computação quântica",
+    "src": "machine"
+  },
+  "How was cMixx invented?": {
+    "t": "Como o cMixx foi inventado?",
+    "src": "machine"
   },
   "However, if nodes do not perform well, they will be penalized and lose some, or all, of the block rewards that they would normally earn.": {
     "t": "Entretanto, se os nós não tiverem um bom desempenho, eles serão penalizados e perderão algumas, ou todas, das recompensas do bloco que normalmente ganhariam.",
@@ -655,6 +895,22 @@
     "t": "Os próprios endereços IP são outra fonte de vulnerabilidade de metadados. Eles podem revelar não apenas quem está se comunicando, mas também fornecer pistas sobre a localização física de um usuário. Isso pode ser uma preocupação não apenas para os provedores de serviços de mensagens, mas também para quaisquer terceiros que possam ter acesso a esses dados.",
     "src": "trp-machine"
   },
+  "If this policy changes, we will update this page and its date. Questions go to <1>support@xx.network</1>.": {
+    "t": "Se esta política mudar, atualizaremos esta página e sua data. Envie suas dúvidas para <1>support@xx.network</1>.",
+    "src": "machine"
+  },
+  "If you believe in the power of private communication and the essential role it plays in freedom and human potential, join us on <1>https://haven.xx.network</1>. Together, we can protect our voices and ensure that communication remains secure and private for all.": {
+    "t": "Se você acredita no poder da comunicação privada e no papel essencial que ela desempenha para a liberdade e o potencial humano, junte-se a nós em <1>https://haven.xx.network</1>. Juntos, podemos proteger nossas vozes e garantir que a comunicação continue segura e privada para todos.",
+    "src": "machine"
+  },
+  "If you email us at <1>support@xx.network</1>, we use your address and message only to reply to you.": {
+    "t": "Se você nos enviar um e-mail para <1>support@xx.network</1>, usaremos seu endereço e sua mensagem apenas para responder a você.",
+    "src": "machine"
+  },
+  "Improved capital efficiency, allowing treasury resources to be deployed more effectively": {
+    "t": "Maior eficiência de capital, permitindo que os recursos da tesouraria sejam aplicados de forma mais eficaz",
+    "src": "machine"
+  },
   "In 2016, Chaum and a team of researchers published a design for an “accelerated” mix net called “cmix”. “Precomputation” was proposed as the solution to the slowness of typical mix nets.": {
     "t": "Em 2016, Chaum e uma equipe de pesquisadores publicaram um projeto para uma rede de mistura \"acelerada\" chamada \"cmix\". A \"pré-computação\" foi proposta como a solução para a lentidão das redes de mistura típicas.",
     "src": "trp-machine"
@@ -662,6 +918,10 @@
   "In August 2017, under Chaum’s leadership, a development group began creating a decentralized, secure and scalable implementation called cMixx. The team included pioneers who developed early practical, anonymous, and verifiable cryptographic systems. Its members were among the first to propose and deploy digital currencies, mix networks, un-permissioned cryptography, verifiable voting systems, and many other advances in cryptography.": {
     "t": "Em agosto de 2017, sob a liderança de Chaum, um grupo de desenvolvimento começou a criar uma implementação descentralizada, segura e dimensionável chamada cMixx. A equipe incluía pioneiros que desenvolveram os primeiros sistemas criptográficos práticos, anônimos e verificáveis. Seus membros estavam entre os primeiros a propor e implantar moedas digitais, redes mistas, criptografia não permitida, sistemas de votação verificáveis e muitos outros avanços em criptografia.",
     "src": "trp-machine"
+  },
+  "In discussions around quantum security, experts emphasize the critical role of <1><2>WOTS+</2></1> (Winternitz One-Time Signature) cryptography, which is integrated into the xx network’s <3><4>Sleeve</4></3> wallet generation system. This ensures that users have a clear path to upgrade to quantum-resistant wallets. Unlike other blockchain projects that might implement quantum-safe algorithms reactively, xx network’s Sleeve system allows seamless upgrades, enabling users to transition to quantum-safe wallets without the need for manual asset migration.": {
+    "t": "Nas discussões sobre segurança quântica, especialistas destacam o papel fundamental da criptografia <1><2>WOTS+</2></1> (Winternitz One-Time Signature), integrada ao sistema de geração de carteiras <3><4>Sleeve</4></3> do xx network. Isso garante aos usuários um caminho claro para migrar para carteiras resistentes à computação quântica. Ao contrário de outros projetos de blockchain, que podem implementar algoritmos seguros contra a computação quântica de forma reativa, o sistema Sleeve do xx network permite atualizações transparentes, para que os usuários passem a usar carteiras seguras contra a computação quântica sem precisar migrar seus ativos manualmente.",
+    "src": "machine"
   },
   "In essence, blockchain gives power to the users, removing the incentive and ability of self-interested organizations to take advantage of user data. Blockchain underpins the incentivized governance mechanisms that power decentralization and puts users and other stakeholders in control of the development and operation of the platform.": {
     "t": "Em essência, a cadeia de bloqueio dá poder aos usuários, eliminando o incentivo e a capacidade das organizações interessadas em tirar proveito dos dados dos usuários. A Blockchain sustenta os mecanismos de governança incentivados que impulsionam a descentralização e colocam os usuários e outros interessados no controle do desenvolvimento e operação da plataforma.",
@@ -700,8 +960,8 @@
     "src": "trp-machine"
   },
   "Incentivization of the xx Network": {
-    "t": "Incentivação da rede xx",
-    "src": "trp-machine"
+    "t": "Incentivos do xx Network",
+    "src": "machine"
   },
   "Integration": {
     "t": "Integração",
@@ -719,9 +979,17 @@
     "t": "Existe um programa de recompensas?",
     "src": "trp-machine"
   },
+  "Join The Conversation": {
+    "t": "Participe da conversa",
+    "src": "machine"
+  },
   "Join Us": {
     "t": "Junte-se a nós",
     "src": "trp-machine"
+  },
+  "Join our communities on <1>Discord</1>, <2>Telegram</2>, the <3>Technical Forum</3>, and <4>more</4>.": {
+    "t": "Participe das nossas comunidades no <1>Discord</1>, no <2>Telegram</2>, no <3>Fórum Técnico</3> e <4>muito mais</4>.",
+    "src": "machine"
   },
   "Join the fully decentralized xx network with 350+ independently operated nodes across 50+ countries.": {
     "t": "Junte-se ao xx network totalmente descentralizado com mais de 350 nós operados independentemente em mais de 50 países.",
@@ -743,6 +1011,14 @@
     "t": "Juntando-se ao MainNet",
     "src": "trp-machine"
   },
+  "Joining the xx network MainNet requires two computers that meet the minimum required hardware specifications a <1>cMixx node computer</1> and a <2>cMixx gateway computer</2>.": {
+    "t": "Para participar da MainNet do xx network, são necessários dois computadores que atendam às especificações mínimas de hardware: um <1>computador de nó cMixx</1> e um <2>computador de gateway cMixx</2>.",
+    "src": "machine"
+  },
+  "Key Focus Areas Include:": {
+    "t": "As principais áreas de foco incluem:",
+    "src": "machine"
+  },
   "Learn About cMixx": {
     "t": "Saiba mais sobre o cMixx",
     "src": "trp-machine"
@@ -754,6 +1030,10 @@
   "Learn how we protect and strengthen digital rights in communications of all kinds": {
     "t": "Saiba como protegemos e reforçamos os direitos digitais nas comunicações de todos os tipos",
     "src": "trp-machine"
+  },
+  "Learn more": {
+    "t": "Saiba mais",
+    "src": "machine"
   },
   "Learn more about our open API which allows you to integrate your wallet, exchange, or app with the xx network blockchain.": {
     "t": "Saiba mais sobre nossa API aberta que lhe permite integrar sua carteira, troca ou aplicação com a cadeia de bloqueio xx network.",
@@ -771,6 +1051,18 @@
     "t": "Biblioteca para iOS, construída em funcionamento",
     "src": "trp-machine"
   },
+  "Like any website, the servers that deliver these pages receive your IP address and basic details of each request. The sites are hosted on the Flux network and delivered through Cloudflare, which process this information to serve the pages and to protect them from abuse. We do not use it to identify you.": {
+    "t": "Como em qualquer site, os servidores que entregam estas páginas recebem seu endereço IP e informações básicas sobre cada solicitação. Os sites são hospedados na rede Flux e entregues por meio da Cloudflare, que processam essas informações para servir as páginas e protegê-las contra abusos. Não usamos essas informações para identificar você.",
+    "src": "machine"
+  },
+  "Links to other sites": {
+    "t": "Links para outros sites",
+    "src": "machine"
+  },
+  "Links to other websites, such as the forum, exchanges or code repositories, take you to sites with their own privacy practices.": {
+    "t": "Links para outros sites, como o fórum, corretoras ou repositórios de código, levam você a sites com suas próprias práticas de privacidade.",
+    "src": "machine"
+  },
   "Llibrary for Android, built on go implementation": {
     "t": "Llibrary para Android, construído em marcha",
     "src": "trp-machine"
@@ -778,6 +1070,10 @@
   "Local testnet": {
     "t": "Testnet local",
     "src": "trp-machine"
+  },
+  "Main": {
+    "t": "Principal",
+    "src": "machine"
   },
   "Many believe energy usage of PoW systems such as bitcoin is too extreme, but PoS systems can easily exclude smaller coin-holders from running nodes or earning incentives.": {
     "t": "Muitos acreditam que o uso de energia dos sistemas PoW, como o bitcoin, é muito extremo, mas os sistemas PoS podem facilmente excluir os pequenos detentores de moedas da operação de nós ou da obtenção de incentivos.",
@@ -827,6 +1123,10 @@
     "t": "Novas assinaturas quantum-securitas: As novas assinaturas compactas e quantum-securas do grupo de endossadores utilizadas pelo xx network tornam impossível que nós maliciosos controlem essas assinaturas quebrando o criptograma quantum seguro baseado em hash do xx network.",
     "src": "trp-machine"
   },
+  "News and announcements from the xx network.": {
+    "t": "Notícias e comunicados do xx network.",
+    "src": "machine"
+  },
   "Next, in the real-time phase, mix nodes receive messages, activate the encryption and decryption work prepared during precomputation, perform mixing and pass the message on to the next mix node.": {
     "t": "Em seguida, na fase em tempo real, os nós de mixagem recebem mensagens, ativam o trabalho de criptografia e descriptografia preparado durante a pré-computação, realizam a mixagem e passam a mensagem para o próximo nó de mixagem.",
     "src": "trp-machine"
@@ -859,6 +1159,10 @@
     "t": "Os nós devem se comprometer com uma aleatoriedade intransponível e imprevisível ao aderir - sacrificando assim a capacidade de controlar a seleção do nó e do endossador.",
     "src": "trp-machine"
   },
+  "Nothing about you. The sites have no accounts, no forms, no analytics and no advertising, and they set no cookies.": {
+    "t": "Nada sobre você. Os sites não têm contas, formulários, ferramentas de análise nem publicidade, e não gravam cookies.",
+    "src": "machine"
+  },
   "Now that you are ready to get started, download the right library and codebase!": {
     "t": "Agora que você está pronto para começar, baixe a biblioteca e a base de código certas!",
     "src": "trp-machine"
@@ -866,6 +1170,10 @@
   "On top of that, xx coin plays an essential role in incentivizing network participation and decentralized governance through xx network’s multifaceted, tokenized reward structure.": {
     "t": "Além disso, o xx coin desempenha um papel essencial no incentivo à participação em rede e à governança descentralizada através da estrutura de recompensa multifacetada e simbólica do xx network.",
     "src": "trp-machine"
+  },
+  "Once your node and gateway are live, you can see how your node is doing on the <1>cMixx Dashboard</1>.": {
+    "t": "Quando seu nó e seu gateway estiverem no ar, você poderá acompanhar o desempenho do seu nó no <1>painel do cMixx</1>.",
+    "src": "machine"
   },
   "Onwards!": {
     "t": "Avante!",
@@ -879,6 +1187,10 @@
     "t": "Nossa missão:",
     "src": "trp-machine"
   },
+  "Over the last few years, XX has expanded to multiple trading venues and multiple pairings to support access and price discovery—especially during the period before we had robust bridging and DEX options for wrapped XX. <1>During that phase, we maintained dual listings for XX and WXX to help connect native XX markets with Ethereum-based access and broader DeFi liquidity, while infrastructure matured.</1>": {
+    "t": "Nos últimos anos, o XX se expandiu para várias plataformas de negociação e vários pares para ampliar o acesso e a formação de preços — especialmente no período anterior à existência de opções robustas de bridge e de DEX para o XX encapsulado (wrapped XX). <1>Durante essa fase, mantivemos listagens duplas de XX e WXX para ajudar a conectar os mercados de XX nativo ao acesso via Ethereum e à liquidez mais ampla de DeFi, enquanto a infraestrutura amadurecia.</1>",
+    "src": "machine"
+  },
   "Over the next five years, the essential elements were developed in stealth. In November of 2021, xx Mainnet launched merging these innovations to form the xx network.": {
     "t": "Nos cinco anos seguintes, os elementos essenciais foram desenvolvidos em sigilo. Em novembro de 2021, a xx Mainnet foi lançada mesclando essas inovações para formar o xx network.",
     "src": "trp-machine"
@@ -887,9 +1199,33 @@
     "t": "Parte do projeto de pesquisa inicial foi uma implementação de referência acadêmica que serviu como prova de conceito para o cmix; ela incluía uma equipe de back-end de nós de mixagem e um cliente rudimentar de smartphone.",
     "src": "trp-machine"
   },
+  "Partners and Collaboration:": {
+    "t": "Parceiros e colaborações:",
+    "src": "machine"
+  },
+  "Pioneering Quantum Secure Infrastructure, Privacy Tools, and Cross Chain Innovation April 2025 — The XX Network is proud to announce the release of its 2025 Roadmap , highlighting a series of key advancements aimed at…": {
+    "t": "Infraestrutura pioneira com segurança quântica, ferramentas de privacidade e inovação cross-chain Abril de 2025 — O XX Network tem o orgulho de anunciar a publicação do seu Roadmap 2025, que destaca uma série de avanços importantes voltados a…",
+    "src": "machine"
+  },
+  "Pioneering Quantum Secure Infrastructure, Privacy Tools, and Cross Chain Innovation April 2025 — The XX Network is proud to announce the release of its…": {
+    "t": "Infraestrutura pioneira com segurança quântica, ferramentas de privacidade e inovação cross-chain Abril de 2025 — O XX Network tem o orgulho de anunciar a publicação do seu…",
+    "src": "machine"
+  },
+  "Pioneering Quantum-Secure Infrastructure, Privacy Tools, and Cross-Chain Innovation": {
+    "t": "Infraestrutura pioneira com segurança quântica, ferramentas de privacidade e inovação cross-chain",
+    "src": "machine"
+  },
+  "Please email <1>support@xx.network</1> as soon as you identify a potential security concern. We will try to respond within 24 hours and share whether the issue can be released without danger to the network.": {
+    "t": "Envie um e-mail para <1>support@xx.network</1> assim que identificar um possível problema de segurança. Procuraremos responder em até 24 horas e informar se o problema pode ser divulgado sem risco para a rede.",
+    "src": "machine"
+  },
   "Please note that, pursuant to 17 U.S.C. § 512(f), any misrepresentation of material fact (falsities) in a written notification automatically subjects the complaining party to liability for any damages, costs and attorney’s fees incurred by us in connection with the written notification and allegation of copyright infringement.": {
     "t": "Favor observar que, de acordo com 17 U.S.C. § 512(f), qualquer deturpação de fato material (falsidade) em uma notificação escrita sujeita automaticamente a parte reclamante à responsabilidade por quaisquer danos, custos e honorários advocatícios incorridos por nós em conexão com a notificação escrita e alegação de violação de direitos autorais.",
     "src": "trp-machine"
+  },
+  "Please visit the <1>xx network Hub</1>.": {
+    "t": "Visite o <1>xx network Hub</1>.",
+    "src": "machine"
   },
   "Precomputation allows mix nodes to execute the time-consuming public key cryptography before the real-time phase of handling messages or data transmission between senders and recipients. The result is a very efficient type of mixnet that allows users to send and receive in real-time without compromising security or privacy.": {
     "t": "A pré-computação permite que os nós da mixnet executem a criptografia de chave pública demorada antes da fase em tempo real de manipulação de mensagens ou transmissão de dados entre remetentes e destinatários. O resultado é um tipo muito eficiente de mixnet que permite que os usuários enviem e recebam em tempo real sem comprometer a segurança ou a privacidade.",
@@ -919,9 +1255,21 @@
     "t": "Quantum Hype ou Quantum Hope? The Quantum Challenge and How xx Network Is Solving It (O desafio quântico e como a rede xx está resolvendo).",
     "src": "trp-machine"
   },
+  "Quantum Resistant Decentralized Mixnet with Blockchain": {
+    "t": "Mixnet descentralizada resistente à computação quântica, com blockchain",
+    "src": "machine"
+  },
   "Quantum Secure": {
     "t": "Quantum Secure",
     "src": "trp-machine"
+  },
+  "Quantum computers remain limited by environmental factors and hardware restrictions. Breaking widely used cryptographic algorithms like <1><2>RSA</2></1> or <3><4>ECDSA</4></3>, which protects Bitcoin and other blockchains, would require stable, error-corrected quantum computers with estimates between <5>4100-10,000</5> stable logical qubits. We’re still years away from reaching that level of capability.": {
+    "t": "Os computadores quânticos continuam limitados por fatores ambientais e por restrições de hardware. Quebrar algoritmos criptográficos amplamente usados, como o <1><2>RSA</2></1> ou o <3><4>ECDSA</4></3>, que protege o Bitcoin e outras blockchains, exigiria computadores quânticos estáveis e com correção de erros, com estimativas entre <5>4100 e 10.000</5> qubits lógicos estáveis. Ainda estamos a anos de atingir esse nível de capacidade.",
+    "src": "machine"
+  },
+  "Quick Start": {
+    "t": "Início rápido",
+    "src": "machine"
   },
   "READ MORE ABOUT OUR TECHNOLOGY BELOW": {
     "t": "LEIA MAIS SOBRE NOSSA TECNOLOGIA ABAIXO",
@@ -951,6 +1299,10 @@
     "t": "Anúncios recentes de governos na Rússia e na Turquia para proibir plataformas de comunicação como o Discord destacam uma tendência preocupante: o uso de desafios legítimos, como crime, cyberbullying e preocupações com a segurança em tempos de guerra, para justificar a retirada de cidadãos comuns de seu direito fundamental à comunicação privada. Essas decisões, muitas vezes enquadradas como necessárias para a segurança nacional ou proteção social, acabam punindo os cidadãos comuns ao restringir sua capacidade de se comunicar livremente, compartilhar ideias e criar comunidades.",
     "src": "trp-machine"
   },
+  "Recently, there's been significant buzz about quantum computing potentially breaching cryptographic algorithms, causing concerns about the security of everything from banking to cryptocurrencies. While these developments are noteworthy, the situation is not as immediate or dire as some headlines suggest. Quantum computing is advancing, but it's not yet ready to pose a real threat to modern cryptographic systems. However, <1>the threat is growing</1>, and it's essential to start planning for the post-quantum future.": {
+    "t": "Recentemente, tem havido muito alarde sobre a possibilidade de a computação quântica quebrar algoritmos criptográficos, o que gera preocupações sobre a segurança de tudo, dos bancos às criptomoedas. Embora esses avanços sejam dignos de nota, a situação não é tão imediata nem tão grave quanto algumas manchetes sugerem. A computação quântica está avançando, mas ainda não está pronta para representar uma ameaça real aos sistemas criptográficos modernos. No entanto, <1>a ameaça está crescendo</1>, e é essencial começar a planejar o futuro pós-quântico.",
+    "src": "machine"
+  },
   "Resistant to Attack": {
     "t": "Resistente a ataques",
     "src": "trp-machine"
@@ -979,6 +1331,10 @@
     "t": "Executar um Nó",
     "src": "trp-machine"
   },
+  "Run a Node on the xx network": {
+    "t": "Opere um nó no xx network",
+    "src": "machine"
+  },
   "Run your own local xx network blockchain for the development and testing of our groundbreaking quantum-ready wallets in a nPoS environment.": {
     "t": "Execute sua própria cadeia de bloqueio local xx network para o desenvolvimento e teste de nossas carteiras prontas para quantum em um ambiente nPoS.",
     "src": "trp-machine"
@@ -991,6 +1347,14 @@
     "t": "A proibição de plataformas como o Discord pela Rússia e pela Turquia mostra a necessidade de uma comunicação segura. O Haven, desenvolvido com base no xx network, garante a comunicação privada.",
     "src": "trp-machine"
   },
+  "SCRIPTS Javascript": {
+    "t": "SCRIPTS Javascript",
+    "src": "machine"
+  },
+  "SCRIPTS Python": {
+    "t": "SCRIPTS Python",
+    "src": "machine"
+  },
   "SOME JURISDICTIONS DO NOT ALLOW THE EXCLUSION OF IMPLIED WARRANTIES, SO THE ABOVE EXCLUSION MAY NOT APPLY TO YOU. SOME JURISDICTIONS DO NOT ALLOW LIMITATIONS ON HOW LONG AN IMPLIED WARRANTY LASTS, SO THE ABOVE LIMITATION MAY NOT APPLY TO YOU.": {
     "t": "ALGUMAS JURISDIÇÕES NÃO PERMITEM A EXCLUSÃO DE GARANTIAS IMPLÍCITAS, PORTANTO, A EXCLUSÃO ACIMA PODE NÃO SE APLICAR A VOCÊ. ALGUMAS JURISDIÇÕES NÃO PERMITEM LIMITAÇÕES QUANTO À DURAÇÃO DE UMA GARANTIA IMPLÍCITA, PORTANTO, A LIMITAÇÃO ACIMA PODE NÃO SE APLICAR A VOCÊ.",
     "src": "trp-machine"
@@ -1002,6 +1366,14 @@
   "Search": {
     "t": "Busca",
     "src": "trp-machine"
+  },
+  "Search the xx network website.": {
+    "t": "Pesquise no site do xx network.",
+    "src": "machine"
+  },
+  "See the <1>existing dApps</1> on xx Hub!": {
+    "t": "Veja os <1>dApps existentes</1> no xx Hub!",
+    "src": "machine"
   },
   "Shielded Help - iOS": {
     "t": "Ajuda blindada - iOS",
@@ -1027,13 +1399,17 @@
     "t": "Reduz os requisitos de comunicação/tempo, resultando em escalas lineares para a rede.",
     "src": "trp-machine"
   },
-  "Sleeve": {
-    "t": "Manga",
-    "src": "trp-machine"
+  "Small teams of nodes are randomly selected from the global population of hundreds of xx nodes to form mixing teams. These teams then precompute the mix and encryption we use for <1>cMix processing</1>.": {
+    "t": "Pequenas equipes de nós são selecionadas aleatoriamente entre as centenas de nós xx espalhados pelo mundo para formar equipes de mistura. Essas equipes então pré-computam a mistura e a criptografia que usamos no <1>processamento do cMix</1>.",
+    "src": "machine"
   },
   "Software FAQs": {
     "t": "FAQs de software",
     "src": "trp-machine"
+  },
+  "Some pages show YouTube videos in YouTube's privacy-enhanced mode, which YouTube says stores no information about you unless you play the video. Once you play one, YouTube's privacy policy applies.": {
+    "t": "Algumas páginas exibem vídeos do YouTube no modo de privacidade aprimorada do YouTube, que, segundo o YouTube, não armazena nenhuma informação sobre você a menos que você reproduza o vídeo. Quando você reproduz um vídeo, passa a valer a política de privacidade do YouTube.",
+    "src": "machine"
   },
   "Start on xx blockchain": {
     "t": "Comece no xx blockchain",
@@ -1042,6 +1418,10 @@
   "Start on xxDK": {
     "t": "Comece no xxDK",
     "src": "trp-machine"
+  },
+  "Start using <1>Haven</1> today and take back your right to secure, private communication.": {
+    "t": "Comece a usar o <1>Haven</1> hoje e retome seu direito a uma comunicação segura e privada.",
+    "src": "machine"
   },
   "Stay in touch with other xx network enthusiasts on our platforms across the web. Connect with the xx community to ensure you never miss exciting announcements, network updates, bug fixes and more.": {
     "t": "Fique em contato com outros entusiastas do xx network em nossas plataformas através da web. Conecte-se com a comunidade xx para garantir que você nunca perca anúncios interessantes, atualizações de rede, correções de bugs e muito mais.",
@@ -1067,17 +1447,29 @@
     "t": "NA MÁXIMA EXTENSÃO PERMITIDA POR LEI, NÃO OBSTANTE QUALQUER COISA EM CONTRÁRIO AQUI CONTIDA, NOSSA RESPONSABILIDADE PERANTE VOCÊ POR QUAISQUER DANOS DECORRENTES OU RELACIONADOS A ESTE CONTRATO (POR QUALQUER CAUSA E INDEPENDENTEMENTE DA FORMA DA AÇÃO), SERÁ SEMPRE LIMITADA A UM MÁXIMO DE CINQÜENTA DÓLARES AMERICANOS (U.S. $50). A EXISTÊNCIA DE MAIS DE UMA RECLAMAÇÃO NÃO AMPLIARÁ ESTE LIMITE. VOCÊ CONCORDA QUE NOSSOS FORNECEDORES NÃO TERÃO QUALQUER TIPO DE RESPONSABILIDADE DECORRENTE OU RELACIONADA A ESTE ACORDO.",
     "src": "trp-machine"
   },
+  "Tech. & User Docs.": {
+    "t": "Documentação técnica e de usuário",
+    "src": "machine"
+  },
   "Technical Forum": {
     "t": "Fórum Técnico",
-    "src": "trp-machine"
-  },
-  "Telegram": {
-    "t": "Telegrama",
     "src": "trp-machine"
   },
   "Terms of Use": {
     "t": "Termos de uso",
     "src": "trp-machine"
+  },
+  "The <1><2>xx network</2></1>, founded by <3><4>David Chaum</4></3>, the “Godfather of Crypto,” is already building the tools and infrastructure to resist quantum threats. Here’s how:": {
+    "t": "O <1><2>xx network</2></1>, fundado por <3><4>David Chaum</4></3>, o “padrinho das criptomoedas”, já está construindo as ferramentas e a infraestrutura para resistir às ameaças quânticas. Veja como:",
+    "src": "machine"
+  },
+  "The <1>Node Handbook</1> details the procedure and instructions for configuring the OS, installing the required dependencies of the cMixx and xx network chain software, and staking the node.": {
+    "t": "O <1>Manual do Nó (Node Handbook)</1> detalha o procedimento e as instruções para configurar o sistema operacional, instalar as dependências necessárias do software cMixx e da blockchain do xx network e fazer o staking do nó.",
+    "src": "machine"
+  },
+  "The <1>xx network Foundation</1> and it's <2>partners</2> are developing additional dApps that will use xx network’s cutting-edge technology to innovate new and exciting sectors. Areas of focus include decentralized fact-checking/content curation, the DeFi market, and better smart contracts.": {
+    "t": "A <1>xx network Foundation</1> e seus <2>parceiros</2> estão desenvolvendo outros dApps que usarão a tecnologia de ponta do xx network para inovar em setores novos e promissores. As áreas de foco incluem checagem de fatos e curadoria de conteúdo descentralizadas, o mercado DeFi e contratos inteligentes melhores.",
+    "src": "machine"
   },
   "The Change": {
     "t": "A mudança",
@@ -1119,6 +1511,10 @@
     "t": "O melhor lugar para todas as coisas técnicas",
     "src": "trp-machine"
   },
+  "The cMixx node and gateway computers run the <1>cMixx software</1>. Additionally, each cMixx node computer acts as an <2>xx network chain</2> validator and each cMixx gateway computer acts as an <3>xx network chain</3> node.": {
+    "t": "Os computadores de nó e de gateway cMixx executam o <1>software cMixx</1>. Além disso, cada computador de nó cMixx atua como validador da <2>blockchain do xx network</2>, e cada computador de gateway cMixx atua como nó da <3>blockchain do xx network</3>.",
+    "src": "machine"
+  },
   "The first truly Quantum-Resistant Decentralized Blockchain system.": {
     "t": "O primeiro sistema de blockchain descentralizado verdadeiramente resistente ao quantum.",
     "src": "trp-machine"
@@ -1147,6 +1543,14 @@
     "t": "O problema com os metadados",
     "src": "trp-machine"
   },
+  "The problem with metadata Anyone who has seen a police procedural or spy dramas knows the scenario: a suspect is tracked down not by the content of their messages, but by their phone activity and contacts. The…": {
+    "t": "O problema dos metadados Quem já assistiu a uma série policial ou a um drama de espionagem conhece o cenário: um suspeito é localizado não pelo conteúdo de suas mensagens, mas pela atividade e pelos contatos do seu telefone. As…",
+    "src": "machine"
+  },
+  "The problem with metadata Anyone who has seen a police procedural or spy dramas knows the scenario: a suspect is tracked down not by the content of their…": {
+    "t": "O problema dos metadados Quem já assistiu a uma série policial ou a um drama de espionagem conhece o cenário: um suspeito é localizado não pelo conteúdo de suas…",
+    "src": "machine"
+  },
   "The problem with metadata is that it accumulates everywhere in the digital world, and it’s difficult to avoid. Simply using a messaging app generates metadata, such as the time and frequency of communications. Even though the content of the message is encrypted, the metadata remains exposed.": {
     "t": "O problema com os metadados é que eles se acumulam em todos os lugares do mundo digital, e é difícil evitá-los. O simples uso de um aplicativo de mensagens gera metadados, como a hora e a frequência das comunicações. Mesmo que o conteúdo da mensagem seja criptografado, os metadados permanecem expostos.",
     "src": "trp-machine"
@@ -1155,9 +1559,29 @@
     "t": "O protocolo pode ser perfeitamente integrado como uma solução de privacidade de camada 2 em várias redes de blockchain, aumentando a segurança de aplicativos descentralizados, empresas e outros serviços digitais. Com o cMixx, o xx network está construindo a infraestrutura para comunicação segura, privada e dimensionável na era digital.",
     "src": "trp-machine"
   },
+  "The roadmap will evolve over the course of the year as milestones are met and new partnerships take shape.": {
+    "t": "O roadmap vai evoluir ao longo do ano, à medida que os marcos forem alcançados e novas parcerias tomarem forma.",
+    "src": "machine"
+  },
+  "The source code can be found at <1>git.xx.network</1>": {
+    "t": "O código-fonte está disponível em <1>git.xx.network</1>",
+    "src": "machine"
+  },
+  "The websites located at <1>https://xx.network</1>, <2>http://xxfoundation.org</2>, <3>https://xx-coin.io/</3> (the “Sites”) and a mobile app, xx collective (the “App” and together with the Sites, the “Services”) are copyrighted works belonging to xx Foundation (“Company”, “us”, “our”, and “we”). Certain features of the Services may be subject to additional guidelines, terms, or rules, which will be posted on the Sites or App in connection with such features. All such additional terms, guidelines, and rules are incorporated by reference into these Terms.": {
+    "t": "Os sites localizados em <1>https://xx.network</1>, <2>http://xxfoundation.org</2> e <3>https://xx-coin.io/</3> (os “Sites”) e um aplicativo móvel, o xx collective (o “App” e, em conjunto com os Sites, os “Serviços”), são obras protegidas por direitos autorais pertencentes à xx Foundation (“Empresa”, “nós”, “nosso” e “nossa”). Certos recursos dos Serviços podem estar sujeitos a diretrizes, termos ou regras adicionais, que serão publicados nos Sites ou no App em conexão com tais recursos. Todos esses termos, diretrizes e regras adicionais são incorporados por referência a estes Termos.",
+    "src": "machine"
+  },
+  "The websites located at https://xx.network, http://xxfoundation.org, https://xx coin.io/ (the “Sites”) and a mobile app, xx collective (the “App” and…": {
+    "t": "Os sites localizados em https://xx.network, http://xxfoundation.org, https://xx coin.io/ (os “Sites”) e um aplicativo móvel, o xx collective (o “App” e…",
+    "src": "machine"
+  },
   "The xx Coin": {
-    "t": "A moeda xx",
-    "src": "trp-machine"
+    "t": "A xx Coin",
+    "src": "machine"
+  },
+  "The xx blockchain uses a Nominated Proof of Stake (NPoS) protocol to secure the network economically. The network’s decentralized governance mechanisms allow every xx coin holder to propose, second, and vote in the referendums that shape the network. These referendums may modify the code of the network, add new features, change economic structures, and control just about every aspect of the platform.": {
+    "t": "A xx blockchain usa um protocolo Nominated Proof of Stake (NPoS) para proteger a rede economicamente. Os mecanismos de governança descentralizada da rede permitem que todo detentor de xx coin proponha, apoie e vote nos referendos que moldam a rede. Esses referendos podem modificar o código da rede, adicionar novos recursos, alterar estruturas econômicas e controlar praticamente todos os aspectos da plataforma.",
+    "src": "machine"
   },
   "The xx chain uses a Nominated Proof of Stake (NPoS) protocol to secure the network economically. The network’s decentralized governance mechanisms allow every xx coin holder to propose, second, and vote in the referendums that shape the network. These referendums may modify the code of the network, add new features, change economic structures, and control just about every aspect of the platform.": {
     "t": "A cadeia xx usa um protocolo NPoS (Nominated Proof of Stake) para proteger a rede economicamente. Os mecanismos de governança descentralizada da rede permitem que cada titular do xx coin proponha, em segundo lugar, e vote nos referendos que moldam a rede. Estes referendos podem modificar o código da rede, adicionar novas características, mudar as estruturas econômicas e controlar praticamente todos os aspectos da plataforma.",
@@ -1170,6 +1594,10 @@
   "The xx coin is your way of participating in the xx network. It’s used to incentivize the operation of a cMixx/blockchain node, to back those who do through an incentivized system called Nominated Proof Of Stake (NPOS), to vote and govern the network and to exchange value. The xx coin gives uncensorable access to the most private decentralized communications network in the world.": {
     "t": "O xx coin é sua forma de participar do xx network. Ele é usado para incentivar a operação de um nó cMixx/blockchain, para apoiar aqueles que o fazem por meio de um sistema incentivado chamado Nominated Proof Of Stake (NPOS), para votar e governar a rede e para trocar valores. O xx coin oferece acesso sem censura à rede de comunicações descentralizada mais privada do mundo.",
     "src": "trp-machine"
+  },
+  "The xx coin represents your voice in the network. It’s used to vote, exchange value, and incentivize you to run a server or node, and it gives uncensorable access to the most private decentralized communications network in the world. The full rundown on <1>the xx network’s tokenomics can be found here</1>, and we’ve put together a high-level overview of the xx coin below for those of you who are interested in helping build a truly protected digital society.": {
+    "t": "A xx coin representa a sua voz na rede. Ela é usada para votar, trocar valor e incentivar você a operar um servidor ou nó, além de dar acesso incensurável à rede de comunicações descentralizada mais privada do mundo. <1>A descrição completa da tokenomics do xx network está aqui</1>, e preparamos abaixo uma visão geral da xx coin para quem tem interesse em ajudar a construir uma sociedade digital verdadeiramente protegida.",
+    "src": "machine"
   },
   "The xx coin: What Is It?": {
     "t": "O xx coin: o que é?",
@@ -1199,6 +1627,10 @@
     "t": "O xx network foi fundado na crença de que não importa onde você esteja no mundo, você deve ser capaz de se comunicar e fazer transações privadas sem se preocupar se sua pegada digital pode ser vista ou comprometida por qualquer parte externa. É por isso que nossa tecnologia de código aberto é projetada para permitir duas funções principais: comunicações privadas e pagamentos seguros, ambas planejadas para depender de uma mistura de \"postagem\" gratuita e paga, a unidade que quantifica a quantidade de potência computacional e largura de banda necessária para transmitir dados de forma privada através do xx network.",
     "src": "trp-machine"
   },
+  "The xx network's <1><2>cMixx</2></1> protocol offers quantum-resistant privacy by anonymizing metadata as well as content, making it incredibly difficult, even for quantum computers, to trace or decipher communications. While other blockchains may secure data, the xx network goes further by ensuring that the context of your communications—who you're talking to, when, and where—is also protected.": {
+    "t": "O protocolo <1><2>cMixx</2></1> do xx network oferece privacidade resistente à computação quântica ao anonimizar tanto os metadados quanto o conteúdo, o que torna extremamente difícil, mesmo para computadores quânticos, rastrear ou decifrar as comunicações. Enquanto outras blockchains podem proteger os dados, o xx network vai além e garante que o contexto das suas comunicações — com quem você fala, quando e onde — também seja protegido.",
+    "src": "machine"
+  },
   "The xx network. A Quantum Resistant Decentralized Mixnet & Blockchain, providing secure, private communication for dApps and businesses.": {
     "t": "O xx network. Uma Mixnet e Blockchain descentralizada e resistente a quantum, fornecendo comunicação segura e privada para dApps e empresas.",
     "src": "trp-machine"
@@ -1211,9 +1643,17 @@
     "t": "O processo de \"mistura\" do xx network rompe o vínculo entre remetentes e destinatários, garantindo total anonimato e impossibilitando o rastreamento de padrões de interação ou a identificação de usuários. Ao contrário dos métodos tradicionais de comunicação ou transferência de dados que expõem metadados como endereços IP e registros de data e hora, o cMixx criptografa e randomiza efetivamente o tráfego de dados, impedindo qualquer forma de rastreamento. Esse nível de privacidade é fundamental para a proteção de dados confidenciais.",
     "src": "trp-machine"
   },
+  "There are already various methods for reducing metadata exposure. One example is <1>Sealed Sending</1>, a technique where messages are sent without revealing the sender’s identity—similar to dropping off a letter at the post office without a return address. However, even this doesn’t fully solve the problem. It’s still possible to infer who is communicating with whom based on the size and timing of the data exchanges. If IP address 1 sends a packet of data to a server and then the server sends an identical packet of data to IP address 2, it’s easy to conclude that IP 1 is communicating with IP 2.": {
+    "t": "Já existem vários métodos para reduzir a exposição de metadados. Um exemplo é o <1>Sealed Sending</1> (envio selado), uma técnica em que as mensagens são enviadas sem revelar a identidade do remetente — como deixar uma carta no correio sem endereço de remetente. No entanto, nem isso resolve completamente o problema. Ainda é possível deduzir quem está se comunicando com quem com base no tamanho e no momento das trocas de dados. Se o endereço IP 1 envia um pacote de dados a um servidor e, em seguida, o servidor envia um pacote de dados idêntico ao endereço IP 2, é fácil concluir que o IP 1 está se comunicando com o IP 2.",
+    "src": "machine"
+  },
   "These Terms of Use (these “Terms”) set forth the legally binding terms and conditions that govern your use of the Services. By accessing or using the Services, you are accepting these Terms (on behalf of yourself or the entity that you represent), and you represent and warrant that you have the right, authority, and capacity to enter into these Terms (on behalf of yourself or the entity that you represent). you may not access or use the Services or accept the Terms if you are not at least 18 years old. If you do not agree with all of the provisions of these Terms, do not access and/or use the Services.": {
     "t": "Estes Termos de Uso (estes \"Termos\") estabelecem os termos e condições juridicamente vinculativos que regem seu uso dos Serviços. Ao acessar ou usar os Serviços, você está aceitando estes Termos (em seu nome ou da entidade que representa), e você representa e garante que tem o direito, a autoridade e a capacidade de entrar nestes Termos (em seu nome ou da entidade que representa). você não poderá acessar ou usar os Serviços ou aceitar os Termos se não tiver pelo menos 18 anos de idade. Se você não concordar com todas as disposições destes Termos, não acesse e/ou utilize os Serviços.",
     "src": "trp-machine"
+  },
+  "These are some of the reasons why conversations about <1>quantum-safe encryption</1> are more urgent than ever and why forward-thinking projects like the xx network are crucial in the fight against quantum threats.": {
+    "t": "Esses são alguns dos motivos pelos quais as discussões sobre <1>criptografia segura contra a computação quântica</1> são mais urgentes do que nunca, e pelos quais projetos visionários como o xx network são cruciais na luta contra as ameaças quânticas.",
+    "src": "machine"
   },
   "These mixing teams are “temporal” because each team is disbanded after it processes its assigned batch. Team nodes return to the general node population, where they are randomly selected to process future batches by participating in another temporal team.": {
     "t": "Estas equipes de mistura são \"temporais\" porque cada equipe é dissolvida depois de processar seu lote atribuído. Os nós de equipe retornam à população geral de nós, onde são selecionados aleatoriamente para processar os lotes futuros, participando de outra equipe temporal.",
@@ -1230,6 +1670,10 @@
   "This allotted free postage is sufficient for most users’ day-to-day messaging needs. However, organizations and independent developers who want to deploy and operate dApps and smart contracts on the xx network will need to pay for additional bandwidth using xx coins. In the future, we will roll out additional mechanisms for acquiring and using free postage in order to benefit regular xx users, but the demand for xx coin will continue to grow as more privacy-minded businesses and builders use the xx network to communicate en masse.": {
     "t": "Esta franquia é suficiente para a maioria dos usuários no dia-a-dia. Entretanto, organizações e desenvolvedores independentes que queiram implantar e operar dApps e contratos inteligentes no xx network precisarão pagar por largura de banda adicional usando xx coins. No futuro, implementaremos mecanismos adicionais para aquisição e uso de postagem gratuita a fim de beneficiar usuários regulares, mas a demanda pelo xx coin continuará a crescer à medida que mais empresas e construtores de xx network utilizarem o xx network para se comunicarem em massa.",
     "src": "trp-machine"
+  },
+  "This article explores how quantum computing is evolving and why it's important to pay attention. We also explain why the <1><2>xx network</2></1> is positioning itself to provide a proactive, quantum-resistant solution for all.": {
+    "t": "Este artigo analisa como a computação quântica está evoluindo e por que é importante prestar atenção. Também explicamos por que o <1><2>xx network</2></1> está se posicionando para oferecer a todos uma solução proativa e resistente à computação quântica.",
+    "src": "machine"
   },
   "This brings us to a powerful alternative that can protect private communication while addressing the challenges posed by crime and warfare: Haven, a groundbreaking social media app built with xx network technology. Haven secures communications between groups and individuals, ensuring that no one can compromise users' privacy. Built on cutting-edge cryptography and the cMixx protocol, Haven guarantees anonymity and security for all interactions, fostering an environment where human potential can flourish without fear of surveillance or censorship.": {
     "t": "Isso nos leva a uma alternativa poderosa que pode proteger a comunicação privada e, ao mesmo tempo, enfrentar os desafios impostos pelo crime e pela guerra: o Haven, um aplicativo de mídia social inovador desenvolvido com a tecnologia xx network. O Haven protege as comunicações entre grupos e indivíduos, garantindo que ninguém possa comprometer a privacidade dos usuários. Criado com criptografia de ponta e o protocolo cMixx, o Haven garante o anonimato e a segurança de todas as interações, promovendo um ambiente em que o potencial humano pode florescer sem medo de vigilância ou censura.",
@@ -1251,9 +1695,9 @@
     "t": "Essa \"mistura\" obscurece os metadados associados à atividade do usuário, criando um sistema de comunicação que protege a privacidade. Metadados são os detalhes de quem, o quê, quando, onde e como associados a qualquer mensagem ou atividade.",
     "src": "trp-machine"
   },
-  "Twitter": {
-    "t": "Twitter",
-    "src": "trp-machine"
+  "Trading access remains available on our primary venues, including <1>MEXC (XX/USDT), LBANK (XX/USDT), Coinstore(XX/WXX/USDT), and Uniswap (WXX).</1>": {
+    "t": "A negociação continua disponível em nossas principais plataformas, incluindo <1>MEXC (XX/USDT), LBANK (XX/USDT), Coinstore (XX/WXX/USDT) e Uniswap (WXX).</1>",
+    "src": "machine"
   },
   "Unlike existing data transfer and communication software using legacy cryptography, cMixx is quantum-resistant, safeguarding data and content even against future quantum computing threats.": {
     "t": "Diferentemente dos softwares de comunicação e transferência de dados existentes que usam criptografia legada, o cMixx é resistente a quantum, protegendo dados e conteúdo até mesmo contra futuras ameaças de computação quântica.",
@@ -1271,6 +1715,10 @@
     "t": "Visite o painel de controle do cMixx para ver os nós processando mensagens em tempo real e verificar as estatísticas de desempenho, tempo de atividade e taxa de transferência da rede.",
     "src": "trp-machine"
   },
+  "Visit the xx Hub for all of the xx network <1>exchanges</1>, <2>mobile wallets</2>, <3>partners</3> and <4>more</4>!": {
+    "t": "Visite o xx Hub para ver todas as <1>corretoras</1>, <2>carteiras móveis</2>, <3>parceiros</3> e <4>muito mais</4> do xx network!",
+    "src": "machine"
+  },
   "Visit the xx Hub!": {
     "t": "Visite o xx Hub!",
     "src": "trp-machine"
@@ -1283,6 +1731,10 @@
     "t": "Gerador de carteiras",
     "src": "trp-machine"
   },
+  "Wallets, Exchanges, Etc.": {
+    "t": "Carteiras, corretoras etc.",
+    "src": "machine"
+  },
   "Want to build a privacy dApp or integrate next generation privacy into your app?": {
     "t": "Quer construir um dApp de privacidade ou integrar a privacidade da próxima geração em seu aplicativo?",
     "src": "trp-machine"
@@ -1290,6 +1742,10 @@
   "Want to build a privacy dApp or just integrate next generation privacy into your app? Start here.": {
     "t": "Deseja construir um dApp de privacidade ou apenas integrar a privacidade da próxima geração em seu aplicativo? Comece aqui.",
     "src": "trp-machine"
+  },
+  "Want to build a privacy dApp or just integrate next generation privacy into your app? Start here. And don’t forget to check out the xx Foundation’s…": {
+    "t": "Quer criar um dApp de privacidade ou apenas integrar privacidade de nova geração ao seu app? Comece aqui. E não deixe de conferir os subsídios da xx Foundation…",
+    "src": "machine"
   },
   "Want to join the xx network by running an xx blockchain validator and cMix node?": {
     "t": "Quer se juntar ao xx network executando um validador xx blockchain e um nó cMix?",
@@ -1307,6 +1763,14 @@
     "t": "Veja David Chaum e a equipe se quebrarem xx",
     "src": "trp-machine"
   },
+  "Watch: the xx network supports decentralized messaging, payments, and dApps, designed in response to metadata harvesting and the threat of quantum computing.": {
+    "t": "Assista: o xx network oferece suporte a mensagens, pagamentos e dApps descentralizados, projetados em resposta à coleta de metadados e à ameaça da computação quântica.",
+    "src": "machine"
+  },
+  "Watch: the xx network supports decentralized messaging, payments, and dApps, designed in response to metadata harvesting and the threat of quantum…": {
+    "t": "Assista: o xx network oferece suporte a mensagens, pagamentos e dApps descentralizados, projetados em resposta à coleta de metadados e à ameaça da computação quântica…",
+    "src": "machine"
+  },
   "We are building a world where your life belongs to you.": {
     "t": "Estamos construindo um mundo onde sua vida pertence a você.",
     "src": "trp-machine"
@@ -1323,6 +1787,14 @@
     "t": "Acreditamos que sua vida e atividade financeira deve ser enriquecida e não ameaçada pela tecnologia, e todo nosso ecossistema de melhoria da privacidade é sustentado pelo xx coin, tanto em termos de governança na cadeia quanto em termos de desenvolvimento e uso da dApp. Os efeitos positivos do volante de inércia possibilitados pelos protocolos de consenso quantum-resistant do xx network, baseados em estacas, permitem ao usuário o crescimento e a escala necessários para criar uma comunidade de usuários verdadeiramente global e verdadeiramente descentralizada.",
     "src": "trp-machine"
   },
+  "We recommend joining our community on the <1>MainNet Forum </1>and our <2>Discord</2>.": {
+    "t": "Recomendamos participar da nossa comunidade no <1>Fórum MainNet</1> e no nosso <2>Discord</2>.",
+    "src": "machine"
+  },
+  "We will provide clear timelines for any deposit/withdrawal and trading deadlines on Biconomy.": {
+    "t": "Divulgaremos cronogramas claros para quaisquer prazos de depósito/saque e de negociação na Biconomy.",
+    "src": "machine"
+  },
   "Web Wallet": {
     "t": "Carteira eletrônica",
     "src": "trp-machine"
@@ -1335,9 +1807,17 @@
     "t": "Bem-vindo ao xx network",
     "src": "trp-machine"
   },
+  "We’ll share guidance for users who need to move assets ahead of the transition.": {
+    "t": "Compartilharemos orientações para os usuários que precisarem transferir ativos antes da transição.",
+    "src": "machine"
+  },
   "We’re on a mission to make your life genuinely yours, sovereign and protected.": {
     "t": "Estamos em uma missão para tornar sua vida genuinamente sua, soberana e protegida.",
     "src": "trp-machine"
+  },
+  "We’ve built powerful tools to help you use the xx network. Whether you want to see real time mixnet metrics, access blockchain transaction history, or use your xx coins to stake or vote in the network, we've got you covered.": {
+    "t": "Criamos ferramentas poderosas para ajudar você a usar o xx network. Seja para ver métricas da mixnet em tempo real, consultar o histórico de transações da blockchain ou usar suas xx coins para fazer staking ou votar na rede, temos o que você precisa.",
+    "src": "machine"
   },
   "What Is xx coin?": {
     "t": "O que é xx coin?",
@@ -1379,6 +1859,10 @@
     "t": "O que são metadados?",
     "src": "trp-machine"
   },
+  "What is a \"Mixnet\"?": {
+    "t": "O que é uma \"mixnet\"?",
+    "src": "machine"
+  },
   "What is cMixx?": {
     "t": "O que é cMixx?",
     "src": "trp-machine"
@@ -1403,9 +1887,21 @@
     "t": "Em que idioma o código está escrito?",
     "src": "trp-machine"
   },
+  "What our hosting providers see": {
+    "t": "O que nossos provedores de hospedagem veem",
+    "src": "machine"
+  },
   "What problems does the xx network address?": {
     "t": "Que problemas o xx network resolve?",
     "src": "trp-machine"
+  },
+  "What these sites collect": {
+    "t": "O que estes sites coletam",
+    "src": "machine"
+  },
+  "What this means for traders": {
+    "t": "O que isso significa para os traders",
+    "src": "machine"
   },
   "Where can I find more xx network projects?": {
     "t": "Onde posso encontrar mais projetos xx network?",
@@ -1422,6 +1918,14 @@
   "While Russia and Turkey point to the dangers posed by illegal activities—whether in the context of war, terrorism, or child exploitation—it is misguided to punish millions of law-abiding users for the actions of relatively few individuals. Blocking platforms like Discord not only disrupts social connections and collaborative efforts but also stifles the very creativity that fuels innovation and social progress. By focusing on banning the platform itself, these governments are avoiding the real issue: the need for stronger enforcement and smarter regulation that targets the perpetrators of harmful behavior without infringing on the rights of citizens.": {
     "t": "Embora a Rússia e a Turquia apontem para os perigos representados pelas atividades ilegais - seja no contexto de guerra, terrorismo ou exploração infantil - é um equívoco punir milhões de usuários cumpridores da lei pelas ações de relativamente poucos indivíduos. O bloqueio de plataformas como o Discord não apenas interrompe as conexões sociais e os esforços de colaboração, mas também sufoca a própria criatividade que alimenta a inovação e o progresso social. Ao se concentrarem na proibição da plataforma em si, esses governos estão evitando o verdadeiro problema: a necessidade de uma aplicação mais forte e de uma regulamentação mais inteligente que atinja os autores de comportamentos prejudiciais sem infringir os direitos dos cidadãos.",
     "src": "trp-machine"
+  },
+  "While quantum computers are not yet ready to break modern cryptography, the day is coming when they will pose a serious threat. Thankfully, the xx network is positioning itself as a leader in quantum-resistant technologies. With solutions like Sleeve, cMixx, and quantum-safe wallet migrations, the xx network is ready to protect your data and communications in a post-quantum world. As the quantum threat grows, the <1><2>xx network</2></1> offers the proactive, robust security that the next era of the internet will demand.": {
+    "t": "Embora os computadores quânticos ainda não estejam prontos para quebrar a criptografia moderna, está chegando o dia em que representarão uma ameaça séria. Felizmente, o xx network está se posicionando como líder em tecnologias resistentes à computação quântica. Com soluções como o Sleeve, o cMixx e migrações de carteiras seguras contra a computação quântica, o xx network está pronto para proteger seus dados e suas comunicações em um mundo pós-quântico. À medida que a ameaça quântica cresce, o <1><2>xx network</2></1> oferece a segurança proativa e robusta que a próxima era da internet vai exigir.",
+    "src": "machine"
+  },
+  "While xx network messaging is currently free to use, the xx community may adopt a postage system in which all xx coin holders would have rate-limited access to the network depending on their needs. As envisioned, all xx accounts would automatically accrue free postage gradually over time to ensure that xx network remains universally accessible. Advanced messaging functionality, enterprise adoption, and integration with other blockchains or dApps will require additional postage gained by purchasing xx coins. The xx network’s unique network architecture is structured in a way that enables every new node to provide additional transaction processing power and relay capacity. This means that as the number of xx nodes increases, both security and performance improve. These scaling characteristics thereby enable a virtuous cycle of <1>growth, in which validator revenue increases as network utilization increases, which then allows the network to onboard and support additional nodes and further increase capacity.</1>": {
+    "t": "Embora as mensagens do xx network sejam gratuitas atualmente, a comunidade xx pode adotar um sistema de créditos de envio no qual todos os detentores de xx coins teriam acesso à rede com limite de uso, conforme suas necessidades. Conforme previsto, todas as contas xx acumulariam automaticamente créditos de envio gratuitos, de forma gradual ao longo do tempo, para garantir que o xx network continue universalmente acessível. Funcionalidades avançadas de mensagens, adoção corporativa e integração com outras blockchains ou dApps exigirão créditos de envio adicionais, obtidos com a compra de xx coins. A arquitetura de rede exclusiva do xx network é estruturada de modo que cada novo nó forneça poder adicional de processamento de transações e capacidade de retransmissão. Isso significa que, à medida que o número de nós xx aumenta, tanto a segurança quanto o desempenho melhoram. Essas características de escalabilidade permitem, assim, um ciclo virtuoso de <1>crescimento, no qual a receita dos validadores aumenta à medida que aumenta a utilização da rede, o que, por sua vez, permite que a rede integre e suporte novos nós e aumente ainda mais sua capacidade.</1>",
+    "src": "machine"
   },
   "While xx network messaging is currently free to use, the xx community may adopt a postage system in which all xx coin holders would have rate-limited access to the network depending on their needs. As envisioned, all xx accounts would automatically accrue free postage gradually over time to ensure that xx network remains universally accessible. Advanced messaging functionality, enterprise adoption, and integration with other blockchains or dApps will require additional postage gained by purchasing xx coins. The xx network’s unique network architecture is structured in a way that enables every new node to provide additional transaction processing power and relay capacity. This means that as the number of xx nodes increases, both security and performance improve. These scaling characteristics thereby enable a virtuous cycle of growth, in which validator revenue increases as network utilization increases, which then allows the network to onboard and support additional nodes and further increase capacity.": {
     "t": "Enquanto o xx network é atualmente livre para uso, a comunidade xx pode adotar um sistema de postagem no qual todos os portadores de xx coin teriam acesso limitado à rede, dependendo de suas necessidades. Como previsto, todas as contas xx acumulariam automaticamente franquias de postagem gratuita gradualmente ao longo do tempo para garantir que o xx network permaneça universalmente acessível. A funcionalidade avançada de mensagens, a adoção de empresas e a integração com outras cadeias de bloqueios ou dApps exigirão despesas adicionais de postagem obtidas com a compra de xx coins. A arquitetura de rede única do xx network é estruturada de forma a permitir que cada novo nó forneça poder adicional de processamento de transações e capacidade de relé. Isto significa que à medida que o número de xx nós aumenta, tanto a segurança quanto o desempenho melhoram. Estas características de escala permitem assim um ciclo virtuoso de crescimento, no qual a receita do validador aumenta à medida que aumenta a utilização da rede, o que então permite que a rede entre a bordo e suporte nós adicionais e aumente ainda mais a capacidade.",
@@ -1456,8 +1960,28 @@
     "src": "trp-machine"
   },
   "Why the xx Network's Approach Matters": {
-    "t": "Por que a abordagem da rede xx é importante",
-    "src": "trp-machine"
+    "t": "Por que a abordagem do xx Network é importante",
+    "src": "machine"
+  },
+  "With our <1>Examples</1> repo, you can find examples and documentation of more than a dozen of the countless ways the xxDK can be used for development in the real world. We’ve selected some highlights included below:": {
+    "t": "No nosso repositório de <1>exemplos</1>, você encontra exemplos e documentação de mais de uma dúzia das inúmeras formas de usar o xxDK no desenvolvimento para o mundo real. Selecionamos alguns destaques abaixo:",
+    "src": "machine"
+  },
+  "XX Exchange Consolidation": {
+    "t": "Consolidação das corretoras do XX",
+    "src": "machine"
+  },
+  "XX Exchange Consolidation Update: Improving Liquidity Efficiency and Market Quality": {
+    "t": "Atualização sobre a consolidação das corretoras do XX: mais eficiência de liquidez e qualidade de mercado",
+    "src": "machine"
+  },
+  "XX Network Unveils 2025 Roadmap": {
+    "t": "XX Network apresenta seu roadmap para 2025",
+    "src": "machine"
+  },
+  "Yes, quantum computing is advancing. Researchers have recently made progress using <1><2>quantum annealing</2></1> to factor a 50-bit number, which is a foundational step toward breaking cryptographic algorithms like RSA. However, despite the hype, this breakthrough is far from compromising the encryption used in today's systems. For comparison, modern cryptography typically relies on 2048-bit encryption, far beyond the capabilities of current quantum computers.": {
+    "t": "Sim, a computação quântica está avançando. Pesquisadores fizeram progressos recentes usando <1><2>recozimento quântico</2></1> (quantum annealing) para fatorar um número de 50 bits, um passo fundamental para quebrar algoritmos criptográficos como o RSA. No entanto, apesar do alarde, esse avanço está longe de comprometer a criptografia usada nos sistemas atuais. Para comparação, a criptografia moderna normalmente se baseia em chaves de 2048 bits, muito além da capacidade dos computadores quânticos atuais.",
+    "src": "machine"
   },
   "You can configure a node and gateway wrapper script to automatically update.": {
     "t": "Você pode configurar um nódulo e um gateway wrapper script para atualizar automaticamente.",
@@ -1467,21 +1991,25 @@
     "t": "Você pode se conectar em tempo real com a equipe e outros nós no fórum oficial xx.",
     "src": "trp-machine"
   },
-  "YouTube": {
-    "t": "YouTube",
-    "src": "trp-machine"
+  "You can start a discussion in our software and network-focused communities in the <1>MainNet Forum</1> and <2>Discord</2>. In the event that you discover a critical security flaw, we request that you inform us as soon as possible so that we can correct the problem before it can negatively impact the network.": {
+    "t": "Você pode iniciar uma discussão em nossas comunidades dedicadas ao software e à rede, no <1>Fórum MainNet</1> e no <2>Discord</2>. Caso descubra uma falha de segurança crítica, pedimos que nos informe o quanto antes para que possamos corrigir o problema antes que ele afete negativamente a rede.",
+    "src": "machine"
+  },
+  "YouTube video": {
+    "t": "Vídeo do YouTube",
+    "src": "machine"
   },
   "an endorsing team that checks and confirms results and reaches consensus for each xx block.": {
     "t": "uma equipe de aprovação que verifica e confirma os resultados e chega a um consenso para cada xx bloco.",
     "src": "trp-machine"
   },
-  "c/o Hermes Corporate Services Ltd., P.O. Box 31493, George Town, Grand Cayman KY1 1206, Cayman Islands": {
-    "t": "c/o Hermes Corporate Services Ltd., P.O. Box 31493, George Town, Grand Cayman KY1 1206, Ilhas Cayman",
-    "src": "trp-machine"
-  },
   "cMixx Dashboard": {
     "t": "Painel de controle do cMixx",
     "src": "trp-machine"
+  },
+  "cMixx Developers": {
+    "t": "Desenvolvedores cMixx",
+    "src": "machine"
   },
   "cMixx Is The Thing.": {
     "t": "cMixx é a coisa certa.",
@@ -1495,6 +2023,10 @@
     "t": "O cMixx é o protocolo de privacidade avançado do xx network, projetado para eliminar a exposição de metadados em interações on-line entre pessoas, cadeias e empresas.",
     "src": "trp-machine"
   },
+  "cMixx is the xx network’s advanced privacy protocol designed to eliminate metadata exposure in online interactions among people, chains, and businesses. Senders query gateways sending their data. Gateways then aggregate the data in anonymity sets. The network routes the data in anonymity sets through a randomly selected team of nodes from the decentralized network. The first node encrypts each piece of data using quantum resistant cryptography while also changing the order of the set. Successive team nodes repeat this process. The last node sends the anonymity set of, now encrypted data, out to a gateway. Recipients then query xx gateways to retrieve their data.<1/><2/>Unlike existing data transfer and communication software using legacy cryptography, cMixx is quantum-resistant, safeguarding your data even against future quantum computing threats.<3/><4/>The \"mixing\" process breaks the link between senders and recipients, guaranteeing total anonymity and making it impossible to track interaction patterns or identify users. <5>Unlike traditional communication methods that expose metadata such as IP addresses and timestamps, cMixx encrypts and randomizes data traffic, effectively preventing any form of tracing. This level of privacy is crucial for securing sensitive data.</5>": {
+    "t": "O cMixx é o protocolo avançado de privacidade do xx network, projetado para eliminar a exposição de metadados nas interações on-line entre pessoas, blockchains e empresas. Os remetentes acessam os gateways e enviam seus dados. Os gateways então agregam os dados em conjuntos de anonimato. A rede encaminha esses conjuntos de anonimato por uma equipe de nós selecionada aleatoriamente na rede descentralizada. O primeiro nó criptografa cada dado usando criptografia resistente à computação quântica e, ao mesmo tempo, altera a ordem do conjunto. Os nós seguintes da equipe repetem esse processo. O último nó envia o conjunto de anonimato, agora com os dados criptografados, para um gateway. Os destinatários então consultam os gateways xx para obter seus dados.<1/><2/>Ao contrário dos softwares de transferência de dados e de comunicação que usam criptografia tradicional, o cMixx é resistente à computação quântica e protege seus dados até mesmo contra futuras ameaças da computação quântica.<3/><4/>O processo de \"mistura\" rompe o vínculo entre remetentes e destinatários, garantindo anonimato total e tornando impossível rastrear padrões de interação ou identificar usuários. <5>Ao contrário dos métodos de comunicação tradicionais, que expõem metadados como endereços IP e registros de data e hora, o cMixx criptografa e embaralha o tráfego de dados, impedindo efetivamente qualquer forma de rastreamento. Esse nível de privacidade é essencial para proteger dados sensíveis.</5>",
+    "src": "machine"
+  },
   "iOS Source Code": {
     "t": "iOS Código fonte",
     "src": "trp-machine"
@@ -1503,9 +2035,25 @@
     "t": "xx Coins Secure The Network (moedas xx protegem a rede).",
     "src": "trp-machine"
   },
+  "xx Development": {
+    "t": "Desenvolvimento xx",
+    "src": "machine"
+  },
   "xx FAQ": {
     "t": "xx Perguntas frequentes",
     "src": "trp-machine"
+  },
+  "xx Foundation Terms of Use 6/10/2022": {
+    "t": "Termos de Uso da xx Foundation 10/6/2022",
+    "src": "machine"
+  },
+  "xx Foundation is focusing on supporting the venues that deliver the most value, while reducing redundant infrastructure that adds cost and complexity.": {
+    "t": "A xx Foundation está concentrando seu apoio nas plataformas de negociação que geram mais valor, ao mesmo tempo em que reduz a infraestrutura redundante que acrescenta custo e complexidade.",
+    "src": "machine"
+  },
+  "xx Foundation is focusing on supporting the venues that deliver the most value, while reducing redundant infrastructure that adds cost and complexity. We’ll continue to evaluate listings using clear criteria, user access, security posture, transparency, cost/benefit, and organic volume, so that exchange coverage stays strong without diluting liquidity. We’re excited about the road ahead as application development accelerates and adoption continues to mature. This consolidation helps ensure we’re building on a more efficient, resilient market foundation.": {
+    "t": "A xx Foundation está concentrando seu apoio nas plataformas de negociação que geram mais valor, ao mesmo tempo em que reduz a infraestrutura redundante que acrescenta custo e complexidade. Continuaremos avaliando as listagens com critérios claros — acesso dos usuários, postura de segurança, transparência, custo-benefício e volume orgânico — para que a cobertura de corretoras continue sólida sem diluir a liquidez. Estamos animados com o caminho à frente, à medida que o desenvolvimento de aplicativos se acelera e a adoção continua a amadurecer. Essa consolidação ajuda a garantir que estamos construindo sobre uma base de mercado mais eficiente e resiliente.",
+    "src": "machine"
   },
   "xx Governance & Rewards": {
     "t": "xx Governança e Recompensas",
@@ -1518,6 +2066,10 @@
   "xx Network offers a tracking-free, spying-free, and advertiser-free platform. Now, no matter where you are in the world, you can communicate and transact securely and with full control of who has access to your data – resting easy that your digital footprint is safe from advertisers and bad actors.": {
     "t": "A xx Network oferece uma plataforma sem rastreamento, sem espionagem e sem anunciantes. Agora, não importa onde esteja no mundo, você pode se comunicar e fazer transações de forma segura e com controle total de quem tem acesso aos seus dados, sabendo que sua pegada digital está protegida contra anunciantes e agentes mal-intencionados.",
     "src": "trp-machine"
+  },
+  "xx cMix is the end-to-end encryption tool we use to protect your privacy. It uses a revolutionary metadata shredding technology that obscures the metadata you share when sending messages, making payments, and transferring data. xx cMix does this by mixing all transactions together in batches or “anonymity sets” and processing them simultaneously, which shreds all metadata and prevents third parties from analyzing activity patterns and connecting senders to recipients. Read more about it in the <1>xx cMix whitepaper</1>.": {
+    "t": "O xx cMix é a ferramenta de criptografia de ponta a ponta que usamos para proteger sua privacidade. Ele usa uma revolucionária tecnologia de fragmentação de metadados que oculta os metadados que você compartilha ao enviar mensagens, fazer pagamentos e transferir dados. O xx cMix faz isso misturando todas as transações em lotes, ou “conjuntos de anonimato”, e processando-as simultaneamente, o que fragmenta todos os metadados e impede que terceiros analisem padrões de atividade e associem remetentes a destinatários. Saiba mais no <1>whitepaper do xx cMix</1>.",
+    "src": "machine"
   },
   "xx cMix whitepaper": {
     "t": "xx cMix whitepaper",
@@ -1543,6 +2095,14 @@
     "t": "O xx coin é a moeda digital nativa do xx network. Esta moeda digital segura pode ser negociada entre indivíduos e instituições e todas as carteiras do xx coin estão embutidas com chaves quantum-secure que protegerão seus ativos no caso de um avanço da computação quântica.",
     "src": "trp-machine"
   },
+  "xx coins are also used to financially commit node runners and node-nominators, ensuring that xx nodes will act honestly and according to the network's rules. If a node behaves maliciously, part or all of the bonded xx coins may be forfeited as a penalty.": {
+    "t": "As xx coins também são usadas para criar um compromisso financeiro dos operadores de nós e dos nomeadores, garantindo que os nós xx ajam com honestidade e de acordo com as regras da rede. Se um nó agir de forma maliciosa, parte ou a totalidade das xx coins vinculadas pode ser perdida como penalidade.",
+    "src": "machine"
+  },
+  "xx consensus is the unique consensus protocol that protects and secures the xx network blockchain. After transactional data is neutralized through <1>xx cMix</1>, payments are passed to the decentralized xx nodes running the xx consensus protocol. The nodes then confirm transactions and add them to the xx blockchain. Learn more in the <2>xx consensus whitepaper</2>.": {
+    "t": "O xx consensus é o protocolo de consenso exclusivo que protege e dá segurança à blockchain do xx network. Depois que os dados transacionais são neutralizados pelo <1>xx cMix</1>, os pagamentos são repassados aos nós xx descentralizados que executam o protocolo xx consensus. Os nós então confirmam as transações e as adicionam à xx blockchain. Saiba mais no <2>whitepaper do xx consensus</2>.",
+    "src": "machine"
+  },
   "xx consensus whitepaper": {
     "t": "xx whitepaper de consenso",
     "src": "trp-machine"
@@ -1559,13 +2119,25 @@
     "t": "FAQ de projetos xx network",
     "src": "trp-machine"
   },
+  "xx network blog": {
+    "t": "Blog do xx network",
+    "src": "machine"
+  },
   "xx network does not distribute, offer, solicit sales of, or sell any xx coins in any state or jurisdiction in which such a distribution, offer, solicitation or sale would be unlawful prior to registration or qualification under the securities laws of any such state or jurisdiction.": {
     "t": "xx network não distribui, oferece, solicita vendas ou vende quaisquer xx coin em qualquer estado ou jurisdição em que tal distribuição, oferta, solicitação ou venda seja ilegal antes do registro ou qualificação sob as leis de valores mobiliários de qualquer desses estados ou jurisdições.",
     "src": "trp-machine"
   },
+  "xx network home": {
+    "t": "Página inicial do xx network",
+    "src": "machine"
+  },
   "xx network implements blockchain technology and encryption that obscures metadata to offer a truly private and decentralized messaging and payment platform. With xx network technology, there is no way for any third party — including governments, tech companies, or even the network itself — to see information about the sender or recipient(s) of communications or payments. Plus, the xx network operates seamlessly so that users can send messages and payments just as quickly as they can with any traditional network.": {
     "t": "O xx network implementa tecnologia de cadeia de bloqueio e criptografia que obscurece metadados para oferecer uma plataforma de mensagens e pagamento verdadeiramente privada e descentralizada. Com a tecnologia xx network, não há como terceiros - incluindo governos, empresas de tecnologia, ou mesmo a própria rede - verem informações sobre o remetente ou destinatário(s) das comunicações ou pagamentos. Além disso, o xx network opera perfeitamente para que os usuários possam enviar mensagens e pagamentos com a mesma rapidez que podem com qualquer rede tradicional.",
     "src": "trp-machine"
+  },
+  "xx network is the first blockchain to simultaneously achieve decentralization, speed, and privacy while maintaining quantum-secure technology. Rather than using PoS or PoW, xx network uses a <1>novel quantum-resistant consensus protocol</1> that enables maximum performance. Our <2>xx cMix</2> integrates metadata shredding to ensure privacy goes above and beyond simple message encryption.": {
+    "t": "O xx network é a primeira blockchain a alcançar simultaneamente descentralização, velocidade e privacidade, mantendo uma tecnologia com segurança quântica. Em vez de usar PoS ou PoW, o xx network usa um <1>novo protocolo de consenso resistente à computação quântica</1> que permite desempenho máximo. Nosso <2>xx cMix</2> integra a fragmentação de metadados para garantir uma privacidade que vai muito além da simples criptografia de mensagens.",
+    "src": "machine"
   },
   "xx network is the secure and efficient decentralized ecosystem of the future. The network combines the privacy-protecting cMixx mixnet to power a full suite of cutting-edge tech. The result is the first efficient online platform that supports secure communication and exchange of data and value without revealing associated metadata.": {
     "t": "O xx network é o ecossistema descentralizado seguro e eficiente do futuro. A rede combina a mixnet cMixx, que protege a privacidade, para alimentar um conjunto completo de tecnologia de ponta. O resultado é a primeira plataforma on-line eficiente que oferece suporte à comunicação segura e à troca de dados e valores sem revelar os metadados associados.",
@@ -1578,6 +2150,10 @@
   "xx network whitepaper": {
     "t": "Whitepaper xx network",
     "src": "trp-machine"
+  },
+  "xx nodes also manage and execute <1>xx consensus</1>, where they can play two different roles:": {
+    "t": "Os nós xx também gerenciam e executam o <1>xx consensus</1>, no qual podem desempenhar dois papéis diferentes:",
+    "src": "machine"
   },
   "xx nodes are essential to the security and core operations of the xx network, and node rewards are composed of a share of the fees paid into the network plus an inflationary reward of newly minted xx coins. That said, we understand that running a full node requires some expertise, time, and money to acquire and maintain the requisite computing hardware and minimum bond amount. That’s why we’ve incorporated node nominations and other reward mechanisms – so every active xx user has the ability to participate in xx network’s governance and development and earn xx coins for their contributions.": {
     "t": "xx nós são essenciais para a segurança e as operações centrais do xx network, e as recompensas dos nós são compostas de uma parte das taxas pagas na rede mais uma recompensa inflacionária de xx coins cunhados recentemente. Dito isto, entendemos que rodar um nó completo requer alguma experiência, tempo e dinheiro para adquirir e manter o hardware de computação necessário e o valor mínimo da obrigação. É por isso que incorporamos nomeações de nós e outros mecanismos de recompensa - para que todo usuário ativo tenha a capacidade de participar da governança e desenvolvimento do xx network e ganhar xx coins por suas contribuições.",
@@ -1595,16 +2171,16 @@
     "t": "O xx revoluciona as plataformas que tornam a Internet tão onipresente em nosso cotidiano.",
     "src": "trp-machine"
   },
+  "xxChain Developers": {
+    "t": "Desenvolvedores xxChain",
+    "src": "machine"
+  },
   "xxChain Explorer": {
     "t": "xxChain Explorer",
     "src": "trp-machine"
   },
   "xxDK - go library": {
     "t": "xxDK - biblioteca go",
-    "src": "trp-machine"
-  },
-  "xxMPC": {
-    "t": "xxMPC",
     "src": "trp-machine"
   },
   "xxMPC is our approach to multiparty computation, a form of data validation that ensures security and privacy. Unlike traditional smart contracts, xxMPC does not disclose confidential information to undesired parties. Your data has never been safer.": {
@@ -1614,5 +2190,17 @@
   "— An xx node can be selected to participate in": {
     "t": "- Um xx nó pode ser selecionado para participar de",
     "src": "trp-machine"
+  },
+  "— An xx node can be selected to participate in a block producer team that produces each xx block and records it on the xx blockchain.": {
+    "t": "— Um nó xx pode ser selecionado para participar de uma equipe produtora de blocos, que produz cada bloco xx e o registra na xx blockchain.",
+    "src": "machine"
+  },
+  "“The 2025 roadmap represents the next phase in our mission to deliver real privacy, decentralization, and quantum-ready infrastructure to users around the globe,” said Aaron Welwood - xx Foundation Co-director.”": {
+    "t": "“O roadmap de 2025 representa a próxima fase da nossa missão de oferecer privacidade real, descentralização e infraestrutura preparada para a era quântica a usuários de todo o mundo”, afirmou Aaron Welwood, codiretor da xx Foundation.",
+    "src": "machine"
+  },
+  "← Blog": {
+    "t": "← Blog",
+    "src": "machine"
   }
 }

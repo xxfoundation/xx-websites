@@ -124,8 +124,12 @@ export function segmentsOf(doc: HTMLElement, siteName: string): Segment[] {
 
 const escapeRe = (s: string) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
 
-/** False when nothing would be left to translate: product names, numbers, addresses, emails, placeholders only. */
-export function needsTranslation(key: string, keep: string[]): boolean {
+/**
+ * False when nothing would be left to translate: product names, numbers, addresses, emails, placeholders only; a
+ * leftover WordPress shortcode; or a segment kept exactly as written (a postal address).
+ */
+export function needsTranslation(key: string, keep: string[], asIs: string[] = []): boolean {
+  if (asIs.includes(key) || /^\[[a-z][\w-]*(?:\s[^\]]*)?\]$/i.test(key)) return false;
   let s = key
     .replace(/<\/?\d+\/?>/g, ' ')
     .replace(/https?:\/\/\S+/g, ' ')

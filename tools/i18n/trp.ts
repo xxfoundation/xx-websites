@@ -6,7 +6,7 @@ import { normalizeKey, type Entry } from './dictionary.ts';
 import { encodeLike, encodeRun, placeholderProblems } from './placeholders.ts';
 import { parseHtml, trimRun } from './segment.ts';
 import glossary from './glossary.json' with { type: 'json' };
-import { numbers, plain, SCRIPTS, wordCount } from './text.ts';
+import { numbersKept, plain, SCRIPTS, wordCount } from './text.ts';
 import { translationProblems } from './validate.ts';
 
 export interface TpRow {
@@ -27,7 +27,7 @@ export function isBadRow(row: TpRow, code: string): boolean {
   if (translated === original && wordCount(original) >= 4) return true;
   const script = SCRIPTS[code];
   if (script && wordCount(original) >= 3 && !script.test(translated)) return true;
-  return numbers(original) !== numbers(translated);
+  return !numbersKept(original, translated);
 }
 
 /** A row in the same key form as a page segment, or null when it can't be matched reliably. */
