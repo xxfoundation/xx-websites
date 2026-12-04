@@ -1,6 +1,7 @@
 import { createWriteStream, mkdirSync, readFileSync, existsSync } from 'node:fs';
 import { join } from 'node:path';
 import { pathToFileURL } from 'node:url';
+import { LOCALES } from '../../packages/design/src/i18n.ts';
 import { REPO_ROOT, SITES, siteArg } from './sites.ts';
 import { readTables } from './sqldump.ts';
 import type { Row, SiteId } from './types.ts';
@@ -8,6 +9,8 @@ import type { Row, SiteId } from './types.ts';
 /** Tables copied out of the dumps. User tables are never read. */
 export const CACHED_TABLES = [
   'posts', 'postmeta', 'options', 'terms', 'term_taxonomy', 'term_relationships', 'redirection_items', 'yoast_indexable',
+  // The old TranslatePress dictionaries: English text and its translation per language.
+  ...LOCALES.map((l) => `trp_dictionary_en_us_${l.tp}`),
 ];
 
 const FORBIDDEN = new Set(['users', 'usermeta']);

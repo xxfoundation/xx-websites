@@ -93,3 +93,34 @@ export function placeholderProblems(key: string, translated: string): string[] {
   return problems;
 }
 
+
+/**
+ * A translated run in the same placeholder form as its original: each element is matched to the original's slot
+ * with the same tag and attributes. Null when an element has no match (the translation changed the markup).
+ */
+export function encodeLike(nodes: Node[], slots: Slots): string | null {
+  const used = new Set<number>();
+  const take = (match: (s: Slot) => boolean) => {
+    for (const [i, s] of slots) if (!used.has(i) && match(s)) { used.add(i); return i; }
+    return null;
+  };
+  let ok = true;
+  const walk = (list: Node[]): string =>
+    list
+      .map((node) => {
+        if (isText(node)) return node.text;
+        const html = node.toString();
+        if (!isElement(node) || isAtom(node) || !hasText(node)) {
+          const i = take((s) => s.kind === 'atom' && s.html === html);
+          if (i === null) ok = false;
+          return i === null ? '' : `<${i}/>`;
+        }
+        const open = openTag(node);
+        const i = take((s) => s.kind === 'pair' && s.open === open);
+        if (i === null) { ok = false; return ''; }
+        return `<${i}>${walk(node.childNodes)}</${i}>`;
+      })
+      .join('');
+  const out = walk(nodes).replace(/\s+/g, ' ').trim();
+  return ok ? out : null;
+}

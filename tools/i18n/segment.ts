@@ -13,27 +13,36 @@ export interface Segment {
 
 const READ_ATTRIBUTES = ['alt', 'title', 'aria-label', 'placeholder'];
 const EDGE_SPACE = /^(?:\s|&nbsp;|&#160;|&#xa0;)*/i;
+const EDGE_SPACE_END = /(?:\s|&nbsp;|&#160;|&#xa0;)*$/i;
 
 const blank = (n: Node) => isComment(n) || (isText(n) && n.text.trim() === '') || (isElement(n) && isAtom(n));
 const collapse = (s: string) => s.replace(/\s+/g, ' ').trim();
 
-/** A text run in `parent`: edges that hold no text are left out, and a run that is one wrapper element is entered. */
-function addRun(nodes: Node[], parent: HTMLElement, out: Segment[]): void {
+/**
+ * The part of a run that is translated: edges that hold no text are left out, and a run that is one wrapper element
+ * is entered. Null when nothing is left.
+ */
+export function trimRun(nodes: Node[], parent: HTMLElement): { nodes: Node[]; parent: HTMLElement } | null {
   let from = 0;
   let to = nodes.length - 1;
   while (from <= to && blank(nodes[from]!)) from++;
   while (to >= from && blank(nodes[to]!)) to--;
-  if (from > to) return;
+  if (from > to) return null;
   const first = nodes[from]!;
-  const last = nodes[to]!;
-  if (first === last && isElement(first) && !isAtom(first)) {
-    addRun(first.childNodes, first, out);
-    return;
-  }
-  const run = encodeRun(nodes.slice(from, to + 1));
+  if (first === nodes[to] && isElement(first) && !isAtom(first)) return trimRun(first.childNodes, first);
+  return { nodes: nodes.slice(from, to + 1), parent };
+}
+
+function addRun(nodes: Node[], container: HTMLElement, out: Segment[]): void {
+  const trimmed = trimRun(nodes, container);
+  if (!trimmed) return;
+  const { parent } = trimmed;
+  const first = trimmed.nodes[0]!;
+  const last = trimmed.nodes.at(-1)!;
+  const run = encodeRun(trimmed.nodes);
   if (!run) return;
   const lead = isText(first) ? (EDGE_SPACE.exec(first.rawText)?.[0] ?? '') : '';
-  const trail = isText(last) ? (EDGE_SPACE.exec([...last.rawText].reverse().join(''))?.[0] ?? '').split('').reverse().join('') : '';
+  const trail = isText(last) ? (EDGE_SPACE_END.exec(last.rawText)?.[0] ?? '') : '';
   out.push({
     key: run.key,
     where: 'text',
