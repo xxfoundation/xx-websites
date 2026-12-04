@@ -140,7 +140,7 @@
     {
       "kind": "button",
       "text": "+ READ ALL",
-      "href": "/resources/"
+      "href": "/blog/"
     },
     {
       "kind": "card",

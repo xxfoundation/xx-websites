@@ -62,6 +62,8 @@ for (const s of sections) {
     s.layout = 'split';
   } else s.layout = 'stack';
 }
+// Each titled section can be linked to (#join-xx, #our-mission: a label above the title names it); the sticky header is offset in theme.css.
+const anchor = (title?: string) => title?.toLowerCase().replace(/[’']/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '') || undefined;
 const firstText = blocks.find((b) => b.kind === 'text');
 const fallbackText = subtitle ?? (firstText?.kind === 'text' ? plain(firstText.html) : '');
 ---
@@ -71,7 +73,7 @@ const fallbackText = subtitle ?? (firstText?.kind === 'text' ? plain(firstText.h
       {heroButtons.map((b, i) => b.href && <Button href={b.href} variant={i === 0 ? 'primary' : 'secondary'}>{b.text}</Button>)}
     </Hero>
     {sections.map((s, i) => (
-      <Section title={s.title} kicker={s.kicker} layout={s.layout} tone={i % 2 === 1 ? 'muted' : 'white'}>
+      <Section id={anchor(s.kicker ?? s.title)} title={s.title} kicker={s.kicker} layout={s.layout} tone={i % 2 === 1 ? 'muted' : 'white'}>
         <Blocks blocks={s.blocks} features={s.layout === 'stack'} />
         {s.aside && <div slot="aside"><Blocks blocks={[s.aside]} /></div>}
       </Section>

@@ -74,7 +74,7 @@
   {
     "path": "/mission/",
     "class": "drop",
-    "note": "forwards to https://xx.network/mission/: repeated paragraphs and video, dead lines, delisted-app badges; xx.network/mission/ has the same mission statement"
+    "note": "forwards to https://xx.network/#our-mission: repeated paragraphs and video, dead lines, delisted-app badges; xx.network/mission/ has the same mission statement"
   },
   {
     "path": "/nodes/",

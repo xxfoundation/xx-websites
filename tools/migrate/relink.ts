@@ -4,7 +4,7 @@ import { pathToFileURL } from 'node:url';
 import type { Block } from './elementor.ts';
 import { readCache } from './cache.ts';
 import { rewriteHref } from './links.ts';
-import { blogPaths, currentPaths, normalizePath, type Redirect } from './redirects.ts';
+import { blogPaths, currentPaths, droppedPaths, normalizePath, type Redirect } from './redirects.ts';
 import { REPO_ROOT, SITES, siteArg } from './sites.ts';
 import type { SiteId } from './types.ts';
 
@@ -30,24 +30,27 @@ export function resolveInternal(href: string, ctx: RelinkContext): string | null
   const candidates = [path];
   const old = /^\/(?:blog|archive)\/([^/]+)\/$/.exec(path);
   if (old) candidates.push(`/${old[1]}/`, `/blog/${old[1]}/`);
+  // A forward may land on a section (/#join-xx): the page is what must answer, and the target's section wins.
+  const isLive = (set: Set<string>, p: string) => set.has(p.split('#')[0]);
+  const withSuffix = (p: string) => (p.includes('#') ? p : p + suffix);
   const ends: string[] = [];
   for (const c of candidates) {
     if (ctx.live.has(c)) return c + suffix;
     let cur = c;
     for (let i = 0; i < 5 && ctx.redirects.has(cur); i++) cur = ctx.redirects.get(cur)!;
     if (!cur.startsWith('/')) return cur;
-    if (cur !== c && ctx.live.has(cur)) return cur + suffix;
+    if (cur !== c && isLive(ctx.live, cur)) return withSuffix(cur);
     ends.push(c, cur);
   }
   if (ctx.other) {
-    for (const e of ends) if (ctx.other.live.has(e)) return `https://${ctx.other.domain}${e}${suffix}`;
+    for (const e of ends) if (isLive(ctx.other.live, e)) return `https://${ctx.other.domain}${withSuffix(e)}`;
     // A page the other site dropped forwards somewhere: link straight to where it lands.
     for (const e of ends) {
       let cur = e;
       for (let i = 0; i < 5 && ctx.other.redirects?.has(cur); i++) cur = ctx.other.redirects.get(cur)!;
       if (cur === e) continue;
       if (!cur.startsWith('/')) return cur;
-      if (ctx.other.live.has(cur)) return `https://${ctx.other.domain}${cur}${suffix}`;
+      if (isLive(ctx.other.live, cur)) return `https://${ctx.other.domain}${withSuffix(cur)}`;
     }
   }
   return null;
@@ -110,12 +113,14 @@ function context(site: SiteId): RelinkContext {
     if (to) redirects.set(normalizePath(r.url ?? ''), /^[a-z][a-z0-9+.-]*:/i.test(to) ? to : normalizePath(to));
   }
   for (const r of kept) redirects.set(r.from, r.to);
+  const dropped = new Set(droppedPaths(site));
   const other: SiteId = site === 'xxn' ? 'xxf' : 'xxn';
   const otherDir = join(REPO_ROOT, SITES[other].dir, 'redirects.json');
   const otherKept: Redirect[] = existsSync(otherDir) ? JSON.parse(readFileSync(otherDir, 'utf8')) : [];
   return {
     site,
-    live: new Set([...currentPaths(site), ...blogPaths(site), ...kept.map((r) => r.from), ...publicFiles(site), '/rss.xml', '/search/']),
+    // A dropped page answers only as a forward: links to it go straight to where it lands.
+    live: new Set([...currentPaths(site), ...blogPaths(site), ...kept.map((r) => r.from).filter((f) => !dropped.has(f)), ...publicFiles(site), '/rss.xml', '/search/']),
     redirects,
     other: { domain: SITES[other].domain, live: new Set([...currentPaths(other), ...blogPaths(other)]), redirects: new Map(otherKept.map((r) => [r.from, r.to])) },
   };

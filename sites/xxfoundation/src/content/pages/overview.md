@@ -20,7 +20,7 @@ Learn More
 
 ## Be a part of building the xx network:
 
-[Become a Node Runner](/nodes/)
+[Become a Node Runner](https://xx.network/nodes/)
 
 [Develop on xx network](https://xx.network/developers-mixnet/)
 

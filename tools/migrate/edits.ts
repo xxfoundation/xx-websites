@@ -12,6 +12,7 @@ import type { SiteId } from './types.ts';
 export type Edit = { path: string; why: string } & (
   | { find: string; replace: string }
   | { remove: string }
+  | { heading: string; level: 1 | 2 | 3 | 4 | 5 | 6 }
   | { html: string }
   | { htmlFile: string }
 );
@@ -68,6 +69,9 @@ export function applyEdits(path: string, blocks: Block[], edits: Edit[]): Block[
       const kept = out.filter((b) => !JSON.stringify(b).includes(e.remove));
       if (strict && kept.length === out.length) throw new Error(`edit for ${path} not found: remove "${e.remove}" (${e.why})`);
       out = kept;
+    } else if ('heading' in e) {
+      if (strict && !out.some((b) => b.kind === 'heading' && b.text === e.heading)) throw new Error(`edit for ${path} not found: heading "${e.heading}" (${e.why})`);
+      out = out.map((b) => (b.kind === 'heading' && b.text === e.heading ? { ...b, level: e.level } : b));
     } else if ('html' in e) {
       out = htmlToBlocks(e.html);
     }

@@ -10,7 +10,7 @@
     },
     {
       "kind": "text",
-      "html": "<p><strong>Communication is the foundation of the Internet.</strong></p><p><strong> Social media, news, shopping, and educational platforms are all underpinned by the ability to communicate across the world.</strong></p><p><strong>We form relationships, we learn, we grow – and up until now, we’ve done it by selling our identities to the most powerful companies in the world.</strong></p>"
+      "html": "<p>Communication is the foundation of the Internet. Social media, news, shopping, and educational platforms are all underpinned by the ability to communicate across the world. We form relationships, we learn, we grow – and up until now, we’ve done it by selling our identities to the most powerful companies in the world.</p>"
     },
     {
       "kind": "video",
@@ -69,7 +69,7 @@
     {
       "kind": "button",
       "text": "Join xx network",
-      "href": "/welcome/"
+      "href": "/#join-xx"
     }
   ]
 }

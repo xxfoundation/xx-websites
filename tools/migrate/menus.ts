@@ -1,10 +1,10 @@
-import { mkdirSync, writeFileSync } from 'node:fs';
+import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { pathToFileURL } from 'node:url';
 import { readCache } from './cache.ts';
 import { loadElementor } from './dump-pages.ts';
 import { applyEdits, loadEdits } from './edits.ts';
-import { blogPaths, currentPaths } from './redirects.ts';
+import { blogPaths, currentPaths, droppedPaths } from './redirects.ts';
 import { extractBlocks, plainText } from './elementor.ts';
 import { readInventory, type InventoryItem } from './inventory.ts';
 import { rewriteHref } from './links.ts';
@@ -65,6 +65,11 @@ export function pruneMenu(items: MenuItem[], isLive: (href: string) => boolean):
     if (item.href.startsWith('/') && !isLive(item.href)) return [];
     return [{ ...item, children }];
   });
+}
+
+/** Items for a page merged into another (Mission → the landing page) follow its forward to the section. */
+export function followForwards(items: MenuItem[], forwards: Map<string, string>): MenuItem[] {
+  return items.map((item) => ({ ...item, href: forwards.get(item.href) ?? item.href, children: followForwards(item.children, forwards) }));
 }
 
 /** Concatenate menus by name, keeping the first item for each link. */
@@ -133,7 +138,12 @@ if (import.meta.url === pathToFileURL(process.argv[1] ?? '').href) {
     const names = footer.split(',').map((n) => n.trim()).filter(Boolean);
     const live = new Set([...currentPaths(site), ...blogPaths(site)]);
     const isLive = (href: string) => live.has(href.split(/[?#]/)[0]);
-    const data = { header: pruneMenu(menus[header] ?? [], isLive), footer: pruneMenu(combineMenus(menus, names), isLive) };
+    const overridesFile = join(migrate, 'redirect-overrides.json');
+    const overrides: { from: string; to: string | null }[] = existsSync(overridesFile) ? JSON.parse(readFileSync(overridesFile, 'utf8')) : [];
+    const dropped = new Set(droppedPaths(site));
+    const forwards = new Map(overrides.filter((o) => dropped.has(o.from) && o.to?.startsWith('/')).map((o) => [o.from, o.to!]));
+    const tidy = (items: MenuItem[]) => pruneMenu(followForwards(items, forwards), isLive);
+    const data = { header: tidy(menus[header] ?? []), footer: tidy(combineMenus(menus, names)) };
     writeFileSync(join(dataDir, 'menus.json'), JSON.stringify(data, null, 2) + '\n');
     console.log(`${site}: wrote src/data/menus.json (header "${header}", footer ${names.map((n) => `"${n}"`).join(' + ') || 'none'})`);
   }

@@ -63,3 +63,10 @@ test('links that lead nowhere are unlinked; their text stays', () => {
     { kind: 'button', text: 'Team', href: null },
   ]);
 });
+
+test('links to a page that now forwards to a section land on that section', () => {
+  const own = { site: 'xxn' as const, live: new Set(['/', '/nodes/']), redirects: new Map([['/welcome/', '/#join-xx']]) };
+  expect(resolveInternal('/welcome/', own)).toBe('/#join-xx');
+  const fromOther = { ...ctx2, other: { domain: 'xx.network', live: new Set(['/']), redirects: new Map([['/welcome/', '/#join-xx']]) } };
+  expect(resolveInternal('/welcome/', fromOther)).toBe('https://xx.network/#join-xx');
+});

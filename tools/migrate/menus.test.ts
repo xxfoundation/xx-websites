@@ -1,5 +1,5 @@
 import type { InventoryItem } from './inventory.ts';
-import { buildMenusFrom, combineMenus, pruneMenu, type NavRow } from './menus.ts';
+import { buildMenusFrom, combineMenus, followForwards, pruneMenu, type NavRow } from './menus.ts';
 
 const page = (id: number, path: string, title: string): InventoryItem => ({
   id, type: 'page', slug: path.replace(/\//g, ''), path, title, date: '', modified: '', seoTitle: title, seoDescription: '', inSitemap: true,
@@ -46,5 +46,19 @@ test('menu items whose page is not live are pruned; empty dropdowns go too', () 
     { label: 'Entity', href: '/entity/', children: [] },
     { label: 'Forum', href: 'https://forum.xx.network/', children: [] },
     { label: 'About', href: '#', children: [{ label: 'Research', href: '/research/', children: [] }] },
+  ]);
+});
+
+test('menu items for a merged page follow its forward to the section, instead of being pruned', () => {
+  const items = [
+    { label: 'About XX', href: '#', children: [{ label: 'Mission', href: '/mission/', children: [] }, { label: 'cMixx', href: '/cmixx/', children: [] }] },
+    { label: 'Community', href: '/welcome/', children: [] },
+    { label: 'Old', href: '/old/', children: [] },
+  ];
+  const forwards = new Map([['/mission/', '/#our-mission'], ['/welcome/', '/#join-xx']]);
+  expect(followForwards(items, forwards)).toEqual([
+    { label: 'About XX', href: '#', children: [{ label: 'Mission', href: '/#our-mission', children: [] }, { label: 'cMixx', href: '/cmixx/', children: [] }] },
+    { label: 'Community', href: '/#join-xx', children: [] },
+    { label: 'Old', href: '/old/', children: [] },
   ]);
 });

@@ -44,3 +44,12 @@ test('an edit whose text is not found is an error, so stale edits are noticed', 
 test('htmlToBlocks keeps consecutive non-heading elements as separate text blocks', () => {
   expect(htmlToBlocks('<p>a</p><p>b</p>')).toEqual([{ kind: 'text', html: '<p>a</p>' }, { kind: 'text', html: '<p>b</p>' }]);
 });
+
+test("a heading's level can change (a page's opening subheading becomes a section title when pages merge)", () => {
+  const blocks: Block[] = [{ kind: 'heading', level: 3, text: 'Join xx' }, { kind: 'text', html: '<p>Join xx today</p>' }];
+  expect(applyEdits('/welcome/', blocks, [{ path: '/welcome/', heading: 'Join xx', level: 2, why: 't' }])).toEqual([
+    { kind: 'heading', level: 2, text: 'Join xx' },
+    { kind: 'text', html: '<p>Join xx today</p>' },
+  ]);
+  expect(() => applyEdits('/welcome/', blocks, [{ path: '/welcome/', heading: 'Nope', level: 2, why: 't' }])).toThrow(/Nope/);
+});

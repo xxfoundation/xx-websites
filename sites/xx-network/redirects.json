@@ -236,6 +236,14 @@
     "to": "https://hub.xx.network/"
   },
   {
+    "from": "/mission/",
+    "to": "/#our-mission"
+  },
+  {
+    "from": "/welcome/",
+    "to": "/#join-xx"
+  },
+  {
     "from": "/archive/haven-communication-for-freedom-and-human-potential/",
     "to": "/blog/haven-communication-for-freedom-and-human-potential/",
     "note": "old post address"

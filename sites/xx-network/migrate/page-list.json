@@ -185,8 +185,9 @@
   {
     "path": "/mission/",
     "title": "Mission",
-    "class": "designed",
-    "flags": []
+    "class": "drop",
+    "flags": [],
+    "note": "merged into the landing page; forwards to /#our-mission"
   },
   {
     "path": "/more-on-mixnets/",
@@ -412,8 +413,9 @@
   {
     "path": "/welcome/",
     "title": "Welcome",
-    "class": "designed",
-    "flags": []
+    "class": "drop",
+    "flags": [],
+    "note": "merged into the landing page; forwards to /#join-xx"
   },
   {
     "path": "/whitepapers/",

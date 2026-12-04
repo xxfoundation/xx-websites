@@ -4,6 +4,7 @@ import { pathToFileURL } from 'node:url';
 import { readCache } from './cache.ts';
 import { blocksFromRenderedHtml, extractBlocks, postContentBlocks, type Block, type ElementorNode, type ExtractContext } from './elementor.ts';
 import { applyEdits, loadEdits } from './edits.ts';
+import { applyMerges, loadMerges } from './merges.ts';
 import { readInventory } from './inventory.ts';
 import { REPO_ROOT, SITES, siteArg } from './sites.ts';
 import type { SiteId } from './types.ts';
@@ -80,7 +81,7 @@ if (import.meta.url === pathToFileURL(process.argv[1] ?? '').href) {
   rmSync(dir, { recursive: true, force: true });
   mkdirSync(dir, { recursive: true });
   const unhandled: Record<string, string[]> = {};
-  let count = 0;
+  const dumps = new Map<string, PageDump>();
   for (const item of readInventory(site).filter((i) => i.type === 'page')) {
     let dump: PageDump;
     const overrideFile = over.get(item.path);
@@ -93,9 +94,14 @@ if (import.meta.url === pathToFileURL(process.argv[1] ?? '').href) {
     }
     dump.blocks = applyEdits(item.path, dump.blocks, edits);
     for (const b of dump.blocks) if (b.kind === 'unhandled') (unhandled[b.widgetType] ??= []).push(item.path);
-    writeFileSync(join(dir, `${pageFile(item.path)}.json`), JSON.stringify(dump, null, 2) + '\n');
-    count++;
+    dumps.set(item.path, dump);
   }
+  // Recorded merges run once every page is extracted and edited.
+  const merged = applyMerges(new Map([...dumps].map(([p, d]) => [p, d.blocks])), loadMerges(site));
+  for (const [path, dump] of dumps) {
+    writeFileSync(join(dir, `${pageFile(path)}.json`), JSON.stringify({ ...dump, blocks: merged.get(path)! }, null, 2) + '\n');
+  }
+  const count = dumps.size;
   writeFileSync(join(dir, '..', 'unhandled-widgets.json'), JSON.stringify(unhandled, null, 2) + '\n');
   console.log(`${site}: ${count} pages dumped; unhandled widget types: ${Object.entries(unhandled).map(([k, v]) => `${k}(${v.length})`).join(' ') || 'none'}`);
 }

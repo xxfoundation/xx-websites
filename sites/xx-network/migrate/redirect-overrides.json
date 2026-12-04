@@ -104,5 +104,15 @@
     "from": "/get-xx-coins/",
     "to": "https://hub.xx.network/",
     "why": "a heading and one paragraph; the exchange list it introduced did not survive. The hub lists exchanges"
+  },
+  {
+    "from": "/mission/",
+    "to": "/#our-mission",
+    "why": "Home, Mission and Welcome are one landing page"
+  },
+  {
+    "from": "/welcome/",
+    "to": "/#join-xx",
+    "why": "Home, Mission and Welcome are one landing page"
   }
 ]

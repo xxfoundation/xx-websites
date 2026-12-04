@@ -30,7 +30,7 @@
   --font-sans: 'Roboto', ui-sans-serif, system-ui, -apple-system, sans-serif;
 }
 
-html { scroll-behavior: smooth; }
+html { scroll-behavior: smooth; scroll-padding-top: 4.5rem; } /* in-page links land below the sticky header */
 body { font-family: var(--font-sans); background-color: #fff; color: var(--color-slate-700); line-height: 1.7; }
 
 /* Text from the old sites (paragraphs, lists, tables, embedded video). */

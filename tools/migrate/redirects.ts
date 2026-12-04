@@ -29,7 +29,9 @@ function normalizeTarget(to: string, site: SiteId): string | null {
   const rewritten = rewriteHref(to, site);
   if (rewritten === null) return null;
   if (/^[a-z][a-z0-9+.-]*:/i.test(rewritten)) return rewritten; // absolute URL or mailto:
-  return normalizePath(rewritten);
+  // A forward may land on a section of a page (/welcome/ → /#join-xx, since Welcome merged into the home page).
+  const hash = rewritten.includes('#') ? rewritten.slice(rewritten.indexOf('#')) : '';
+  return normalizePath(rewritten) + (hash.length > 1 ? hash : '');
 }
 
 /**
@@ -61,7 +63,10 @@ export function buildRedirects(rules: Row[], overrides: { from: string; to: stri
     const m = /^\/([a-z]{2})(\/.*)$/.exec(p);
     return m && LANGS.includes(m[1]) ? m[2] : null;
   };
-  const exists = (to: string) => isExternal(to) || targets.has(to) || targets.has(stripLang(to) ?? '\0');
+  const exists = (to: string) => {
+    const page = to.split('#')[0];
+    return isExternal(to) || targets.has(page) || targets.has(stripLang(page) ?? '\0');
+  };
   const resolve = (to: string): string => {
     const seen = new Set<string>();
     let cur = to;

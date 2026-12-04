@@ -10,5 +10,7 @@
   { "path": "/more-on-mixnets/", "class": "drop", "note": "forwards to /cmixx/: every sentence is also on /cmixx/ (its two sections on mixnets and cMixx history)" },
   { "path": "/the-xx-coin/", "class": "drop", "note": "forwards to /xx-coin/: an older copy of /xx-coin/" },
   { "path": "/developers/", "class": "drop", "note": "forwards to /developers-mixnet/: an older developer page; the two developer pages cover it" },
-  { "path": "/get-xx-coins/", "class": "drop", "note": "forwards to https://hub.xx.network/: a heading and one paragraph; the exchange list it introduced did not survive. The hub lists exchanges" }
+  { "path": "/get-xx-coins/", "class": "drop", "note": "forwards to https://hub.xx.network/: a heading and one paragraph; the exchange list it introduced did not survive. The hub lists exchanges" },
+  { "path": "/mission/", "class": "drop", "note": "merged into the landing page; forwards to /#our-mission" },
+  { "path": "/welcome/", "class": "drop", "note": "merged into the landing page; forwards to /#join-xx" }
 ]

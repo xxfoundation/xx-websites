@@ -1,7 +1,7 @@
 ---
 /**
  * stack: title above the content. split: title in a left column, text on the right (short text-only sections).
- * media: title and text on the left, one image or video on the right.
+ * media: title and text on the left, one image or video on the right (above the text on phones).
  */
 interface Props { title?: string; kicker?: string; lead?: string; tone?: 'white' | 'muted'; id?: string; layout?: 'stack' | 'split' | 'media' }
 const { title, kicker, lead, tone = 'white', id, layout = 'stack' } = Astro.props;
@@ -29,7 +29,7 @@ const titleClass = long ? 'max-w-4xl text-xl font-bold leading-snug text-slate-9
           {lead && <p class="mt-3 text-lg font-medium text-cyan-ink">{lead}</p>}
           <div class:list={[heading ? 'mt-5' : '']}><slot /></div>
         </div>
-        <div class="md:sticky md:top-24"><slot name="aside" /></div>
+        <div class="order-first md:sticky md:top-24 md:order-none"><slot name="aside" /></div>
       </div>
     ) : (
       <>

@@ -6,7 +6,7 @@
       "children": [
         {
           "label": "Mission",
-          "href": "/mission/",
+          "href": "/#our-mission",
           "children": []
         },
         {
@@ -53,7 +53,7 @@
       "children": [
         {
           "label": "Welcome",
-          "href": "/welcome/",
+          "href": "/#join-xx",
           "children": []
         },
         {
@@ -118,7 +118,7 @@
     },
     {
       "label": "Mission",
-      "href": "/mission/",
+      "href": "/#our-mission",
       "children": []
     },
     {
@@ -133,7 +133,7 @@
     },
     {
       "label": "Community",
-      "href": "/welcome/",
+      "href": "/#join-xx",
       "children": []
     },
     {

@@ -24,8 +24,8 @@
   },
   {
     "from": "/mission/",
-    "to": "https://xx.network/mission/",
-    "why": "repeated paragraphs and video, dead lines, delisted-app badges; xx.network/mission/ has the same mission statement"
+    "to": "https://xx.network/#our-mission",
+    "why": "repeated paragraphs and video, dead lines, delisted-app badges; xx.network/mission/ has the same mission statement; xx.network/mission/ is now a section of its landing page"
   },
   {
     "from": "/nodes/",

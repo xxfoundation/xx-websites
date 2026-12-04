@@ -94,3 +94,10 @@ test('stage 1: specific rules win over language forwards, and land in one hop', 
   expect(merged.lang.some((r) => r.from === '/de/developers/')).toBe(false);
   expect(merged.lang).toContainEqual({ from: '/de/developers-mixnet/', to: '/developers-mixnet/', note: 'stage1-lang' });
 });
+
+test('a forward can land on a section of a page', () => {
+  const out = buildRedirects([r('/community/', '/welcome/')], [{ from: '/welcome/', to: '/#join-xx' }], new Set(['/']), 'xxn');
+  expect(out).toEqual([{ from: '/community/', to: '/#join-xx' }, { from: '/welcome/', to: '/#join-xx' }]);
+  // From the other site it stays a full address.
+  expect(buildRedirects([], [{ from: '/mission/', to: 'https://xx.network/#our-mission' }], new Set(), 'xxf')).toEqual([{ from: '/mission/', to: 'https://xx.network/#our-mission' }]);
+});

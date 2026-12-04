@@ -179,7 +179,7 @@
     {
       "kind": "button",
       "text": "Join the xx network",
-      "href": "/welcome/"
+      "href": "/#join-xx"
     },
     {
       "kind": "heading",

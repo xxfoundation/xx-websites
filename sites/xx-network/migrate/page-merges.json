@@ -1,0 +1,34 @@
+[
+  {
+    "into": "/faq/",
+    "from": "/",
+    "items": [
+      "cMixx Is The Thing.",
+      "Why is cMixx so fast?",
+      "Introducing The xx Coin."
+    ],
+    "after": "What is cMixx?",
+    "why": "the landing page's questions move to the FAQ"
+  },
+  {
+    "into": "/faq/",
+    "from": "/",
+    "items": [
+      "xx Coins Secure The Network."
+    ],
+    "after": "How are nodes rewarded for running the network?",
+    "why": "the landing page's questions move to the FAQ"
+  },
+  {
+    "into": "/",
+    "from": "/mission/",
+    "before": "Partners and Collaboration:",
+    "why": "Home, Mission and Welcome are one landing page: what it is, why, get involved, partners"
+  },
+  {
+    "into": "/",
+    "from": "/welcome/",
+    "before": "Partners and Collaboration:",
+    "why": "Home, Mission and Welcome are one landing page"
+  }
+]

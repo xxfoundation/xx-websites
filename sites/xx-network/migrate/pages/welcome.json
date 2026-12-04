@@ -5,16 +5,7 @@
   "blocks": [
     {
       "kind": "heading",
-      "level": 1,
-      "text": "Welcome to xx"
-    },
-    {
-      "kind": "text",
-      "html": "<p>Welcome to the future of privacy and freedom.</p>"
-    },
-    {
-      "kind": "heading",
-      "level": 3,
+      "level": 2,
       "text": "Join xx"
     },
     {

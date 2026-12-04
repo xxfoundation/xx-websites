@@ -315,51 +315,6 @@
     "note": "stage1-lang"
   },
   {
-    "from": "/de/mission/",
-    "to": "/mission/",
-    "note": "stage1-lang"
-  },
-  {
-    "from": "/es/mission/",
-    "to": "/mission/",
-    "note": "stage1-lang"
-  },
-  {
-    "from": "/ja/mission/",
-    "to": "/mission/",
-    "note": "stage1-lang"
-  },
-  {
-    "from": "/ko/mission/",
-    "to": "/mission/",
-    "note": "stage1-lang"
-  },
-  {
-    "from": "/pt/mission/",
-    "to": "/mission/",
-    "note": "stage1-lang"
-  },
-  {
-    "from": "/ru/mission/",
-    "to": "/mission/",
-    "note": "stage1-lang"
-  },
-  {
-    "from": "/tr/mission/",
-    "to": "/mission/",
-    "note": "stage1-lang"
-  },
-  {
-    "from": "/uk/mission/",
-    "to": "/mission/",
-    "note": "stage1-lang"
-  },
-  {
-    "from": "/zh/mission/",
-    "to": "/mission/",
-    "note": "stage1-lang"
-  },
-  {
     "from": "/de/nodes/",
     "to": "/nodes/",
     "note": "stage1-lang"
@@ -537,51 +492,6 @@
   {
     "from": "/zh/terms-of-use/",
     "to": "/terms-of-use/",
-    "note": "stage1-lang"
-  },
-  {
-    "from": "/de/welcome/",
-    "to": "/welcome/",
-    "note": "stage1-lang"
-  },
-  {
-    "from": "/es/welcome/",
-    "to": "/welcome/",
-    "note": "stage1-lang"
-  },
-  {
-    "from": "/ja/welcome/",
-    "to": "/welcome/",
-    "note": "stage1-lang"
-  },
-  {
-    "from": "/ko/welcome/",
-    "to": "/welcome/",
-    "note": "stage1-lang"
-  },
-  {
-    "from": "/pt/welcome/",
-    "to": "/welcome/",
-    "note": "stage1-lang"
-  },
-  {
-    "from": "/ru/welcome/",
-    "to": "/welcome/",
-    "note": "stage1-lang"
-  },
-  {
-    "from": "/tr/welcome/",
-    "to": "/welcome/",
-    "note": "stage1-lang"
-  },
-  {
-    "from": "/uk/welcome/",
-    "to": "/welcome/",
-    "note": "stage1-lang"
-  },
-  {
-    "from": "/zh/welcome/",
-    "to": "/welcome/",
     "note": "stage1-lang"
   },
   {
@@ -765,6 +675,51 @@
     "note": "stage1-lang"
   },
   {
+    "from": "/de/mission/",
+    "to": "/#our-mission",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/es/mission/",
+    "to": "/#our-mission",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ja/mission/",
+    "to": "/#our-mission",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ko/mission/",
+    "to": "/#our-mission",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/pt/mission/",
+    "to": "/#our-mission",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ru/mission/",
+    "to": "/#our-mission",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/tr/mission/",
+    "to": "/#our-mission",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/uk/mission/",
+    "to": "/#our-mission",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/zh/mission/",
+    "to": "/#our-mission",
+    "note": "stage1-lang"
+  },
+  {
     "from": "/de/more-on-mixnets/",
     "to": "/cmixx/",
     "note": "stage1-lang"
@@ -852,6 +807,51 @@
   {
     "from": "/zh/the-xx-coin/",
     "to": "/xx-coin/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/de/welcome/",
+    "to": "/#join-xx",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/es/welcome/",
+    "to": "/#join-xx",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ja/welcome/",
+    "to": "/#join-xx",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ko/welcome/",
+    "to": "/#join-xx",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/pt/welcome/",
+    "to": "/#join-xx",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ru/welcome/",
+    "to": "/#join-xx",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/tr/welcome/",
+    "to": "/#join-xx",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/uk/welcome/",
+    "to": "/#join-xx",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/zh/welcome/",
+    "to": "/#join-xx",
     "note": "stage1-lang"
   }
 ]
