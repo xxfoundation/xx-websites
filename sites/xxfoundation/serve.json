@@ -1,9 +1,0 @@
-{
-  "cleanUrls": true,
-  "trailingSlash": true,
-  "directoryListing": false,
-  "rewrites": [
-    { "source": "/feed", "destination": "/rss.xml" },
-    { "source": "/:file([^/]+\\.pdf)", "destination": "/:file" }
-  ]
-}
