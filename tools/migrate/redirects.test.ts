@@ -1,4 +1,4 @@
-import { buildRedirects, languageForwards, postAliases } from './redirects.ts';
+import { buildRedirects, fileCopies, languageForwards, postAliases } from './redirects.ts';
 
 const r = (from: string, to: string) => ({ url: from, action_data: to, status: 'enabled', regex: '0', last_count: '10', last_access: '2025-06-01 00:00:00' });
 
@@ -65,4 +65,13 @@ test('current posts keep their old /archive/ and /blog/ addresses', () => {
     { from: '/blog/xx-grants-program-reboot/', to: '/xx-grants-program-reboot/', note: 'old post address' },
     { from: '/archive/xx-grants-program-reboot/', to: '/xx-grants-program-reboot/', note: 'old post address' },
   ]);
+});
+
+test('file-like old addresses pointing at local documents are served as copies', () => {
+  expect(fileCopies([
+    { from: '/xx-whitepaper-v1.3.pdf', to: '/wp-content/uploads/2021/10/xx-whitepaper-v2.0.pdf' },
+    { from: '/xxcMixwhitepaper.pdf/', to: '/wp-content/uploads/2021/10/xxcMixwhitepaper.pdf' },
+    { from: '/coin/', to: '/' },
+    { from: '/old.pdf', to: 'https://example.org/x.pdf' },
+  ])).toEqual([{ from: '/xx-whitepaper-v1.3.pdf', to: '/wp-content/uploads/2021/10/xx-whitepaper-v2.0.pdf' }]);
 });

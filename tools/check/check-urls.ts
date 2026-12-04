@@ -27,8 +27,13 @@ await pool(pages, 8, async (path) => {
 });
 
 const redirects = redirectLists(site);
-await pool(redirects, 8, async ({ from, to }) => {
+await pool(redirects, 8, async ({ from, to, note }) => {
   const r = await get(url(from));
+  if (note === 'copy') {
+    // Served as a copy of its document (an old /x.pdf address), so it answers directly.
+    if (r.status !== 200) failures.push(`copy ${from} → ${r.status}`);
+    return;
+  }
   const landed = r.status === 200 ? refreshTarget(r.body) : r.status >= 300 && r.status < 400 ? r.location : null;
   if (!landed) return void failures.push(`redirect ${from} → status ${r.status}, no forward`);
   const expected = /^https?:/.test(to) ? to : to;

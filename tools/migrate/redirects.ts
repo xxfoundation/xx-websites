@@ -1,4 +1,4 @@
-import { existsSync, readdirSync, readFileSync, writeFileSync } from 'node:fs';
+import { copyFileSync, existsSync, readdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { pathToFileURL } from 'node:url';
 import { readCache } from './cache.ts';
@@ -91,6 +91,11 @@ export function postAliases(site: SiteId, postPaths: string[]): Redirect[] {
   });
 }
 
+/** Old file-like addresses (e.g. /xx-whitepaper-v1.3.pdf) that point at a local document: served as a copy of it. */
+export function fileCopies(redirects: Redirect[]): { from: string; to: string }[] {
+  return redirects.filter((r) => isFileLike(r.from) && r.to.startsWith('/wp-content/uploads/')).map(({ from, to }) => ({ from, to }));
+}
+
 export function languageForwards(paths: string[]): Redirect[] {
   return paths.flatMap((path) => LANGS.map((lang) => ({ from: `/${lang}${path}`, to: path, note: 'stage1-lang' })));
 }
@@ -140,6 +145,10 @@ if (import.meta.url === pathToFileURL(process.argv[1] ?? '').href) {
   const built = buildRedirects(readCache(site, 'redirection_items'), overrides, targets, site);
   const taken = new Set([...built.map((r) => r.from), ...pages]);
   const redirects = [...built, ...postAliases(site, blogPaths(site)).filter((a) => !taken.has(a.from))];
+  for (const c of fileCopies(redirects)) {
+    copyFileSync(join(dir, 'public', decodeURI(c.to)), join(dir, 'public', decodeURI(c.from)));
+    redirects.find((r) => r.from === c.from)!.note = 'copy';
+  }
   writeFileSync(join(dir, 'redirects.json'), JSON.stringify(redirects, null, 2) + '\n');
   writeFileSync(join(dir, 'redirects-stage1-lang.json'), JSON.stringify(languageForwards(pages), null, 2) + '\n');
   console.log(`${site}: ${redirects.length} redirects (+ ${pages.length * LANGS.length} temporary language forwards)`);
