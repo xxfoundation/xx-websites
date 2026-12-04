@@ -18,9 +18,8 @@
       "text": "Newsletter"
     },
     {
-      "kind": "heading",
-      "level": 2,
-      "text": "Stay up to date with xx network as we continue our work in the ecosystem."
+      "kind": "text",
+      "html": "<p>Stay up to date with xx network as we continue our work in the ecosystem.</p>"
     },
     {
       "kind": "heading",

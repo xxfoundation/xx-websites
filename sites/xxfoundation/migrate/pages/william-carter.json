@@ -14,9 +14,8 @@
       "text": "William Carter"
     },
     {
-      "kind": "heading",
-      "level": 2,
-      "text": "CTO"
+      "kind": "text",
+      "html": "<p>CTO</p>"
     },
     {
       "kind": "text",

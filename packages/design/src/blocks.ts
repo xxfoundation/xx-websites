@@ -1,6 +1,6 @@
 /** Content blocks extracted from the old sites (tools/migrate) and rendered by <Blocks>. */
 export type Block =
-  | { kind: 'heading'; level: 1 | 2 | 3 | 4 | 5 | 6; text: string }
+  | { kind: 'heading'; level: 1 | 2 | 3 | 4 | 5 | 6; text: string; href?: string | null }
   | { kind: 'text'; html: string }
   | { kind: 'button'; text: string; href: string | null }
   | { kind: 'image'; src: string; alt: string; caption?: string }

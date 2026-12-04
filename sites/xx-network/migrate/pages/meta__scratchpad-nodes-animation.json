@@ -50,7 +50,8 @@
     {
       "kind": "heading",
       "level": 3,
-      "text": "Join the xx movement"
+      "text": "Join the xx movement",
+      "href": null
     },
     {
       "kind": "text",
@@ -59,7 +60,8 @@
     {
       "kind": "heading",
       "level": 3,
-      "text": "Join the xx movement"
+      "text": "Join the xx movement",
+      "href": null
     },
     {
       "kind": "text",

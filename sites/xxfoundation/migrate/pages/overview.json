@@ -9,14 +9,14 @@
       "text": "Welcome to the future"
     },
     {
-      "kind": "heading",
-      "level": 2,
-      "text": "Learn more about the technology of the xx network and how it supports a more private and protected world."
+      "kind": "text",
+      "html": "<p>Learn more about the technology of the xx network and how it supports a more private and protected world.</p>"
     },
     {
       "kind": "heading",
       "level": 2,
-      "text": "Truly private and secure messaging"
+      "text": "Truly private and secure messaging",
+      "href": null
     },
     {
       "kind": "text",

@@ -2,7 +2,7 @@
   { "path": "/non-participants/", "class": "archive", "note": "crowdswap country-restriction notice; crowdswap is defunct" },
   { "path": "/check-back/", "class": "test", "note": "placeholder: \"We are reorganizing our site\"" },
   { "path": "/faq/", "class": "text", "note": "standard page template (questions as headings)" },
-  { "path": "/contact-xx-network/", "class": "text" },
+  { "path": "/contact-xx-network/", "class": "designed", "note": "lay out like the other main pages" },
   { "path": "/developers-mixnet/", "clearFlags": true, "note": "already says xx Messenger was discontinued in 2023" },
   { "path": "/privacy-policy/", "clearFlags": true, "note": "replaced by a policy that matches the new sites" },
   { "path": "/terms-of-use/", "clearFlags": true, "note": "contact address replaced (privacy@xx-coin.io)" },

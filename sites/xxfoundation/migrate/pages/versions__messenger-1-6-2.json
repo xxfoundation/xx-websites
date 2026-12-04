@@ -63,7 +63,8 @@
     {
       "kind": "heading",
       "level": 3,
-      "text": "Join the xx movement"
+      "text": "Join the xx movement",
+      "href": null
     },
     {
       "kind": "text",
@@ -123,7 +124,7 @@
       "items": [
         {
           "text": "Technical Specifications",
-          "href": "https://xx.network/developers-mixnet/"
+          "href": null
         }
       ]
     },

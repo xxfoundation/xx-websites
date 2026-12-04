@@ -34,8 +34,9 @@
   {
     "path": "/contact-xx-network/",
     "title": "Contact Us",
-    "class": "text",
-    "flags": []
+    "class": "designed",
+    "flags": [],
+    "note": "lay out like the other main pages"
   },
   {
     "path": "/developers-blockchain/",

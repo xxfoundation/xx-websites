@@ -1,0 +1,32 @@
+---
+/**
+ * Links shown as compact tiles: social channels, repositories, community links. A plain line icon goes with each
+ * tile when every link in the row has its own (the old art was drawn for dark backgrounds).
+ */
+import { tileIcon, type IconName } from '../icons.ts';
+import Icon from './Icon.astro';
+interface Props { items: { title: string; href: string; image?: string }[] }
+const { items } = Astro.props;
+const external = (href: string) => /^https?:\/\//.test(href);
+const icons = tileIcons(items.map((i) => i.href));
+// Sentences ("Follow @xx_network on Twitter for the latest news") need wider tiles than names ("Discord").
+const long = items.some((i) => i.title.length > 32);
+const cols = long ? 'grid-cols-1 sm:grid-cols-2' : ['grid-cols-2', items.length % 3 === 0 || items.length > 4 ? 'lg:grid-cols-3' : 'lg:grid-cols-4'];
+
+function tileIcons(hrefs: string[]): IconName[] | undefined {
+  const found = hrefs.map(tileIcon);
+  return found.every(Boolean) && new Set(found).size === found.length ? (found as IconName[]) : undefined;
+}
+---
+<ul class:list={['grid gap-3', cols]}>
+  {items.map((c, i) => (
+    <li>
+      <a href={c.href} {...(external(c.href) ? { rel: 'noopener' } : {})} class="group flex h-full items-center gap-3 rounded-lg border border-slate-200 bg-white px-3 py-3 font-medium leading-snug text-slate-900 transition-colors hover:border-cyan-ink hover:text-cyan-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-cyan-ink sm:px-4">
+        {icons ? <span class="flex h-9 w-9 shrink-0 items-center justify-center rounded-md bg-cyan-bg text-cyan-ink"><Icon name={icons[i]} size={20} /></span>
+          : c.image ? <img src={c.image} alt="" loading="lazy" class="h-9 w-9 shrink-0 object-contain" /> : null}
+        <span class="min-w-0 flex-1">{c.title}</span>
+        <Icon name={external(c.href) ? 'external-link' : 'arrow-right'} size={16} class="hidden shrink-0 text-slate-400 group-hover:text-cyan-ink sm:block" />
+      </a>
+    </li>
+  ))}
+</ul>

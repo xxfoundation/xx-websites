@@ -103,7 +103,19 @@ function widgetBlocks(node: ElementorNode, ctx: ExtractContext): Block[] {
   switch (type) {
     case 'heading': {
       const text = plainText(str(s.title));
-      return text ? [{ kind: 'heading', level: level(s.header_size), text }] : [];
+      if (!text) return [];
+      const link = href(s.link, site);
+      if (['p', 'div', 'span'].includes(str(s.header_size))) {
+        // Shown as a paragraph on the old site; its link sat on the coloured <span> ("please <span>email us.</span>").
+        const parts = /^([\s\S]*?)<span[^>]*>([\s\S]*?)<\/span>([\s\S]*)$/.exec(str(s.title));
+        const a = (t: string) => (link ? `<a href="${escapeHtml(link)}">${escapeHtml(t)}</a>` : escapeHtml(t));
+        const after = plainText(parts?.[3] ?? '');
+        const html = parts && link
+          ? [escapeHtml(plainText(parts[1])), a(plainText(parts[2]))].filter(Boolean).join(' ') + (after && !/^[.,;:!?)]/.test(after) ? ' ' : '') + escapeHtml(after)
+          : a(text);
+        return [{ kind: 'text', html: cleanHtml(`<p>${html}</p>`, site) }];
+      }
+      return [{ kind: 'heading', level: level(s.header_size), text, ...(link ? { href: link } : {}) }];
     }
     case 'animated-headline': {
       const middle = str(s.highlighted_text) || str(s.rotating_text).split('\n')[0];

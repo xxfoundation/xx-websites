@@ -14,9 +14,8 @@
       "text": "Richard T. Carback III, PhD"
     },
     {
-      "kind": "heading",
-      "level": 2,
-      "text": "Chief Cryptographer"
+      "kind": "text",
+      "html": "<p>Chief Cryptographer</p>"
     },
     {
       "kind": "text",

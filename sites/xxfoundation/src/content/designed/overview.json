@@ -1,0 +1,69 @@
+{
+  "title": "Overview",
+  "description": "",
+  "path": "/overview/",
+  "blocks": [
+    {
+      "kind": "heading",
+      "level": 1,
+      "text": "Welcome to the future"
+    },
+    {
+      "kind": "text",
+      "html": "<p>Learn more about the technology of the xx network and how it supports a more private and protected world.</p>"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Truly private and secure messaging",
+      "href": null
+    },
+    {
+      "kind": "text",
+      "html": "<p>Apps built on the xx network, such as Haven, keep conversations private. Imagine a world where no one – no one – can read your messages and sell your data.</p>"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "xx blockchain"
+    },
+    {
+      "kind": "text",
+      "html": "<p>Efficiency shouldn’t come at the cost of security. Using quantum cryptography and scalable consensus to provide an efficient decentralized network for developers.</p>"
+    },
+    {
+      "kind": "button",
+      "text": "Learn More",
+      "href": null
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Be a part of building the xx network:"
+    },
+    {
+      "kind": "button",
+      "text": "Become a Node Runner",
+      "href": "https://xx.network/nodes/"
+    },
+    {
+      "kind": "button",
+      "text": "Develop on xx network",
+      "href": "https://xx.network/developers-mixnet/"
+    },
+    {
+      "kind": "heading",
+      "level": 3,
+      "text": "We are on a mission to protect and strengthen digital rights in communications of all kinds."
+    },
+    {
+      "kind": "text",
+      "html": "<p>Join the xx network today to help support our work.</p>"
+    },
+    {
+      "kind": "button",
+      "text": "Join Today",
+      "href": "/contact/"
+    }
+  ]
+}

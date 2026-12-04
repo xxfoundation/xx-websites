@@ -3,8 +3,8 @@
  * stack: title above the content. split: title in a left column, text on the right (short text-only sections).
  * media: title and text on the left, one image or video on the right (above the text on phones).
  */
-interface Props { title?: string; kicker?: string; lead?: string; tone?: 'white' | 'muted'; id?: string; layout?: 'stack' | 'split' | 'media' }
-const { title, kicker, lead, tone = 'white', id, layout = 'stack' } = Astro.props;
+interface Props { title?: string; titleHref?: string | null; kicker?: string; lead?: string; tone?: 'white' | 'muted'; id?: string; layout?: 'stack' | 'split' | 'media' }
+const { title, titleHref, kicker, lead, tone = 'white', id, layout = 'stack' } = Astro.props;
 const heading = title || kicker || lead;
 // A title that is a whole sentence reads as a statement, not a label: a size smaller so it doesn't shout.
 const long = (title?.length ?? 0) > 80;
@@ -16,7 +16,7 @@ const titleClass = long ? 'max-w-4xl text-xl font-bold leading-snug text-slate-9
       <div class="grid gap-4 md:grid-cols-3 md:gap-10">
         <div>
           {kicker && <p class="mb-2 text-sm font-semibold uppercase tracking-wide text-cyan-ink">{kicker}</p>}
-          {title && <h2 class="text-2xl font-bold leading-snug text-slate-900 sm:text-[1.7rem]">{title}</h2>}
+          {title && <h2 class="text-2xl font-bold leading-snug text-slate-900 sm:text-[1.7rem]">{titleHref ? <a href={titleHref} class="hover:text-cyan-ink">{title}</a> : title}</h2>}
           {lead && <p class="mt-3 font-medium text-cyan-ink">{lead}</p>}
         </div>
         <div class="md:col-span-2"><slot /></div>
@@ -25,7 +25,7 @@ const titleClass = long ? 'max-w-4xl text-xl font-bold leading-snug text-slate-9
       <div class="grid items-start gap-8 md:grid-cols-2 md:gap-12">
         <div>
           {kicker && <p class="mb-2 text-sm font-semibold uppercase tracking-wide text-cyan-ink">{kicker}</p>}
-          {title && <h2 class={titleClass}>{title}</h2>}
+          {title && <h2 class={titleClass}>{titleHref ? <a href={titleHref} class="hover:text-cyan-ink">{title}</a> : title}</h2>}
           {lead && <p class="mt-3 text-lg font-medium text-cyan-ink">{lead}</p>}
           <div class:list={[heading ? 'mt-5' : '']}><slot /></div>
         </div>
@@ -34,7 +34,7 @@ const titleClass = long ? 'max-w-4xl text-xl font-bold leading-snug text-slate-9
     ) : (
       <>
         {kicker && <p class="mb-2 text-sm font-semibold uppercase tracking-wide text-cyan-ink">{kicker}</p>}
-        {title && <h2 class={titleClass}>{title}</h2>}
+        {title && <h2 class={titleClass}>{titleHref ? <a href={titleHref} class="hover:text-cyan-ink">{title}</a> : title}</h2>}
         {lead && <p class="mt-3 text-lg font-medium text-cyan-ink">{lead}</p>}
         <div class:list={[heading ? 'mt-5' : '']}><slot /></div>
       </>

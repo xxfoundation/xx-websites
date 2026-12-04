@@ -89,9 +89,8 @@
       "href": null
     },
     {
-      "kind": "heading",
-      "level": 2,
-      "text": "Cryptographer, Co-founder of the xx network"
+      "kind": "text",
+      "html": "<p>Cryptographer, Co-founder of the xx network</p>"
     },
     {
       "kind": "button",
@@ -106,9 +105,8 @@
       "href": null
     },
     {
-      "kind": "heading",
-      "level": 2,
-      "text": "Lead Full Stack Engineer"
+      "kind": "text",
+      "html": "<p>Lead Full Stack Engineer</p>"
     },
     {
       "kind": "button",
@@ -123,9 +121,8 @@
       "href": null
     },
     {
-      "kind": "heading",
-      "level": 2,
-      "text": "Software Architect"
+      "kind": "text",
+      "html": "<p>Software Architect</p>"
     },
     {
       "kind": "button",

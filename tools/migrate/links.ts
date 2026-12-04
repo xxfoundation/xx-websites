@@ -92,5 +92,11 @@ export function cleanHtml(html: string, site: SiteId): string {
     },
     exclusiveFilter: (frame) => frame.tag === 'img' && !frame.attribs.src,
   });
-  return out.replace(/<xx-youtube data-youtube="([^"]+)"><\/xx-youtube>/g, '<div data-youtube="$1"></div>');
+  // The old editor left empty bullets behind (<ul><li><ul></ul></li></ul>): a reader sees a bullet with nothing next to it.
+  let cleaned = out;
+  for (let prev = ''; prev !== cleaned; ) {
+    prev = cleaned;
+    cleaned = cleaned.replace(/<(ul|ol)>\s*<\/\1>/g, '').replace(/<li>\s*<\/li>/g, '');
+  }
+  return cleaned.replace(/<xx-youtube data-youtube="([^"]+)"><\/xx-youtube>/g, '<div data-youtube="$1"></div>');
 }

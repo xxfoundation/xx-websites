@@ -57,3 +57,7 @@ test('line breaks wrapped in a span at the end of a list item are dropped too', 
 test('content headings are clamped to h2–h4 (the page title is the h1)', () => {
   expect(blocksToHtml([{ kind: 'heading', level: 1, text: 'A' }, { kind: 'heading', level: 6, text: 'B' }])).toBe('<h2>A</h2><h4>B</h4>');
 });
+
+test('a linked heading stays linked on a text page', () => {
+  expect(blocksToHtml([{ kind: 'heading', level: 2, text: 'Partners', href: 'https://hub.xx.network/partners' }])).toBe('<h2><a href="https://hub.xx.network/partners">Partners</a></h2>');
+});

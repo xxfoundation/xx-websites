@@ -85,5 +85,15 @@
     "path": "/nodes-developers/",
     "class": "drop",
     "note": "forwards to https://xx.network/developers-mixnet/: 2021-22 node and developer page; xx.network covers both"
+  },
+  {
+    "path": "/contact/",
+    "class": "designed",
+    "note": "lay out like the other main pages"
+  },
+  {
+    "path": "/overview/",
+    "class": "designed",
+    "note": "lay out like the other main pages"
   }
 ]

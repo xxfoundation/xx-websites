@@ -70,3 +70,15 @@ test('links to a page that now forwards to a section land on that section', () =
   const fromOther = { ...ctx2, other: { domain: 'xx.network', live: new Set(['/']), redirects: new Map([['/welcome/', '/#join-xx']]) } };
   expect(resolveInternal('/welcome/', fromOther)).toBe('https://xx.network/#join-xx');
 });
+
+test('a linked heading is relinked like any other link', () => {
+  expect(relinkBlocks([{ kind: 'heading', level: 2, text: 'Team', href: '/david-chaum/' }, { kind: 'heading', level: 2, text: 'News', href: '/new-xx-explorer/' }], { ...ctx2, redirects: new Map([['/new-xx-explorer/', '/mission/']]) })).toEqual([
+    { kind: 'heading', level: 2, text: 'Team', href: null },
+    { kind: 'heading', level: 2, text: 'News', href: '/mission/' },
+  ]);
+});
+
+test("a link to this site's own archived page does not borrow the other site's forward for the same address", () => {
+  const c = { ...ctx2, ownPages: new Set(['/messenger/']), other: { domain: 'xx.network', live: new Set(['/developers-mixnet/']), redirects: new Map([['/messenger/', '/developers-mixnet/']]) } };
+  expect(resolveInternal('/messenger/', c)).toBeNull();
+});

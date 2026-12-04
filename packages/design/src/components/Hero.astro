@@ -1,13 +1,14 @@
 ---
 /** A light page top (no dark backgrounds, no glows). An image, when given, sits beside the title. */
-interface Props { title: string; subtitle?: string; image?: string }
-const { title, subtitle, image } = Astro.props;
+interface Props { title: string; subtitle?: string; /** An opening line with links (trusted HTML from the content files). */ subtitleHtml?: string; image?: string }
+const { title, subtitle, subtitleHtml, image } = Astro.props;
 ---
 <section class="border-b border-slate-200 bg-slate-50">
   <div class:list={['mx-auto max-w-6xl px-4 py-10 sm:px-6 sm:py-14 lg:px-8', image && 'grid items-center gap-8 md:grid-cols-[1fr_auto]']}>
     <div>
       <h1 class="max-w-4xl text-[2rem] font-bold leading-[1.15] tracking-[-0.01em] text-slate-900 sm:text-[2.5rem]">{title}</h1>
       {subtitle && <p class="mt-4 max-w-2xl text-lg text-slate-600">{subtitle}</p>}
+      {!subtitle && subtitleHtml && <p class="mt-4 max-w-2xl text-lg text-slate-600 [&_a]:text-cyan-ink [&_a]:underline [&_a]:underline-offset-2 [&_a:hover]:text-cyan-ink-dark" set:html={subtitleHtml} />}
       <div class="mt-7 flex flex-wrap gap-3 empty:hidden"><slot /></div>
     </div>
     {image && <img src={image} alt="" class="hidden h-40 w-40 object-contain md:block" />}

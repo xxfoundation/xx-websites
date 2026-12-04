@@ -3,6 +3,7 @@ import { join } from 'node:path';
 import { pathToFileURL } from 'node:url';
 import type { Block } from './elementor.ts';
 import { readCache } from './cache.ts';
+import { readInventory } from './inventory.ts';
 import { rewriteHref } from './links.ts';
 import { blogPaths, currentPaths, droppedPaths, normalizePath, type Redirect } from './redirects.ts';
 import { REPO_ROOT, SITES, siteArg } from './sites.ts';
@@ -13,6 +14,8 @@ export interface RelinkContext {
   /** Addresses that answer on this site: pages, posts, redirect sources, files. */
   live: Set<string>;
   redirects: Map<string, string>;
+  /** Every page this site has, archived and dropped ones too: their addresses are this site's, never the other's. */
+  ownPages?: Set<string>;
   /** The other site: content cloned from it links to its pages as if they were local. */
   other?: { domain: string; live: Set<string>; redirects?: Map<string, string> };
 }
@@ -46,6 +49,7 @@ export function resolveInternal(href: string, ctx: RelinkContext): string | null
     for (const e of ends) if (isLive(ctx.other.live, e)) return `https://${ctx.other.domain}${withSuffix(e)}`;
     // A page the other site dropped forwards somewhere: link straight to where it lands.
     for (const e of ends) {
+      if (ctx.ownPages?.has(e)) continue;
       let cur = e;
       for (let i = 0; i < 5 && ctx.other.redirects?.has(cur); i++) cur = ctx.other.redirects.get(cur)!;
       if (cur === e) continue;
@@ -66,6 +70,7 @@ const relinkHref = (h: string | null, ctx: RelinkContext) => (h === null ? null 
 export function relinkBlocks(blocks: Block[], ctx: RelinkContext): Block[] {
   return blocks.map((b): Block => {
     switch (b.kind) {
+      case 'heading': return b.href === undefined ? b : { ...b, href: relinkHref(b.href, ctx) };
       case 'text': return { ...b, html: relinkHtml(b.html, ctx) };
       case 'button': return { ...b, href: relinkHref(b.href, ctx) };
       case 'list': return { ...b, items: b.items.map((i) => ({ ...i, href: relinkHref(i.href, ctx) })) };
@@ -122,6 +127,7 @@ function context(site: SiteId): RelinkContext {
     // A dropped page answers only as a forward: links to it go straight to where it lands.
     live: new Set([...currentPaths(site), ...blogPaths(site), ...kept.map((r) => r.from).filter((f) => !dropped.has(f)), ...publicFiles(site), '/rss.xml', '/search/']),
     redirects,
+    ownPages: new Set(readInventory(site).filter((i) => i.type === 'page').map((i) => i.path)),
     other: { domain: SITES[other].domain, live: new Set([...currentPaths(other), ...blogPaths(other)]), redirects: new Map(otherKept.map((r) => [r.from, r.to])) },
   };
 }

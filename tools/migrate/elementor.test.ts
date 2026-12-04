@@ -196,3 +196,26 @@ test('white logos made for the old dark backgrounds are decoration', () => {
   expect(isDecorative('/wp-content/uploads/2021/10/xx-network_logotype_white.svg')).toBe(true);
   expect(isDecorative('/wp-content/uploads/2023/05/carbon-logo.png')).toBe(false);
 });
+
+test('a heading keeps its link; one the old site showed as a paragraph is a paragraph', () => {
+  expect(extractBlocks(widget('heading', { title: 'Partners and Collaboration:', link: { url: 'https://hub.xx.network/partners' } }), ctx)).toEqual([
+    { kind: 'heading', level: 2, text: 'Partners and Collaboration:', href: 'https://hub.xx.network/partners' },
+  ]);
+  // Elementor's "heading" widget with size p: the coloured <span> was the visible link.
+  expect(extractBlocks(widget('heading', { title: 'For general inquiries, please <span>email us.</span>', header_size: 'p', link: { url: 'mailto:info@xx.network' } }), ctx)).toEqual([
+    { kind: 'text', html: '<p>For general inquiries, please <a href="mailto:info@xx.network">email us.</a></p>' },
+  ]);
+  expect(extractBlocks(widget('heading', { title: 'Explore our <span>documentation</span> or contact us.', header_size: 'p', link: { url: 'https://learn.xx.network' } }), ctx)).toEqual([
+    { kind: 'text', html: '<p>Explore our <a href="https://learn.xx.network">documentation</a> or contact us.</p>' },
+  ]);
+  expect(extractBlocks(widget('heading', { title: 'Read the <span>guide</span>.', header_size: 'p', link: { url: '/nodes/' } }), ctx)).toEqual([
+    { kind: 'text', html: '<p>Read the <a href="/nodes/">guide</a>.</p>' },
+  ]);
+  expect(extractBlocks(widget('heading', { title: 'Learn more about <br>the technology.', header_size: 'p' }), ctx)).toEqual([
+    { kind: 'text', html: '<p>Learn more about the technology.</p>' },
+  ]);
+  // No span to carry the link: the whole sentence is the link.
+  expect(extractBlocks(widget('heading', { title: 'Read the guide', header_size: 'div', link: { url: '/nodes/' } }), ctx)).toEqual([
+    { kind: 'text', html: '<p><a href="/nodes/">Read the guide</a></p>' },
+  ]);
+});

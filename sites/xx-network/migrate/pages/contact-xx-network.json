@@ -9,9 +9,8 @@
       "text": "Contact Us!"
     },
     {
-      "kind": "heading",
-      "level": 2,
-      "text": "Explore our documentation or contact us via the social media and email links below."
+      "kind": "text",
+      "html": "<p>Explore our <a href=\"https://learn.xx.network\">documentation</a> or contact us via the social media and email links below.</p>"
     },
     {
       "kind": "heading",
@@ -19,24 +18,20 @@
       "text": "Here's how you can get in touch."
     },
     {
-      "kind": "heading",
-      "level": 2,
-      "text": "For general inquiries, please email us."
+      "kind": "text",
+      "html": "<p>For general inquiries, please <a href=\"mailto:support@xx.network\">email us.</a></p>"
     },
     {
-      "kind": "heading",
-      "level": 2,
-      "text": "To report a technical issue, please open a support ticket."
+      "kind": "text",
+      "html": "<p>To report a technical issue, please <a href=\"mailto:support@xx.network\">open a support ticket.</a></p>"
     },
     {
-      "kind": "heading",
-      "level": 2,
-      "text": "For inquiries regarding past sales and/or distributions of xx coin, please email xx-coin.io."
+      "kind": "text",
+      "html": "<p>For inquiries regarding past sales and/or distributions of xx coin, please <a href=\"mailto:support@xx.network\">email xx-coin.io.</a></p>"
     },
     {
-      "kind": "heading",
-      "level": 2,
-      "text": "For partnership and business inquiries, please email xx Foundation."
+      "kind": "text",
+      "html": "<p>For partnership and business inquiries, please <a href=\"mailto:support@xx.network\">email xx Foundation.</a></p>"
     },
     {
       "kind": "button",

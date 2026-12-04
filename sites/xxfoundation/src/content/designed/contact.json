@@ -1,0 +1,42 @@
+{
+  "title": "Contact Us",
+  "description": "",
+  "path": "/contact/",
+  "blocks": [
+    {
+      "kind": "heading",
+      "level": 1,
+      "text": "Get Involved"
+    },
+    {
+      "kind": "heading",
+      "level": 5,
+      "text": "Fill out the contact form below and we will put you in touch with the team best placed to assist you."
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Contact the Foundation"
+    },
+    {
+      "kind": "button",
+      "text": "Watch David Chaum and the team break down xx",
+      "href": "https://www.youtube.com/c/xxnetwork"
+    },
+    {
+      "kind": "button",
+      "text": "Follow @xx_network on Twitter for the latest news",
+      "href": "https://twitter.com/xx_network"
+    },
+    {
+      "kind": "button",
+      "text": "Discord: The best place for all things technical",
+      "href": "https://discord.gg/Y8pCkbK"
+    },
+    {
+      "kind": "button",
+      "text": "Connect with others in the community on Telegram",
+      "href": "https://t.me/xxnetwork"
+    }
+  ]
+}

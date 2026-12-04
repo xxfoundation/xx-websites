@@ -21,8 +21,9 @@
   {
     "path": "/contact/",
     "title": "Contact Us",
-    "class": "text",
-    "flags": []
+    "class": "designed",
+    "flags": [],
+    "note": "lay out like the other main pages"
   },
   {
     "path": "/directory/",
@@ -215,10 +216,11 @@
   {
     "path": "/overview/",
     "title": "Overview",
-    "class": "text",
+    "class": "designed",
     "flags": [
       "xx Messenger (discontinued): “Truly private and secure messaging Introducing xx messenger.”"
-    ]
+    ],
+    "note": "lay out like the other main pages"
   },
   {
     "path": "/post-test-1-0/",

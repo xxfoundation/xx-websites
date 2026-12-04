@@ -96,7 +96,8 @@
     {
       "kind": "heading",
       "level": 2,
-      "text": "Join xx"
+      "text": "Join xx",
+      "href": null
     },
     {
       "kind": "text",
@@ -202,7 +203,8 @@
     {
       "kind": "heading",
       "level": 3,
-      "text": "A quantum leap in connection"
+      "text": "A quantum leap in connection",
+      "href": null
     },
     {
       "kind": "text",
@@ -258,7 +260,8 @@
     {
       "kind": "heading",
       "level": 2,
-      "text": "Partners and Collaboration:"
+      "text": "Partners and Collaboration:",
+      "href": "https://hub.xx.network/partners"
     },
     {
       "kind": "image",

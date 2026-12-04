@@ -27,7 +27,7 @@ export function blocksToHtml(blocks: Block[], opts: { toggles?: 'headings' | 'de
   return blocks
     .map((b) => {
       switch (b.kind) {
-        case 'heading': { const l = Math.min(Math.max(b.level, 2), 4); return `<h${l}>${esc(b.text)}</h${l}>`; }
+        case 'heading': { const l = Math.min(Math.max(b.level, 2), 4); return `<h${l}>${link(b.text, b.href ?? null)}</h${l}>`; }
         case 'text': return b.html;
         case 'button': return `<p>${link(b.text, b.href)}</p>`;
         case 'image': return `<figure><img src="${esc(b.src)}" alt="${esc(b.alt)}">${b.caption ? `<figcaption>${esc(b.caption)}</figcaption>` : ''}</figure>`;

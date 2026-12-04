@@ -14,9 +14,8 @@
       "text": "Ben Wenger"
     },
     {
-      "kind": "heading",
-      "level": 2,
-      "text": "Chief Engineer"
+      "kind": "text",
+      "html": "<p>Chief Engineer</p>"
     },
     {
       "kind": "text",

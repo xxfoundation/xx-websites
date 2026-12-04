@@ -15,7 +15,8 @@
     {
       "kind": "heading",
       "level": 3,
-      "text": "Join the xx movement"
+      "text": "Join the xx movement",
+      "href": null
     },
     {
       "kind": "text",
@@ -75,7 +76,8 @@
     {
       "kind": "heading",
       "level": 3,
-      "text": "A quantum leap in connection"
+      "text": "A quantum leap in connection",
+      "href": null
     },
     {
       "kind": "text",

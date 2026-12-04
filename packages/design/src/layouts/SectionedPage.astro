@@ -19,19 +19,25 @@ const plain = (h: string) => h.replace(/<[^>]+>/g, ' ').replace(/&nbsp;/g, ' ').
 let rest = withoutRepeatedVideos(blocks);
 let heroTitle = title;
 let subtitle: string | undefined;
+let subtitleHtml: string | undefined;
 // Art placed before the opening heading was a page-top icon drawn for the old dark backgrounds (white strokes):
 // on the light page top it is all but invisible, so it is not shown.
 while (rest[0]?.kind === 'image') rest = rest.slice(1);
 const heroImage: string | undefined = undefined;
 if (rest[0]?.kind === 'heading') { heroTitle = rest[0].text; rest = rest.slice(1); }
 const intro = rest[0];
-if (intro?.kind === 'text' && plain(intro.html).length <= 320 && !/<(a|ul|ol|table|iframe|div)\b/.test(intro.html)) { subtitle = plain(intro.html); rest = rest.slice(1); }
+if (intro?.kind === 'text' && plain(intro.html).length <= 320 && !/<(ul|ol|table|iframe|div)\b/.test(intro.html)) {
+  // A short opening line goes in the page top; one with a link ("Explore our documentation") keeps it.
+  const one = /^<p>([\s\S]*)<\/p>$/.exec(intro.html.trim());
+  if (!/<a\b/.test(intro.html)) { subtitle = plain(intro.html); rest = rest.slice(1); }
+  else if (one && !/<\/?p\b/.test(one[1])) { subtitleHtml = one[1]; rest = rest.slice(1); }
+}
 const heroButtons: Extract<Block, { kind: 'button' }>[] = [];
 while (rest[0]?.kind === 'button') heroButtons.push(rest.shift() as Extract<Block, { kind: 'button' }>);
 
-const raw: { title?: string; blocks: Block[] }[] = [];
+const raw: { title?: string; titleHref?: string | null; blocks: Block[] }[] = [];
 for (const b of rest) {
-  if (b.kind === 'heading' && b.level <= 2) raw.push({ title: b.text, blocks: [] });
+  if (b.kind === 'heading' && b.level <= 2) raw.push({ title: b.text, titleHref: b.href, blocks: [] });
   else {
     if (!raw.length) raw.push({ blocks: [] });
     raw.at(-1)!.blocks.push(b);
@@ -40,15 +46,22 @@ for (const b of rest) {
 // A heading with nothing under it labelled the next section in the old layout ("Our Mission:"): it becomes that section's kicker.
 // A section that opens with a smaller heading ("Join xx", an h3) takes it as its title.
 for (const s of raw) {
-  if (!s.title && s.blocks[0]?.kind === 'heading') { s.title = (s.blocks[0] as Extract<Block, { kind: 'heading' }>).text; s.blocks = s.blocks.slice(1); }
+  if (!s.title && s.blocks[0]?.kind === 'heading') { const h = s.blocks[0] as Extract<Block, { kind: 'heading' }>; s.title = h.text; s.titleHref = h.href; s.blocks = s.blocks.slice(1); }
 }
 type Layout = 'stack' | 'split' | 'media';
-const sections: { title?: string; kicker?: string; blocks: Block[]; layout?: Layout; aside?: Block }[] = [];
+const sections: { title?: string; titleHref?: string | null; kicker?: string; lead?: string; blocks: Block[]; layout?: Layout; aside?: Block }[] = [];
 let pendingKicker: string | undefined;
+let pendingLead: string | undefined;
 for (const s of raw) {
-  if (!s.blocks.length && s.title && s !== raw.at(-1)) { pendingKicker = pendingKicker ? `${pendingKicker} ${s.title}` : s.title; continue; }
-  sections.push({ ...s, kicker: pendingKicker });
+  if (!s.blocks.length && s.title && s !== raw.at(-1)) {
+    // A short label ("Our Mission:") sits above the next title; a whole sentence reads as that section's lead line.
+    if (s.title.length > 60) pendingLead = s.title;
+    else pendingKicker = pendingKicker ? `${pendingKicker} ${s.title}` : s.title;
+    continue;
+  }
+  sections.push({ ...s, kicker: pendingKicker, lead: pendingLead });
   pendingKicker = undefined;
+  pendingLead = undefined;
 }
 const TEXTISH = new Set(['heading', 'text', 'list', 'button', 'toggle']);
 for (const s of sections) {
@@ -69,11 +82,11 @@ const fallbackText = subtitle ?? (firstText?.kind === 'text' ? plain(firstText.h
 ---
 <BaseLayout site={site} title={seoTitle ?? title} path={path} description={description} fallbackText={fallbackText}>
   <div data-pagefind-body>
-    <Hero title={heroTitle} subtitle={subtitle} image={heroImage}>
+    <Hero title={heroTitle} subtitle={subtitle} subtitleHtml={subtitleHtml} image={heroImage}>
       {heroButtons.map((b, i) => b.href && <Button href={b.href} variant={i === 0 ? 'primary' : 'secondary'}>{b.text}</Button>)}
     </Hero>
     {sections.map((s, i) => (
-      <Section id={anchor(s.kicker ?? s.title)} title={s.title} kicker={s.kicker} layout={s.layout} tone={i % 2 === 1 ? 'muted' : 'white'}>
+      <Section id={anchor(s.kicker ?? s.title)} title={s.title} titleHref={s.titleHref} kicker={s.kicker} lead={s.lead} layout={s.layout} tone={i % 2 === 1 ? 'muted' : 'white'}>
         <Blocks blocks={s.blocks} features={s.layout === 'stack'} />
         {s.aside && <div slot="aside"><Blocks blocks={[s.aside]} /></div>}
       </Section>

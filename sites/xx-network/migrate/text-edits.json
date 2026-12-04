@@ -134,5 +134,23 @@
     "find": "<p><strong>Communication is the foundation of the Internet.</strong></p><p><strong> Social media, news, shopping, and educational platforms are all underpinned by the ability to communicate across the world.</strong></p><p><strong>We form relationships, we learn, we grow – and up until now, we’ve done it by selling our identities to the most powerful companies in the world.</strong></p>",
     "replace": "<p>Communication is the foundation of the Internet. Social media, news, shopping, and educational platforms are all underpinned by the ability to communicate across the world. We form relationships, we learn, we grow – and up until now, we’ve done it by selling our identities to the most powerful companies in the world.</p>",
     "why": "Mission's opening lines were its page-top subtitle, shown plain; stored bold, they would shout as a section (words unchanged)"
+  },
+  {
+    "path": "*",
+    "find": "info@xx.network",
+    "replace": "support@xx.network",
+    "why": "one contact address that is read (found 2026-12-04 when the contact page's links came back)"
+  },
+  {
+    "path": "*",
+    "find": "partners@xxfoundation.org",
+    "replace": "support@xx.network",
+    "why": "one contact address that is read (found 2026-12-04 when the contact page's links came back)"
+  },
+  {
+    "path": "*",
+    "find": "distribution@xx-coin.io",
+    "replace": "support@xx.network",
+    "why": "one contact address that is read (found 2026-12-04 when the contact page's links came back)"
   }
 ]

@@ -80,3 +80,7 @@ test('a path typed with a doubled slash is a local path, not a host', () => {
 test('a doubled slash after the domain does not survive into the local path', () => {
   expect(rewriteHref('https://xx.network//wp-content/uploads/2022/03/xxBFT-March-2022.pdf', 'xxn')).toBe('/wp-content/uploads/2022/03/xxBFT-March-2022.pdf');
 });
+
+test('empty list items and lists left by the old editor are removed', () => {
+  expect(cleanHtml('<p>a</p><ul><li><ul></ul></li></ul><ul><li><ul><li>b</li></ul></li></ul><ol><li> </li></ol>', 'xxn')).toBe('<p>a</p><ul><li><ul><li>b</li></ul></li></ul>');
+});
