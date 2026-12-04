@@ -20,13 +20,14 @@
     "migrate": "node tools/migrate/run-all.ts"
   },
   "devDependencies": {
-    "node-html-parser": "^6.1.13",
     "sanitize-html": "^2.13.1",
     "serve-handler": "6.1.7",
     "turndown": "^7.2.0",
     "vitest": "2.1.8"
   },
   "dependencies": {
+    "he": "1.2.0",
+    "node-html-parser": "^6.1.13",
     "serve": "14.2.8"
   }
 }

@@ -1,0 +1,10 @@
+{
+  "keep": [
+    "xx network", "xx messenger", "xx coin", "xx blockchain", "xx labs", "xx Foundation", "xx hub", "xx Git", "xx Wallet",
+    "cMixx", "cMix", "xxDK", "elixxir", "CanaryNet", "MainNet", "Haven",
+    "Android", "iOS", "App Store", "APK", "SHA-256", "Checksum"
+  ],
+  "style": {
+    "de": "Use the informal \"du\" form, as the old site did."
+  }
+}
