@@ -53,7 +53,7 @@
   {
     "path": "/welcome/",
     "find": "Send secure messages on xx messenger and complete transactions",
-    "replace": "Send secure messages with Haven and complete transactions",
+    "replace": "Send secure messages and complete transactions",
     "why": "xx Messenger was discontinued in 2023"
   },
   {
