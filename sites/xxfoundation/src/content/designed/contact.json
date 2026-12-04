@@ -9,9 +9,8 @@
       "text": "Get Involved"
     },
     {
-      "kind": "heading",
-      "level": 5,
-      "text": "Fill out the contact form below and we will put you in touch with the team best placed to assist you."
+      "kind": "text",
+      "html": "<p>For all inquiries, please email <a href=\"mailto:support@xx.network\">support@xx.network</a>.</p>"
     },
     {
       "kind": "heading",

@@ -66,5 +66,27 @@
     "find": "(https://www.google.com/url?q=http://www.adr.org&amp;sa=D&amp;ust=1556718306151000)[www.adr.org](https://www.google.com/url?q=http://www.adr.org&amp;sa=D&amp;ust=1556718306151000)",
     "replace": "(www.adr.org)",
     "why": "formatting repair: a pasted Markdown link wrapped in Google redirect URLs rendered as garbage; the address it names (www.adr.org) is kept, the tracking URLs go"
+  },
+  {
+    "path": "/contact/",
+    "remove": "Fill out the contact form below",
+    "why": "there is no contact form"
+  },
+  {
+    "path": "/contact/",
+    "after": "\"text\":\"Get Involved\"",
+    "insert": [
+      {
+        "kind": "text",
+        "html": "<p>For all inquiries, please email <a href=\"mailto:support@xx.network\">support@xx.network</a>.</p>"
+      }
+    ],
+    "why": "the same contact line as xx.network's"
+  },
+  {
+    "path": "/overview/",
+    "linkText": "Learn More",
+    "href": "https://xx.network/quantum-resistant-decentralized-blockchain/",
+    "why": "this button never had a link; it sits under \"xx blockchain\""
   }
 ]

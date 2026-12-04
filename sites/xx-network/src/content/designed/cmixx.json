@@ -26,7 +26,11 @@
     },
     {
       "kind": "text",
-      "html": "<h4>Watch: xx network provides real-time metadata shredding for ultra-secure messaging and transacting.</h4>"
+      "html": "<h4>Watch: the xx network supports decentralized messaging, payments, and dApps, designed in response to metadata harvesting and the threat of quantum computing.</h4>"
+    },
+    {
+      "kind": "video",
+      "youtubeId": "UKkUToI7zpI"
     }
   ]
 }

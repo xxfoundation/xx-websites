@@ -53,3 +53,19 @@ test("a heading's level can change (a page's opening subheading becomes a sectio
   ]);
   expect(() => applyEdits('/welcome/', blocks, [{ path: '/welcome/', heading: 'Nope', level: 2, why: 't' }])).toThrow(/Nope/);
 });
+
+test('blocks can be inserted after the block that contains a string', () => {
+  const blocks: Block[] = [{ kind: 'heading', level: 1, text: 'Get Involved' }, { kind: 'heading', level: 2, text: 'Contact' }];
+  const line: Block = { kind: 'text', html: '<p>For all inquiries, please email us.</p>' };
+  expect(applyEdits('/contact/', blocks, [{ path: '/contact/', after: '"text":"Get Involved"', insert: [line], why: 't' }])).toEqual([blocks[0], line, blocks[1]]);
+  expect(() => applyEdits('/contact/', blocks, [{ path: '/contact/', after: 'Nope', insert: [line], why: 't' }])).toThrow(/Nope/);
+});
+
+test('a button that never had a link can be given one', () => {
+  const blocks: Block[] = [{ kind: 'button', text: 'Learn More', href: null }, { kind: 'button', text: 'Join', href: '/x/' }];
+  expect(applyEdits('/overview/', blocks, [{ path: '/overview/', linkText: 'Learn More', href: 'https://xx.network/x/', why: 't' }])).toEqual([
+    { kind: 'button', text: 'Learn More', href: 'https://xx.network/x/' },
+    { kind: 'button', text: 'Join', href: '/x/' },
+  ]);
+  expect(() => applyEdits('/overview/', blocks, [{ path: '/overview/', linkText: 'Nope', href: '/y/', why: 't' }])).toThrow(/Nope/);
+});

@@ -20,19 +20,7 @@
     },
     {
       "kind": "text",
-      "html": "<p>For general inquiries, please <a href=\"mailto:support@xx.network\">email us.</a></p>"
-    },
-    {
-      "kind": "text",
-      "html": "<p>To report a technical issue, please <a href=\"mailto:support@xx.network\">open a support ticket.</a></p>"
-    },
-    {
-      "kind": "text",
-      "html": "<p>For inquiries regarding past sales and/or distributions of xx coin, please <a href=\"mailto:support@xx.network\">email xx-coin.io.</a></p>"
-    },
-    {
-      "kind": "text",
-      "html": "<p>For partnership and business inquiries, please <a href=\"mailto:support@xx.network\">email xx Foundation.</a></p>"
+      "html": "<p>For all inquiries, please email <a href=\"mailto:support@xx.network\">support@xx.network</a>.</p>"
     },
     {
       "kind": "button",

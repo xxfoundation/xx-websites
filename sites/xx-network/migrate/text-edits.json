@@ -152,5 +152,43 @@
     "find": "distribution@xx-coin.io",
     "replace": "support@xx.network",
     "why": "one contact address that is read (found 2026-12-04 when the contact page's links came back)"
+  },
+  {
+    "path": "/contact-xx-network/",
+    "find": "For general inquiries, please <a href=\"mailto:support@xx.network\">email us.</a>",
+    "replace": "For all inquiries, please email <a href=\"mailto:support@xx.network\">support@xx.network</a>.",
+    "why": "the four contact lines all led to support@xx.network; one line, with the address shown"
+  },
+  {
+    "path": "/contact-xx-network/",
+    "remove": "To report a technical issue",
+    "why": "folded into the one contact line"
+  },
+  {
+    "path": "/contact-xx-network/",
+    "remove": "past sales and/or distributions of xx coin",
+    "why": "folded into the one contact line"
+  },
+  {
+    "path": "/contact-xx-network/",
+    "remove": "For partnership and business inquiries",
+    "why": "folded into the one contact line"
+  },
+  {
+    "path": "/cmixx/",
+    "find": "Watch: xx network provides real-time metadata shredding for ultra-secure messaging and transacting.",
+    "replace": "Watch: the xx network supports decentralized messaging, payments, and dApps, designed in response to metadata harvesting and the threat of quantum computing.",
+    "why": "the old video was Elementor's placeholder; the line is now the trimmed description of the chosen video"
+  },
+  {
+    "path": "/cmixx/",
+    "after": "Watch: the xx network supports",
+    "insert": [
+      {
+        "kind": "video",
+        "youtubeId": "UKkUToI7zpI"
+      }
+    ],
+    "why": "the xx network video this line introduces"
   }
 ]
