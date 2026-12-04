@@ -14,7 +14,7 @@
     },
     {
       "kind": "image",
-      "src": "https://xx-fdn.site.strattic.io/wp-content/uploads/2022/07/lines_drawing_6.png",
+      "src": "/wp-content/uploads/2022/07/lines_drawing_6.png",
       "alt": "lines_drawing_6"
     },
     {
@@ -69,7 +69,7 @@
     },
     {
       "kind": "image",
-      "src": "https://xx-fdn.site.strattic.io/wp-content/uploads/2022/07/doc-image.png",
+      "src": "/wp-content/uploads/2022/07/doc-image.png",
       "alt": ""
     },
     {
@@ -108,7 +108,7 @@
       "kind": "card",
       "title": "Dashboard",
       "html": "<p>cmix network (processing messages. on the mobile app)</p>",
-      "image": "https://xx-fdn.site.strattic.io/wp-content/uploads/2022/07/image-edit.png",
+      "image": "/wp-content/uploads/2022/07/image-edit.png",
       "href": null
     },
     {
@@ -120,7 +120,7 @@
       "kind": "card",
       "title": "Explorer",
       "html": "<p>Purely display of on-chain data, tracking everything that took place on mainnet changing the state of the xx network blockchain.</p>",
-      "image": "https://xx-fdn.site.strattic.io/wp-content/uploads/2022/07/image-edit-2.png",
+      "image": "/wp-content/uploads/2022/07/image-edit-2.png",
       "href": null
     },
     {
@@ -132,7 +132,7 @@
       "kind": "card",
       "title": "Wallet",
       "html": "<p>Web based wallet app to interact with xx network blockchain</p>",
-      "image": "https://xx-fdn.site.strattic.io/wp-content/uploads/2022/07/image-edit-3.png",
+      "image": "/wp-content/uploads/2022/07/image-edit-3.png",
       "href": null
     },
     {

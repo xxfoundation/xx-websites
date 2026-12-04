@@ -14,22 +14,22 @@
     },
     {
       "kind": "image",
-      "src": "https://xx-fdn.site.strattic.io/wp-content/uploads/2022/01/xx-messenger_logotype_white-1.1.svg",
+      "src": "/wp-content/uploads/2022/01/xx-messenger_logotype_white-1.1.svg",
       "alt": ""
     },
     {
       "kind": "image",
-      "src": "https://xx-fdn.site.strattic.io/wp-content/uploads/2021/12/Download_on_the_App_Store_Badge_US-UK_RGB_blk_092917.svg",
+      "src": "/wp-content/uploads/2021/12/Download_on_the_App_Store_Badge_US-UK_RGB_blk_092917.svg",
       "alt": ""
     },
     {
       "kind": "image",
-      "src": "https://xx-fdn.site.strattic.io/wp-content/uploads/2021/12/google-play-badge.svg",
+      "src": "/wp-content/uploads/2021/12/google-play-badge.svg",
       "alt": ""
     },
     {
       "kind": "image",
-      "src": "https://xx-fdn.site.strattic.io/wp-content/uploads/2022/02/Chat-1.jpg",
+      "src": "/wp-content/uploads/2022/02/Chat-1.jpg",
       "alt": ""
     },
     {
@@ -52,17 +52,17 @@
     },
     {
       "kind": "image",
-      "src": "https://xx-fdn.site.strattic.io/wp-content/uploads/2021/12/Download_on_the_App_Store_Badge_US-UK_RGB_blk_092917.svg",
+      "src": "/wp-content/uploads/2021/12/Download_on_the_App_Store_Badge_US-UK_RGB_blk_092917.svg",
       "alt": ""
     },
     {
       "kind": "image",
-      "src": "https://xx-fdn.site.strattic.io/wp-content/uploads/2021/12/google-play-badge.svg",
+      "src": "/wp-content/uploads/2021/12/google-play-badge.svg",
       "alt": ""
     },
     {
       "kind": "image",
-      "src": "https://xx-fdn.site.strattic.io/wp-content/uploads/2022/02/Chat-2.jpg",
+      "src": "/wp-content/uploads/2022/02/Chat-2.jpg",
       "alt": ""
     },
     {
@@ -76,7 +76,7 @@
     },
     {
       "kind": "image",
-      "src": "https://xx-fdn.site.strattic.io/wp-content/uploads/2022/01/xx-messenger_logotype_white-1.1.svg",
+      "src": "/wp-content/uploads/2022/01/xx-messenger_logotype_white-1.1.svg",
       "alt": ""
     },
     {
@@ -98,7 +98,7 @@
     },
     {
       "kind": "image",
-      "src": "https://xx-fdn.site.strattic.io/wp-content/uploads/2021/10/side-image-07-copy.png",
+      "src": "/wp-content/uploads/2021/10/side-image-07-copy.png",
       "alt": ""
     },
     {
@@ -116,7 +116,7 @@
     },
     {
       "kind": "image",
-      "src": "https://xx-fdn.site.strattic.io/wp-content/uploads/2021/10/side-image-07-copy-2.png",
+      "src": "/wp-content/uploads/2021/10/side-image-07-copy-2.png",
       "alt": ""
     },
     {
@@ -152,13 +152,13 @@
     },
     {
       "kind": "image",
-      "src": "https://xx-fdn.site.strattic.io/wp-content/uploads/2021/10/the-future-of-communication-bg-detail@2x-1.png",
+      "src": "/wp-content/uploads/2021/10/the-future-of-communication-bg-detail@2x-1.png",
       "alt": ""
     },
     {
       "kind": "button",
       "text": "Get in Touch",
-      "href": "https://xx-fdn.site.strattic.io/contact/"
+      "href": "/contact/"
     },
     {
       "kind": "heading",
@@ -176,7 +176,7 @@
     },
     {
       "kind": "image",
-      "src": "https://xx-fdn.site.strattic.io/wp-content/uploads/2021/10/side-image-07-copy.png",
+      "src": "/wp-content/uploads/2021/10/side-image-07-copy.png",
       "alt": ""
     }
   ]

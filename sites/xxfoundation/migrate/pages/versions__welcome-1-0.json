@@ -34,42 +34,42 @@
       "kind": "card",
       "title": "Discord",
       "html": "",
-      "image": "https://xx-fdn.site.strattic.io/wp-content/uploads/2022/03/icon_discord.svg",
+      "image": "/wp-content/uploads/2022/03/icon_discord.svg",
       "href": null
     },
     {
       "kind": "card",
       "title": "Twitter",
       "html": "",
-      "image": "https://xx-fdn.site.strattic.io/wp-content/uploads/2022/03/icon_twitter.svg",
+      "image": "/wp-content/uploads/2022/03/icon_twitter.svg",
       "href": null
     },
     {
       "kind": "card",
       "title": "Telegram",
       "html": "",
-      "image": "https://xx-fdn.site.strattic.io/wp-content/uploads/2022/03/icon_telegram.svg",
+      "image": "/wp-content/uploads/2022/03/icon_telegram.svg",
       "href": null
     },
     {
       "kind": "card",
       "title": "Technical Forum",
       "html": "",
-      "image": "https://xx-fdn.site.strattic.io/wp-content/uploads/2022/03/icon_technical_forum.svg",
+      "image": "/wp-content/uploads/2022/03/icon_technical_forum.svg",
       "href": null
     },
     {
       "kind": "card",
       "title": "YouTube",
       "html": "",
-      "image": "https://xx-fdn.site.strattic.io/wp-content/uploads/2022/03/icon_youtube.svg",
+      "image": "/wp-content/uploads/2022/03/icon_youtube.svg",
       "href": null
     },
     {
       "kind": "card",
       "title": "Contact",
       "html": "",
-      "image": "https://xx-fdn.site.strattic.io/wp-content/uploads/2022/03/icon_contact.svg",
+      "image": "/wp-content/uploads/2022/03/icon_contact.svg",
       "href": null
     },
     {
@@ -92,7 +92,7 @@
     },
     {
       "kind": "image",
-      "src": "https://xx-fdn.site.strattic.io/wp-content/uploads/2021/10/the-future-of-communication-bg-detail@3x-2.png",
+      "src": "/wp-content/uploads/2021/10/the-future-of-communication-bg-detail@3x-2.png",
       "alt": ""
     },
     {
@@ -111,42 +111,42 @@
     },
     {
       "kind": "image",
-      "src": "https://xx-fdn.site.strattic.io/wp-content/uploads/2021/12/Targets_v2.gif",
+      "src": "/wp-content/uploads/2021/12/Targets_v2.gif",
       "alt": ""
     },
     {
       "kind": "image",
-      "src": "https://xx-fdn.site.strattic.io/wp-content/uploads/2021/12/Staking_Overview_v2.gif",
+      "src": "/wp-content/uploads/2021/12/Staking_Overview_v2.gif",
       "alt": ""
     },
     {
       "kind": "image",
-      "src": "https://xx-fdn.site.strattic.io/wp-content/uploads/2021/12/RoundsView_2.gif",
+      "src": "/wp-content/uploads/2021/12/RoundsView_2.gif",
       "alt": ""
     },
     {
       "kind": "image",
-      "src": "https://xx-fdn.site.strattic.io/wp-content/uploads/2021/12/QuickView_v2.gif",
+      "src": "/wp-content/uploads/2021/12/QuickView_v2.gif",
       "alt": ""
     },
     {
       "kind": "image",
-      "src": "https://xx-fdn.site.strattic.io/wp-content/uploads/2021/12/QuickView_Performance_v2.gif",
+      "src": "/wp-content/uploads/2021/12/QuickView_Performance_v2.gif",
       "alt": ""
     },
     {
       "kind": "image",
-      "src": "https://xx-fdn.site.strattic.io/wp-content/uploads/2021/12/NodesView_v2.gif",
+      "src": "/wp-content/uploads/2021/12/NodesView_v2.gif",
       "alt": ""
     },
     {
       "kind": "image",
-      "src": "https://xx-fdn.site.strattic.io/wp-content/uploads/2021/12/ChainInfo_v2.gif",
+      "src": "/wp-content/uploads/2021/12/ChainInfo_v2.gif",
       "alt": ""
     },
     {
       "kind": "image",
-      "src": "https://xx-fdn.site.strattic.io/wp-content/uploads/2021/12/BlockDetails_v2.gif",
+      "src": "/wp-content/uploads/2021/12/BlockDetails_v2.gif",
       "alt": ""
     },
     {
@@ -156,17 +156,17 @@
     },
     {
       "kind": "text",
-      "html": "<p>Join our communities on <a href=\"https://discord.com/invite/Y8pCkbK\">Discord</a>, <a href=\"https://t.me/xxnetwork\">Telegram</a>, the <a href=\"https://forum.xx.network/\">Technical Forum</a>, and <a href=\"https://xx-fdn.site.strattic.io/contact/\">more</a>.</p>"
+      "html": "<p>Join our communities on <a href=\"https://discord.com/invite/Y8pCkbK\">Discord</a>, <a href=\"https://t.me/xxnetwork\">Telegram</a>, the <a href=\"https://forum.xx.network/\">Technical Forum</a>, and <a href=\"/contact/\">more</a>.</p>"
     },
     {
       "kind": "image",
-      "src": "https://xx-fdn.site.strattic.io/wp-content/uploads/2021/10/the-future-of-communication-bg-detail@3x-2.png",
+      "src": "/wp-content/uploads/2021/10/the-future-of-communication-bg-detail@3x-2.png",
       "alt": ""
     },
     {
       "kind": "button",
       "text": "Get in Touch",
-      "href": "https://xx-fdn.site.strattic.io/contact/"
+      "href": "/contact/"
     }
   ]
 }

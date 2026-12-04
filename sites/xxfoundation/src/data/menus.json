@@ -1,0 +1,25 @@
+{
+  "header": [
+    {
+      "label": "Entity",
+      "href": "/entity/",
+      "children": []
+    },
+    {
+      "label": "Community",
+      "href": "/welcome/",
+      "children": []
+    },
+    {
+      "label": "Research",
+      "href": "/research/",
+      "children": []
+    },
+    {
+      "label": "Directory",
+      "href": "/directory/",
+      "children": []
+    }
+  ],
+  "footer": []
+}

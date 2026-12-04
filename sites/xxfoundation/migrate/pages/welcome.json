@@ -34,42 +34,42 @@
       "kind": "card",
       "title": "Discord",
       "html": "",
-      "image": "https://xx-fdn.site.strattic.io/wp-content/uploads/2022/03/icon_discord.svg",
+      "image": "/wp-content/uploads/2022/03/icon_discord.svg",
       "href": null
     },
     {
       "kind": "card",
       "title": "Twitter",
       "html": "",
-      "image": "https://xx-fdn.site.strattic.io/wp-content/uploads/2022/03/icon_twitter.svg",
+      "image": "/wp-content/uploads/2022/03/icon_twitter.svg",
       "href": null
     },
     {
       "kind": "card",
       "title": "Telegram",
       "html": "",
-      "image": "https://xx-fdn.site.strattic.io/wp-content/uploads/2022/03/icon_telegram.svg",
+      "image": "/wp-content/uploads/2022/03/icon_telegram.svg",
       "href": null
     },
     {
       "kind": "card",
       "title": "Technical Forum",
       "html": "",
-      "image": "https://xx-fdn.site.strattic.io/wp-content/uploads/2022/03/icon_technical_forum.svg",
+      "image": "/wp-content/uploads/2022/03/icon_technical_forum.svg",
       "href": null
     },
     {
       "kind": "card",
       "title": "YouTube",
       "html": "",
-      "image": "https://xx-fdn.site.strattic.io/wp-content/uploads/2022/03/icon_youtube.svg",
+      "image": "/wp-content/uploads/2022/03/icon_youtube.svg",
       "href": null
     },
     {
       "kind": "card",
       "title": "Contact",
       "html": "",
-      "image": "https://xx-fdn.site.strattic.io/wp-content/uploads/2022/03/icon_contact.svg",
+      "image": "/wp-content/uploads/2022/03/icon_contact.svg",
       "href": null
     },
     {
@@ -98,7 +98,7 @@
       "kind": "card",
       "title": "Dashboard",
       "html": "<p>Visit the cMix dashboard to see nodes processing messages in real time while checking statistics on their performance, uptime, and network throughput.</p>",
-      "image": "https://xx-fdn.site.strattic.io/wp-content/uploads/2022/08/image-edit-1-o.png",
+      "image": "/wp-content/uploads/2022/08/image-edit-1-o.png",
       "href": null
     },
     {
@@ -110,7 +110,7 @@
       "kind": "card",
       "title": "Explorer",
       "html": "<p>Navigate through the block explorer to learn more about xx network blockchain and to inspect on-chain data, such as transfers, votes and staking activity.</p>",
-      "image": "https://xx-fdn.site.strattic.io/wp-content/uploads/2022/08/image-edit-2-o.png",
+      "image": "/wp-content/uploads/2022/08/image-edit-2-o.png",
       "href": null
     },
     {
@@ -122,7 +122,7 @@
       "kind": "card",
       "title": "Wallet",
       "html": "<p>Use the official web-based wallet app to create quantum-ready wallets, stake your xx coins, and vote on network issues.</p>",
-      "image": "https://xx-fdn.site.strattic.io/wp-content/uploads/2022/08/image-edit-3-o.png",
+      "image": "/wp-content/uploads/2022/08/image-edit-3-o.png",
       "href": null
     },
     {

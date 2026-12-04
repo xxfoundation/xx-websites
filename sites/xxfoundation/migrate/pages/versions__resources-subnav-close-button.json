@@ -177,12 +177,12 @@
     {
       "kind": "button",
       "text": "Read FAQs",
-      "href": "https://xx-fdn.site.strattic.io/faq/"
+      "href": "/faq/"
     },
     {
       "kind": "button",
       "text": "Join the Network",
-      "href": "https://xx-fdn.site.strattic.io/overview/"
+      "href": "/overview/"
     }
   ]
 }

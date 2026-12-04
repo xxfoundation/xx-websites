@@ -16,14 +16,14 @@
       "kind": "card",
       "title": "The best place for all things technical",
       "html": "",
-      "image": "https://xx-fdn.site.strattic.io/wp-content/uploads/2021/10/icon-discord.png",
+      "image": "/wp-content/uploads/2021/10/icon-discord.png",
       "href": "https://discord.gg/Y8pCkbK"
     },
     {
       "kind": "card",
       "title": "Connect with others in the community",
       "html": "",
-      "image": "https://xx-fdn.site.strattic.io/wp-content/uploads/2021/10/icon-telegram.png",
+      "image": "/wp-content/uploads/2021/10/icon-telegram.png",
       "href": "https://t.me/xxnetwork"
     },
     {
@@ -211,13 +211,13 @@
     },
     {
       "kind": "image",
-      "src": "https://xx-fdn.site.strattic.io/wp-content/uploads/2021/10/the-future-of-communication-bg-detail@2x-1.png",
+      "src": "/wp-content/uploads/2021/10/the-future-of-communication-bg-detail@2x-1.png",
       "alt": ""
     },
     {
       "kind": "button",
       "text": "Learn More",
-      "href": "https://xx-fdn.site.strattic.io/overview/"
+      "href": "/overview/"
     },
     {
       "kind": "heading",
@@ -231,7 +231,7 @@
     {
       "kind": "button",
       "text": "xx network",
-      "href": "https://xx-fdn.site.strattic.io/blockchain/"
+      "href": "/blockchain/"
     }
   ]
 }

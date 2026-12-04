@@ -79,17 +79,17 @@
     {
       "kind": "button",
       "text": "Read FAQs",
-      "href": "https://xx-fdn.site.strattic.io/faq/"
+      "href": "/faq/"
     },
     {
       "kind": "button",
       "text": "Join the Network",
-      "href": "https://xx-fdn.site.strattic.io/join-the-network/"
+      "href": "/join-the-network/"
     },
     {
       "kind": "button",
       "text": "+ ALL ANNOUNCEMENTS",
-      "href": "https://xx-fdn.site.strattic.io/category/announcements/"
+      "href": "/category/announcements/"
     }
   ]
 }

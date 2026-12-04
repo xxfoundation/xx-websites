@@ -1,0 +1,23 @@
+{
+  "template": 14740,
+  "blocks": [
+    {
+      "kind": "image",
+      "src": "/wp-content/uploads/2021/10/xx-network_logotype_white.svg",
+      "alt": ""
+    },
+    {
+      "kind": "text",
+      "html": "<p>xx network does not distribute, offer, solicit sales of, or sell any xx coins in any state or jurisdiction in which such a distribution, offer, solicitation or sale would be unlawful prior to registration or qualification under the securities laws of any such state or jurisdiction.</p>"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Copyright © 2025 xx Foundation"
+    },
+    {
+      "kind": "text",
+      "html": "<p><a href=\"/privacy-policy/\">Privacy Policy</a> | <a href=\"/terms-of-use/\">Terms of Use</a></p>"
+    }
+  ]
+}

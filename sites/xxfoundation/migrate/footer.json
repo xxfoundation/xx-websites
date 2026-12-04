@@ -1,0 +1,45 @@
+{
+  "template": 26171,
+  "blocks": [
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Connect With Us"
+    },
+    {
+      "kind": "text",
+      "html": "<p>Join our communities on <a href=\"https://discord.xx.network\">Discord</a>, <a href=\"https://t.me/xxnetwork\">Telegram</a>, the <a href=\"https://forum.xx.network/\">Technical Forum</a>, and <a href=\"mailto:contact@xxfoundation.org\">more</a>.</p>"
+    },
+    {
+      "kind": "image",
+      "src": "/wp-content/uploads/2021/10/the-future-of-communication-bg-detail@3x-2.png",
+      "alt": ""
+    },
+    {
+      "kind": "button",
+      "text": "Get in Touch",
+      "href": "mailto:contact@xxfoundation.org"
+    },
+    {
+      "kind": "text",
+      "html": "<p>xx Foundation does not distribute, offer, solicit sales of, or sell any xx coins in any state or jurisdiction in which such a distribution, offer, solicitation or sale would be unlawful prior to registration or qualification under the securities laws of any such state or jurisdiction.</p>"
+    },
+    {
+      "kind": "list",
+      "items": [
+        {
+          "text": "Privacy Policy",
+          "href": "/privacy-policy/"
+        },
+        {
+          "text": "Terms of Use",
+          "href": "/terms-of-use/"
+        }
+      ]
+    },
+    {
+      "kind": "text",
+      "html": "<p>Copyright © 2024 xx Foundation</p>"
+    }
+  ]
+}

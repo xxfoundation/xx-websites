@@ -8,6 +8,7 @@ export const REPO_ROOT = fileURLToPath(new URL('../../', import.meta.url));
 /** The WordPress backups live next to the repo, never inside it. */
 const BACKUPS = process.env.XX_BACKUPS ?? fileURLToPath(new URL('../../../WordPress/', import.meta.url));
 
+/** xxn-02 was the Strattic site both installs were cloned through; it counts as either site. */
 const STRATTIC = ['xxn-02.site.strattic.io', 'xxn-02.preview.strattic.io'];
 
 export const SITES: Record<SiteId, SiteInfo> = {
@@ -17,7 +18,7 @@ export const SITES: Record<SiteId, SiteInfo> = {
     domain: 'xx.network',
     prefix: 'eRr2v_',
     backupDir: join(BACKUPS, 'xxn'),
-    stagingHosts: ['pvrjousb.elementor.cloud', ...STRATTIC],
+    stagingHosts: ['pvrjousb.elementor.cloud', 'dev-xx-network-ca76.site.strattic.io', 'xxnetwork.wpengine.com', 'xxnetworkdev.wpengine.com', ...STRATTIC],
     postPath: (slug) => `/blog/${slug}/`,
   },
   xxf: {
@@ -26,7 +27,7 @@ export const SITES: Record<SiteId, SiteInfo> = {
     domain: 'xxfoundation.org',
     prefix: 'eKdPT_',
     backupDir: join(BACKUPS, 'xxf'),
-    stagingHosts: ['rqaqashd.elementor.cloud', ...STRATTIC],
+    stagingHosts: ['rqaqashd.elementor.cloud', 'xx-fdn.site.strattic.io', 'xx-fdn.preview.strattic.io', 'xxfoundation.site.strattic.io', ...STRATTIC],
     postPath: (slug) => `/${slug}/`,
   },
 };

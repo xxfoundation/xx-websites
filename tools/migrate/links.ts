@@ -41,7 +41,13 @@ export function rewriteHref(href: string, site: SiteId): string | null {
   }
   const info = SITES[site];
   const host = bareHost(url.hostname);
-  if (host === info.domain || info.stagingHosts.includes(host)) return `${url.pathname}${url.search}${url.hash}`;
+  const local = `${url.pathname}${url.search}${url.hash}`;
+  if (host === info.domain || info.stagingHosts.includes(host)) return local;
+  const other = SITES[site === 'xxn' ? 'xxf' : 'xxn'];
+  if (other.stagingHosts.includes(host)) {
+    // Old hosts of the other site: its pages live on its real domain; uploads are shared by both sites.
+    return url.pathname.startsWith('/wp-content/uploads/') ? local : `https://${other.domain}${local}`;
+  }
   return absolute;
 }
 

@@ -1,0 +1,267 @@
+{
+  "Login": [
+    {
+      "label": "Sorry we're still in stealth mode... please login.",
+      "href": "/login",
+      "children": []
+    }
+  ],
+  "Specific Menu": [
+    {
+      "label": "Benefits",
+      "href": "#benefits",
+      "children": []
+    },
+    {
+      "label": "Decentralized",
+      "href": "#proposition",
+      "children": [
+        {
+          "label": "Proposition",
+          "href": "#proposition",
+          "children": []
+        },
+        {
+          "label": "Components",
+          "href": "#components",
+          "children": []
+        }
+      ]
+    },
+    {
+      "label": "Quotes",
+      "href": "#quotes",
+      "children": []
+    },
+    {
+      "label": "Advisors",
+      "href": "#advisors",
+      "children": []
+    },
+    {
+      "label": "FAQ",
+      "href": "#faq",
+      "children": []
+    },
+    {
+      "label": "Financial",
+      "href": "#financial",
+      "children": []
+    },
+    {
+      "label": "Launch",
+      "href": "#launch",
+      "children": []
+    }
+  ],
+  "Intro Video Menu": [
+    {
+      "label": "How It Works",
+      "href": "/home/",
+      "children": []
+    }
+  ],
+  "Resources Menu": [
+    {
+      "label": "Announcements",
+      "href": "#announcements",
+      "children": []
+    },
+    {
+      "label": "Events",
+      "href": "#events",
+      "children": []
+    }
+  ],
+  "Foot Menu 2": [
+    {
+      "label": "Overview",
+      "href": "/overview/",
+      "children": []
+    },
+    {
+      "label": "Resources",
+      "href": "/resources/",
+      "children": []
+    },
+    {
+      "label": "Contact Us",
+      "href": "/contact/",
+      "children": []
+    },
+    {
+      "label": "Forum",
+      "href": "https://forum.xx.network/",
+      "children": []
+    }
+  ],
+  "Foot Menu 3": [
+    {
+      "label": "Overview",
+      "href": "/overview/",
+      "children": []
+    },
+    {
+      "label": "Resources",
+      "href": "/resources/",
+      "children": []
+    },
+    {
+      "label": "Contact Us",
+      "href": "/contact/",
+      "children": []
+    },
+    {
+      "label": "Technical Forum",
+      "href": "https://forum.xx.network/",
+      "children": []
+    }
+  ],
+  "Foot Menu 4": [
+    {
+      "label": "Overview",
+      "href": "/overview/",
+      "children": []
+    },
+    {
+      "label": "Resources",
+      "href": "/resources/",
+      "children": []
+    },
+    {
+      "label": "Community",
+      "href": "/welcome/",
+      "children": []
+    },
+    {
+      "label": "Contact Us",
+      "href": "/contact/",
+      "children": []
+    },
+    {
+      "label": "Technical Forum",
+      "href": "https://forum.xx.network/",
+      "children": []
+    }
+  ],
+  "Main Menu-1.4": [
+    {
+      "label": "Entity",
+      "href": "/entity/",
+      "children": []
+    },
+    {
+      "label": "Community",
+      "href": "/welcome/",
+      "children": []
+    },
+    {
+      "label": "Research",
+      "href": "/research/",
+      "children": []
+    },
+    {
+      "label": "Directory",
+      "href": "/directory/",
+      "children": []
+    }
+  ],
+  "Foot Menu 4.1": [
+    {
+      "label": "Welcome",
+      "href": "/welcome/",
+      "children": []
+    },
+    {
+      "label": "Contact Us",
+      "href": "/contact/",
+      "children": []
+    },
+    {
+      "label": "Forum",
+      "href": "https://forum.xx.network/",
+      "children": []
+    }
+  ],
+  "Foot Menu": [
+    {
+      "label": "Mission",
+      "href": "/mission/",
+      "children": []
+    },
+    {
+      "label": "xx messenger",
+      "href": "/messenger/",
+      "children": []
+    }
+  ],
+  "Main Menu-1.3": [
+    {
+      "label": "Community",
+      "href": "#",
+      "children": [
+        {
+          "label": "Welcome",
+          "href": "/welcome/",
+          "children": []
+        },
+        {
+          "label": "Node Runners",
+          "href": "/nodes/",
+          "children": []
+        },
+        {
+          "label": "Discord",
+          "href": "https://discord.gg/Y8pCkbK",
+          "children": []
+        },
+        {
+          "label": "Technical Forum",
+          "href": "https://forum.xx.network/",
+          "children": []
+        },
+        {
+          "label": "Telegram",
+          "href": "https://t.me/xxnetwork",
+          "children": []
+        },
+        {
+          "label": "Twitter",
+          "href": "https://twitter.com/xx_network",
+          "children": []
+        }
+      ]
+    },
+    {
+      "label": "Get xx messenger",
+      "href": "/messenger/",
+      "children": []
+    }
+  ],
+  "Main Menu": [
+    {
+      "label": "Contact",
+      "href": "/contact/",
+      "children": []
+    }
+  ],
+  "Main Menu-1.1": [
+    {
+      "label": "Contact",
+      "href": "/contact/",
+      "children": []
+    },
+    {
+      "label": "Get xx messenger",
+      "href": "/messenger/",
+      "children": []
+    }
+  ],
+  "Main Menu-1.2": [
+    {
+      "label": "Get xx messenger",
+      "href": "/messenger/",
+      "children": []
+    }
+  ]
+}

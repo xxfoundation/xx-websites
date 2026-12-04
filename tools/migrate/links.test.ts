@@ -41,3 +41,17 @@ test('cleanHtml keeps an existing YouTube marker (cleaning twice is safe)', () =
   expect(cleanHtml('<div data-youtube="abc123XYZ_-"></div>', 'xxn')).toBe('<div data-youtube="abc123XYZ_-"></div>');
   expect(cleanHtml('<div class="x"><p>Kept</p></div>', 'xxn')).toBe('<p>Kept</p>');
 });
+
+test('every old hosting address of a site maps to that site', () => {
+  expect(rewriteHref('https://xx-fdn.site.strattic.io/wp-content/uploads/a.png', 'xxf')).toBe('/wp-content/uploads/a.png');
+  expect(rewriteHref('https://xxfoundation.site.strattic.io/research/', 'xxf')).toBe('/research/');
+  expect(rewriteHref('https://xxnetwork.wpengine.com/faq/', 'xxn')).toBe('/faq/');
+  expect(rewriteHref('https://dev-xx-network-ca76.site.strattic.io/nodes/', 'xxn')).toBe('/nodes/');
+});
+
+test("the other site's old hosts become absolute links to that site; uploads stay local", () => {
+  expect(rewriteHref('https://dev-xx-network-ca76.site.strattic.io/nodes/', 'xxf')).toBe('https://xx.network/nodes/');
+  expect(rewriteHref('https://xx-fdn.site.strattic.io/directory/', 'xxn')).toBe('https://xxfoundation.org/directory/');
+  expect(rewriteHref('https://xx-fdn.site.strattic.io/wp-content/uploads/a.png', 'xxn')).toBe('/wp-content/uploads/a.png');
+  expect(rewriteHref('https://xxfoundation.org/wp-content/uploads/b.pdf', 'xxn')).toBe('https://xxfoundation.org/wp-content/uploads/b.pdf');
+});

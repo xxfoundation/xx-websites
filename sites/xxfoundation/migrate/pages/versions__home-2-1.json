@@ -15,7 +15,7 @@
     {
       "kind": "button",
       "text": "Join xx network",
-      "href": "https://xx-fdn.site.strattic.io/overview/"
+      "href": "/overview/"
     },
     {
       "kind": "heading",
@@ -24,12 +24,12 @@
     },
     {
       "kind": "text",
-      "html": "<p>xx coin is the high-performance, quantum-secure digital currency that underpins the entire xx network – whether you’re here to <a href=\"#home-messenger\">use xx messenger</a> or <a href=\"#home-blockchain\">build your own privacy-enhancing dApp</a> using xx network’s open source and easy to use technology.</p><p>Your financial life and activity should be enriched - not monitored - by your technology. xx coin takes us one step closer to this vision.<span><a href=\"https://xx-fdn.site.strattic.io/coin/\"> Here’s how</a>.</span></p>"
+      "html": "<p>xx coin is the high-performance, quantum-secure digital currency that underpins the entire xx network – whether you’re here to <a href=\"#home-messenger\">use xx messenger</a> or <a href=\"#home-blockchain\">build your own privacy-enhancing dApp</a> using xx network’s open source and easy to use technology.</p><p>Your financial life and activity should be enriched - not monitored - by your technology. xx coin takes us one step closer to this vision.<span><a href=\"/coin/\"> Here’s how</a>.</span></p>"
     },
     {
       "kind": "button",
       "text": "About xx coin",
-      "href": "https://xx-fdn.site.strattic.io/coin/"
+      "href": "/coin/"
     },
     {
       "kind": "heading",
@@ -43,7 +43,7 @@
     {
       "kind": "button",
       "text": "Read More",
-      "href": "https://xx-fdn.site.strattic.io/david-chaum/"
+      "href": "/david-chaum/"
     },
     {
       "kind": "video",
@@ -51,7 +51,7 @@
     },
     {
       "kind": "image",
-      "src": "https://xx-fdn.site.strattic.io/wp-content/uploads/2022/01/xx-messenger_logotype_color-1.1.svg",
+      "src": "/wp-content/uploads/2022/01/xx-messenger_logotype_color-1.1.svg",
       "alt": ""
     },
     {
@@ -69,12 +69,12 @@
     },
     {
       "kind": "image",
-      "src": "https://xx-fdn.site.strattic.io/wp-content/uploads/2021/12/Download_on_the_App_Store_Badge_US-UK_RGB_blk_092917.svg",
+      "src": "/wp-content/uploads/2021/12/Download_on_the_App_Store_Badge_US-UK_RGB_blk_092917.svg",
       "alt": ""
     },
     {
       "kind": "image",
-      "src": "https://xx-fdn.site.strattic.io/wp-content/uploads/2021/12/google-play-badge.svg",
+      "src": "/wp-content/uploads/2021/12/google-play-badge.svg",
       "alt": ""
     },
     {
@@ -89,7 +89,7 @@
     {
       "kind": "button",
       "text": "Discover xx network",
-      "href": "https://xx-fdn.site.strattic.io/blockchain/"
+      "href": "/blockchain/"
     },
     {
       "kind": "heading",
@@ -98,42 +98,42 @@
     },
     {
       "kind": "image",
-      "src": "https://xx-fdn.site.strattic.io/wp-content/uploads/2022/04/CoinDesk-logo-gray-1.1.png",
+      "src": "/wp-content/uploads/2022/04/CoinDesk-logo-gray-1.1.png",
       "alt": ""
     },
     {
       "kind": "image",
-      "src": "https://xx-fdn.site.strattic.io/wp-content/uploads/2022/04/cointelegraph-logo-gray-1.1.png",
+      "src": "/wp-content/uploads/2022/04/cointelegraph-logo-gray-1.1.png",
       "alt": ""
     },
     {
       "kind": "image",
-      "src": "https://xx-fdn.site.strattic.io/wp-content/uploads/2022/04/Forbes-logo-gray-1.1.png",
+      "src": "/wp-content/uploads/2022/04/Forbes-logo-gray-1.1.png",
       "alt": ""
     },
     {
       "kind": "image",
-      "src": "https://xx-fdn.site.strattic.io/wp-content/uploads/2022/04/Fortune-logo-gray-1.1.png",
+      "src": "/wp-content/uploads/2022/04/Fortune-logo-gray-1.1.png",
       "alt": ""
     },
     {
       "kind": "image",
-      "src": "https://xx-fdn.site.strattic.io/wp-content/uploads/2022/04/tech-times-logo-gray-1.1.png",
+      "src": "/wp-content/uploads/2022/04/tech-times-logo-gray-1.1.png",
       "alt": ""
     },
     {
       "kind": "image",
-      "src": "https://xx-fdn.site.strattic.io/wp-content/uploads/2022/04/techcrunch-logo-gray-1.1.png",
+      "src": "/wp-content/uploads/2022/04/techcrunch-logo-gray-1.1.png",
       "alt": ""
     },
     {
       "kind": "image",
-      "src": "https://xx-fdn.site.strattic.io/wp-content/uploads/2022/04/Wired-logo-gray-1.1.png",
+      "src": "/wp-content/uploads/2022/04/Wired-logo-gray-1.1.png",
       "alt": ""
     },
     {
       "kind": "image",
-      "src": "https://xx-fdn.site.strattic.io/wp-content/uploads/2022/04/WSJ-logo-gray-1.1.png",
+      "src": "/wp-content/uploads/2022/04/WSJ-logo-gray-1.1.png",
       "alt": ""
     },
     {
@@ -144,7 +144,7 @@
     {
       "kind": "button",
       "text": "+ READ ALL",
-      "href": "https://xx-fdn.site.strattic.io/resources/"
+      "href": "/resources/"
     },
     {
       "kind": "heading",
@@ -158,7 +158,7 @@
     },
     {
       "kind": "image",
-      "src": "https://xx-fdn.site.strattic.io/wp-content/uploads/2022/01/xx-messenger_logotype_color-1.1.svg",
+      "src": "/wp-content/uploads/2022/01/xx-messenger_logotype_color-1.1.svg",
       "alt": ""
     },
     {
@@ -171,12 +171,12 @@
     },
     {
       "kind": "image",
-      "src": "https://xx-fdn.site.strattic.io/wp-content/uploads/2021/12/Download_on_the_App_Store_Badge_US-UK_RGB_blk_092917.svg",
+      "src": "/wp-content/uploads/2021/12/Download_on_the_App_Store_Badge_US-UK_RGB_blk_092917.svg",
       "alt": ""
     },
     {
       "kind": "image",
-      "src": "https://xx-fdn.site.strattic.io/wp-content/uploads/2021/12/google-play-badge.svg",
+      "src": "/wp-content/uploads/2021/12/google-play-badge.svg",
       "alt": ""
     }
   ]

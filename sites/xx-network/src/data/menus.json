@@ -1,0 +1,155 @@
+{
+  "header": [
+    {
+      "label": "About XX",
+      "href": "#",
+      "children": [
+        {
+          "label": "Mission",
+          "href": "/mission/",
+          "children": []
+        },
+        {
+          "label": "cMixx",
+          "href": "/cmixx/",
+          "children": []
+        },
+        {
+          "label": "Blockchain",
+          "href": "/quantum-resistant-decentralized-blockchain/",
+          "children": []
+        },
+        {
+          "label": "xx Coin",
+          "href": "/xx-coin/",
+          "children": []
+        }
+      ]
+    },
+    {
+      "label": "Quick Start",
+      "href": "#",
+      "children": [
+        {
+          "label": "Wallets, Exchanges, Etc.",
+          "href": "https://hub.xx.network",
+          "children": []
+        },
+        {
+          "label": "Run a Node",
+          "href": "/nodes/",
+          "children": []
+        },
+        {
+          "label": "Tech. & User Docs.",
+          "href": "https://learn.xx.network",
+          "children": []
+        }
+      ]
+    },
+    {
+      "label": "xx Collective",
+      "href": "#",
+      "children": [
+        {
+          "label": "Welcome",
+          "href": "/welcome/",
+          "children": []
+        },
+        {
+          "label": "Twitter",
+          "href": "https://twitter.com/xx_network",
+          "children": []
+        },
+        {
+          "label": "Telegram",
+          "href": "https://t.me/xxnetwork",
+          "children": []
+        },
+        {
+          "label": "Discord",
+          "href": "https://discord.xx.network/",
+          "children": []
+        },
+        {
+          "label": "Forum",
+          "href": "https://forum.xx.network",
+          "children": []
+        },
+        {
+          "label": "YouTube",
+          "href": "https://www.youtube.com/c/xxnetwork",
+          "children": []
+        }
+      ]
+    },
+    {
+      "label": "xx Development",
+      "href": "#",
+      "children": [
+        {
+          "label": "cMixx Developers",
+          "href": "/developers-mixnet/",
+          "children": []
+        },
+        {
+          "label": "xxChain Developers",
+          "href": "/developers-blockchain/",
+          "children": []
+        },
+        {
+          "label": "Grants & Bounties",
+          "href": "https://forum.xx.network/c/grants/30",
+          "children": []
+        }
+      ]
+    },
+    {
+      "label": "Contact Us",
+      "href": "/contact-xx-network/",
+      "children": []
+    }
+  ],
+  "footer": [
+    {
+      "label": "Home",
+      "href": "/",
+      "children": []
+    },
+    {
+      "label": "Mission",
+      "href": "/mission/",
+      "children": []
+    },
+    {
+      "label": "xx blockchain",
+      "href": "/quantum-resistant-decentralized-blockchain/",
+      "children": []
+    },
+    {
+      "label": "Whitepapers",
+      "href": "/whitepapers/",
+      "children": []
+    },
+    {
+      "label": "Community",
+      "href": "/welcome/",
+      "children": []
+    },
+    {
+      "label": "FAQ",
+      "href": "/faq/",
+      "children": []
+    },
+    {
+      "label": "Contact Us",
+      "href": "/contact-xx-network/",
+      "children": []
+    },
+    {
+      "label": "Technical Forum",
+      "href": "https://forum.xx.network/",
+      "children": []
+    }
+  ]
+}
