@@ -4,8 +4,11 @@ import { pathToFileURL } from 'node:url';
 import { readCache } from './cache.ts';
 import { readInventory } from './inventory.ts';
 import { rewriteHref } from './links.ts';
+import { blogPaths, currentPaths, droppedPaths, LANGS } from './paths.ts';
 import { REPO_ROOT, SITES, siteArg } from './sites.ts';
 import type { Row, SiteId } from './types.ts';
+
+export { blogPaths, currentPaths, droppedPaths, LANGS };
 
 export interface Redirect {
   from: string;
@@ -13,7 +16,6 @@ export interface Redirect {
   note?: string;
 }
 
-export const LANGS = ['de', 'es', 'ja', 'ko', 'pt', 'ru', 'tr', 'uk', 'zh'];
 
 const isFileLike = (path: string) => /\.[A-Za-z0-9]{2,5}$/.test(path);
 
@@ -168,34 +170,6 @@ export function droppedLanguageForwards(built: Redirect[], dropped: string[]): R
  */
 export function stage1LanguageForwards(pages: string[], posts: string[], built: Redirect[], dropped: string[]): Redirect[] {
   return [...languageForwards([...pages, ...posts]), ...droppedLanguageForwards(built, dropped)];
-}
-
-/** Pages the approved page list drops (each forwards through redirect-overrides.json). */
-export function droppedPaths(site: SiteId): string[] {
-  const list = join(REPO_ROOT, SITES[site].dir, 'migrate/page-list.json');
-  if (!existsSync(list)) return [];
-  const entries: { path: string; class: string }[] = JSON.parse(readFileSync(list, 'utf8'));
-  return entries.filter((e) => e.class === 'drop').map((e) => e.path);
-}
-
-/** Current addresses: the approved page list when it exists, else the archived sitemap's addresses. */
-export function currentPaths(site: SiteId): string[] {
-  const dir = join(REPO_ROOT, SITES[site].dir);
-  const list = join(dir, 'migrate/page-list.json');
-  if (existsSync(list)) {
-    const entries: { path: string; class: string }[] = JSON.parse(readFileSync(list, 'utf8'));
-    return entries.filter((e) => e.class === 'designed' || e.class === 'text').map((e) => e.path);
-  }
-  return readInventory(site).filter((i) => i.inSitemap).map((i) => i.path);
-}
-
-export function blogPaths(site: SiteId): string[] {
-  const dir = join(REPO_ROOT, SITES[site].dir, 'src/content/blog');
-  if (!existsSync(dir)) return [];
-  return readdirSync(dir)
-    .filter((f) => f.endsWith('.md'))
-    .map((f) => /^oldPath: (.+)$/m.exec(readFileSync(join(dir, f), 'utf8'))?.[1]?.trim() ?? '')
-    .filter(Boolean);
 }
 
 function uploadPaths(site: SiteId): string[] {
