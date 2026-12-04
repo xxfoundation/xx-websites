@@ -15,7 +15,7 @@
     {
       "kind": "button",
       "text": "Join xx network",
-      "href": "/overview/"
+      "href": "https://xxfoundation.org/overview/"
     },
     {
       "kind": "heading",
@@ -24,12 +24,12 @@
     },
     {
       "kind": "text",
-      "html": "<p>xx coin is the high-performance, quantum-secure digital currency that underpins the entire xx network – whether you’re here to <a href=\"#home-messenger\">use xx messenger</a> or <a href=\"#home-blockchain\">build your own privacy-enhancing dApp</a> using xx network’s open source and easy to use technology.</p><p>Your financial life and activity should be enriched - not monitored - by your technology. xx coin takes us one step closer to this vision.<span><a href=\"/coin/\"> Here’s how</a>.</span></p>"
+      "html": "<p>xx coin is the high-performance, quantum-secure digital currency that underpins the entire xx network – whether you’re here to <a href=\"#home-messenger\">use xx messenger</a> or <a href=\"#home-blockchain\">build your own privacy-enhancing dApp</a> using xx network’s open source and easy to use technology.</p><p>Your financial life and activity should be enriched - not monitored - by your technology. xx coin takes us one step closer to this vision.<span><a href=\"/\"> Here’s how</a>.</span></p>"
     },
     {
       "kind": "button",
       "text": "About xx coin",
-      "href": "/coin/"
+      "href": "/"
     },
     {
       "kind": "heading",

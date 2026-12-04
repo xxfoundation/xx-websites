@@ -33,6 +33,58 @@
     {
       "kind": "heading",
       "level": 2,
+      "text": "New xx explorer"
+    },
+    {
+      "kind": "text",
+      "html": "Easy to use tools to access the xx network"
+    },
+    {
+      "kind": "button",
+      "text": "Learn More",
+      "href": "/new-xx-explorer-released/"
+    },
+    {
+      "kind": "image",
+      "src": "/wp-content/uploads/2022/08/project_icon-1.png",
+      "alt": ""
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Vote xx"
+    },
+    {
+      "kind": "text",
+      "html": "End-to-end verifiable coercion-resistant remote election system"
+    },
+    {
+      "kind": "button",
+      "text": "Learn More",
+      "href": "https://votexx.org/"
+    },
+    {
+      "kind": "image",
+      "src": "/wp-content/uploads/2023/11/cMixx__Dark-Green-e1700192996268.png",
+      "alt": ""
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "cMixx Plus"
+    },
+    {
+      "kind": "text",
+      "html": "Efficient, Continuous Queryable Re-encrypted Codes"
+    },
+    {
+      "kind": "button",
+      "text": "Learn More",
+      "href": "/wp-content/uploads/2023/11/cmixx.pdf"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
       "text": "Research Grants"
     },
     {
@@ -47,7 +99,7 @@
     {
       "kind": "button",
       "text": "Learn More",
-      "href": "/blog/xx-grants-program-reboot/"
+      "href": "/xx-grants-program-reboot/"
     },
     {
       "kind": "heading",
@@ -66,7 +118,7 @@
     {
       "kind": "button",
       "text": "Apply Here",
-      "href": "/blog/xx-grants-program-reboot/"
+      "href": "/xx-grants-program-reboot/"
     },
     {
       "kind": "heading",

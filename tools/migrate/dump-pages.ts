@@ -26,8 +26,10 @@ export function pageFile(path: string): string {
 export function loadElementor(site: SiteId): { dataById: Map<number, ElementorNode[]>; ctx: ExtractContext; contentById: Map<number, string> } {
   const wanted = new Set<string>();
   const contentById = new Map<number, string>();
+  const templateIds = new Map<string, number>();
   for (const p of readCache(site, 'posts')) {
     if (p.post_status !== 'publish') continue;
+    if (p.post_type === 'elementor_library' && !templateIds.has(p.post_title ?? '')) templateIds.set(p.post_title ?? '', Number(p.ID));
     if (p.post_type === 'page' || p.post_type === 'post' || p.post_type === 'elementor_library') {
       wanted.add(p.ID ?? '');
       contentById.set(Number(p.ID), p.post_content ?? '');
@@ -41,7 +43,14 @@ export function loadElementor(site: SiteId): { dataById: Map<number, ElementorNo
       console.warn(`${site}: unparseable _elementor_data on post ${m.post_id}`);
     }
   }
-  const ctx: ExtractContext = { site, resolveTemplate: (id) => dataById.get(Number(id)) };
+  const ctx: ExtractContext = {
+    site,
+    resolveTemplate: (id) => dataById.get(Number(id)),
+    resolveTemplateByTitle: (title) => {
+      const id = templateIds.get(title);
+      return id === undefined ? undefined : dataById.get(id);
+    },
+  };
   return { dataById, ctx, contentById };
 }
 

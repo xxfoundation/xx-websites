@@ -24,6 +24,8 @@ export type Block =
 export interface ExtractContext {
   site: SiteId;
   resolveTemplate(id: string): ElementorNode[] | undefined;
+  /** Premium Addons carousels name their slide templates by title. */
+  resolveTemplateByTitle?(title: string): ElementorNode[] | undefined;
 }
 
 /** Widgets that carry no text worth keeping (decoration, dynamic lists, theme parts). */
@@ -154,7 +156,11 @@ function widgetBlocks(node: ElementorNode, ctx: ExtractContext): Block[] {
     }
     case 'premium-carousel-widget': {
       const ids = arr(s.premium_carousel_slider_content).map((c) => str(c.premium_carousel_slider_content));
-      return ids.flatMap((id) => extractBlocks(ctx.resolveTemplate(id) ?? [], ctx));
+      const titles = arr(s.premium_carousel_templates_repeater).map((c) => str(c.premium_carousel_repeater_item));
+      return [
+        ...ids.flatMap((id) => extractBlocks(ctx.resolveTemplate(id) ?? [], ctx)),
+        ...titles.flatMap((t) => extractBlocks(ctx.resolveTemplateByTitle?.(t) ?? [], ctx)),
+      ];
     }
     case 'template': {
       return extractBlocks(ctx.resolveTemplate(str(s.template_id)) ?? [], ctx);

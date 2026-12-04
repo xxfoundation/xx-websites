@@ -15,7 +15,8 @@
     "build:xxn": "npm run build -w sites/xx-network",
     "build:xxf": "npm run build -w sites/xxfoundation",
     "dev:xxn": "npm run dev -w sites/xx-network",
-    "dev:xxf": "npm run dev -w sites/xxfoundation"
+    "dev:xxf": "npm run dev -w sites/xxfoundation",
+    "migrate": "node tools/migrate/run-all.ts"
   },
   "devDependencies": {
     "node-html-parser": "^6.1.13",

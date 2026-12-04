@@ -58,5 +58,75 @@
   {
     "from": "/latest/",
     "to": "/blog/"
+  },
+  {
+    "from": "/blog/2022-xx-grants-program/",
+    "to": "/2022-xx-grants-program/",
+    "note": "old post address"
+  },
+  {
+    "from": "/archive/2022-xx-grants-program/",
+    "to": "/2022-xx-grants-program/",
+    "note": "old post address"
+  },
+  {
+    "from": "/blog/2024-privacy-grants-applications-are-live/",
+    "to": "/2024-privacy-grants-applications-are-live/",
+    "note": "old post address"
+  },
+  {
+    "from": "/archive/2024-privacy-grants-applications-are-live/",
+    "to": "/2024-privacy-grants-applications-are-live/",
+    "note": "old post address"
+  },
+  {
+    "from": "/blog/example-project-xxtweet-relay/",
+    "to": "/example-project-xxtweet-relay/",
+    "note": "old post address"
+  },
+  {
+    "from": "/archive/example-project-xxtweet-relay/",
+    "to": "/example-project-xxtweet-relay/",
+    "note": "old post address"
+  },
+  {
+    "from": "/blog/new-xx-explorer-released/",
+    "to": "/new-xx-explorer-released/",
+    "note": "old post address"
+  },
+  {
+    "from": "/archive/new-xx-explorer-released/",
+    "to": "/new-xx-explorer-released/",
+    "note": "old post address"
+  },
+  {
+    "from": "/blog/xx-foundation-announces-the-2022-xx-dapps-grant-program/",
+    "to": "/xx-foundation-announces-the-2022-xx-dapps-grant-program/",
+    "note": "old post address"
+  },
+  {
+    "from": "/archive/xx-foundation-announces-the-2022-xx-dapps-grant-program/",
+    "to": "/xx-foundation-announces-the-2022-xx-dapps-grant-program/",
+    "note": "old post address"
+  },
+  {
+    "from": "/blog/xx-foundation-approves-the-grant-and-commencement-of-xx-evm-bridge-development/",
+    "to": "/xx-foundation-approves-the-grant-and-commencement-of-xx-evm-bridge-development/",
+    "note": "old post address"
+  },
+  {
+    "from": "/archive/xx-foundation-approves-the-grant-and-commencement-of-xx-evm-bridge-development/",
+    "to": "/xx-foundation-approves-the-grant-and-commencement-of-xx-evm-bridge-development/",
+    "note": "old post address"
+  },
+  {
+    "from": "/blog/xx-grants-program-reboot/",
+    "to": "/xx-grants-program-reboot/",
+    "note": "old post address"
+  },
+  {
+    "from": "/archive/xx-grants-program-reboot/",
+    "to": "/xx-grants-program-reboot/",
+    "note": "old post address"
   }
 ]

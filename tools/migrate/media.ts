@@ -109,6 +109,39 @@ function extract(site: SiteId, tarSite: SiteId, paths: string[], into: string): 
   if (r.status !== 0) throw new Error(`tar extract failed: ${r.stderr}`);
 }
 
+const FAVICONS = ['favicon.ico', 'favicon-16x16.png', 'favicon-32x32.png', 'apple-touch-icon.png', 'android-chrome-192x192.png', 'android-chrome-512x512.png', 'safari-pinned-tab.svg'];
+const SITE_NAMES: Record<SiteId, string> = { xxn: 'xx network', xxf: 'xx Foundation' };
+
+/** The old sites' favicons, plus a fresh web manifest (the old one had empty names). */
+function copyFavicons(site: SiteId): string[] {
+  const work = join(cacheDir(site), 'favicons');
+  rmSync(work, { recursive: true, force: true });
+  mkdirSync(work, { recursive: true });
+  const r = spawnSync('tar', ['-xzf', join(SITES[site].backupDir, 'files.tar.gz'), '-C', work, ...FAVICONS.map((f) => `files/${f}`)], { encoding: 'utf8' });
+  if (r.status !== 0) throw new Error(`favicon extract failed: ${r.stderr}`);
+  const pub = join(REPO_ROOT, SITES[site].dir, 'public');
+  const copied: string[] = [];
+  for (const f of FAVICONS) {
+    const src = join(work, 'files', f);
+    if (f.endsWith('.svg') && !svgIsSafe(readFileSync(src, 'utf8'))) continue;
+    copyFileSync(src, join(pub, f));
+    copied.push(f);
+  }
+  const manifest = {
+    name: SITE_NAMES[site],
+    short_name: SITE_NAMES[site],
+    icons: [
+      { src: '/android-chrome-192x192.png', sizes: '192x192', type: 'image/png' },
+      { src: '/android-chrome-512x512.png', sizes: '512x512', type: 'image/png' },
+    ],
+    theme_color: '#ffffff',
+    background_color: '#ffffff',
+    display: 'standalone',
+  };
+  writeFileSync(join(pub, 'site.webmanifest'), JSON.stringify(manifest, null, 2) + '\n');
+  return [...copied, 'site.webmanifest'];
+}
+
 if (import.meta.url === pathToFileURL(process.argv[1] ?? '').href) {
   const site = siteArg();
   const other: SiteId = site === 'xxn' ? 'xxf' : 'xxn';
@@ -157,6 +190,8 @@ if (import.meta.url === pathToFileURL(process.argv[1] ?? '').href) {
     copyFileSync(src, dest);
     bytes += size;
   }
+  const favicons = copyFavicons(site);
+  console.log(`${site}: favicons → ${favicons.join(', ')}`);
   const fromOther = plan.filter((p) => p.from === other).length;
   const renamed = plan.filter((p) => p.file !== p.ref).length;
   console.log(`${site}: ${refs.size} referenced uploads → ${plan.length - tooBig.length} copied (${(bytes / 1048576).toFixed(1)} MB; ${fromOther} from the other site's archive; ${renamed} served from a differently-named file)`);

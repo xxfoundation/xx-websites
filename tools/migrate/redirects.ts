@@ -82,6 +82,15 @@ export function buildRedirects(rules: Row[], overrides: { from: string; to: stri
   return out;
 }
 
+/** Old addresses of current posts: xx.network's 2021–22 /archive/, xxfoundation.org's pre-2022 /blog/ and /archive/. */
+export function postAliases(site: SiteId, postPaths: string[]): Redirect[] {
+  return postPaths.flatMap((path) => {
+    const slug = path.replace(/^\/(blog\/)?|\/$/g, '');
+    const olds = site === 'xxn' ? [`/archive/${slug}/`] : [`/blog/${slug}/`, `/archive/${slug}/`];
+    return olds.filter((from) => from !== path).map((from) => ({ from, to: path, note: 'old post address' }));
+  });
+}
+
 export function languageForwards(paths: string[]): Redirect[] {
   return paths.flatMap((path) => LANGS.map((lang) => ({ from: `/${lang}${path}`, to: path, note: 'stage1-lang' })));
 }
@@ -128,7 +137,9 @@ if (import.meta.url === pathToFileURL(process.argv[1] ?? '').href) {
   const overrides = existsSync(overridesFile) ? JSON.parse(readFileSync(overridesFile, 'utf8')) : [];
   const pages = currentPaths(site);
   const targets = new Set([...pages, ...blogPaths(site), ...uploadPaths(site)]);
-  const redirects = buildRedirects(readCache(site, 'redirection_items'), overrides, targets, site);
+  const built = buildRedirects(readCache(site, 'redirection_items'), overrides, targets, site);
+  const taken = new Set([...built.map((r) => r.from), ...pages]);
+  const redirects = [...built, ...postAliases(site, blogPaths(site)).filter((a) => !taken.has(a.from))];
   writeFileSync(join(dir, 'redirects.json'), JSON.stringify(redirects, null, 2) + '\n');
   writeFileSync(join(dir, 'redirects-stage1-lang.json'), JSON.stringify(languageForwards(pages), null, 2) + '\n');
   console.log(`${site}: ${redirects.length} redirects (+ ${pages.length * LANGS.length} temporary language forwards)`);

@@ -15,7 +15,7 @@
     {
       "kind": "button",
       "text": "About xx coin",
-      "href": "/coin/"
+      "href": "/"
     },
     {
       "kind": "heading",
@@ -29,7 +29,7 @@
     {
       "kind": "button",
       "text": "See xx coin",
-      "href": "/coin/"
+      "href": "/"
     },
     {
       "kind": "heading",
@@ -43,7 +43,7 @@
     {
       "kind": "button",
       "text": "xx coin",
-      "href": "/coin/"
+      "href": "/"
     },
     {
       "kind": "heading",

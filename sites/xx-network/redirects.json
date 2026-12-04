@@ -210,5 +210,35 @@
   {
     "from": "/cryptowaley24/",
     "to": "https://forum.xx.network/c/grants/30"
+  },
+  {
+    "from": "/archive/haven-communication-for-freedom-and-human-potential/",
+    "to": "/blog/haven-communication-for-freedom-and-human-potential/",
+    "note": "old post address"
+  },
+  {
+    "from": "/archive/metadata-shredding-protecting-your-privacy-in-a-digital-world/",
+    "to": "/blog/metadata-shredding-protecting-your-privacy-in-a-digital-world/",
+    "note": "old post address"
+  },
+  {
+    "from": "/archive/quantum-hype-or-quantum-hope-the-quantum-challenge-and-how-xx-network-is-solving-it/",
+    "to": "/blog/quantum-hype-or-quantum-hope-the-quantum-challenge-and-how-xx-network-is-solving-it/",
+    "note": "old post address"
+  },
+  {
+    "from": "/archive/the-xx-coin-what-is-it/",
+    "to": "/blog/the-xx-coin-what-is-it/",
+    "note": "old post address"
+  },
+  {
+    "from": "/archive/xx-exchange-consolidation/",
+    "to": "/blog/xx-exchange-consolidation/",
+    "note": "old post address"
+  },
+  {
+    "from": "/archive/xx-network-unveils-2025-roadmap/",
+    "to": "/blog/xx-network-unveils-2025-roadmap/",
+    "note": "old post address"
   }
 ]

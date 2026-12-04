@@ -1,4 +1,4 @@
-import { buildRedirects, languageForwards } from './redirects.ts';
+import { buildRedirects, languageForwards, postAliases } from './redirects.ts';
 
 const r = (from: string, to: string) => ({ url: from, action_data: to, status: 'enabled', regex: '0', last_count: '10', last_access: '2025-06-01 00:00:00' });
 
@@ -56,5 +56,13 @@ test('a language version of a current page is a valid target', () => {
 test('external targets are kept', () => {
   expect(buildRedirects([r('/cryptowaley24', 'https://forum.xx.network/c/grants/30')], [], new Set(), 'xxn')).toEqual([
     { from: '/cryptowaley24/', to: 'https://forum.xx.network/c/grants/30' },
+  ]);
+});
+
+test('current posts keep their old /archive/ and /blog/ addresses', () => {
+  expect(postAliases('xxn', ['/blog/crowdswap-x/'])).toEqual([{ from: '/archive/crowdswap-x/', to: '/blog/crowdswap-x/', note: 'old post address' }]);
+  expect(postAliases('xxf', ['/xx-grants-program-reboot/'])).toEqual([
+    { from: '/blog/xx-grants-program-reboot/', to: '/xx-grants-program-reboot/', note: 'old post address' },
+    { from: '/archive/xx-grants-program-reboot/', to: '/xx-grants-program-reboot/', note: 'old post address' },
   ]);
 });

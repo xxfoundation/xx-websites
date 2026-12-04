@@ -15,7 +15,7 @@
     {
       "kind": "button",
       "text": "Join xx network",
-      "href": "/overview/"
+      "href": "https://xxfoundation.org/overview/"
     },
     {
       "kind": "image",
@@ -71,7 +71,7 @@
     {
       "kind": "button",
       "text": "See xx coin",
-      "href": "/coin/"
+      "href": "/"
     },
     {
       "kind": "heading",

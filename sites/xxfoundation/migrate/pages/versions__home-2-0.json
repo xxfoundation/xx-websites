@@ -71,7 +71,7 @@
     {
       "kind": "button",
       "text": "See xx coin",
-      "href": "/coin/"
+      "href": "/"
     },
     {
       "kind": "heading",
@@ -144,7 +144,7 @@
     {
       "kind": "button",
       "text": "+ READ ALL",
-      "href": "/resources/"
+      "href": "/blog/"
     },
     {
       "kind": "heading",

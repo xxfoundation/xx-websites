@@ -103,3 +103,19 @@ test('a rendered single post is read from its single-post template', () => {
     '<div data-elementor-type="single-post"><div class="elementor-widget-theme-post-content"><div class="elementor-widget-container"><p>Body</p></div></div></div>';
   expect(blocksFromRenderedHtml(html, 'xxn')).toEqual([{ kind: 'text', html: '<p>Body</p>' }]);
 });
+
+test('a carousel of templates named by title pulls in each template', () => {
+  const byTitle: Record<string, ElementorNode[]> = {
+    'New xx explorer': widget('heading', { title: 'xx explorer' }),
+    'Vote xx': widget('heading', { title: 'VoteXX' }),
+  };
+  const c = { ...ctx, resolveTemplateByTitle: (t: string) => byTitle[t] };
+  const carousel = widget('premium-carousel-widget', {
+    premium_carousel_content_type: 'repeater',
+    premium_carousel_templates_repeater: [{ premium_carousel_repeater_item: 'New xx explorer' }, { premium_carousel_repeater_item: 'Vote xx' }, { premium_carousel_repeater_item: 'Missing' }],
+  });
+  expect(extractBlocks(carousel, c)).toEqual([
+    { kind: 'heading', level: 2, text: 'xx explorer' },
+    { kind: 'heading', level: 2, text: 'VoteXX' },
+  ]);
+});
