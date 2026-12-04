@@ -16,6 +16,7 @@
     "build:xxf": "npm run build -w sites/xxfoundation",
     "dev:xxn": "npm run dev -w sites/xx-network",
     "dev:xxf": "npm run dev -w sites/xxfoundation",
+    "start": "node node_modules/serve/build/main.js -L -c ../serve.json -l ${PORT:-3000} sites/${SITE:-xx-network}/dist",
     "migrate": "node tools/migrate/run-all.ts"
   },
   "devDependencies": {
