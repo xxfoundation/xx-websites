@@ -60,6 +60,18 @@
     "to": "/blog/"
   },
   {
+    "from": "/mission/",
+    "to": "https://xx.network/mission/"
+  },
+  {
+    "from": "/nodes/",
+    "to": "https://xx.network/nodes/"
+  },
+  {
+    "from": "/nodes-developers/",
+    "to": "https://xx.network/developers-mixnet/"
+  },
+  {
     "from": "/blog/2022-xx-grants-program/",
     "to": "/2022-xx-grants-program/",
     "note": "old post address"

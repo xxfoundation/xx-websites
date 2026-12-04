@@ -70,5 +70,20 @@
     "class": "archive",
     "clearFlags": true,
     "note": "team section archived"
+  },
+  {
+    "path": "/mission/",
+    "class": "drop",
+    "note": "forwards to https://xx.network/mission/: repeated paragraphs and video, dead lines, delisted-app badges; xx.network/mission/ has the same mission statement"
+  },
+  {
+    "path": "/nodes/",
+    "class": "drop",
+    "note": "forwards to https://xx.network/nodes/: 2021-22 node page (CanaryNet); xx.network/nodes/ is the current one"
+  },
+  {
+    "path": "/nodes-developers/",
+    "class": "drop",
+    "note": "forwards to https://xx.network/developers-mixnet/: 2021-22 node and developer page; xx.network covers both"
   }
 ]

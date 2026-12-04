@@ -79,5 +79,30 @@
   {
     "from": "/privategrity-corporation-terms-of-use/",
     "to": "https://xxfoundation.org/privategrity-corporation-terms-of-use/"
+  },
+  {
+    "from": "/cmixx-how-it-works/",
+    "to": "/cmixx/",
+    "why": "every sentence is also on /cmixx/ (its two sections on how cMixx works)"
+  },
+  {
+    "from": "/more-on-mixnets/",
+    "to": "/cmixx/",
+    "why": "every sentence is also on /cmixx/ (its two sections on mixnets and cMixx history)"
+  },
+  {
+    "from": "/the-xx-coin/",
+    "to": "/xx-coin/",
+    "why": "an older copy of /xx-coin/"
+  },
+  {
+    "from": "/developers/",
+    "to": "/developers-mixnet/",
+    "why": "an older developer page; the two developer pages cover it"
+  },
+  {
+    "from": "/get-xx-coins/",
+    "to": "https://hub.xx.network/",
+    "why": "a heading and one paragraph; the exchange list it introduced did not survive. The hub lists exchanges"
   }
 ]

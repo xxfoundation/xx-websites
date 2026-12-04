@@ -5,5 +5,10 @@
   { "path": "/contact-xx-network/", "class": "text" },
   { "path": "/developers-mixnet/", "clearFlags": true, "note": "already says xx Messenger was discontinued in 2023" },
   { "path": "/privacy-policy/", "clearFlags": true, "note": "replaced by a policy that matches the new sites" },
-  { "path": "/terms-of-use/", "clearFlags": true, "note": "contact address replaced (privacy@xx-coin.io)" }
+  { "path": "/terms-of-use/", "clearFlags": true, "note": "contact address replaced (privacy@xx-coin.io)" },
+  { "path": "/cmixx-how-it-works/", "class": "drop", "note": "forwards to /cmixx/: every sentence is also on /cmixx/ (its two sections on how cMixx works)" },
+  { "path": "/more-on-mixnets/", "class": "drop", "note": "forwards to /cmixx/: every sentence is also on /cmixx/ (its two sections on mixnets and cMixx history)" },
+  { "path": "/the-xx-coin/", "class": "drop", "note": "forwards to /xx-coin/: an older copy of /xx-coin/" },
+  { "path": "/developers/", "class": "drop", "note": "forwards to /developers-mixnet/: an older developer page; the two developer pages cover it" },
+  { "path": "/get-xx-coins/", "class": "drop", "note": "forwards to https://hub.xx.network/: a heading and one paragraph; the exchange list it introduced did not survive. The hub lists exchanges" }
 ]

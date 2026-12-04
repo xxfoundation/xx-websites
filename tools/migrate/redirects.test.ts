@@ -1,4 +1,4 @@
-import { buildRedirects, fileCopies, languageForwards, mergeStage1, postAliases } from './redirects.ts';
+import { buildRedirects, droppedLanguageForwards, fileCopies, languageForwards, mergeStage1, postAliases } from './redirects.ts';
 
 const r = (from: string, to: string) => ({ url: from, action_data: to, status: 'enabled', regex: '0', last_count: '10', last_access: '2025-06-01 00:00:00' });
 
@@ -36,6 +36,16 @@ test('sources and targets are normalized; file-like sources keep their form', ()
 test('stage 1 forwards every language prefix to the English page', () => {
   expect(languageForwards(['/', '/nodes/'])).toContainEqual({ from: '/de/nodes/', to: '/nodes/', note: 'stage1-lang' });
   expect(languageForwards(['/'])).toHaveLength(9);
+});
+
+test("a dropped page's language addresses follow its forward", () => {
+  const built = [{ from: '/the-xx-coin/', to: '/xx-coin/' }, { from: '/mission/', to: 'https://xx.network/mission/' }, { from: '/coin/', to: '/' }];
+  const out = droppedLanguageForwards(built, ['/the-xx-coin/', '/mission/', '/latest/']);
+  expect(out).toContainEqual({ from: '/de/the-xx-coin/', to: '/xx-coin/', note: 'stage1-lang' });
+  expect(out).toContainEqual({ from: '/zh/mission/', to: 'https://xx.network/mission/', note: 'stage1-lang' });
+  // Only dropped pages that forward somewhere; other rules keep their own addresses.
+  expect(out).toHaveLength(18);
+  expect(out.some((r) => r.from.endsWith('/coin/') || r.from.endsWith('/latest/'))).toBe(false);
 });
 
 test('redirects that land on nothing are dropped', () => {

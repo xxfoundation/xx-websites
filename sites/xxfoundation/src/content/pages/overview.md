@@ -22,7 +22,7 @@ Learn More
 
 [Become a Node Runner](/nodes/)
 
-[Develop on xx network](https://xx.network/developers/)
+[Develop on xx network](https://xx.network/developers-mixnet/)
 
 ### We are on a mission to protect and strengthen digital rights in communications of all kinds.
 

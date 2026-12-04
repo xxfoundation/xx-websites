@@ -113,6 +113,23 @@ export function languageForwards(paths: string[]): Redirect[] {
   return paths.flatMap((path) => LANGS.map((lang) => ({ from: `/${lang}${path}`, to: path, note: 'stage1-lang' })));
 }
 
+/**
+ * A page dropped in favour of another (the redundancy pass) had language versions too: they follow its forward.
+ * Stage 2 points these at the target's translation.
+ */
+export function droppedLanguageForwards(built: Redirect[], dropped: string[]): Redirect[] {
+  const to = new Map(built.map((r) => [r.from, r.to]));
+  return dropped.filter((p) => to.has(p)).flatMap((p) => LANGS.map((lang) => ({ from: `/${lang}${p}`, to: to.get(p)!, note: 'stage1-lang' })));
+}
+
+/** Pages the approved page list drops (each forwards through redirect-overrides.json). */
+export function droppedPaths(site: SiteId): string[] {
+  const list = join(REPO_ROOT, SITES[site].dir, 'migrate/page-list.json');
+  if (!existsSync(list)) return [];
+  const entries: { path: string; class: string }[] = JSON.parse(readFileSync(list, 'utf8'));
+  return entries.filter((e) => e.class === 'drop').map((e) => e.path);
+}
+
 /** Current addresses: the approved page list when it exists, else the archived sitemap's addresses. */
 export function currentPaths(site: SiteId): string[] {
   const dir = join(REPO_ROOT, SITES[site].dir);
@@ -157,7 +174,8 @@ if (import.meta.url === pathToFileURL(process.argv[1] ?? '').href) {
   const targets = new Set([...pages, ...blogPaths(site), ...uploadPaths(site)]);
   const built = buildRedirects(readCache(site, 'redirection_items'), overrides, targets, site);
   const taken = new Set([...built.map((r) => r.from), ...pages]);
-  const merged = mergeStage1([...built, ...postAliases(site, blogPaths(site)).filter((a) => !taken.has(a.from))], languageForwards(pages));
+  const lang = [...languageForwards(pages), ...droppedLanguageForwards(built, droppedPaths(site))];
+  const merged = mergeStage1([...built, ...postAliases(site, blogPaths(site)).filter((a) => !taken.has(a.from))], lang);
   const redirects = merged.redirects;
   for (const c of fileCopies(redirects)) {
     copyFileSync(join(dir, 'public', decodeURI(c.to)), join(dir, 'public', decodeURI(c.from)));
@@ -165,6 +183,6 @@ if (import.meta.url === pathToFileURL(process.argv[1] ?? '').href) {
   }
   writeFileSync(join(dir, 'redirects.json'), JSON.stringify(redirects, null, 2) + '\n');
   writeFileSync(join(dir, 'redirects-stage1-lang.json'), JSON.stringify(merged.lang, null, 2) + '\n');
-  console.log(`${site}: ${redirects.length} redirects (+ ${pages.length * LANGS.length} temporary language forwards)`);
+  console.log(`${site}: ${redirects.length} redirects (+ ${merged.lang.length} temporary language forwards)`);
   for (const r of redirects) console.log(`  ${r.from} → ${r.to}`);
 }

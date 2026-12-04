@@ -38,6 +38,21 @@ test("links to pages that only exist on the other site become absolute links to 
   expect(resolveInternal('/contact/', ctx2)).toBe('https://xx.network/contact-xx-network/');
 });
 
+test("a page the other site dropped is linked where its forward lands", () => {
+  const ctx3 = {
+    ...ctx2,
+    other: {
+      domain: 'xx.network',
+      live: new Set(['/developers-mixnet/', '/cmixx/']),
+      redirects: new Map([['/developers/', '/developers-mixnet/'], ['/more-on-mixnets/', '/cmixx/'], ['/get-xx-coins/', 'https://hub.xx.network/']]),
+    },
+  };
+  expect(resolveInternal('/developers/', ctx3)).toBe('https://xx.network/developers-mixnet/');
+  expect(resolveInternal('/more-on-mixnets/#history', ctx3)).toBe('https://xx.network/cmixx/#history');
+  expect(resolveInternal('/get-xx-coins/', ctx3)).toBe('https://hub.xx.network/');
+  expect(resolveInternal('/david-chaum/', ctx3)).toBeNull();
+});
+
 test('links that lead nowhere are unlinked; their text stays', () => {
   expect(resolveInternal('/david-chaum/', ctx2)).toBeNull();
   expect(relinkBlocks([

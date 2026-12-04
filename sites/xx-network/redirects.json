@@ -33,7 +33,7 @@
   },
   {
     "from": "/xxdk/",
-    "to": "/developers/"
+    "to": "/developers-mixnet/"
   },
   {
     "from": "/in-the-news/",
@@ -136,6 +136,10 @@
     "to": "https://xxfoundation.org/privategrity-corporation-terms-of-use/"
   },
   {
+    "from": "/developers/",
+    "to": "/developers-mixnet/"
+  },
+  {
     "from": "/resources/",
     "to": "/blog/"
   },
@@ -214,6 +218,22 @@
   {
     "from": "/cryptowaley24/",
     "to": "https://forum.xx.network/c/grants/30"
+  },
+  {
+    "from": "/cmixx-how-it-works/",
+    "to": "/cmixx/"
+  },
+  {
+    "from": "/more-on-mixnets/",
+    "to": "/cmixx/"
+  },
+  {
+    "from": "/the-xx-coin/",
+    "to": "/xx-coin/"
+  },
+  {
+    "from": "/get-xx-coins/",
+    "to": "https://hub.xx.network/"
   },
   {
     "from": "/archive/haven-communication-for-freedom-and-human-potential/",

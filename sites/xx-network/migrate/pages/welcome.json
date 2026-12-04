@@ -173,20 +173,6 @@
       "kind": "button",
       "text": "Run a Node",
       "href": "/nodes/"
-    },
-    {
-      "kind": "heading",
-      "level": 2,
-      "text": "Connect With Us"
-    },
-    {
-      "kind": "text",
-      "html": "<p>Join our communities on <a href=\"https://discord.xx.network\">Discord</a>, <a href=\"https://t.me/xxnetwork\">Telegram</a>, the <a href=\"https://forum.xx.network/\">Technical Forum</a>, and <a href=\"https://xxfoundation.org/contact/\">more</a>.</p>"
-    },
-    {
-      "kind": "button",
-      "text": "Get in Touch",
-      "href": "https://xxfoundation.org/contact/"
     }
   ]
 }

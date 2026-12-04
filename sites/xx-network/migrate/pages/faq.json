@@ -169,30 +169,6 @@
           "html": "<p>A node will be fine running older code until future updates become incompatible, at which point it must update or it will be considered offline.</p>"
         }
       ]
-    },
-    {
-      "kind": "heading",
-      "level": 2,
-      "text": "Learn more about our full suite of game-changing technologies"
-    },
-    {
-      "kind": "button",
-      "text": "Learn More",
-      "href": "/whitepapers/"
-    },
-    {
-      "kind": "heading",
-      "level": 3,
-      "text": "Building the most secure blockchain network."
-    },
-    {
-      "kind": "text",
-      "html": "<p>The first and only quantum-resistant and privacy-focused blockchain ecosystem.</p>"
-    },
-    {
-      "kind": "button",
-      "text": "xx network",
-      "href": null
     }
   ]
 }

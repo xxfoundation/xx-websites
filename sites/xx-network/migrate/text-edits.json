@@ -72,5 +72,45 @@
     "find": "https://staking.xx.nework",
     "replace": "https://staking.xx.network",
     "why": "typo; xx.nework is unregistered, so anyone could take it (check-domains 2026-12-04)"
+  },
+  {
+    "path": "/faq/",
+    "remove": "\"text\":\"Learn more about our full suite of game-changing technologies\"",
+    "why": "promo block left over from the old layout"
+  },
+  {
+    "path": "/faq/",
+    "remove": "\"text\":\"Learn More\",\"href\":\"/whitepapers/\"",
+    "why": "promo block left over from the old layout"
+  },
+  {
+    "path": "/faq/",
+    "remove": "\"text\":\"Building the most secure blockchain network.\"",
+    "why": "promo block left over from the old layout"
+  },
+  {
+    "path": "/faq/",
+    "remove": "The first and only quantum-resistant and privacy-focused blockchain ecosystem.",
+    "why": "promo block left over from the old layout"
+  },
+  {
+    "path": "/faq/",
+    "remove": "\"kind\":\"button\",\"text\":\"xx network\"",
+    "why": "promo block left over from the old layout"
+  },
+  {
+    "path": "/welcome/",
+    "remove": "\"text\":\"Connect With Us\"",
+    "why": "the social tiles above already link these channels"
+  },
+  {
+    "path": "/welcome/",
+    "remove": "Join our communities on",
+    "why": "the social tiles above already link these channels"
+  },
+  {
+    "path": "/welcome/",
+    "remove": "\"text\":\"Get in Touch\"",
+    "why": "the social tiles above already link these channels"
   }
 ]

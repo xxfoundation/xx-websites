@@ -21,5 +21,20 @@
     "from": "/resources/",
     "to": "/blog/",
     "why": "category hub replaced by the blog"
+  },
+  {
+    "from": "/mission/",
+    "to": "https://xx.network/mission/",
+    "why": "repeated paragraphs and video, dead lines, delisted-app badges; xx.network/mission/ has the same mission statement"
+  },
+  {
+    "from": "/nodes/",
+    "to": "https://xx.network/nodes/",
+    "why": "2021-22 node page (CanaryNet); xx.network/nodes/ is the current one"
+  },
+  {
+    "from": "/nodes-developers/",
+    "to": "https://xx.network/developers-mixnet/",
+    "why": "2021-22 node and developer page; xx.network covers both"
   }
 ]

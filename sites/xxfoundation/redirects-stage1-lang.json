@@ -180,141 +180,6 @@
     "note": "stage1-lang"
   },
   {
-    "from": "/de/mission/",
-    "to": "/mission/",
-    "note": "stage1-lang"
-  },
-  {
-    "from": "/es/mission/",
-    "to": "/mission/",
-    "note": "stage1-lang"
-  },
-  {
-    "from": "/ja/mission/",
-    "to": "/mission/",
-    "note": "stage1-lang"
-  },
-  {
-    "from": "/ko/mission/",
-    "to": "/mission/",
-    "note": "stage1-lang"
-  },
-  {
-    "from": "/pt/mission/",
-    "to": "/mission/",
-    "note": "stage1-lang"
-  },
-  {
-    "from": "/ru/mission/",
-    "to": "/mission/",
-    "note": "stage1-lang"
-  },
-  {
-    "from": "/tr/mission/",
-    "to": "/mission/",
-    "note": "stage1-lang"
-  },
-  {
-    "from": "/uk/mission/",
-    "to": "/mission/",
-    "note": "stage1-lang"
-  },
-  {
-    "from": "/zh/mission/",
-    "to": "/mission/",
-    "note": "stage1-lang"
-  },
-  {
-    "from": "/de/nodes-developers/",
-    "to": "/nodes-developers/",
-    "note": "stage1-lang"
-  },
-  {
-    "from": "/es/nodes-developers/",
-    "to": "/nodes-developers/",
-    "note": "stage1-lang"
-  },
-  {
-    "from": "/ja/nodes-developers/",
-    "to": "/nodes-developers/",
-    "note": "stage1-lang"
-  },
-  {
-    "from": "/ko/nodes-developers/",
-    "to": "/nodes-developers/",
-    "note": "stage1-lang"
-  },
-  {
-    "from": "/pt/nodes-developers/",
-    "to": "/nodes-developers/",
-    "note": "stage1-lang"
-  },
-  {
-    "from": "/ru/nodes-developers/",
-    "to": "/nodes-developers/",
-    "note": "stage1-lang"
-  },
-  {
-    "from": "/tr/nodes-developers/",
-    "to": "/nodes-developers/",
-    "note": "stage1-lang"
-  },
-  {
-    "from": "/uk/nodes-developers/",
-    "to": "/nodes-developers/",
-    "note": "stage1-lang"
-  },
-  {
-    "from": "/zh/nodes-developers/",
-    "to": "/nodes-developers/",
-    "note": "stage1-lang"
-  },
-  {
-    "from": "/de/nodes/",
-    "to": "/nodes/",
-    "note": "stage1-lang"
-  },
-  {
-    "from": "/es/nodes/",
-    "to": "/nodes/",
-    "note": "stage1-lang"
-  },
-  {
-    "from": "/ja/nodes/",
-    "to": "/nodes/",
-    "note": "stage1-lang"
-  },
-  {
-    "from": "/ko/nodes/",
-    "to": "/nodes/",
-    "note": "stage1-lang"
-  },
-  {
-    "from": "/pt/nodes/",
-    "to": "/nodes/",
-    "note": "stage1-lang"
-  },
-  {
-    "from": "/ru/nodes/",
-    "to": "/nodes/",
-    "note": "stage1-lang"
-  },
-  {
-    "from": "/tr/nodes/",
-    "to": "/nodes/",
-    "note": "stage1-lang"
-  },
-  {
-    "from": "/uk/nodes/",
-    "to": "/nodes/",
-    "note": "stage1-lang"
-  },
-  {
-    "from": "/zh/nodes/",
-    "to": "/nodes/",
-    "note": "stage1-lang"
-  },
-  {
     "from": "/de/overview/",
     "to": "/overview/",
     "note": "stage1-lang"
@@ -672,6 +537,231 @@
   {
     "from": "/zh/welcome/",
     "to": "/welcome/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/de/latest/",
+    "to": "/blog/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/es/latest/",
+    "to": "/blog/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ja/latest/",
+    "to": "/blog/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ko/latest/",
+    "to": "/blog/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/pt/latest/",
+    "to": "/blog/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ru/latest/",
+    "to": "/blog/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/tr/latest/",
+    "to": "/blog/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/uk/latest/",
+    "to": "/blog/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/zh/latest/",
+    "to": "/blog/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/de/mission/",
+    "to": "https://xx.network/mission/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/es/mission/",
+    "to": "https://xx.network/mission/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ja/mission/",
+    "to": "https://xx.network/mission/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ko/mission/",
+    "to": "https://xx.network/mission/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/pt/mission/",
+    "to": "https://xx.network/mission/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ru/mission/",
+    "to": "https://xx.network/mission/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/tr/mission/",
+    "to": "https://xx.network/mission/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/uk/mission/",
+    "to": "https://xx.network/mission/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/zh/mission/",
+    "to": "https://xx.network/mission/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/de/nodes-developers/",
+    "to": "https://xx.network/developers-mixnet/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/es/nodes-developers/",
+    "to": "https://xx.network/developers-mixnet/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ja/nodes-developers/",
+    "to": "https://xx.network/developers-mixnet/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ko/nodes-developers/",
+    "to": "https://xx.network/developers-mixnet/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/pt/nodes-developers/",
+    "to": "https://xx.network/developers-mixnet/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ru/nodes-developers/",
+    "to": "https://xx.network/developers-mixnet/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/tr/nodes-developers/",
+    "to": "https://xx.network/developers-mixnet/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/uk/nodes-developers/",
+    "to": "https://xx.network/developers-mixnet/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/zh/nodes-developers/",
+    "to": "https://xx.network/developers-mixnet/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/de/nodes/",
+    "to": "https://xx.network/nodes/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/es/nodes/",
+    "to": "https://xx.network/nodes/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ja/nodes/",
+    "to": "https://xx.network/nodes/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ko/nodes/",
+    "to": "https://xx.network/nodes/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/pt/nodes/",
+    "to": "https://xx.network/nodes/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ru/nodes/",
+    "to": "https://xx.network/nodes/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/tr/nodes/",
+    "to": "https://xx.network/nodes/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/uk/nodes/",
+    "to": "https://xx.network/nodes/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/zh/nodes/",
+    "to": "https://xx.network/nodes/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/de/resources/",
+    "to": "/blog/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/es/resources/",
+    "to": "/blog/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ja/resources/",
+    "to": "/blog/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ko/resources/",
+    "to": "/blog/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/pt/resources/",
+    "to": "/blog/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ru/resources/",
+    "to": "/blog/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/tr/resources/",
+    "to": "/blog/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/uk/resources/",
+    "to": "/blog/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/zh/resources/",
+    "to": "/blog/",
     "note": "stage1-lang"
   }
 ]

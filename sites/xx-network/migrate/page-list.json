@@ -21,8 +21,9 @@
   {
     "path": "/cmixx-how-it-works/",
     "title": "cMixx - How It Works",
-    "class": "text",
-    "flags": []
+    "class": "drop",
+    "flags": [],
+    "note": "forwards to /cmixx/: every sentence is also on /cmixx/ (its two sections on how cMixx works)"
   },
   {
     "path": "/cmixx/",
@@ -52,8 +53,9 @@
   {
     "path": "/developers/",
     "title": "Developers",
-    "class": "text",
-    "flags": []
+    "class": "drop",
+    "flags": [],
+    "note": "forwards to /developers-mixnet/: an older developer page; the two developer pages cover it"
   },
   {
     "path": "/faq/",
@@ -68,8 +70,9 @@
   {
     "path": "/get-xx-coins/",
     "title": "Get xx coins",
-    "class": "text",
-    "flags": []
+    "class": "drop",
+    "flags": [],
+    "note": "forwards to https://hub.xx.network/: a heading and one paragraph; the exchange list it introduced did not survive. The hub lists exchanges"
   },
   {
     "path": "/mainnet-commit-wallet/",
@@ -188,8 +191,9 @@
   {
     "path": "/more-on-mixnets/",
     "title": "cMixx - More on Mixnets",
-    "class": "text",
-    "flags": []
+    "class": "drop",
+    "flags": [],
+    "note": "forwards to /cmixx/: every sentence is also on /cmixx/ (its two sections on mixnets and cMixx history)"
   },
   {
     "path": "/nodes/",
@@ -245,8 +249,9 @@
   {
     "path": "/the-xx-coin/",
     "title": "The xx coin",
-    "class": "text",
-    "flags": []
+    "class": "drop",
+    "flags": [],
+    "note": "forwards to /xx-coin/: an older copy of /xx-coin/"
   },
   {
     "path": "/versions/",

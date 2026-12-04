@@ -29,13 +29,3 @@ Frequently asked questions about the xx network.
 ## Software FAQs
 
 <details><summary>Where is the source code?</summary><p>The source code can be found at <a href="https://git.xx.network">git.xx.network</a></p></details><details><summary>Where’s the best place to discuss the source code?</summary><p>We recommend joining our community on the <a href="https://forum.xx.network/c/everything-about-MainNet/27">MainNet Forum </a>and our <a href="https://discord.xx.network">Discord</a>.</p></details><details><summary>What language is the code written in?</summary><p>Primarily Golang, with a little Python, C++, and CUDA.</p></details><details><summary>What are all the _test.go files?</summary><p>They contain unit tests that demonstrate that the code is correct.</p></details><details><summary>What if I find a bug?</summary><p>You can start a discussion in our software and network-focused communities in the <a href="https://forum.xx.network/c/everything-about-MainNet/27">MainNet Forum</a> and <a href="https://discord.xx.network">Discord</a>. In the event that you discover a critical security flaw, we request that you inform us as soon as possible so that we can correct the problem before it can negatively impact the network.</p></details><details><summary>I found a critical security flaw, what should I do?</summary><p>Please email <a href="mailto:support@xx.network">support@xx.network</a>&nbsp;as soon as you identify a potential security concern. We will try to respond within 24 hours and share whether the issue can be released without danger to the network.</p></details><details><summary>Is there a bounty program?</summary><p>We are looking into creating a bounty program for critical bugs and vulnerabilities. We hope to make an announcement soon.</p></details><details><summary>What if I do not want to compile the source code?</summary><p>You can configure a node and gateway wrapper script to automatically update.</p></details><details><summary>What if I do not want to install an update?</summary><p>A node will be fine running older code until future updates become incompatible, at which point it must update or it will be considered offline.</p></details>
-
-## Learn more about our full suite of game-changing technologies
-
-[Learn More](/whitepapers/)
-
-### Building the most secure blockchain network.
-
-The first and only quantum-resistant and privacy-focused blockchain ecosystem.
-
-xx network

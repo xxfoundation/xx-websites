@@ -188,20 +188,23 @@
   {
     "path": "/mission/",
     "title": "Mission",
-    "class": "text",
-    "flags": []
+    "class": "drop",
+    "flags": [],
+    "note": "forwards to https://xx.network/mission/: repeated paragraphs and video, dead lines, delisted-app badges; xx.network/mission/ has the same mission statement"
   },
   {
     "path": "/nodes-developers/",
     "title": "Nodes &amp; Developers",
-    "class": "text",
-    "flags": []
+    "class": "drop",
+    "flags": [],
+    "note": "forwards to https://xx.network/developers-mixnet/: 2021-22 node and developer page; xx.network covers both"
   },
   {
     "path": "/nodes/",
     "title": "Nodes",
-    "class": "text",
-    "flags": []
+    "class": "drop",
+    "flags": [],
+    "note": "forwards to https://xx.network/nodes/: 2021-22 node page (CanaryNet); xx.network/nodes/ is the current one"
   },
   {
     "path": "/november-betanet-compensation-applet-instructions/",

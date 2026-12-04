@@ -14,7 +14,7 @@ export interface RelinkContext {
   live: Set<string>;
   redirects: Map<string, string>;
   /** The other site: content cloned from it links to its pages as if they were local. */
-  other?: { domain: string; live: Set<string> };
+  other?: { domain: string; live: Set<string>; redirects?: Map<string, string> };
 }
 
 /**
@@ -39,7 +39,17 @@ export function resolveInternal(href: string, ctx: RelinkContext): string | null
     if (cur !== c && ctx.live.has(cur)) return cur + suffix;
     ends.push(c, cur);
   }
-  if (ctx.other) for (const e of ends) if (ctx.other.live.has(e)) return `https://${ctx.other.domain}${e}${suffix}`;
+  if (ctx.other) {
+    for (const e of ends) if (ctx.other.live.has(e)) return `https://${ctx.other.domain}${e}${suffix}`;
+    // A page the other site dropped forwards somewhere: link straight to where it lands.
+    for (const e of ends) {
+      let cur = e;
+      for (let i = 0; i < 5 && ctx.other.redirects?.has(cur); i++) cur = ctx.other.redirects.get(cur)!;
+      if (cur === e) continue;
+      if (!cur.startsWith('/')) return cur;
+      if (ctx.other.live.has(cur)) return `https://${ctx.other.domain}${cur}${suffix}`;
+    }
+  }
   return null;
 }
 
@@ -101,11 +111,13 @@ function context(site: SiteId): RelinkContext {
   }
   for (const r of kept) redirects.set(r.from, r.to);
   const other: SiteId = site === 'xxn' ? 'xxf' : 'xxn';
+  const otherDir = join(REPO_ROOT, SITES[other].dir, 'redirects.json');
+  const otherKept: Redirect[] = existsSync(otherDir) ? JSON.parse(readFileSync(otherDir, 'utf8')) : [];
   return {
     site,
     live: new Set([...currentPaths(site), ...blogPaths(site), ...kept.map((r) => r.from), ...publicFiles(site), '/rss.xml', '/search/']),
     redirects,
-    other: { domain: SITES[other].domain, live: new Set([...currentPaths(other), ...blogPaths(other)]) },
+    other: { domain: SITES[other].domain, live: new Set([...currentPaths(other), ...blogPaths(other)]), redirects: new Map(otherKept.map((r) => [r.from, r.to])) },
   };
 }
 
