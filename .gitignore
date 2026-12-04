@@ -10,3 +10,6 @@ wp-config.php
 .superpowers/
 .DS_Store
 .check/
+
+# Working notes and decision records live outside this repository.
+docs/
