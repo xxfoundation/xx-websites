@@ -8,8 +8,9 @@
   {
     "path": "/ben-wenger/",
     "title": "Ben Wenger",
-    "class": "text",
-    "flags": []
+    "class": "archive",
+    "flags": [],
+    "note": "team section archived"
   },
   {
     "path": "/blog/",
@@ -26,8 +27,9 @@
   {
     "path": "/directory/",
     "title": "Directory",
-    "class": "designed",
-    "flags": []
+    "class": "archive",
+    "flags": [],
+    "note": "team section archived"
   },
   {
     "path": "/entity/",
@@ -50,8 +52,9 @@
   {
     "path": "/james-dolbear/",
     "title": "James Dolbear",
-    "class": "text",
-    "flags": []
+    "class": "archive",
+    "flags": [],
+    "note": "team section archived"
   },
   {
     "path": "/latest/",
@@ -257,8 +260,9 @@
   {
     "path": "/rick-carback/",
     "title": "Rick Carback",
-    "class": "text",
-    "flags": []
+    "class": "archive",
+    "flags": [],
+    "note": "team section archived"
   },
   {
     "path": "/search/",
@@ -440,7 +444,8 @@
   {
     "path": "/william-carter/",
     "title": "William Carter",
-    "class": "text",
-    "flags": []
+    "class": "archive",
+    "flags": [],
+    "note": "team section archived"
   }
 ]

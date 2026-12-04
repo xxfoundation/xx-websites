@@ -1,5 +1,5 @@
 import type { InventoryItem } from './inventory.ts';
-import { buildMenusFrom, combineMenus, type NavRow } from './menus.ts';
+import { buildMenusFrom, combineMenus, pruneMenu, type NavRow } from './menus.ts';
 
 const page = (id: number, path: string, title: string): InventoryItem => ({
   id, type: 'page', slug: path.replace(/\//g, ''), path, title, date: '', modified: '', seoTitle: title, seoDescription: '', inSitemap: true,
@@ -30,5 +30,21 @@ test('several footer menus combine in order without duplicate links', () => {
   const b = { label: 'FAQ', href: '/faq/', children: [] };
   expect(combineMenus({ One: [a, b], Two: [{ ...b, label: 'FAQ again' }, { label: 'Forum', href: 'https://forum.xx.network/', children: [] }] }, ['One', 'Two', 'Missing'])).toEqual([
     a, b, { label: 'Forum', href: 'https://forum.xx.network/', children: [] },
+  ]);
+});
+
+test('menu items whose page is not live are pruned; empty dropdowns go too', () => {
+  const live = new Set(['/entity/', '/research/']);
+  const items = [
+    { label: 'Entity', href: '/entity/', children: [] },
+    { label: 'Directory', href: '/directory/', children: [] },
+    { label: 'Forum', href: 'https://forum.xx.network/', children: [] },
+    { label: 'More', href: '#', children: [{ label: 'Gone', href: '/gone/', children: [] }] },
+    { label: 'About', href: '#', children: [{ label: 'Research', href: '/research/', children: [] }] },
+  ];
+  expect(pruneMenu(items, (h) => live.has(h))).toEqual([
+    { label: 'Entity', href: '/entity/', children: [] },
+    { label: 'Forum', href: 'https://forum.xx.network/', children: [] },
+    { label: 'About', href: '#', children: [{ label: 'Research', href: '/research/', children: [] }] },
   ]);
 });

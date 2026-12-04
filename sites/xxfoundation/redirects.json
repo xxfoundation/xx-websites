@@ -1,9 +1,5 @@
 [
   {
-    "from": "/rick-carback-new/",
-    "to": "/rick-carback/"
-  },
-  {
     "from": "/coin/",
     "to": "/"
   },

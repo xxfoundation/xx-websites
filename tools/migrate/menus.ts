@@ -3,6 +3,8 @@ import { join } from 'node:path';
 import { pathToFileURL } from 'node:url';
 import { readCache } from './cache.ts';
 import { loadElementor } from './dump-pages.ts';
+import { applyEdits, loadEdits } from './edits.ts';
+import { blogPaths, currentPaths } from './redirects.ts';
 import { extractBlocks, plainText } from './elementor.ts';
 import { readInventory, type InventoryItem } from './inventory.ts';
 import { rewriteHref } from './links.ts';
@@ -53,6 +55,16 @@ export function buildMenusFrom(rows: NavRow[], inventory: InventoryItem[], site:
     else if (!r.parent) (menus[r.menu] ??= []).push(item);
   }
   return menus;
+}
+
+/** Drop items that point at pages which are not live; a dropdown with no children left goes too. */
+export function pruneMenu(items: MenuItem[], isLive: (href: string) => boolean): MenuItem[] {
+  return items.flatMap((item) => {
+    const children = pruneMenu(item.children, isLive);
+    if (item.href === '#' || item.href === '') return children.length ? [{ ...item, children }] : [];
+    if (item.href.startsWith('/') && !isLive(item.href)) return [];
+    return [{ ...item, children }];
+  });
 }
 
 /** Concatenate menus by name, keeping the first item for each link. */
@@ -119,13 +131,16 @@ if (import.meta.url === pathToFileURL(process.argv[1] ?? '').href) {
     const dataDir = join(REPO_ROOT, SITES[site].dir, 'src/data');
     mkdirSync(dataDir, { recursive: true });
     const names = footer.split(',').map((n) => n.trim()).filter(Boolean);
-    writeFileSync(join(dataDir, 'menus.json'), JSON.stringify({ header: menus[header] ?? [], footer: combineMenus(menus, names) }, null, 2) + '\n');
+    const live = new Set([...currentPaths(site), ...blogPaths(site)]);
+    const isLive = (href: string) => live.has(href.split(/[?#]/)[0]);
+    const data = { header: pruneMenu(menus[header] ?? [], isLive), footer: pruneMenu(combineMenus(menus, names), isLive) };
+    writeFileSync(join(dataDir, 'menus.json'), JSON.stringify(data, null, 2) + '\n');
     console.log(`${site}: wrote src/data/menus.json (header "${header}", footer ${names.map((n) => `"${n}"`).join(' + ') || 'none'})`);
   }
   if (footerTemplate) {
     // The old footer template carries text the new footer must keep (the legal disclaimer, contact).
     const { dataById, ctx } = loadElementor(site);
-    const blocks = extractBlocks(dataById.get(Number(footerTemplate)) ?? [], ctx);
+    const blocks = applyEdits('footer', extractBlocks(dataById.get(Number(footerTemplate)) ?? [], ctx), loadEdits(site));
     writeFileSync(join(migrate, 'footer.json'), JSON.stringify({ template: Number(footerTemplate), blocks }, null, 2) + '\n');
     console.log(`${site}: wrote migrate/footer.json (${blocks.length} blocks from template ${footerTemplate})`);
   }

@@ -3,6 +3,7 @@ import { join, resolve } from 'node:path';
 import { pathToFileURL } from 'node:url';
 import { readCache } from './cache.ts';
 import { blocksFromRenderedHtml, extractBlocks, type Block, type ElementorNode, type ExtractContext } from './elementor.ts';
+import { applyEdits, loadEdits } from './edits.ts';
 import { readInventory } from './inventory.ts';
 import { cleanHtml } from './links.ts';
 import { REPO_ROOT, SITES, siteArg } from './sites.ts';
@@ -66,6 +67,7 @@ if (import.meta.url === pathToFileURL(process.argv[1] ?? '').href) {
   const site = siteArg();
   const { dataById, ctx, contentById } = loadElementor(site);
   const over = overrides(process.argv);
+  const edits = loadEdits(site);
   const dir = pagesDir(site);
   rmSync(dir, { recursive: true, force: true });
   mkdirSync(dir, { recursive: true });
@@ -82,6 +84,7 @@ if (import.meta.url === pathToFileURL(process.argv[1] ?? '').href) {
       const html = cleanHtml(contentById.get(item.id) ?? '', site).trim();
       dump = { path: item.path, title: item.title, source: 'post_content', blocks: html ? [{ kind: 'text', html }] : [] };
     }
+    dump.blocks = applyEdits(item.path, dump.blocks, edits);
     for (const b of dump.blocks) if (b.kind === 'unhandled') (unhandled[b.widgetType] ??= []).push(item.path);
     writeFileSync(join(dir, `${pageFile(item.path)}.json`), JSON.stringify(dump, null, 2) + '\n');
     count++;

@@ -1,44 +1,53 @@
 [
   {
     "from": "/team/",
-    "to": "https://xxfoundation.org/directory/",
-    "why": "team pages used to land on the /check-back/ placeholder; the team directory lives on xxfoundation.org"
+    "to": null,
+    "why": "team section archived; stage 3 points these at the archived directory"
   },
   {
     "from": "/founders/",
-    "to": "https://xxfoundation.org/directory/"
+    "to": null,
+    "why": "team section archived; stage 3 points these at the archived directory"
   },
   {
     "from": "/founder/",
-    "to": "https://xxfoundation.org/directory/"
+    "to": null,
+    "why": "team section archived; stage 3 points these at the archived directory"
   },
   {
     "from": "/david-chaum/",
-    "to": "https://xxfoundation.org/directory/"
+    "to": null,
+    "why": "team section archived; stage 3 points these at the archived directory"
   },
   {
     "from": "/david-chaum-new/",
-    "to": "https://xxfoundation.org/directory/"
+    "to": null,
+    "why": "team section archived; stage 3 points these at the archived directory"
   },
   {
     "from": "/rick-carback/",
-    "to": "https://xxfoundation.org/directory/"
+    "to": null,
+    "why": "team section archived; stage 3 points these at the archived directory"
   },
   {
     "from": "/rick-carback-new/",
-    "to": "https://xxfoundation.org/directory/"
+    "to": null,
+    "why": "team section archived; stage 3 points these at the archived directory"
   },
   {
     "from": "/william-carter/",
-    "to": "https://xxfoundation.org/directory/"
+    "to": null,
+    "why": "team section archived; stage 3 points these at the archived directory"
   },
   {
     "from": "/james-dolbear/",
-    "to": "https://xxfoundation.org/directory/"
+    "to": null,
+    "why": "team section archived; stage 3 points these at the archived directory"
   },
   {
     "from": "/ben-wenger/",
-    "to": "https://xxfoundation.org/directory/"
+    "to": null,
+    "why": "team section archived; stage 3 points these at the archived directory"
   },
   {
     "from": "/latest/",

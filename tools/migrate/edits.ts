@@ -1,0 +1,85 @@
+import { existsSync, readFileSync } from 'node:fs';
+import { join } from 'node:path';
+import { parse, type HTMLElement } from 'node-html-parser';
+import { plainText, type Block } from './elementor.ts';
+import { REPO_ROOT, SITES } from './sites.ts';
+import type { SiteId } from './types.ts';
+
+/**
+ * A recorded change to migrated content. `path` is a page path, a post's old path,
+ * `footer`, or `*` (everywhere). Every edit carries the decision it implements.
+ */
+export type Edit = { path: string; why: string } & (
+  | { find: string; replace: string }
+  | { remove: string }
+  | { html: string }
+  | { htmlFile: string }
+);
+
+const level = (tag: string) => Number(tag.slice(1)) as 1 | 2 | 3 | 4 | 5 | 6;
+
+/** New page content written as HTML → blocks (headings separate, everything else as text). */
+export function htmlToBlocks(html: string): Block[] {
+  const out: Block[] = [];
+  for (const node of parse(html).childNodes) {
+    if (!('tagName' in node)) {
+      const t = node.text.trim();
+      if (t) out.push({ kind: 'text', html: `<p>${t}</p>` });
+      continue;
+    }
+    const el = node as HTMLElement;
+    const tag = el.tagName.toLowerCase();
+    if (/^h[1-6]$/.test(tag)) out.push({ kind: 'heading', level: level(tag), text: plainText(el.innerHTML) });
+    else out.push({ kind: 'text', html: el.outerHTML });
+  }
+  return out;
+}
+
+const STRING_KEYS = new Set(['text', 'html', 'title', 'href']);
+
+function replaceDeep<T>(value: T, find: string, replace: string): { value: T; hits: number } {
+  let hits = 0;
+  const walk = (v: unknown, key?: string): unknown => {
+    if (typeof v === 'string') {
+      if (key && STRING_KEYS.has(key) && v.includes(find)) {
+        hits += v.split(find).length - 1;
+        return v.split(find).join(replace);
+      }
+      return v;
+    }
+    if (Array.isArray(v)) return v.map((x) => walk(x));
+    if (v && typeof v === 'object') return Object.fromEntries(Object.entries(v).map(([k, x]) => [k, walk(x, k)]));
+    return v;
+  };
+  const out = walk(value) as T;
+  return { value: out, hits };
+}
+
+export function applyEdits(path: string, blocks: Block[], edits: Edit[]): Block[] {
+  let out = blocks;
+  for (const e of edits) {
+    if (e.path !== path && e.path !== '*') continue;
+    const strict = e.path !== '*';
+    if ('find' in e) {
+      const r = replaceDeep(out, e.find, e.replace);
+      if (strict && !r.hits) throw new Error(`edit for ${path} not found: "${e.find}" (${e.why})`);
+      out = r.value;
+    } else if ('remove' in e) {
+      const kept = out.filter((b) => !JSON.stringify(b).includes(e.remove));
+      if (strict && kept.length === out.length) throw new Error(`edit for ${path} not found: remove "${e.remove}" (${e.why})`);
+      out = kept;
+    } else if ('html' in e) {
+      out = htmlToBlocks(e.html);
+    }
+  }
+  return out;
+}
+
+/** The site's recorded edits, with `htmlFile` entries loaded from disk. */
+export function loadEdits(site: SiteId): Edit[] {
+  const dir = join(REPO_ROOT, SITES[site].dir, 'migrate');
+  const file = join(dir, 'text-edits.json');
+  if (!existsSync(file)) return [];
+  const edits = JSON.parse(readFileSync(file, 'utf8')) as Edit[];
+  return edits.map((e) => ('htmlFile' in e ? { path: e.path, why: e.why, html: readFileSync(join(dir, e.htmlFile), 'utf8') } : e));
+}

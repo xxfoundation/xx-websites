@@ -27,7 +27,7 @@ When applying, an applicant will fill out a google form application which we wil
 
 Applicants should, in general, follow the provided google form application format, but may attempt to go off script in order to best convey their proposal - including diagrams, graphs, survey data, and potentially code examples or pseudocode.
 
-To submit a grant application either fill out the google form, or email your completed custom application to grant-applications@xxfoundation.org
+To submit a grant application either fill out the google form, or email your completed custom application to support@xx.network
 
 We will accept .doc, .docx, .rtf, and .pdf files.
 
@@ -71,4 +71,4 @@ There may be KYC/AML and residence requirements for reception of grants. Require
 
 #### Contact Us:
 
-If you have any further questions regarding our grants program you may email us at grant-applications@xxfoundation.org
+If you have any further questions regarding our grants program you may email us at support@xx.network

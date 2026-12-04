@@ -45,51 +45,6 @@
     "note": "stage1-lang"
   },
   {
-    "from": "/de/ben-wenger/",
-    "to": "/ben-wenger/",
-    "note": "stage1-lang"
-  },
-  {
-    "from": "/es/ben-wenger/",
-    "to": "/ben-wenger/",
-    "note": "stage1-lang"
-  },
-  {
-    "from": "/ja/ben-wenger/",
-    "to": "/ben-wenger/",
-    "note": "stage1-lang"
-  },
-  {
-    "from": "/ko/ben-wenger/",
-    "to": "/ben-wenger/",
-    "note": "stage1-lang"
-  },
-  {
-    "from": "/pt/ben-wenger/",
-    "to": "/ben-wenger/",
-    "note": "stage1-lang"
-  },
-  {
-    "from": "/ru/ben-wenger/",
-    "to": "/ben-wenger/",
-    "note": "stage1-lang"
-  },
-  {
-    "from": "/tr/ben-wenger/",
-    "to": "/ben-wenger/",
-    "note": "stage1-lang"
-  },
-  {
-    "from": "/uk/ben-wenger/",
-    "to": "/ben-wenger/",
-    "note": "stage1-lang"
-  },
-  {
-    "from": "/zh/ben-wenger/",
-    "to": "/ben-wenger/",
-    "note": "stage1-lang"
-  },
-  {
     "from": "/de/blog/",
     "to": "/blog/",
     "note": "stage1-lang"
@@ -180,51 +135,6 @@
     "note": "stage1-lang"
   },
   {
-    "from": "/de/directory/",
-    "to": "/directory/",
-    "note": "stage1-lang"
-  },
-  {
-    "from": "/es/directory/",
-    "to": "/directory/",
-    "note": "stage1-lang"
-  },
-  {
-    "from": "/ja/directory/",
-    "to": "/directory/",
-    "note": "stage1-lang"
-  },
-  {
-    "from": "/ko/directory/",
-    "to": "/directory/",
-    "note": "stage1-lang"
-  },
-  {
-    "from": "/pt/directory/",
-    "to": "/directory/",
-    "note": "stage1-lang"
-  },
-  {
-    "from": "/ru/directory/",
-    "to": "/directory/",
-    "note": "stage1-lang"
-  },
-  {
-    "from": "/tr/directory/",
-    "to": "/directory/",
-    "note": "stage1-lang"
-  },
-  {
-    "from": "/uk/directory/",
-    "to": "/directory/",
-    "note": "stage1-lang"
-  },
-  {
-    "from": "/zh/directory/",
-    "to": "/directory/",
-    "note": "stage1-lang"
-  },
-  {
     "from": "/de/entity/",
     "to": "/entity/",
     "note": "stage1-lang"
@@ -267,51 +177,6 @@
   {
     "from": "/zh/entity/",
     "to": "/entity/",
-    "note": "stage1-lang"
-  },
-  {
-    "from": "/de/james-dolbear/",
-    "to": "/james-dolbear/",
-    "note": "stage1-lang"
-  },
-  {
-    "from": "/es/james-dolbear/",
-    "to": "/james-dolbear/",
-    "note": "stage1-lang"
-  },
-  {
-    "from": "/ja/james-dolbear/",
-    "to": "/james-dolbear/",
-    "note": "stage1-lang"
-  },
-  {
-    "from": "/ko/james-dolbear/",
-    "to": "/james-dolbear/",
-    "note": "stage1-lang"
-  },
-  {
-    "from": "/pt/james-dolbear/",
-    "to": "/james-dolbear/",
-    "note": "stage1-lang"
-  },
-  {
-    "from": "/ru/james-dolbear/",
-    "to": "/james-dolbear/",
-    "note": "stage1-lang"
-  },
-  {
-    "from": "/tr/james-dolbear/",
-    "to": "/james-dolbear/",
-    "note": "stage1-lang"
-  },
-  {
-    "from": "/uk/james-dolbear/",
-    "to": "/james-dolbear/",
-    "note": "stage1-lang"
-  },
-  {
-    "from": "/zh/james-dolbear/",
-    "to": "/james-dolbear/",
     "note": "stage1-lang"
   },
   {
@@ -675,51 +540,6 @@
     "note": "stage1-lang"
   },
   {
-    "from": "/de/rick-carback/",
-    "to": "/rick-carback/",
-    "note": "stage1-lang"
-  },
-  {
-    "from": "/es/rick-carback/",
-    "to": "/rick-carback/",
-    "note": "stage1-lang"
-  },
-  {
-    "from": "/ja/rick-carback/",
-    "to": "/rick-carback/",
-    "note": "stage1-lang"
-  },
-  {
-    "from": "/ko/rick-carback/",
-    "to": "/rick-carback/",
-    "note": "stage1-lang"
-  },
-  {
-    "from": "/pt/rick-carback/",
-    "to": "/rick-carback/",
-    "note": "stage1-lang"
-  },
-  {
-    "from": "/ru/rick-carback/",
-    "to": "/rick-carback/",
-    "note": "stage1-lang"
-  },
-  {
-    "from": "/tr/rick-carback/",
-    "to": "/rick-carback/",
-    "note": "stage1-lang"
-  },
-  {
-    "from": "/uk/rick-carback/",
-    "to": "/rick-carback/",
-    "note": "stage1-lang"
-  },
-  {
-    "from": "/zh/rick-carback/",
-    "to": "/rick-carback/",
-    "note": "stage1-lang"
-  },
-  {
     "from": "/de/search/",
     "to": "/search/",
     "note": "stage1-lang"
@@ -852,51 +672,6 @@
   {
     "from": "/zh/welcome/",
     "to": "/welcome/",
-    "note": "stage1-lang"
-  },
-  {
-    "from": "/de/william-carter/",
-    "to": "/william-carter/",
-    "note": "stage1-lang"
-  },
-  {
-    "from": "/es/william-carter/",
-    "to": "/william-carter/",
-    "note": "stage1-lang"
-  },
-  {
-    "from": "/ja/william-carter/",
-    "to": "/william-carter/",
-    "note": "stage1-lang"
-  },
-  {
-    "from": "/ko/william-carter/",
-    "to": "/william-carter/",
-    "note": "stage1-lang"
-  },
-  {
-    "from": "/pt/william-carter/",
-    "to": "/william-carter/",
-    "note": "stage1-lang"
-  },
-  {
-    "from": "/ru/william-carter/",
-    "to": "/william-carter/",
-    "note": "stage1-lang"
-  },
-  {
-    "from": "/tr/william-carter/",
-    "to": "/william-carter/",
-    "note": "stage1-lang"
-  },
-  {
-    "from": "/uk/william-carter/",
-    "to": "/william-carter/",
-    "note": "stage1-lang"
-  },
-  {
-    "from": "/zh/william-carter/",
-    "to": "/william-carter/",
     "note": "stage1-lang"
   }
 ]

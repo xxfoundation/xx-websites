@@ -1,0 +1,64 @@
+[
+  {
+    "path": "*",
+    "find": "bugs@xx.network",
+    "replace": "support@xx.network",
+    "why": "one contact address that is read"
+  },
+  {
+    "path": "*",
+    "find": "privacy@xx-coin.io",
+    "replace": "support@xx.network",
+    "why": "one contact address that is read"
+  },
+  {
+    "path": "*",
+    "find": "grant-applications@xxfoundation.org",
+    "replace": "support@xx.network",
+    "why": "one contact address that is read"
+  },
+  {
+    "path": "*",
+    "find": "contact@xxfoundation.org",
+    "replace": "support@xx.network",
+    "why": "one contact address that is read"
+  },
+  {
+    "path": "*",
+    "find": "privacy@xxmessenger.io",
+    "replace": "support@xx.network",
+    "why": "one contact address that is read; xxmessenger.io belongs to someone else since 2025-03-17"
+  },
+  {
+    "path": "/overview/",
+    "find": "Introducing xx messenger. Imagine a world",
+    "replace": "Apps built on the xx network, such as Haven, keep conversations private. Imagine a world",
+    "why": "xx Messenger was discontinued in 2023"
+  },
+  {
+    "path": "/overview/",
+    "remove": "xx-messenger_logotype",
+    "why": "logo of the discontinued app"
+  },
+  {
+    "path": "/overview/",
+    "remove": "Download_on_the_App_Store",
+    "why": "store badge of the delisted app"
+  },
+  {
+    "path": "/overview/",
+    "remove": "google-play-badge",
+    "why": "store badge of the delisted app"
+  },
+  {
+    "path": "/welcome/",
+    "find": "Send secure messages on xx messenger and complete transactions",
+    "replace": "Send secure messages with Haven and complete transactions",
+    "why": "xx Messenger was discontinued in 2023"
+  },
+  {
+    "path": "/privacy-policy/",
+    "htmlFile": "new-pages/privacy-policy.html",
+    "why": "the old policy described cookies, HubSpot forms and tracking the new site does not have; it goes to the archive"
+  }
+]

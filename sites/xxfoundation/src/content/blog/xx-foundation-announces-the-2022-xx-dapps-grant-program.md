@@ -42,7 +42,7 @@ The Elixxir team has put together the following RFPs which the Foundation is pub
 -   Civil Rights Defense
 -   Intimate Partner
 
-The Foundation is looking for partner organizations to build out a suite of services for a variety of causes. If you are interested in partnering, please email grant-applications@xxfoundation.org.  **Secure Games** - Online games that maintain privacy
+The Foundation is looking for partner organizations to build out a suite of services for a variety of causes. If you are interested in partnering, please email support@xx.network.  **Secure Games** - Online games that maintain privacy
 
 -   [General RFP](https://docs.xx.network/rfps/xxRFP-2022-008_xx_Games.pdf)
 -   [DeadDrop](https://docs.xx.network/rfps/xxRFP-2022-001_xxDeadDrop.pdf)
@@ -58,7 +58,7 @@ The program will award individual grants of up to  **1,000,000 xx coins each fr
 -   Private Applicant information - Applicants will fill out detailed information about themselves and their team. This will only be shared with the Foundation and its advisors.
     -   [Template](https://docs.xx.network/Confidential_Staffing_Proposal_Template.pdf)
 
-Applicants should, in general, follow the provided templates, but feel free to go off script in order to best convey the proposal - including diagrams, graphs, survey data, and potentially code examples or pseudocode To submit a grant application please email your completed application with both components in separate documents to grant-applications@xxfoundation.org. We will accept .doc, .docx, .rtf, and .pdf files.
+Applicants should, in general, follow the provided templates, but feel free to go off script in order to best convey the proposal - including diagrams, graphs, survey data, and potentially code examples or pseudocode To submit a grant application please email your completed application with both components in separate documents to support@xx.network. We will accept .doc, .docx, .rtf, and .pdf files.
 
 ### **Public Application Review**
 

@@ -5,6 +5,7 @@ import { parse } from 'node-html-parser';
 import TurndownService from 'turndown';
 import { readCache } from './cache.ts';
 import { loadElementor } from './dump-pages.ts';
+import { applyEdits, loadEdits } from './edits.ts';
 import { blocksFromRenderedHtml, extractBlocks, type Block } from './elementor.ts';
 import { readInventory, type InventoryItem } from './inventory.ts';
 import { cleanHtml } from './links.ts';
@@ -119,12 +120,14 @@ if (import.meta.url === pathToFileURL(process.argv[1] ?? '').href) {
   for (const f of readdirSync(dir)) if (f.endsWith('.md')) rmSync(join(dir, f));
   const { dataById, ctx, contentById } = loadElementor(site);
   const images = featuredImages(site);
+  const edits = loadEdits(site);
   const written: string[] = [];
   for (const item of readInventory(site).filter((i) => i.type === 'post')) {
     if (ARCHIVED_POSTS[site].includes(item.slug)) continue;
     const data = dataById.get(item.id);
     const html = data ? blocksToHtml(extractBlocks(data, ctx)) : (contentById.get(item.id) ?? '');
-    writeFileSync(join(dir, `${item.slug}.md`), postToMarkdown(item, html, site, images.get(item.id)));
+    const edited = applyEdits(item.path, [{ kind: 'text', html }], edits)[0];
+    writeFileSync(join(dir, `${item.slug}.md`), postToMarkdown(item, edited?.kind === 'text' ? edited.html : html, site, images.get(item.id)));
     written.push(item.slug);
   }
   const waybackList = join(REPO_ROOT, 'tools/migrate/data', `${site}-wayback-posts.json`);

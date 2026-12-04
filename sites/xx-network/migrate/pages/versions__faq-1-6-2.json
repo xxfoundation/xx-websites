@@ -184,7 +184,7 @@
         },
         {
           "title": "I found a critical security flaw, what should I do?",
-          "html": "<p>Please email <a href=\"mailto:bugs@xx.network\">bugs@xx.network</a> as soon as you identify a potential security concern. We will try to respond within 24 hours and share whether the issue can be released without danger to the network.</p>"
+          "html": "<p>Please email <a href=\"mailto:support@xx.network\">support@xx.network</a> as soon as you identify a potential security concern. We will try to respond within 24 hours and share whether the issue can be released without danger to the network.</p>"
         },
         {
           "title": "Is there a bounty program?",

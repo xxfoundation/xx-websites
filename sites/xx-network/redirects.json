@@ -1,9 +1,5 @@
 [
   {
-    "from": "/founder/",
-    "to": "https://xxfoundation.org/directory/"
-  },
-  {
     "from": "/learn/",
     "to": "/blog/"
   },
@@ -46,14 +42,6 @@
   {
     "from": "/mainnet-tarballs/",
     "to": "/nodes/"
-  },
-  {
-    "from": "/david-chaum-new/",
-    "to": "https://xxfoundation.org/directory/"
-  },
-  {
-    "from": "/rick-carback-new/",
-    "to": "https://xxfoundation.org/directory/"
   },
   {
     "from": "/xxcMixwhitepaper.pdf/",
@@ -118,34 +106,6 @@
   {
     "from": "/tr/coin/",
     "to": "/tr/"
-  },
-  {
-    "from": "/team/",
-    "to": "https://xxfoundation.org/directory/"
-  },
-  {
-    "from": "/founders/",
-    "to": "https://xxfoundation.org/directory/"
-  },
-  {
-    "from": "/david-chaum/",
-    "to": "https://xxfoundation.org/directory/"
-  },
-  {
-    "from": "/rick-carback/",
-    "to": "https://xxfoundation.org/directory/"
-  },
-  {
-    "from": "/william-carter/",
-    "to": "https://xxfoundation.org/directory/"
-  },
-  {
-    "from": "/james-dolbear/",
-    "to": "https://xxfoundation.org/directory/"
-  },
-  {
-    "from": "/ben-wenger/",
-    "to": "https://xxfoundation.org/directory/"
   },
   {
     "from": "/latest/",
