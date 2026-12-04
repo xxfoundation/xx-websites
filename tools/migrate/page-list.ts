@@ -92,6 +92,15 @@ export function applyCalls(entries: PageListEntry[], calls: PageCall[]): PageLis
   });
 }
 
+/** A class (or note) recorded after approval reaches the approved list; its flags are the approval record and stay. */
+export function applyClassCalls(entries: PageListEntry[], calls: PageCall[]): PageListEntry[] {
+  const byPath = new Map(calls.map((c) => [c.path, c]));
+  return entries.map((e) => {
+    const c = byPath.get(e.path);
+    return c ? { ...e, ...(c.class ? { class: c.class } : {}), ...(c.note ? { note: c.note } : {}) } : e;
+  });
+}
+
 const menuPaths = (items: MenuItem[]): string[] => items.flatMap((i) => [i.href, ...menuPaths(i.children)]);
 
 export function draft(site: SiteId): (PageListEntry & { words: number; inSitemap: boolean })[] {
@@ -118,12 +127,15 @@ export function draft(site: SiteId): (PageListEntry & { words: number; inSitemap
 if (import.meta.url === pathToFileURL(process.argv[1] ?? '').href) {
   for (const site of ['xxn', 'xxf'] as SiteId[]) {
     const file = join(REPO_ROOT, SITES[site].dir, 'migrate/page-list.json');
-    if (existsSync(file) && !process.argv.includes('--force')) {
-      console.log(`${site}: page-list.json exists (approved list); pass --force to overwrite with a new draft`);
-      continue;
-    }
     const callsFile = join(REPO_ROOT, SITES[site].dir, 'migrate/page-list-calls.json');
     const calls: PageCall[] = existsSync(callsFile) ? JSON.parse(readFileSync(callsFile, 'utf8')) : [];
+    if (existsSync(file) && !process.argv.includes('--force')) {
+      const before = readFileSync(file, 'utf8');
+      const after = JSON.stringify(applyClassCalls(JSON.parse(before), calls), null, 2) + '\n';
+      if (after !== before) writeFileSync(file, after);
+      console.log(`${site}: page-list.json is the approved list; recorded classes ${after === before ? 'already applied' : 'applied'} (--force redrafts it)`);
+      continue;
+    }
     const entries = applyCalls(draft(site).map(({ words: _w, inSitemap: _s, ...e }) => e), calls);
     writeFileSync(file, JSON.stringify(entries, null, 2) + '\n');
     const count = (c: PageClass) => entries.filter((e) => e.class === c).length;

@@ -1,5 +1,5 @@
 import type { Block } from './elementor.ts';
-import { relinkBlocks, resolveInternal } from './relink.ts';
+import { relinkBlocks, relinkMarkdown, resolveInternal } from './relink.ts';
 
 const live = new Set(['/xx-grants-program-reboot/', '/new-xx-explorer-released/', '/nodes/']);
 const redirects = new Map([['/new-xx-explorer/', '/new-xx-explorer-released/'], ['/blog/xx-grants-program-reboot/', '/xx-grants-program-reboot/']]);
@@ -81,4 +81,45 @@ test('a linked heading is relinked like any other link', () => {
 test("a link to this site's own archived page does not borrow the other site's forward for the same address", () => {
   const c = { ...ctx2, ownPages: new Set(['/messenger/']), other: { domain: 'xx.network', live: new Set(['/developers-mixnet/']), redirects: new Map([['/messenger/', '/developers-mixnet/']]) } };
   expect(resolveInternal('/messenger/', c)).toBeNull();
+});
+
+test('a relinked address cannot break out of its attribute', () => {
+  const c = { ...ctx2, redirects: new Map([['/x/', '/mission/"onmouseover="alert(1)']]), live: new Set(['/mission/"onmouseover="alert(1)']) };
+  expect(relinkBlocks([{ kind: 'text', html: '<p><a href="/x/">go</a></p>' }], c)).toEqual([
+    { kind: 'text', html: '<p><a href="/mission/&quot;onmouseover=&quot;alert(1)">go</a></p>' },
+  ]);
+});
+
+test("a full link to the other site is checked against that site: kept, sent where its forward lands, or unlinked", () => {
+  const c = {
+    site: 'xxn' as const,
+    live: new Set(['/']),
+    redirects: new Map<string, string>(),
+    other: {
+      domain: 'xxfoundation.org',
+      live: new Set(['/contact/', '/2022-xx-grants-program/', '/wp-content/uploads/a.pdf']),
+      redirects: new Map([['/archive/xx-grants/', '/2022-xx-grants-program/'], ['/mission/', 'https://xx.network/#our-mission']]),
+    },
+  };
+  expect(resolveInternal('https://xxfoundation.org/contact/', c)).toBe('https://xxfoundation.org/contact/');
+  expect(resolveInternal('https://www.xxfoundation.org/contact/#form', c)).toBe('https://xxfoundation.org/contact/#form');
+  expect(resolveInternal('https://xxfoundation.org/archive/xx-grants/', c)).toBe('https://xxfoundation.org/2022-xx-grants-program/');
+  expect(resolveInternal('https://xxfoundation.org/mission/', c)).toBe('https://xx.network/#our-mission');
+  expect(resolveInternal('https://xxfoundation.org/de/contact/', c)).toBe('https://xxfoundation.org/de/contact/');
+  expect(resolveInternal('https://xxfoundation.org/wp-content/uploads/a.pdf', c)).toBe('https://xxfoundation.org/wp-content/uploads/a.pdf');
+  expect(resolveInternal('https://xxfoundation.org/directory/', c)).toBeNull();
+  expect(resolveInternal('https://example.org/directory/', c)).toBe('https://example.org/directory/');
+  expect(relinkBlocks([{ kind: 'text', html: '<p><a href="https://xxfoundation.org/directory/">team</a> and <a href="https://xxfoundation.org/archive/xx-grants/">grants</a></p>' }], c)).toEqual([
+    { kind: 'text', html: '<p>team and <a href="https://xxfoundation.org/2022-xx-grants-program/">grants</a></p>' },
+  ]);
+});
+
+test("an address this site has a page for is never sent to the other site's page of the same name", () => {
+  const c = { ...ctx2, ownPages: new Set(['/messenger/']), other: { domain: 'xx.network', live: new Set(['/messenger/']) } };
+  expect(resolveInternal('/messenger/', c)).toBeNull();
+});
+
+test('full links to the other site are relinked in Markdown posts too', () => {
+  const c = { site: 'xxn' as const, live: new Set(['/']), redirects: new Map<string, string>(), other: { domain: 'xxfoundation.org', live: new Set(['/x/']), redirects: new Map([['/old/', '/x/']]) } };
+  expect(relinkMarkdown('See [old](https://xxfoundation.org/old/) and [gone](https://xxfoundation.org/gone/).', c)).toBe('See [old](https://xxfoundation.org/x/) and gone.');
 });

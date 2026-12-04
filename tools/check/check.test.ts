@@ -1,7 +1,7 @@
 import { mkdirSync, mkdtempSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { dirname, join } from 'node:path';
-import { findBadDestinations, findBrokenInternal, findForeignAssets, parityMisses, refreshTarget, registrableDomain, whoisCreated } from './lib.ts';
+import { findBadDestinations, findBrokenInternal, findBrokenSister, findForeignAssets, findMissingAnchors, parityMisses, refreshTarget, registrableDomain, whoisCreated } from './lib.ts';
 
 const FIX = mkdtempSync(join(tmpdir(), 'dist-'));
 const put = (rel: string, html: string) => {
@@ -65,4 +65,29 @@ test('a difference only in letter case is not a miss', () => {
 test('canonical and alternate links are not loads', () => {
   put('meta/index.html', '<link rel="canonical" href="https://xx.network/meta/"><link rel="alternate" href="https://xx.network/rss.xml"><link rel="stylesheet" href="https://cdn.example/s.css">');
   expect(findForeignAssets(FIX).filter((f) => f.file === 'meta/index.html')).toEqual([{ file: 'meta/index.html', href: 'https://cdn.example/s.css' }]);
+});
+
+test('links to the sister site are checked against its built pages', () => {
+  const SIS = mkdtempSync(join(tmpdir(), 'sister-'));
+  mkdirSync(join(SIS, 'contact'), { recursive: true });
+  writeFileSync(join(SIS, 'contact', 'index.html'), '<p>c</p>');
+  put('sister/index.html', '<a href="https://xxfoundation.org/contact/">ok</a><a href="https://www.xxfoundation.org/archive/gone/">gone</a><a href="https://xxfoundation.org.evil.example/x/">other host</a>');
+  expect(findBrokenSister(FIX, { domain: 'xxfoundation.org', dist: SIS })).toEqual([{ file: 'sister/index.html', href: 'https://www.xxfoundation.org/archive/gone/' }]);
+});
+
+test('mail links to dangerous domains are found', () => {
+  put('mail/index.html', '<a href="mailto:privacy@xxmessenger.io">m</a><a href="mailto:support@xx.network">ok</a>');
+  expect(findBadDestinations(FIX).filter((f) => f.file === 'mail/index.html')).toEqual([{ file: 'mail/index.html', href: 'mailto:privacy@xxmessenger.io' }]);
+});
+
+test('third-party loads hidden in srcset, poster, preconnect, embeds and CSS are found', () => {
+  put('hidden/index.html', '<img src="/a.png" srcset="/a.png 1x, https://cdn.example/b.png 2x"><video poster="https://cdn.example/p.jpg"></video><link rel="preconnect" href="https://fonts.example"><audio src="https://cdn.example/a.mp3"></audio><div style="background:url(https://cdn.example/bg.png)"></div><style>@import url("https://cdn.example/x.css");</style>');
+  put('site.css', 'body{background:url(/ok.png)} .x{background:url("https://cdn.example/css.png")}');
+  const found = findForeignAssets(FIX).filter((f) => f.file === 'hidden/index.html' || f.file === 'site.css').map((f) => f.href).sort();
+  expect(found).toEqual(['https://cdn.example/a.mp3', 'https://cdn.example/b.png', 'https://cdn.example/bg.png', 'https://cdn.example/css.png', 'https://cdn.example/p.jpg', 'https://cdn.example/x.css', 'https://fonts.example'].sort());
+});
+
+test('links to a #section that does not exist are found', () => {
+  put('anchors/index.html', '<h2 id="join-xx">Join</h2><a href="/anchors/#join-xx">ok</a><a href="#join-xx">ok too</a><a href="/anchors/#missing">bad</a><a href="#">top</a>');
+  expect(findMissingAnchors(FIX).filter((f) => f.file === 'anchors/index.html')).toEqual([{ file: 'anchors/index.html', href: '/anchors/#missing' }]);
 });

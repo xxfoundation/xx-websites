@@ -1,5 +1,5 @@
 import { copyFileSync, existsSync, readdirSync, readFileSync, writeFileSync } from 'node:fs';
-import { join } from 'node:path';
+import { join, resolve as resolvePath, sep } from 'node:path';
 import { pathToFileURL } from 'node:url';
 import { readCache } from './cache.ts';
 import { readInventory } from './inventory.ts';
@@ -40,7 +40,14 @@ function normalizeTarget(to: string, site: SiteId): string | null {
  * an external URL, or an address in `targets` (pages, posts, copied files), or a language version
  * of one. A rule whose source is itself in `targets` is dropped.
  */
-export function buildRedirects(rules: Row[], overrides: { from: string; to: string | null }[], targets: Set<string>, site: SiteId): Redirect[] {
+export function buildRedirects(
+  rules: Row[],
+  overrides: { from: string; to: string | null }[],
+  targets: Set<string>,
+  site: SiteId,
+  /** Told about each rule used in 2025 that lands on nothing, so a lost address is never silent. */
+  onDrop: (from: string, to: string) => void = () => {},
+): Redirect[] {
   const exact = rules.filter((r) => r.status === 'enabled' && r.regex === '0');
   const used = exact.filter((r) => Number(r.last_count ?? 0) > 0 && (r.last_access ?? '') >= '2025-01-01');
   const target = new Map<string, string | null>();
@@ -81,7 +88,8 @@ export function buildRedirects(rules: Row[], overrides: { from: string; to: stri
     const to = target.get(from);
     if (!to || targets.has(from)) continue;
     const final = resolve(to);
-    if (final === from || !exists(final)) continue;
+    if (final === from) continue;
+    if (!exists(final)) { onDrop(from, final); continue; }
     out.push({ from, to: final });
   }
   return out;
@@ -94,6 +102,31 @@ export function postAliases(site: SiteId, postPaths: string[]): Redirect[] {
     const olds = site === 'xxn' ? [`/archive/${slug}/`] : [`/blog/${slug}/`, `/archive/${slug}/`];
     return olds.filter((from) => from !== path).map((from) => ({ from, to: path, note: 'old post address' }));
   });
+}
+
+/**
+ * A post renamed in WordPress kept its earlier slugs (`_wp_old_slug`), and WordPress forwarded them; so do we, under
+ * every prefix the site used for posts. Slugs WordPress parked as `__trashed` and posts not built here are skipped.
+ */
+export function oldSlugAliases(site: SiteId, posts: { id: number; path: string }[], rows: Row[], built: Set<string>): Redirect[] {
+  const pathOf = new Map(posts.filter((p) => built.has(p.path)).map((p) => [String(p.id), p.path]));
+  return rows.flatMap((r) => {
+    const path = pathOf.get(String(r.post_id));
+    const slug = String(r.meta_value ?? '').trim();
+    if (r.meta_key !== '_wp_old_slug' || !path || !slug || slug.includes('__trashed')) return [];
+    const olds = site === 'xxn' ? [`/blog/${slug}/`, `/archive/${slug}/`] : [`/${slug}/`, `/blog/${slug}/`, `/archive/${slug}/`];
+    return olds.filter((from) => from !== path).map((from) => ({ from, to: path, note: 'old post address' }));
+  });
+}
+
+/** Where an old file address is copied inside the site's public folder; backup data must not reach outside it. */
+export function publicPath(publicDir: string, address: string): string {
+  let path = address;
+  try { path = decodeURI(address); } catch { /* keep */ }
+  path = path.replace(/%2e/gi, '.');
+  const out = resolvePath(publicDir, `.${path}`);
+  if (!out.startsWith(publicDir + sep)) throw new Error(`file address ${address} resolves outside ${publicDir}`);
+  return out;
 }
 
 /** Old file-like addresses (e.g. /xx-whitepaper-v1.3.pdf) that point at a local document: served as a copy of it. */
@@ -125,6 +158,14 @@ export function languageForwards(paths: string[]): Redirect[] {
 export function droppedLanguageForwards(built: Redirect[], dropped: string[]): Redirect[] {
   const to = new Map(built.map((r) => [r.from, r.to]));
   return dropped.filter((p) => to.has(p)).flatMap((p) => LANGS.map((lang) => ({ from: `/${lang}${p}`, to: to.get(p)!, note: 'stage1-lang' })));
+}
+
+/**
+ * Every translated address forwards to its English page until stage 2: pages, blog posts, and the
+ * pages dropped (which follow their own forward).
+ */
+export function stage1LanguageForwards(pages: string[], posts: string[], built: Redirect[], dropped: string[]): Redirect[] {
+  return [...languageForwards([...pages, ...posts]), ...droppedLanguageForwards(built, dropped)];
 }
 
 /** Pages the approved page list drops (each forwards through redirect-overrides.json). */
@@ -177,13 +218,20 @@ if (import.meta.url === pathToFileURL(process.argv[1] ?? '').href) {
   const overrides = existsSync(overridesFile) ? JSON.parse(readFileSync(overridesFile, 'utf8')) : [];
   const pages = currentPaths(site);
   const targets = new Set([...pages, ...blogPaths(site), ...uploadPaths(site)]);
-  const built = buildRedirects(readCache(site, 'redirection_items'), overrides, targets, site);
+  const dropped: string[] = [];
+  const built = buildRedirects(readCache(site, 'redirection_items'), overrides, targets, site, (from, to) => dropped.push(`  ${from} → ${to} (dropped: lands on nothing)`));
+  // Mostly rules to posts WordPress had already unpublished; listed with the kept ones below.
+  console.log(`${site}: ${dropped.length} rules used in 2025 land on nothing and are dropped`);
+  for (const d of dropped) console.log(d);
   const taken = new Set([...built.map((r) => r.from), ...pages]);
-  const lang = [...languageForwards(pages), ...droppedLanguageForwards(built, droppedPaths(site))];
-  const merged = mergeStage1([...built, ...postAliases(site, blogPaths(site)).filter((a) => !taken.has(a.from))], lang);
+  const lang = stage1LanguageForwards(pages, blogPaths(site), built, droppedPaths(site));
+  const posts = readInventory(site).filter((i) => i.type === 'post');
+  const oldSlugs = readCache(site, 'postmeta', (r) => r.meta_key === '_wp_old_slug');
+  const aliases = [...postAliases(site, blogPaths(site)), ...oldSlugAliases(site, posts, oldSlugs, new Set(blogPaths(site)))];
+  const merged = mergeStage1([...built, ...aliases.filter((a, i) => !taken.has(a.from) && aliases.findIndex((b) => b.from === a.from) === i)], lang);
   const redirects = merged.redirects;
   for (const c of fileCopies(redirects)) {
-    copyFileSync(join(dir, 'public', decodeURI(c.to)), join(dir, 'public', decodeURI(c.from)));
+    copyFileSync(publicPath(join(dir, 'public'), c.to), publicPath(join(dir, 'public'), c.from));
     redirects.find((r) => r.from === c.from)!.note = 'copy';
   }
   writeFileSync(join(dir, 'redirects.json'), JSON.stringify(redirects, null, 2) + '\n');

@@ -540,6 +540,321 @@
     "note": "stage1-lang"
   },
   {
+    "from": "/de/2022-xx-grants-program/",
+    "to": "/2022-xx-grants-program/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/es/2022-xx-grants-program/",
+    "to": "/2022-xx-grants-program/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ja/2022-xx-grants-program/",
+    "to": "/2022-xx-grants-program/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ko/2022-xx-grants-program/",
+    "to": "/2022-xx-grants-program/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/pt/2022-xx-grants-program/",
+    "to": "/2022-xx-grants-program/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ru/2022-xx-grants-program/",
+    "to": "/2022-xx-grants-program/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/tr/2022-xx-grants-program/",
+    "to": "/2022-xx-grants-program/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/uk/2022-xx-grants-program/",
+    "to": "/2022-xx-grants-program/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/zh/2022-xx-grants-program/",
+    "to": "/2022-xx-grants-program/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/de/2024-privacy-grants-applications-are-live/",
+    "to": "/2024-privacy-grants-applications-are-live/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/es/2024-privacy-grants-applications-are-live/",
+    "to": "/2024-privacy-grants-applications-are-live/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ja/2024-privacy-grants-applications-are-live/",
+    "to": "/2024-privacy-grants-applications-are-live/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ko/2024-privacy-grants-applications-are-live/",
+    "to": "/2024-privacy-grants-applications-are-live/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/pt/2024-privacy-grants-applications-are-live/",
+    "to": "/2024-privacy-grants-applications-are-live/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ru/2024-privacy-grants-applications-are-live/",
+    "to": "/2024-privacy-grants-applications-are-live/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/tr/2024-privacy-grants-applications-are-live/",
+    "to": "/2024-privacy-grants-applications-are-live/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/uk/2024-privacy-grants-applications-are-live/",
+    "to": "/2024-privacy-grants-applications-are-live/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/zh/2024-privacy-grants-applications-are-live/",
+    "to": "/2024-privacy-grants-applications-are-live/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/de/example-project-xxtweet-relay/",
+    "to": "/example-project-xxtweet-relay/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/es/example-project-xxtweet-relay/",
+    "to": "/example-project-xxtweet-relay/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ja/example-project-xxtweet-relay/",
+    "to": "/example-project-xxtweet-relay/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ko/example-project-xxtweet-relay/",
+    "to": "/example-project-xxtweet-relay/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/pt/example-project-xxtweet-relay/",
+    "to": "/example-project-xxtweet-relay/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ru/example-project-xxtweet-relay/",
+    "to": "/example-project-xxtweet-relay/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/tr/example-project-xxtweet-relay/",
+    "to": "/example-project-xxtweet-relay/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/uk/example-project-xxtweet-relay/",
+    "to": "/example-project-xxtweet-relay/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/zh/example-project-xxtweet-relay/",
+    "to": "/example-project-xxtweet-relay/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/de/new-xx-explorer-released/",
+    "to": "/new-xx-explorer-released/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/es/new-xx-explorer-released/",
+    "to": "/new-xx-explorer-released/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ja/new-xx-explorer-released/",
+    "to": "/new-xx-explorer-released/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ko/new-xx-explorer-released/",
+    "to": "/new-xx-explorer-released/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/pt/new-xx-explorer-released/",
+    "to": "/new-xx-explorer-released/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ru/new-xx-explorer-released/",
+    "to": "/new-xx-explorer-released/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/tr/new-xx-explorer-released/",
+    "to": "/new-xx-explorer-released/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/uk/new-xx-explorer-released/",
+    "to": "/new-xx-explorer-released/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/zh/new-xx-explorer-released/",
+    "to": "/new-xx-explorer-released/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/de/xx-foundation-announces-the-2022-xx-dapps-grant-program/",
+    "to": "/xx-foundation-announces-the-2022-xx-dapps-grant-program/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/es/xx-foundation-announces-the-2022-xx-dapps-grant-program/",
+    "to": "/xx-foundation-announces-the-2022-xx-dapps-grant-program/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ja/xx-foundation-announces-the-2022-xx-dapps-grant-program/",
+    "to": "/xx-foundation-announces-the-2022-xx-dapps-grant-program/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ko/xx-foundation-announces-the-2022-xx-dapps-grant-program/",
+    "to": "/xx-foundation-announces-the-2022-xx-dapps-grant-program/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/pt/xx-foundation-announces-the-2022-xx-dapps-grant-program/",
+    "to": "/xx-foundation-announces-the-2022-xx-dapps-grant-program/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ru/xx-foundation-announces-the-2022-xx-dapps-grant-program/",
+    "to": "/xx-foundation-announces-the-2022-xx-dapps-grant-program/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/tr/xx-foundation-announces-the-2022-xx-dapps-grant-program/",
+    "to": "/xx-foundation-announces-the-2022-xx-dapps-grant-program/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/uk/xx-foundation-announces-the-2022-xx-dapps-grant-program/",
+    "to": "/xx-foundation-announces-the-2022-xx-dapps-grant-program/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/zh/xx-foundation-announces-the-2022-xx-dapps-grant-program/",
+    "to": "/xx-foundation-announces-the-2022-xx-dapps-grant-program/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/de/xx-foundation-approves-the-grant-and-commencement-of-xx-evm-bridge-development/",
+    "to": "/xx-foundation-approves-the-grant-and-commencement-of-xx-evm-bridge-development/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/es/xx-foundation-approves-the-grant-and-commencement-of-xx-evm-bridge-development/",
+    "to": "/xx-foundation-approves-the-grant-and-commencement-of-xx-evm-bridge-development/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ja/xx-foundation-approves-the-grant-and-commencement-of-xx-evm-bridge-development/",
+    "to": "/xx-foundation-approves-the-grant-and-commencement-of-xx-evm-bridge-development/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ko/xx-foundation-approves-the-grant-and-commencement-of-xx-evm-bridge-development/",
+    "to": "/xx-foundation-approves-the-grant-and-commencement-of-xx-evm-bridge-development/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/pt/xx-foundation-approves-the-grant-and-commencement-of-xx-evm-bridge-development/",
+    "to": "/xx-foundation-approves-the-grant-and-commencement-of-xx-evm-bridge-development/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ru/xx-foundation-approves-the-grant-and-commencement-of-xx-evm-bridge-development/",
+    "to": "/xx-foundation-approves-the-grant-and-commencement-of-xx-evm-bridge-development/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/tr/xx-foundation-approves-the-grant-and-commencement-of-xx-evm-bridge-development/",
+    "to": "/xx-foundation-approves-the-grant-and-commencement-of-xx-evm-bridge-development/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/uk/xx-foundation-approves-the-grant-and-commencement-of-xx-evm-bridge-development/",
+    "to": "/xx-foundation-approves-the-grant-and-commencement-of-xx-evm-bridge-development/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/zh/xx-foundation-approves-the-grant-and-commencement-of-xx-evm-bridge-development/",
+    "to": "/xx-foundation-approves-the-grant-and-commencement-of-xx-evm-bridge-development/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/de/xx-grants-program-reboot/",
+    "to": "/xx-grants-program-reboot/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/es/xx-grants-program-reboot/",
+    "to": "/xx-grants-program-reboot/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ja/xx-grants-program-reboot/",
+    "to": "/xx-grants-program-reboot/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ko/xx-grants-program-reboot/",
+    "to": "/xx-grants-program-reboot/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/pt/xx-grants-program-reboot/",
+    "to": "/xx-grants-program-reboot/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ru/xx-grants-program-reboot/",
+    "to": "/xx-grants-program-reboot/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/tr/xx-grants-program-reboot/",
+    "to": "/xx-grants-program-reboot/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/uk/xx-grants-program-reboot/",
+    "to": "/xx-grants-program-reboot/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/zh/xx-grants-program-reboot/",
+    "to": "/xx-grants-program-reboot/",
+    "note": "stage1-lang"
+  },
+  {
     "from": "/de/latest/",
     "to": "/blog/",
     "note": "stage1-lang"

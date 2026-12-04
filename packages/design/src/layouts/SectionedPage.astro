@@ -10,11 +10,10 @@ import Blocks from '../components/Blocks.astro';
 import Button from '../components/Button.astro';
 import Hero from '../components/Hero.astro';
 import Section from '../components/Section.astro';
-import { isShortSection, withoutRepeatedVideos } from '../layout-rules.ts';
+import { isShortSection, plain, withoutRepeatedVideos } from '../layout-rules.ts';
 import BaseLayout from './BaseLayout.astro';
 interface Props { site: SiteConfig; path: string; title: string; description: string; seoTitle?: string; blocks: Block[] }
 const { site, path, title, description, seoTitle, blocks } = Astro.props;
-const plain = (h: string) => h.replace(/<[^>]+>/g, ' ').replace(/&nbsp;/g, ' ').replace(/\s+/g, ' ').trim();
 
 let rest = withoutRepeatedVideos(blocks);
 let heroTitle = title;

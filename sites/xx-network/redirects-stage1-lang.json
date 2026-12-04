@@ -585,6 +585,276 @@
     "note": "stage1-lang"
   },
   {
+    "from": "/de/blog/haven-communication-for-freedom-and-human-potential/",
+    "to": "/blog/haven-communication-for-freedom-and-human-potential/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/es/blog/haven-communication-for-freedom-and-human-potential/",
+    "to": "/blog/haven-communication-for-freedom-and-human-potential/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ja/blog/haven-communication-for-freedom-and-human-potential/",
+    "to": "/blog/haven-communication-for-freedom-and-human-potential/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ko/blog/haven-communication-for-freedom-and-human-potential/",
+    "to": "/blog/haven-communication-for-freedom-and-human-potential/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/pt/blog/haven-communication-for-freedom-and-human-potential/",
+    "to": "/blog/haven-communication-for-freedom-and-human-potential/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ru/blog/haven-communication-for-freedom-and-human-potential/",
+    "to": "/blog/haven-communication-for-freedom-and-human-potential/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/tr/blog/haven-communication-for-freedom-and-human-potential/",
+    "to": "/blog/haven-communication-for-freedom-and-human-potential/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/uk/blog/haven-communication-for-freedom-and-human-potential/",
+    "to": "/blog/haven-communication-for-freedom-and-human-potential/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/zh/blog/haven-communication-for-freedom-and-human-potential/",
+    "to": "/blog/haven-communication-for-freedom-and-human-potential/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/de/blog/metadata-shredding-protecting-your-privacy-in-a-digital-world/",
+    "to": "/blog/metadata-shredding-protecting-your-privacy-in-a-digital-world/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/es/blog/metadata-shredding-protecting-your-privacy-in-a-digital-world/",
+    "to": "/blog/metadata-shredding-protecting-your-privacy-in-a-digital-world/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ja/blog/metadata-shredding-protecting-your-privacy-in-a-digital-world/",
+    "to": "/blog/metadata-shredding-protecting-your-privacy-in-a-digital-world/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ko/blog/metadata-shredding-protecting-your-privacy-in-a-digital-world/",
+    "to": "/blog/metadata-shredding-protecting-your-privacy-in-a-digital-world/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/pt/blog/metadata-shredding-protecting-your-privacy-in-a-digital-world/",
+    "to": "/blog/metadata-shredding-protecting-your-privacy-in-a-digital-world/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ru/blog/metadata-shredding-protecting-your-privacy-in-a-digital-world/",
+    "to": "/blog/metadata-shredding-protecting-your-privacy-in-a-digital-world/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/tr/blog/metadata-shredding-protecting-your-privacy-in-a-digital-world/",
+    "to": "/blog/metadata-shredding-protecting-your-privacy-in-a-digital-world/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/uk/blog/metadata-shredding-protecting-your-privacy-in-a-digital-world/",
+    "to": "/blog/metadata-shredding-protecting-your-privacy-in-a-digital-world/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/zh/blog/metadata-shredding-protecting-your-privacy-in-a-digital-world/",
+    "to": "/blog/metadata-shredding-protecting-your-privacy-in-a-digital-world/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/de/blog/quantum-hype-or-quantum-hope-the-quantum-challenge-and-how-xx-network-is-solving-it/",
+    "to": "/blog/quantum-hype-or-quantum-hope-the-quantum-challenge-and-how-xx-network-is-solving-it/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/es/blog/quantum-hype-or-quantum-hope-the-quantum-challenge-and-how-xx-network-is-solving-it/",
+    "to": "/blog/quantum-hype-or-quantum-hope-the-quantum-challenge-and-how-xx-network-is-solving-it/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ja/blog/quantum-hype-or-quantum-hope-the-quantum-challenge-and-how-xx-network-is-solving-it/",
+    "to": "/blog/quantum-hype-or-quantum-hope-the-quantum-challenge-and-how-xx-network-is-solving-it/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ko/blog/quantum-hype-or-quantum-hope-the-quantum-challenge-and-how-xx-network-is-solving-it/",
+    "to": "/blog/quantum-hype-or-quantum-hope-the-quantum-challenge-and-how-xx-network-is-solving-it/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/pt/blog/quantum-hype-or-quantum-hope-the-quantum-challenge-and-how-xx-network-is-solving-it/",
+    "to": "/blog/quantum-hype-or-quantum-hope-the-quantum-challenge-and-how-xx-network-is-solving-it/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ru/blog/quantum-hype-or-quantum-hope-the-quantum-challenge-and-how-xx-network-is-solving-it/",
+    "to": "/blog/quantum-hype-or-quantum-hope-the-quantum-challenge-and-how-xx-network-is-solving-it/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/tr/blog/quantum-hype-or-quantum-hope-the-quantum-challenge-and-how-xx-network-is-solving-it/",
+    "to": "/blog/quantum-hype-or-quantum-hope-the-quantum-challenge-and-how-xx-network-is-solving-it/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/uk/blog/quantum-hype-or-quantum-hope-the-quantum-challenge-and-how-xx-network-is-solving-it/",
+    "to": "/blog/quantum-hype-or-quantum-hope-the-quantum-challenge-and-how-xx-network-is-solving-it/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/zh/blog/quantum-hype-or-quantum-hope-the-quantum-challenge-and-how-xx-network-is-solving-it/",
+    "to": "/blog/quantum-hype-or-quantum-hope-the-quantum-challenge-and-how-xx-network-is-solving-it/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/de/blog/the-xx-coin-what-is-it/",
+    "to": "/blog/the-xx-coin-what-is-it/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/es/blog/the-xx-coin-what-is-it/",
+    "to": "/blog/the-xx-coin-what-is-it/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ja/blog/the-xx-coin-what-is-it/",
+    "to": "/blog/the-xx-coin-what-is-it/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ko/blog/the-xx-coin-what-is-it/",
+    "to": "/blog/the-xx-coin-what-is-it/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/pt/blog/the-xx-coin-what-is-it/",
+    "to": "/blog/the-xx-coin-what-is-it/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ru/blog/the-xx-coin-what-is-it/",
+    "to": "/blog/the-xx-coin-what-is-it/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/tr/blog/the-xx-coin-what-is-it/",
+    "to": "/blog/the-xx-coin-what-is-it/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/uk/blog/the-xx-coin-what-is-it/",
+    "to": "/blog/the-xx-coin-what-is-it/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/zh/blog/the-xx-coin-what-is-it/",
+    "to": "/blog/the-xx-coin-what-is-it/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/de/blog/xx-exchange-consolidation/",
+    "to": "/blog/xx-exchange-consolidation/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/es/blog/xx-exchange-consolidation/",
+    "to": "/blog/xx-exchange-consolidation/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ja/blog/xx-exchange-consolidation/",
+    "to": "/blog/xx-exchange-consolidation/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ko/blog/xx-exchange-consolidation/",
+    "to": "/blog/xx-exchange-consolidation/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/pt/blog/xx-exchange-consolidation/",
+    "to": "/blog/xx-exchange-consolidation/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ru/blog/xx-exchange-consolidation/",
+    "to": "/blog/xx-exchange-consolidation/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/tr/blog/xx-exchange-consolidation/",
+    "to": "/blog/xx-exchange-consolidation/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/uk/blog/xx-exchange-consolidation/",
+    "to": "/blog/xx-exchange-consolidation/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/zh/blog/xx-exchange-consolidation/",
+    "to": "/blog/xx-exchange-consolidation/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/de/blog/xx-network-unveils-2025-roadmap/",
+    "to": "/blog/xx-network-unveils-2025-roadmap/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/es/blog/xx-network-unveils-2025-roadmap/",
+    "to": "/blog/xx-network-unveils-2025-roadmap/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ja/blog/xx-network-unveils-2025-roadmap/",
+    "to": "/blog/xx-network-unveils-2025-roadmap/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ko/blog/xx-network-unveils-2025-roadmap/",
+    "to": "/blog/xx-network-unveils-2025-roadmap/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/pt/blog/xx-network-unveils-2025-roadmap/",
+    "to": "/blog/xx-network-unveils-2025-roadmap/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/ru/blog/xx-network-unveils-2025-roadmap/",
+    "to": "/blog/xx-network-unveils-2025-roadmap/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/tr/blog/xx-network-unveils-2025-roadmap/",
+    "to": "/blog/xx-network-unveils-2025-roadmap/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/uk/blog/xx-network-unveils-2025-roadmap/",
+    "to": "/blog/xx-network-unveils-2025-roadmap/",
+    "note": "stage1-lang"
+  },
+  {
+    "from": "/zh/blog/xx-network-unveils-2025-roadmap/",
+    "to": "/blog/xx-network-unveils-2025-roadmap/",
+    "note": "stage1-lang"
+  },
+  {
     "from": "/de/cmixx-how-it-works/",
     "to": "/cmixx/",
     "note": "stage1-lang"

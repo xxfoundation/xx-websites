@@ -1,4 +1,4 @@
-import { applyCalls, classify, flagsFor } from './page-list.ts';
+import { applyCalls, applyClassCalls, classify, flagsFor } from './page-list.ts';
 
 const ctx = { menuPaths: new Set(['/nodes/', '/mission/']) };
 const page = (path: string, over: Partial<{ inSitemap: boolean; blocks: number }> = {}) => ({ path, inSitemap: true, blocks: 5, ...over });
@@ -41,5 +41,17 @@ test('recorded calls override the draft class, add notes and can clear flags', (
   expect(applyCalls(draft, [{ path: '/a/', class: 'archive', note: 'old campaign', clearFlags: true }, { path: '/missing/', class: 'drop' }])).toEqual([
     { path: '/a/', title: 'A', class: 'archive', flags: [], note: 'old campaign' },
     { path: '/b/', title: 'B', class: 'designed', flags: [] },
+  ]);
+});
+
+test("a new class in page-list-calls reaches the approved list without redrafting it (flags kept)", () => {
+  const approved = [
+    { path: '/a/', title: 'A', class: 'text' as const, flags: ['old flag'] },
+    { path: '/b/', title: 'B', class: 'designed' as const, flags: [], note: 'n' },
+  ];
+  const out = applyClassCalls(approved, [{ path: '/a/', class: 'drop', note: 'forwards to /b/' }, { path: '/zzz/', class: 'drop' }]);
+  expect(out).toEqual([
+    { path: '/a/', title: 'A', class: 'drop', flags: ['old flag'], note: 'forwards to /b/' },
+    { path: '/b/', title: 'B', class: 'designed', flags: [], note: 'n' },
   ]);
 });

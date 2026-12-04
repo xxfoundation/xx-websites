@@ -98,7 +98,7 @@
       "items": [
         {
           "title": "What are dApps?",
-          "html": "<p>In the xx network, dApps (short for decentralized applications) refer to the numerous solutions we offer to those who require high-speed and secure transaction support.</p><p>The <a href=\"https://xxfoundation.org\">xx network Foundation</a> and it's <a href=\"https://hub.xx.network/partners\">partners</a> are developing additional dApps that will use xx network’s cutting-edge technology to innovate new and exciting sectors. Areas of focus include decentralized fact-checking/content curation, the DeFi market, and better smart contracts.</p><p>See the <a href=\"https://hub.xx.network/dapps\">existing dApps</a> on xx Hub!</p>"
+          "html": "<p>In the xx network, dApps (short for decentralized applications) refer to the numerous solutions we offer to those who require high-speed and secure transaction support.</p><p>The <a href=\"https://xxfoundation.org/\">xx network Foundation</a> and it's <a href=\"https://hub.xx.network/partners\">partners</a> are developing additional dApps that will use xx network’s cutting-edge technology to innovate new and exciting sectors. Areas of focus include decentralized fact-checking/content curation, the DeFi market, and better smart contracts.</p><p>See the <a href=\"https://hub.xx.network/dapps\">existing dApps</a> on xx Hub!</p>"
         },
         {
           "title": "Why Blockchain? Why are blockchain-based services better than Venmo, Facebook, Paypal, WhatsApp, etc.?",
@@ -106,7 +106,7 @@
         },
         {
           "title": "What does decentralization mean for the xx network?",
-          "html": "<p>All xx network technology is proudly built by xx labs, <a href=\"https://xxfoundation.org/directory/\">our team</a> of cryptography, digital currency, and telecommunication experts spread across the globe. The xx labs team built these platforms, including the xx blockchain and the cMixx mixnet, to be completely decentralized. Today, users from around the globe now oversee the xx network, helping to manage its governance and structure.  </p>"
+          "html": "<p>All xx network technology is proudly built by xx labs, our team of cryptography, digital currency, and telecommunication experts spread across the globe. The xx labs team built these platforms, including the xx blockchain and the cMixx mixnet, to be completely decentralized. Today, users from around the globe now oversee the xx network, helping to manage its governance and structure.  </p>"
         }
       ]
     },

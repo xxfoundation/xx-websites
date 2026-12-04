@@ -36,7 +36,7 @@ await pool(redirects, 8, async ({ from, to, note }) => {
   }
   const landed = r.status === 200 ? refreshTarget(r.body) : r.status >= 300 && r.status < 400 ? r.location : null;
   if (!landed) return void failures.push(`redirect ${from} → status ${r.status}, no forward`);
-  const expected = /^https?:/.test(to) ? to : to;
+  const expected = to;
   const normalized = landed.startsWith(base) ? landed.slice(base.length) : landed;
   if (normalized !== expected && decodeURI(normalized) !== expected) failures.push(`redirect ${from} → ${landed} (expected ${to})`);
   if (/^https?:/.test(to)) {

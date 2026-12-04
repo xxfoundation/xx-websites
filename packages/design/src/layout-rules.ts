@@ -1,8 +1,15 @@
 /** Layout decisions for designed pages, kept out of the components so they can be tested. */
 import type { Block } from './blocks.ts';
 
+const NAMED: Record<string, string> = { amp: '&', lt: '<', gt: '>', quot: '"', apos: "'", nbsp: ' ' };
+/** Text of a piece of HTML: tags dropped, entities decoded (Astro escapes it again where it is shown). */
 export const plain = (html: string): string =>
-  html.replace(/<[^>]+>/g, ' ').replace(/&nbsp;/g, ' ').replace(/&amp;/g, '&').replace(/\s+/g, ' ').trim();
+  html
+    .replace(/<[^>]+>/g, ' ')
+    .replace(/&(#x[0-9a-f]+|#\d+|[a-z]+);/gi, (m, e: string) =>
+      e[0] === '#' ? String.fromCodePoint(e[1].toLowerCase() === 'x' ? parseInt(e.slice(2), 16) : parseInt(e.slice(1), 10)) : (NAMED[e.toLowerCase()] ?? m))
+    .replace(/[\s\u00a0]+/g, ' ')
+    .trim();
 
 /** How much readable text a block adds to the page (toggles count their titles only: the rest is folded away). */
 export function textLength(b: Block): number {

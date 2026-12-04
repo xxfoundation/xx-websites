@@ -15,9 +15,11 @@ for (const site of ['xxn', 'xxf']) {
 steps.push(['page-list.ts']);
 steps.push(['menus.ts', '--site', 'xxn', '--header', 'menu-2025', '--footer', 'Foot Menu,Foot Menu 4', '--footer-template', '14740']);
 steps.push(['menus.ts', '--site', 'xxf', '--header', 'Main Menu-1.4', '--footer', '', '--footer-template', '26171']);
+// Relinking checks links to the other site against its files and forwards, so both sites' media and redirects
+// come first (otherwise a link to the other site's new forward looks dead and is dropped).
+for (const site of ['xxn', 'xxf']) steps.push(['media.ts', '--site', site]);
+for (const site of ['xxn', 'xxf']) steps.push(['redirects.ts', '--site', site]);
 for (const site of ['xxn', 'xxf']) {
-  steps.push(['media.ts', '--site', site]);
-  steps.push(['redirects.ts', '--site', site]);
   steps.push(['relink.ts', '--site', site]);
   steps.push(['text-pages.ts', '--site', site]);
   steps.push(['designed-pages.ts', '--site', site]);

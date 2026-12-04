@@ -26,9 +26,12 @@ export function isBadDestination(href: string): boolean {
 
 /** Rewrite a link from the old site. Returns null when the link must go (its text stays). */
 export function rewriteHref(href: string, site: SiteId): string | null {
-  const h = href.trim();
+  // Browsers drop tabs and line breaks anywhere in an address, and spaces or control characters at its ends ("java\tscript:").
+  const h = href.replace(/[\t\n\r]/g, '').replace(/^[\u0000-\u0020]+|[\u0000-\u0020]+$/g, '');
   if (!h) return null;
-  if (/^javascript:/i.test(h)) return null;
+  // Only web, mail and phone links: any other scheme (javascript:, data:, vbscript:, file:) goes.
+  const scheme = /^([a-z][a-z0-9+.-]*):/i.exec(h)?.[1]?.toLowerCase();
+  if (scheme && !['http', 'https', 'mailto', 'tel'].includes(scheme)) return null;
   if (/^mailto:/i.test(h)) {
     const domain = (/@([^?&>\s]+)/.exec(h)?.[1] ?? '').toLowerCase();
     return BAD.hosts.some((b) => domain === b || domain.endsWith(`.${b}`)) ? null : h;
@@ -96,7 +99,7 @@ export function cleanHtml(html: string, site: SiteId): string {
   let cleaned = out;
   for (let prev = ''; prev !== cleaned; ) {
     prev = cleaned;
-    cleaned = cleaned.replace(/<(ul|ol)>\s*<\/\1>/g, '').replace(/<li>\s*<\/li>/g, '');
+    cleaned = cleaned.replace(/<(ul|ol)>\s*<\/\1>/g, '').replace(/<li>(?:\s|&nbsp;|\u00a0|<br\s*\/?>)*<\/li>/g, '');
   }
   return cleaned.replace(/<xx-youtube data-youtube="([^"]+)"><\/xx-youtube>/g, '<div data-youtube="$1"></div>');
 }

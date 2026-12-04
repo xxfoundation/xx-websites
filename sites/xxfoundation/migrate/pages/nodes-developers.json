@@ -44,7 +44,7 @@
       "kind": "card",
       "title": "Codebase Overview",
       "html": "",
-      "href": "https://xx.network/blog/codebase-overview"
+      "href": null
     },
     {
       "kind": "card",
@@ -197,7 +197,7 @@
       "items": [
         {
           "text": "Distribution",
-          "href": "https://xx.network/xx.network-tokensoft-betanet-package-non-deferred-settlement.pdf"
+          "href": null
         }
       ]
     },
@@ -210,7 +210,7 @@
       "items": [
         {
           "text": "Deferred Distribution",
-          "href": "https://xx.network/xx.network-tokensoft-betanet-package-deferred-settlement.pdf"
+          "href": null
         }
       ]
     },

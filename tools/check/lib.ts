@@ -24,14 +24,38 @@ export function htmlFiles(dist: string): string[] {
 
 const isExternal = (u: string) => /^(https?:)?\/\//i.test(u);
 
-/** Does an internal address resolve to a file in dist? (`/a/` → a/index.html, `/x.png` → x.png) */
-export function resolvesInDist(dist: string, href: string): boolean {
+/** The file in dist an internal address resolves to (`/a/` → a/index.html, `/x.png` → x.png), or null. */
+export function distFile(dist: string, href: string): string | null {
   let path = href.split(/[?#]/)[0];
   try { path = decodeURI(path); } catch { /* keep */ }
   const rel = path.replace(/^\/+/, '');
   const candidates = path.endsWith('/') ? [join(rel, 'index.html')] : [rel, join(rel, 'index.html')];
-  return candidates.some((c) => existsSync(join(dist, c)) && statSync(join(dist, c)).isFile());
+  return candidates.map((c) => join(dist, c)).find((c) => existsSync(c) && statSync(c).isFile()) ?? null;
 }
+
+/** Does an internal address resolve to a file in dist? */
+export const resolvesInDist = (dist: string, href: string): boolean => distFile(dist, href) !== null;
+
+const escapeRe = (s: string) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+
+function filesEndingIn(dist: string, ext: string): string[] {
+  const out: string[] = [];
+  const walk = (d: string) => {
+    for (const e of readdirSync(d, { withFileTypes: true }).sort((a, b) => a.name.localeCompare(b.name))) {
+      const p = join(d, e.name);
+      if (e.isDirectory()) walk(p);
+      else if (e.name.endsWith(ext)) out.push(p);
+    }
+  };
+  walk(dist);
+  return out;
+}
+
+/** Addresses a stylesheet makes the browser fetch: url(...) and @import. */
+const cssUrls = (css: string): string[] => [
+  ...[...css.matchAll(/url\(\s*(['"]?)([^'")]+)\1\s*\)/g)].map((m) => m[2].trim()),
+  ...[...css.matchAll(/@import\s+['"]([^'"]+)['"]/g)].map((m) => m[1].trim()),
+];
 
 function refs(html: string): { tag: string; attr: string; value: string; rel: string }[] {
   const doc = parse(html);
@@ -43,8 +67,8 @@ function refs(html: string): { tag: string; attr: string; value: string; rel: st
   return out;
 }
 
-/** <link> elements that make the browser fetch something (not canonical/alternate). */
-const LOADING_REL = /stylesheet|preload|modulepreload|icon|manifest|mask-icon/;
+/** <link> elements that make the browser fetch or connect to something (not canonical/alternate). */
+const LOADING_REL = /stylesheet|preload|modulepreload|icon|manifest|mask-icon|preconnect|dns-prefetch|prefetch|prerender/;
 
 export function findBrokenInternal(dist: string): Finding[] {
   const out: Finding[] = [];
@@ -60,8 +84,51 @@ export function findBrokenInternal(dist: string): Finding[] {
 
 export function findBadDestinations(dist: string): Finding[] {
   const out: Finding[] = [];
+  // A mail link to a domain the foundation no longer controls is as bad as a web link to it.
+  const mailDomain = (v: string) => /^mailto:[^@]*@([^?&>\s]+)/i.exec(v)?.[1];
   for (const f of htmlFiles(dist)) {
-    for (const r of refs(readFileSync(f, 'utf8'))) if (isExternal(r.value) && isBadDestination(r.value)) out.push({ file: relative(dist, f), href: r.value });
+    for (const r of refs(readFileSync(f, 'utf8'))) {
+      const mail = mailDomain(r.value);
+      if ((isExternal(r.value) && isBadDestination(r.value)) || (mail && isBadDestination(`https://${mail}/`))) out.push({ file: relative(dist, f), href: r.value });
+    }
+  }
+  return out;
+}
+
+/** Links to the sister site that land on nothing there (checked against its built pages, forwards included). */
+export function findBrokenSister(dist: string, sister: { domain: string; dist: string }): Finding[] {
+  const re = new RegExp(`^https?://(?:www\\.)?${escapeRe(sister.domain)}(/[^?#]*)?(?:[?#].*)?$`, 'i');
+  const out: Finding[] = [];
+  for (const f of htmlFiles(dist)) {
+    for (const r of refs(readFileSync(f, 'utf8'))) {
+      const m = re.exec(r.value.trim());
+      if (m && !resolvesInDist(sister.dist, m[1] || '/')) out.push({ file: relative(dist, f), href: r.value });
+    }
+  }
+  return out;
+}
+
+/** Links to a #section of a page on this site where no element has that id. */
+export function findMissingAnchors(dist: string): Finding[] {
+  const ids = new Map<string, Set<string>>();
+  const idsOf = (file: string) => {
+    if (!ids.has(file)) ids.set(file, new Set(parse(readFileSync(file, 'utf8')).querySelectorAll('[id], a[name]').map((e) => e.getAttribute('id') ?? e.getAttribute('name') ?? '')));
+    return ids.get(file)!;
+  };
+  const out: Finding[] = [];
+  for (const f of htmlFiles(dist)) {
+    for (const a of parse(readFileSync(f, 'utf8')).querySelectorAll('a[href]')) {
+      const href = (a.getAttribute('href') ?? '').trim();
+      const hash = href.indexOf('#');
+      if (hash === -1 || hash === href.length - 1) continue;
+      const page = href.slice(0, hash);
+      if (page && (!page.startsWith('/') || page.startsWith('//'))) continue;
+      const target = page ? distFile(dist, page) : f;
+      if (!target) continue; // a broken page is findBrokenInternal's to report
+      let frag = href.slice(hash + 1);
+      try { frag = decodeURIComponent(frag); } catch { /* keep */ }
+      if (!idsOf(target).has(frag)) out.push({ file: relative(dist, f), href });
+    }
   }
   return out;
 }
@@ -77,6 +144,20 @@ export function findForeignAssets(dist: string): Finding[] {
       if (r.tag === 'iframe' && /^https:\/\/www\.youtube-nocookie\.com\/embed\//.test(r.value)) continue;
       out.push({ file: relative(dist, f), href: r.value });
     }
+    // Loads the tag list above doesn't see: srcset, poster, audio/object/embed/track, inline styles and <style>.
+    const doc = parse(readFileSync(f, 'utf8'));
+    const extra: string[] = [
+      ...doc.querySelectorAll('[srcset]').flatMap((e) => (e.getAttribute('srcset') ?? '').split(',').map((c) => c.trim().split(/\s+/)[0])),
+      ...doc.querySelectorAll('video[poster]').map((e) => e.getAttribute('poster') ?? ''),
+      ...doc.querySelectorAll('audio[src], embed[src], track[src]').map((e) => e.getAttribute('src') ?? ''),
+      ...doc.querySelectorAll('object[data]').map((e) => e.getAttribute('data') ?? ''),
+      ...doc.querySelectorAll('[style]').flatMap((e) => cssUrls(e.getAttribute('style') ?? '')),
+      ...doc.querySelectorAll('style').flatMap((e) => cssUrls(e.text)),
+    ];
+    for (const v of extra) if (isExternal(v)) out.push({ file: relative(dist, f), href: v });
+  }
+  for (const f of filesEndingIn(dist, '.css')) {
+    for (const v of cssUrls(readFileSync(f, 'utf8'))) if (isExternal(v)) out.push({ file: relative(dist, f), href: v });
   }
   return out;
 }

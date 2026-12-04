@@ -5,7 +5,7 @@ import { parse } from 'node-html-parser';
 import TurndownService from 'turndown';
 import { readCache } from './cache.ts';
 import { loadElementor } from './dump-pages.ts';
-import { applyEdits, loadEdits } from './edits.ts';
+import { applyEdits, loadEdits, type Edit } from './edits.ts';
 import { blocksFromRenderedHtml, extractBlocks, type Block } from './elementor.ts';
 import { readInventory, type InventoryItem } from './inventory.ts';
 import { cleanHtml } from './links.ts';
@@ -123,6 +123,16 @@ function featuredImages(site: SiteId): Map<number, string> {
   return out;
 }
 
+/**
+ * A post's recorded edits: the post goes in as one text block and every block the edits leave comes back out
+ * (an insert adds blocks). An edit that leaves nothing is a mistake, not a reason to fall back to the unedited post.
+ */
+export function editedPostHtml(path: string, html: string, edits: Edit[]): string {
+  const edited = applyEdits(path, [{ kind: 'text', html }], edits);
+  if (!edited.length) throw new Error(`edits for ${path} removed the whole post`);
+  return blocksToHtml(edited);
+}
+
 if (import.meta.url === pathToFileURL(process.argv[1] ?? '').href) {
   const site = siteArg();
   const dir = join(REPO_ROOT, SITES[site].dir, 'src/content/blog');
@@ -136,8 +146,7 @@ if (import.meta.url === pathToFileURL(process.argv[1] ?? '').href) {
     if (ARCHIVED_POSTS[site].includes(item.slug)) continue;
     const data = dataById.get(item.id);
     const html = data ? blocksToHtml(extractBlocks(data, ctx)) : (contentById.get(item.id) ?? '');
-    const edited = applyEdits(item.path, [{ kind: 'text', html }], edits)[0];
-    writeFileSync(join(dir, `${item.slug}.md`), postToMarkdown(item, edited?.kind === 'text' ? edited.html : html, site, images.get(item.id)));
+    writeFileSync(join(dir, `${item.slug}.md`), postToMarkdown(item, editedPostHtml(item.path, html, edits), site, images.get(item.id)));
     written.push(item.slug);
   }
   const waybackList = join(REPO_ROOT, 'tools/migrate/data', `${site}-wayback-posts.json`);

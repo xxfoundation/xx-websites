@@ -49,7 +49,7 @@ export function blocksToCard(blocks: Block[], href: string | null): Block | null
     else if (b.kind === 'text' && !title) title = plainText(b.html);
     else if (b.kind === 'text') body.push(b.html);
     else if (b.kind === 'image' && !image) image = b.src;
-    else if (b.kind === 'heading') body.push(`<p>${b.text}</p>`);
+    else if (b.kind === 'heading') body.push(`<p>${escapeHtml(b.text)}</p>`); // plain text: decoded entities must not become tags
   }
   if (!title) return null;
   return { kind: 'card', title, html: body.join(''), ...(image ? { image } : {}), href };

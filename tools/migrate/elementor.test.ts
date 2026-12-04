@@ -1,5 +1,5 @@
 import { readFileSync } from 'node:fs';
-import { blocksFromRenderedHtml, extractBlocks, isDecorative, postContentBlocks, type ElementorNode } from './elementor.ts';
+import { blocksFromRenderedHtml, blocksToCard, extractBlocks, isDecorative, postContentBlocks, type ElementorNode } from './elementor.ts';
 
 const sample = JSON.parse(readFileSync(new URL('./fixtures/elementor-sample.json', import.meta.url), 'utf8')) as ElementorNode[];
 const templates: Record<string, ElementorNode[]> = {
@@ -218,4 +218,9 @@ test('a heading keeps its link; one the old site showed as a paragraph is a para
   expect(extractBlocks(widget('heading', { title: 'Read the guide', header_size: 'div', link: { url: '/nodes/' } }), ctx)).toEqual([
     { kind: 'text', html: '<p><a href="/nodes/">Read the guide</a></p>' },
   ]);
+});
+
+test('a card made from headings escapes their text (decoded entities must not become tags)', () => {
+  const card = blocksToCard([{ kind: 'heading', level: 3, text: 'Title' }, { kind: 'heading', level: 4, text: '<img src=x onerror=alert(1)> & co' }], '/x/');
+  expect(card).toEqual({ kind: 'card', title: 'Title', html: '<p>&lt;img src=x onerror=alert(1)&gt; &amp; co</p>', href: '/x/' });
 });

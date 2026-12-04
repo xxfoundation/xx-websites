@@ -72,6 +72,14 @@
     "to": "https://xx.network/developers-mixnet/"
   },
   {
+    "from": "/blog/xx-grants/",
+    "to": "/xx-grants-program-reboot/"
+  },
+  {
+    "from": "/archive/xx-grants/",
+    "to": "/xx-grants-program-reboot/"
+  },
+  {
     "from": "/blog/2022-xx-grants-program/",
     "to": "/2022-xx-grants-program/",
     "note": "old post address"
@@ -139,6 +147,51 @@
   {
     "from": "/archive/xx-grants-program-reboot/",
     "to": "/xx-grants-program-reboot/",
+    "note": "old post address"
+  },
+  {
+    "from": "/xx-grant-program-announcement/",
+    "to": "/2022-xx-grants-program/",
+    "note": "old post address"
+  },
+  {
+    "from": "/blog/xx-grant-program-announcement/",
+    "to": "/2022-xx-grants-program/",
+    "note": "old post address"
+  },
+  {
+    "from": "/archive/xx-grant-program-announcement/",
+    "to": "/2022-xx-grants-program/",
+    "note": "old post address"
+  },
+  {
+    "from": "/xx-foundation-announces-the-xx-dapps-grant-program/",
+    "to": "/xx-foundation-announces-the-2022-xx-dapps-grant-program/",
+    "note": "old post address"
+  },
+  {
+    "from": "/blog/xx-foundation-announces-the-xx-dapps-grant-program/",
+    "to": "/xx-foundation-announces-the-2022-xx-dapps-grant-program/",
+    "note": "old post address"
+  },
+  {
+    "from": "/archive/xx-foundation-announces-the-xx-dapps-grant-program/",
+    "to": "/xx-foundation-announces-the-2022-xx-dapps-grant-program/",
+    "note": "old post address"
+  },
+  {
+    "from": "/xx-2022-grants/",
+    "to": "/2022-xx-grants-program/",
+    "note": "old post address"
+  },
+  {
+    "from": "/blog/xx-2022-grants/",
+    "to": "/2022-xx-grants-program/",
+    "note": "old post address"
+  },
+  {
+    "from": "/archive/xx-2022-grants/",
+    "to": "/2022-xx-grants-program/",
     "note": "old post address"
   }
 ]

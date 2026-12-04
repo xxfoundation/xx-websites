@@ -1,5 +1,5 @@
 import type { Block } from './blocks.ts';
-import { findFeatures, isLinkOnlyCard, isShortSection, labelHtml, withoutRepeatedVideos } from './layout-rules.ts';
+import { findFeatures, isLinkOnlyCard, isShortSection, labelHtml, plain, withoutRepeatedVideos } from './layout-rules.ts';
 
 const h = (level: 1 | 2 | 3 | 4, text: string): Block => ({ kind: 'heading', level, text });
 const p = (text: string): Block => ({ kind: 'text', html: `<p>${text}</p>` });
@@ -70,4 +70,8 @@ test('a video placed twice is shown once, at its later place', () => {
   const blocks = [h(1, 'Mission'), v1, p('a'), other, h(2, 'Our Mission'), v2];
   expect(withoutRepeatedVideos(blocks)).toEqual([blocks[0], blocks[2], other, blocks[4], v2]);
   expect(withoutRepeatedVideos(blocks)[4]).toBe(v2);
+});
+
+test('plain text decodes entities, so "&amp;" never shows up literally', () => {
+  expect(plain('<p>Nodes &amp; More&nbsp;&#8211; it&#39;s &lt;fast&gt; &quot;now&quot; &#x2014;</p>')).toBe('Nodes & More – it\'s <fast> "now" —');
 });

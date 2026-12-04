@@ -36,5 +36,15 @@
     "from": "/nodes-developers/",
     "to": "https://xx.network/developers-mixnet/",
     "why": "2021-22 node and developer page; xx.network covers both"
+  },
+  {
+    "from": "/blog/xx-grants/",
+    "to": "/xx-grants-program-reboot/",
+    "why": "same as /xx-grants/: xx.network's \"Grants\" links point here and should reach the current grants program, not the 2022 one (review 2026-12-04)"
+  },
+  {
+    "from": "/archive/xx-grants/",
+    "to": "/xx-grants-program-reboot/",
+    "why": "same as /xx-grants/: xx.network's \"Grants\" links point here and should reach the current grants program, not the 2022 one (review 2026-12-04)"
   }
 ]

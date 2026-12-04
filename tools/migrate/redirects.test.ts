@@ -1,4 +1,4 @@
-import { buildRedirects, droppedLanguageForwards, fileCopies, languageForwards, mergeStage1, postAliases } from './redirects.ts';
+import { buildRedirects, droppedLanguageForwards, fileCopies, languageForwards, mergeStage1, oldSlugAliases, postAliases, publicPath, stage1LanguageForwards } from './redirects.ts';
 
 const r = (from: string, to: string) => ({ url: from, action_data: to, status: 'enabled', regex: '0', last_count: '10', last_access: '2025-06-01 00:00:00' });
 
@@ -100,4 +100,42 @@ test('a forward can land on a section of a page', () => {
   expect(out).toEqual([{ from: '/community/', to: '/#join-xx' }, { from: '/welcome/', to: '/#join-xx' }]);
   // From the other site it stays a full address.
   expect(buildRedirects([], [{ from: '/mission/', to: 'https://xx.network/#our-mission' }], new Set(), 'xxf')).toEqual([{ from: '/mission/', to: 'https://xx.network/#our-mission' }]);
+});
+
+test('stage 1 language forwards cover pages, posts and dropped pages', () => {
+  const lang = stage1LanguageForwards(['/', '/nodes/'], ['/blog/the-xx-coin-what-is-it/'], [{ from: '/welcome/', to: '/#join-xx' }], ['/welcome/']);
+  expect(lang).toContainEqual({ from: '/de/blog/the-xx-coin-what-is-it/', to: '/blog/the-xx-coin-what-is-it/', note: 'stage1-lang' });
+  expect(lang).toContainEqual({ from: '/zh/nodes/', to: '/nodes/', note: 'stage1-lang' });
+  expect(lang).toContainEqual({ from: '/ko/welcome/', to: '/#join-xx', note: 'stage1-lang' });
+  expect(lang).toHaveLength(4 * 9);
+});
+
+test("a post's earlier slugs (WordPress _wp_old_slug) forward to it; trashed slugs and posts not built are skipped", () => {
+  const posts = [{ id: 1566, path: '/2022-xx-grants-program/' }, { id: 7, path: '/blog/crowdswap/' }];
+  const rows = [
+    { post_id: '1566', meta_key: '_wp_old_slug', meta_value: 'xx-grants' },
+    { post_id: '1566', meta_key: '_wp_old_slug', meta_value: 'xx-grants__trashed' },
+    { post_id: '7', meta_key: '_wp_old_slug', meta_value: 'crowdswap-old' },
+  ];
+  expect(oldSlugAliases('xxf', posts, rows, new Set(['/2022-xx-grants-program/']))).toEqual([
+    { from: '/xx-grants/', to: '/2022-xx-grants-program/', note: 'old post address' },
+    { from: '/blog/xx-grants/', to: '/2022-xx-grants-program/', note: 'old post address' },
+    { from: '/archive/xx-grants/', to: '/2022-xx-grants-program/', note: 'old post address' },
+  ]);
+  expect(oldSlugAliases('xxn', [{ id: 2, path: '/blog/new/' }], [{ post_id: '2', meta_key: '_wp_old_slug', meta_value: 'old' }], new Set(['/blog/new/']))).toEqual([
+    { from: '/blog/old/', to: '/blog/new/', note: 'old post address' },
+    { from: '/archive/old/', to: '/blog/new/', note: 'old post address' },
+  ]);
+});
+
+test('an old file address from the backups cannot reach outside the public folder', () => {
+  expect(publicPath('/site/public', '/xx-whitepaper-v1.3.pdf')).toBe('/site/public/xx-whitepaper-v1.3.pdf');
+  expect(() => publicPath('/site/public', '/../../etc/x.pdf')).toThrow(/outside/);
+  expect(() => publicPath('/site/public', '/%2e%2e/%2e%2e/x.pdf')).toThrow(/outside/);
+});
+
+test('a used rule that lands on nothing is reported, not dropped silently', () => {
+  const dropped: string[] = [];
+  buildRedirects([r('/old/', '/gone/')], [], new Set(['/']), 'xxn', (from, to) => dropped.push(`${from} → ${to}`));
+  expect(dropped).toEqual(['/old/ → /gone/']);
 });

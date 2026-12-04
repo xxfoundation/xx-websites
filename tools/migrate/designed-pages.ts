@@ -6,7 +6,9 @@ import { pageFile, readPageDump } from './dump-pages.ts';
 import type { Block } from './elementor.ts';
 import { readInventory, type InventoryItem } from './inventory.ts';
 import type { PageListEntry } from './page-list.ts';
+import { cleanHtml, rewriteHref } from './links.ts';
 import { REPO_ROOT, SITES, siteArg } from './sites.ts';
+import type { SiteId } from './types.ts';
 
 const decode = (s: string) => parse(s).text.trim();
 
@@ -21,7 +23,24 @@ export interface DesignedPage {
   blocks: Block[];
 }
 
-export function designedPageData(item: InventoryItem, blocks: Block[]): DesignedPage {
+/**
+ * One last cleaning pass before a designed page is written: its HTML reaches the page through set:html, and edits,
+ * merges and relinking all run after the first clean. Same allowlist (cleanHtml), same link rules (rewriteHref).
+ */
+export function cleanBlock(b: Block, site: SiteId): Block {
+  const href = (h: string | null | undefined) => (h ? rewriteHref(h, site) : h ?? null);
+  switch (b.kind) {
+    case 'text': return { ...b, html: cleanHtml(b.html, site) };
+    case 'card': return { ...b, html: cleanHtml(b.html, site), href: href(b.href) };
+    case 'toggle': return { ...b, items: b.items.map((i) => ({ ...i, html: cleanHtml(i.html, site) })) };
+    case 'button': return { ...b, href: href(b.href) };
+    case 'list': return { ...b, items: b.items.map((i) => ({ ...i, href: href(i.href) })) };
+    case 'heading': return b.href === undefined ? b : { ...b, href: href(b.href) };
+    default: return b;
+  }
+}
+
+export function designedPageData(item: InventoryItem, blocks: Block[], site: SiteId): DesignedPage {
   const title = decode(item.title);
   const seoTitle = decode(item.seoTitle);
   return {
@@ -29,7 +48,7 @@ export function designedPageData(item: InventoryItem, blocks: Block[]): Designed
     description: decode(item.seoDescription),
     ...(seoTitle && seoTitle !== title ? { seoTitle } : {}),
     path: item.path,
-    blocks: blocks.filter((b) => b.kind !== 'unhandled'),
+    blocks: blocks.filter((b) => b.kind !== 'unhandled').map((b) => cleanBlock(b, site)),
   };
 }
 
@@ -44,7 +63,7 @@ if (import.meta.url === pathToFileURL(process.argv[1] ?? '').href) {
   const written: string[] = [];
   for (const e of list.filter((x) => x.class === 'designed' && !NOT_GENERATED[site].includes(x.path))) {
     const item = inventory.get(e.path)!;
-    writeFileSync(join(out, `${pageFile(e.path)}.json`), JSON.stringify(designedPageData(item, readPageDump(site, e.path).blocks), null, 2) + '\n');
+    writeFileSync(join(out, `${pageFile(e.path)}.json`), JSON.stringify(designedPageData(item, readPageDump(site, e.path).blocks, site), null, 2) + '\n');
     written.push(e.path);
   }
   console.log(`${site}: ${written.length} designed pages → ${written.join(' ')}`);

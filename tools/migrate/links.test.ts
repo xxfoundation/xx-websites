@@ -84,3 +84,18 @@ test('a doubled slash after the domain does not survive into the local path', ()
 test('empty list items and lists left by the old editor are removed', () => {
   expect(cleanHtml('<p>a</p><ul><li><ul></ul></li></ul><ul><li><ul><li>b</li></ul></li></ul><ol><li> </li></ol>', 'xxn')).toBe('<p>a</p><ul><li><ul><li>b</li></ul></li></ul>');
 });
+
+test('only web, mail and phone links survive; hidden schemes are caught', () => {
+  for (const bad of ['java\tscript:alert(1)', ' JavaScript:alert(1)', 'java\nscript:x', 'data:text/html,x', 'vbscript:x', 'file:///etc/passwd']) {
+    expect(rewriteHref(bad, 'xxn')).toBeNull();
+  }
+  expect(rewriteHref('/a\tb/', 'xxn')).toBe('/ab/');
+  expect(rewriteHref('mailto:support@xx.network', 'xxn')).toBe('mailto:support@xx.network');
+  expect(rewriteHref('tel:+1555', 'xxn')).toBe('tel:+1555');
+  expect(rewriteHref('#top', 'xxn')).toBe('#top');
+  expect(rewriteHref('https://example.org/x', 'xxn')).toBe('https://example.org/x');
+});
+
+test('bullets holding only a line break or a non-breaking space are empty too', () => {
+  expect(cleanHtml('<ul><li><br /></li><li>&nbsp;</li><li>kept</li></ul><ul><li> <br> </li></ul>', 'xxn')).toBe('<ul><li>kept</li></ul>');
+});

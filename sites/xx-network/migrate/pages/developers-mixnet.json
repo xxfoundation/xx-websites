@@ -10,7 +10,7 @@
     },
     {
       "kind": "text",
-      "html": "<p>Want to build a privacy dApp or just integrate next generation privacy into your app? Start here.</p><p>And don’t forget to check out the xx Foundation’s <a href=\"https://xxfoundation.org/archive/xx-foundation-announces-the-xx-dapps-grant-program/\">privacy dApp grants</a> to learn just a little more about how you can help build out the xx network platform!</p>"
+      "html": "<p>Want to build a privacy dApp or just integrate next generation privacy into your app? Start here.</p><p>And don’t forget to check out the xx Foundation’s <a href=\"https://xxfoundation.org/xx-foundation-announces-the-2022-xx-dapps-grant-program/\">privacy dApp grants</a> to learn just a little more about how you can help build out the xx network platform!</p>"
     },
     {
       "kind": "heading",
@@ -176,7 +176,7 @@
       "kind": "card",
       "title": "Grants",
       "html": "",
-      "href": "https://xxfoundation.org/archive/xx-grants/"
+      "href": "https://xxfoundation.org/xx-grants-program-reboot/"
     },
     {
       "kind": "heading",

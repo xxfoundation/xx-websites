@@ -1,5 +1,5 @@
 import type { InventoryItem } from './inventory.ts';
-import { blocksToHtml, captureDescription, htmlToMarkdown, postToMarkdown } from './posts.ts';
+import { blocksToHtml, captureDescription, editedPostHtml, htmlToMarkdown, postToMarkdown } from './posts.ts';
 
 const item = (over: Partial<InventoryItem>): InventoryItem => ({
   id: 1, type: 'post', slug: 'x', path: '/blog/x/', title: 'T', date: '2024-12-13 05:00:48', modified: '2024-12-14 01:00:00',
@@ -60,4 +60,14 @@ test('content headings are clamped to h2–h4 (the page title is the h1)', () =>
 
 test('a linked heading stays linked on a text page', () => {
   expect(blocksToHtml([{ kind: 'heading', level: 2, text: 'Partners', href: 'https://hub.xx.network/partners' }])).toBe('<h2><a href="https://hub.xx.network/partners">Partners</a></h2>');
+});
+
+test('every kind of recorded edit on a post is kept; one that empties the post stops the migration', () => {
+  const html = '<p>Write to privacy@xxmessenger.io.</p>';
+  const edits = [
+    { path: '*', find: 'privacy@xxmessenger.io', replace: 'support@xx.network', why: 't' },
+    { path: '/blog/p/', after: 'support@xx.network', insert: [{ kind: 'text' as const, html: '<p>Added.</p>' }], why: 't' },
+  ];
+  expect(editedPostHtml('/blog/p/', html, edits)).toBe('<p>Write to support@xx.network.</p><p>Added.</p>');
+  expect(() => editedPostHtml('/blog/p/', html, [{ path: '/blog/p/', remove: 'Write to', why: 't' }])).toThrow(/whole post/);
 });
