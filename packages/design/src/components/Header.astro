@@ -32,6 +32,8 @@ const isActive = (href: string) => href.startsWith('/') && href !== '/' && path.
       </ul>
     </nav>
 
+    <a href="/search/" class="ml-auto mr-1 rounded-md p-2 text-slate-600 hover:text-cyan-ink lg:order-last lg:ml-2 lg:mr-0" aria-label="Search"><Icon name="search" size={20} /></a>
+
     <details class="lg:hidden">
       <summary class="cursor-pointer list-none rounded-md p-2 text-slate-700 [&::-webkit-details-marker]:hidden" aria-label="Menu"><Icon name="menu" size={24} /></summary>
       <nav aria-label="Main" class="absolute inset-x-0 top-16 max-h-[80vh] overflow-y-auto border-b border-slate-200 bg-white px-4 py-3 shadow-sm">

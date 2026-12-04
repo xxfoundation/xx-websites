@@ -58,3 +58,14 @@ body { font-family: var(--font-sans); background-color: #fff; color: var(--color
 .prose-xx details[open] > summary { margin-bottom: 0.6em; }
 .prose-invert { color: var(--color-slate-300); }
 .prose-invert a { color: #fff; }
+
+/* Pagefind search UI, in the site's colours. */
+.xx-search {
+  --pagefind-ui-scale: 0.9;
+  --pagefind-ui-primary: var(--color-cyan-ink);
+  --pagefind-ui-text: var(--color-slate-800);
+  --pagefind-ui-border: var(--color-slate-300);
+  --pagefind-ui-tag: var(--color-slate-100);
+  --pagefind-ui-border-radius: 6px;
+  --pagefind-ui-font: var(--font-sans);
+}
