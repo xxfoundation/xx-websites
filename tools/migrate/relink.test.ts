@@ -9,7 +9,7 @@ test('internal links resolve through redirects and old post prefixes', () => {
   expect(resolveInternal('/blog/xx-grants-program-reboot/', ctx)).toBe('/xx-grants-program-reboot/');
   expect(resolveInternal('/archive/new-xx-explorer/', ctx)).toBe('/new-xx-explorer-released/');
   expect(resolveInternal('/nodes/#run', ctx)).toBe('/nodes/#run');
-  expect(resolveInternal('/unknown/', ctx)).toBe('/unknown/');
+  expect(resolveInternal('/unknown/', ctx)).toBeNull();
   expect(resolveInternal('https://votexx.org/', ctx)).toBe('https://votexx.org/');
 });
 
@@ -23,5 +23,28 @@ test('links inside blocks are rewritten', () => {
     { kind: 'button', text: 'Learn More', href: '/new-xx-explorer-released/' },
     { kind: 'text', html: '<p>See <a href="/xx-grants-program-reboot/">grants</a>.</p>' },
     { kind: 'list', items: [{ text: 'n', href: '/nodes/' }] },
+  ]);
+});
+
+const ctx2 = {
+  site: 'xxf' as const,
+  live: new Set(['/mission/', '/wp-content/uploads/a.pdf']),
+  redirects: new Map([['/contact/', '/contact-xx-network/']]),
+  other: { domain: 'xx.network', live: new Set(['/developers/', '/contact-xx-network/']) },
+};
+
+test("links to pages that only exist on the other site become absolute links to it", () => {
+  expect(resolveInternal('/developers/', ctx2)).toBe('https://xx.network/developers/');
+  expect(resolveInternal('/contact/', ctx2)).toBe('https://xx.network/contact-xx-network/');
+});
+
+test('links that lead nowhere are unlinked; their text stays', () => {
+  expect(resolveInternal('/david-chaum/', ctx2)).toBeNull();
+  expect(relinkBlocks([
+    { kind: 'text', html: '<p>Meet <a href="/david-chaum/">David</a> and read <a href="/wp-content/uploads/a.pdf">this</a>.</p>' },
+    { kind: 'button', text: 'Team', href: '/david-chaum/' },
+  ], ctx2)).toEqual([
+    { kind: 'text', html: '<p>Meet David and read <a href="/wp-content/uploads/a.pdf">this</a>.</p>' },
+    { kind: 'button', text: 'Team', href: null },
   ]);
 });

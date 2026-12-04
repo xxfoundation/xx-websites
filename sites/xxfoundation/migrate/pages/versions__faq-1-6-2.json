@@ -224,7 +224,7 @@
     {
       "kind": "button",
       "text": "xx network",
-      "href": "/blockchain/"
+      "href": null
     }
   ]
 }

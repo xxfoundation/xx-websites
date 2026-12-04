@@ -89,7 +89,7 @@
     {
       "kind": "button",
       "text": "xx network",
-      "href": "/blockchain/"
+      "href": null
     },
     {
       "kind": "heading",
@@ -108,7 +108,7 @@
     {
       "kind": "button",
       "text": "+ READ MORE",
-      "href": "/david-chaum/"
+      "href": null
     },
     {
       "kind": "heading",

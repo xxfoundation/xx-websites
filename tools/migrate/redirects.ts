@@ -96,6 +96,19 @@ export function fileCopies(redirects: Redirect[]): { from: string; to: string }[
   return redirects.filter((r) => isFileLike(r.from) && r.to.startsWith('/wp-content/uploads/')).map(({ from, to }) => ({ from, to }));
 }
 
+/**
+ * Stage 1: an old rule for a translated address wins over the generic language forward, and a rule that
+ * lands on a translated address is pointed straight at the forward's English page (one hop, not two).
+ */
+export function mergeStage1(built: Redirect[], lang: Redirect[]): { redirects: Redirect[]; lang: Redirect[] } {
+  const forward = new Map(lang.map((r) => [r.from, r.to]));
+  const taken = new Set(built.map((r) => r.from));
+  return {
+    redirects: built.map((r) => (forward.has(r.to) ? { ...r, to: forward.get(r.to)! } : r)),
+    lang: lang.filter((r) => !taken.has(r.from)),
+  };
+}
+
 export function languageForwards(paths: string[]): Redirect[] {
   return paths.flatMap((path) => LANGS.map((lang) => ({ from: `/${lang}${path}`, to: path, note: 'stage1-lang' })));
 }
@@ -144,13 +157,14 @@ if (import.meta.url === pathToFileURL(process.argv[1] ?? '').href) {
   const targets = new Set([...pages, ...blogPaths(site), ...uploadPaths(site)]);
   const built = buildRedirects(readCache(site, 'redirection_items'), overrides, targets, site);
   const taken = new Set([...built.map((r) => r.from), ...pages]);
-  const redirects = [...built, ...postAliases(site, blogPaths(site)).filter((a) => !taken.has(a.from))];
+  const merged = mergeStage1([...built, ...postAliases(site, blogPaths(site)).filter((a) => !taken.has(a.from))], languageForwards(pages));
+  const redirects = merged.redirects;
   for (const c of fileCopies(redirects)) {
     copyFileSync(join(dir, 'public', decodeURI(c.to)), join(dir, 'public', decodeURI(c.from)));
     redirects.find((r) => r.from === c.from)!.note = 'copy';
   }
   writeFileSync(join(dir, 'redirects.json'), JSON.stringify(redirects, null, 2) + '\n');
-  writeFileSync(join(dir, 'redirects-stage1-lang.json'), JSON.stringify(languageForwards(pages), null, 2) + '\n');
+  writeFileSync(join(dir, 'redirects-stage1-lang.json'), JSON.stringify(merged.lang, null, 2) + '\n');
   console.log(`${site}: ${redirects.length} redirects (+ ${pages.length * LANGS.length} temporary language forwards)`);
   for (const r of redirects) console.log(`  ${r.from} → ${r.to}`);
 }

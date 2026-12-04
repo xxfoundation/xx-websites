@@ -15,7 +15,7 @@
     {
       "kind": "button",
       "text": "About xx coin",
-      "href": "/"
+      "href": "/coin/"
     },
     {
       "kind": "heading",
@@ -29,7 +29,7 @@
     {
       "kind": "button",
       "text": "See xx coin",
-      "href": "/"
+      "href": "/coin/"
     },
     {
       "kind": "heading",
@@ -43,7 +43,7 @@
     {
       "kind": "button",
       "text": "xx coin",
-      "href": "/"
+      "href": "/coin/"
     },
     {
       "kind": "heading",
@@ -224,7 +224,7 @@
     {
       "kind": "button",
       "text": "+ READ MORE",
-      "href": "/david-chaum/"
+      "href": null
     },
     {
       "kind": "heading",
@@ -258,7 +258,7 @@
       "items": [
         {
           "title": "Joining the MainNet",
-          "html": "<p><span><strong>Build</strong></span><br />Joining the xx network MainNet requires two computers that meet the minimum required hardware specifications a <a href=\"https://xxnetwork.wiki/Hardware_Requirements#Node\">cMix node computer</a> and a <a href=\"https://xxnetwork.wiki/Hardware_Requirements#Gateway\">cMix gateway computer</a>.</p><p>The cMix node and gateway computers run the <a href=\"https://xxnetwork.wiki/Network_Architecture#cMix\">cMix software</a>. Additionally, each cMix node computer acts as an <a href=\"https://xxnetwork.wiki/Network_Architecture#xx_chain\">xx network chain</a> validator and each cMix gateway computer acts as an <a href=\"https://xxnetwork.wiki/Network_Architecture#xx_chain\">xx network chain</a> node.</p><p>The <a href=\"https://xxnetwork.wiki/Node_Handbook\">Node Handbook</a> details the procedure and instructions for configuring the OS, installing the required dependencies of the cMix and xx network chain software, and staking the node.</p><p><span><strong>Stake</strong></span><br />Staking requires a native <a href=\"https://xxnetwork.wiki/Using_the_Wallet_Generator\">xx network wallet</a> for the stash and controller accounts to <a href=\"https://xxnetwork.wiki/Staking_a_Node\">stake the node</a> with the minimum stake (14,000 xx) through the <a href=\"http://explorer.xx.network/\">xx network explorer</a>.</p><p><span><strong>Get Nominated</strong></span><br />Get additional xx coins staked on your node through <a href=\"https://xxnetwork.wiki/How_to_Nominate\">Nominations</a>, which helps maintain the status of an Active Node. Find nominators through the various xx community channels such as our <a href=\"https://t.me/xxnetwork\">Telegram</a> and <a href=\"https://discord.gg/Y8pCkbK\">Discord</a> channels and the <a href=\"https://forum.xx.network/\">xx network Forum</a>.</p><p>Once your node and gateway are live, you can see how your node is doing on the <a href=\"https://dashboard.xx.network/\">cMix Dashboard</a>.</p>"
+          "html": "<p><span><strong>Build</strong></span><br />Joining the xx network MainNet requires two computers that meet the minimum required hardware specifications a <span>cMix node computer</span> and a <span>cMix gateway computer</span>.</p><p>The cMix node and gateway computers run the <span>cMix software</span>. Additionally, each cMix node computer acts as an <span>xx network chain</span> validator and each cMix gateway computer acts as an <span>xx network chain</span> node.</p><p>The <span>Node Handbook</span> details the procedure and instructions for configuring the OS, installing the required dependencies of the cMix and xx network chain software, and staking the node.</p><p><span><strong>Stake</strong></span><br />Staking requires a native <span>xx network wallet</span> for the stash and controller accounts to <span>stake the node</span> with the minimum stake (14,000 xx) through the <a href=\"http://explorer.xx.network/\">xx network explorer</a>.</p><p><span><strong>Get Nominated</strong></span><br />Get additional xx coins staked on your node through <span>Nominations</span>, which helps maintain the status of an Active Node. Find nominators through the various xx community channels such as our <a href=\"https://t.me/xxnetwork\">Telegram</a> and <a href=\"https://discord.gg/Y8pCkbK\">Discord</a> channels and the <a href=\"https://forum.xx.network/\">xx network Forum</a>.</p><p>Once your node and gateway are live, you can see how your node is doing on the <a href=\"https://dashboard.xx.network/\">cMix Dashboard</a>.</p>"
         }
       ]
     },
@@ -276,7 +276,7 @@
       "items": [
         {
           "text": "Wiki",
-          "href": "https://xxnetwork.wiki/"
+          "href": null
         }
       ]
     },

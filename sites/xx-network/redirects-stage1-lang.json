@@ -315,51 +315,6 @@
     "note": "stage1-lang"
   },
   {
-    "from": "/de/developers/",
-    "to": "/developers/",
-    "note": "stage1-lang"
-  },
-  {
-    "from": "/es/developers/",
-    "to": "/developers/",
-    "note": "stage1-lang"
-  },
-  {
-    "from": "/ja/developers/",
-    "to": "/developers/",
-    "note": "stage1-lang"
-  },
-  {
-    "from": "/ko/developers/",
-    "to": "/developers/",
-    "note": "stage1-lang"
-  },
-  {
-    "from": "/pt/developers/",
-    "to": "/developers/",
-    "note": "stage1-lang"
-  },
-  {
-    "from": "/ru/developers/",
-    "to": "/developers/",
-    "note": "stage1-lang"
-  },
-  {
-    "from": "/tr/developers/",
-    "to": "/developers/",
-    "note": "stage1-lang"
-  },
-  {
-    "from": "/uk/developers/",
-    "to": "/developers/",
-    "note": "stage1-lang"
-  },
-  {
-    "from": "/zh/developers/",
-    "to": "/developers/",
-    "note": "stage1-lang"
-  },
-  {
     "from": "/de/faq/",
     "to": "/faq/",
     "note": "stage1-lang"

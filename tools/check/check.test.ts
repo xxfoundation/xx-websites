@@ -61,3 +61,8 @@ test('inline links added by Markdown autolinking do not count as changed text', 
 test('a difference only in letter case is not a miss', () => {
   expect(parityMisses([{ kind: 'heading', level: 2, text: 'The xx Coin' }], '<h1>The xx coin</h1>', [])).toEqual([]);
 });
+
+test('canonical and alternate links are not loads', () => {
+  put('meta/index.html', '<link rel="canonical" href="https://xx.network/meta/"><link rel="alternate" href="https://xx.network/rss.xml"><link rel="stylesheet" href="https://cdn.example/s.css">');
+  expect(findForeignAssets(FIX).filter((f) => f.file === 'meta/index.html')).toEqual([{ file: 'meta/index.html', href: 'https://cdn.example/s.css' }]);
+});

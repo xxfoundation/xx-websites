@@ -52,7 +52,7 @@
     {
       "kind": "button",
       "text": "+ Read All [cat_count_number category=\"Announcements\" type=\"\"] Announcements",
-      "href": "/category/announcements/"
+      "href": null
     },
     {
       "kind": "heading",
@@ -62,7 +62,7 @@
     {
       "kind": "button",
       "text": "+ Read All [cat_count_number category=\"Events\" type=\"\"] Events",
-      "href": "/category/events/"
+      "href": null
     },
     {
       "kind": "heading",
@@ -72,7 +72,7 @@
     {
       "kind": "button",
       "text": "+ Read All [cat_count_number category=\"Insights\" type=\"\"] Insights",
-      "href": "/category/insights/"
+      "href": null
     },
     {
       "kind": "heading",
@@ -82,7 +82,7 @@
     {
       "kind": "button",
       "text": "+ Read All [cat_count_number category=\"News\" type=\"\"] News",
-      "href": "/category/news/"
+      "href": null
     },
     {
       "kind": "heading",
@@ -92,7 +92,7 @@
     {
       "kind": "button",
       "text": "+ Read All [cat_count_number category=\"Project Updates\" type=\"\"] Project Updates",
-      "href": "/category/project-updates/"
+      "href": null
     },
     {
       "kind": "heading",
@@ -102,7 +102,7 @@
     {
       "kind": "button",
       "text": "+ Read All [cat_count_number category=\"Node Info\" type=\"\"] Node Info",
-      "href": "/category/node-info/"
+      "href": null
     },
     {
       "kind": "heading",
@@ -112,7 +112,7 @@
     {
       "kind": "button",
       "text": "+ Read All [cat_count_number category=\"For Developers\" type=\"\"] For Developers",
-      "href": "/category/for-developers/"
+      "href": null
     },
     {
       "kind": "heading",
@@ -122,7 +122,7 @@
     {
       "kind": "button",
       "text": "+ View All [cat_count_number category=\"Video Library\" type=\"\"] Videos",
-      "href": "/category/video-library/"
+      "href": null
     },
     {
       "kind": "heading",
@@ -177,7 +177,7 @@
     {
       "kind": "button",
       "text": "Read FAQs",
-      "href": "/faq/"
+      "href": "https://xx.network/faq/"
     },
     {
       "kind": "button",

@@ -8,35 +8,35 @@
       "items": [
         {
           "text": "Announcements",
-          "href": "/category/announcements"
+          "href": null
         },
         {
           "text": "Events",
-          "href": "/category/events"
+          "href": null
         },
         {
           "text": "Insights",
-          "href": "/category/insights"
+          "href": null
         },
         {
           "text": "News",
-          "href": "/category/news"
+          "href": null
         },
         {
           "text": "Project Updates",
-          "href": "/category/project-updates"
+          "href": null
         },
         {
           "text": "Node Info",
-          "href": "/category/node-info"
+          "href": null
         },
         {
           "text": "For Developers",
-          "href": "/category/for-developers"
+          "href": null
         },
         {
           "text": "Videos",
-          "href": "/category/video-library"
+          "href": null
         }
       ]
     },
@@ -79,17 +79,17 @@
     {
       "kind": "button",
       "text": "Read FAQs",
-      "href": "/faq/"
+      "href": "https://xx.network/faq/"
     },
     {
       "kind": "button",
       "text": "Join the Network",
-      "href": "/join-the-network/"
+      "href": null
     },
     {
       "kind": "button",
       "text": "+ ALL ANNOUNCEMENTS",
-      "href": "/category/announcements/"
+      "href": null
     }
   ]
 }

@@ -56,28 +56,28 @@
       "title": "David Chaum",
       "html": "<p>Founder and CEO</p>",
       "image": "/wp-content/uploads/2021/10/team-photo-david-chaum@2x.png",
-      "href": "/david-chaum/"
+      "href": null
     },
     {
       "kind": "card",
       "title": "Richard T. Carback III, PhD",
       "html": "<p>Chief Cryptographer</p>",
       "image": "/wp-content/uploads/2021/10/team-photo-richard-carback@2x.png",
-      "href": "/rick-carback/"
+      "href": null
     },
     {
       "kind": "card",
       "title": "William Carter",
       "html": "<p>Chief Technical Officer</p>",
       "image": "/wp-content/uploads/2021/10/team-photo-william-carter@2x.png",
-      "href": "/william-carter/"
+      "href": null
     },
     {
       "kind": "card",
       "title": "Jim Dolbear",
       "html": "<p>Chief Strategy Officer/Chief Financial Officer</p>",
       "image": "/wp-content/uploads/2021/10/team-photo-jim-dolbear@2x.png",
-      "href": "/rick-carback/"
+      "href": null
     },
     {
       "kind": "heading",
@@ -87,7 +87,7 @@
     {
       "kind": "button",
       "text": "+ READ ALL",
-      "href": "/blog/"
+      "href": "/resources/"
     }
   ]
 }

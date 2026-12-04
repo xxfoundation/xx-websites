@@ -15,7 +15,7 @@
     {
       "kind": "button",
       "text": "Read More",
-      "href": "/projects/"
+      "href": null
     },
     {
       "kind": "heading",
@@ -29,7 +29,7 @@
     {
       "kind": "button",
       "text": "+ READ MORE",
-      "href": "/messenger/"
+      "href": null
     },
     {
       "kind": "heading",
@@ -43,7 +43,7 @@
     {
       "kind": "button",
       "text": "+ READ MORE",
-      "href": "/"
+      "href": "/coin/"
     },
     {
       "kind": "heading",
@@ -57,7 +57,7 @@
     {
       "kind": "button",
       "text": "+ READ MORE",
-      "href": "/blockchain/"
+      "href": null
     },
     {
       "kind": "heading",

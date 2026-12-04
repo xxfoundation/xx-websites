@@ -15,7 +15,7 @@
     {
       "kind": "button",
       "text": "Learn More",
-      "href": "/blockchain/"
+      "href": null
     },
     {
       "kind": "heading",

@@ -55,7 +55,7 @@
     {
       "kind": "button",
       "text": "Learn More",
-      "href": "/projects/"
+      "href": null
     },
     {
       "kind": "heading",

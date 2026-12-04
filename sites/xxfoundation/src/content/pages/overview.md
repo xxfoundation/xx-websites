@@ -16,13 +16,13 @@ Apps built on the xx network, such as Haven, keep conversations private. Imagine
 
 Efficiency shouldn’t come at the cost of security. Using quantum cryptography and scalable consensus to provide an efficient decentralized network for developers.
 
-[Learn More](/blockchain/)
+Learn More
 
 ## Be a part of building the xx network:
 
 [Become a Node Runner](/nodes/)
 
-[Develop on xx network](/developers/)
+[Develop on xx network](https://xx.network/developers/)
 
 ### We are on a mission to protect and strengthen digital rights in communications of all kinds.
 

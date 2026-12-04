@@ -137,7 +137,7 @@
       "items": [
         {
           "text": "Technical Specifications",
-          "href": "/developers-mixnet/"
+          "href": "/messenger/tech-specs/"
         }
       ]
     },
@@ -166,7 +166,7 @@
     {
       "kind": "button",
       "text": "Get in Touch",
-      "href": "/contact/"
+      "href": "https://xxfoundation.org/contact/"
     }
   ]
 }

@@ -34,7 +34,7 @@
     {
       "kind": "button",
       "text": "Learn More",
-      "href": "/blockchain/"
+      "href": null
     },
     {
       "kind": "heading",
@@ -49,7 +49,7 @@
     {
       "kind": "button",
       "text": "Develop on xx network",
-      "href": "/developers/"
+      "href": "https://xx.network/developers/"
     },
     {
       "kind": "heading",

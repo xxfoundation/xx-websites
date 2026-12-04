@@ -34,11 +34,11 @@
       "items": [
         {
           "title": "What is xx network?",
-          "html": "<p><a href=\"/blockchain/\">xx network</a> is the secure and efficient decentralized ecosystem of the future. The network combines the <a href=\"/wp-content/uploads/2021/10/xx-consensus-whitepaper.pdf\">xx consensus</a> protocol with the privacy-protecting <a href=\"/wp-content/uploads/2021/10/xxcMixwhitepaper.pdf\">xx cMix</a> technology to power a full suite of <a href=\"https://xxfoundation.org/overview/\">cutting-edge tech</a>. The result is the first efficient online platform that allows you to quickly and securely communicate and exchange digital currencies on your smartphone without risking the safety of your metadata. While many messaging platforms are encrypted, no one protects your metadata the way we do. Read more about the xx network in our designated <a href=\"/wp-content/uploads/2021/10/xx-whitepaper-v2.0.pdf\">whitepaper</a>.</p>"
+          "html": "<p>xx network is the secure and efficient decentralized ecosystem of the future. The network combines the <a href=\"/wp-content/uploads/2021/10/xx-consensus-whitepaper.pdf\">xx consensus</a> protocol with the privacy-protecting <a href=\"/wp-content/uploads/2021/10/xxcMixwhitepaper.pdf\">xx cMix</a> technology to power a full suite of <a href=\"/overview/\">cutting-edge tech</a>. The result is the first efficient online platform that allows you to quickly and securely communicate and exchange digital currencies on your smartphone without risking the safety of your metadata. While many messaging platforms are encrypted, no one protects your metadata the way we do. Read more about the xx network in our designated <a href=\"/wp-content/uploads/2021/10/xx-whitepaper-v2.0.pdf\">whitepaper</a>.</p>"
         },
         {
           "title": "Where is xx network based, and who developed it?",
-          "html": "<p>The xx network team and company are proud to be truly global, with collaborative and remote offices around the world. For example, we developed our <a href=\"/\">xx coin digital currency</a> and consensus technology in the Cayman Islands and the <a href=\"/wp-content/uploads/2021/10/xxcMixwhitepaper.pdf\">xx cMix privacy layer</a> in Los Angeles.</p><p><a href=\"/david-chaum/\">David Chaum</a>, cryptocurrency pioneer, proudly leads the xx network and has spearheaded the development of its privacy-centered tech since 2016.</p>"
+          "html": "<p>The xx network team and company are proud to be truly global, with collaborative and remote offices around the world. For example, we developed our <a href=\"/coin/\">xx coin digital currency</a> and consensus technology in the Cayman Islands and the <a href=\"/wp-content/uploads/2021/10/xxcMixwhitepaper.pdf\">xx cMix privacy layer</a> in Los Angeles.</p><p>David Chaum, cryptocurrency pioneer, proudly leads the xx network and has spearheaded the development of its privacy-centered tech since 2016.</p>"
         },
         {
           "title": "Who is David Chaum?",
@@ -68,15 +68,15 @@
       "items": [
         {
           "title": "What is xx coin?",
-          "html": "<p><a href=\"/\">xx coin</a> is a secure digital currency. xx network users can trade the coin with other users and businesses while facilitating operations on the xx network. xx coin is used to incentivize governance that enforces the network’s transparent operations and empowers users to participate in the decentralized ecosystem. Individuals can also use xx coin to pay for high-volume usage, effect payments, and dApp incentivization.</p>"
+          "html": "<p><a href=\"/coin/\">xx coin</a> is a secure digital currency. xx network users can trade the coin with other users and businesses while facilitating operations on the xx network. xx coin is used to incentivize governance that enforces the network’s transparent operations and empowers users to participate in the decentralized ecosystem. Individuals can also use xx coin to pay for high-volume usage, effect payments, and dApp incentivization.</p>"
         },
         {
           "title": "How can I purchase xx coins?",
-          "html": "<p>Before MainNet launch, the xx coin was made available to non-U.S. persons in limited public sales. To learn more, please visit the <a href=\"/\">xx coin project page</a>.</p>"
+          "html": "<p>Before MainNet launch, the xx coin was made available to non-U.S. persons in limited public sales. To learn more, please visit the <a href=\"/coin/\">xx coin project page</a>.</p>"
         },
         {
           "title": "How will xx coins be allocated and distributed?",
-          "html": "<p>Please visit the <a href=\"/\">xx coin project page</a> for information about tokenomics and distribution.</p>"
+          "html": "<p>Please visit the <a href=\"/coin/\">xx coin project page</a> for information about tokenomics and distribution.</p>"
         },
         {
           "title": "What is xx consensus?",
@@ -88,11 +88,11 @@
         },
         {
           "title": "Is xx network free to use?",
-          "html": "<p><a href=\"/developers-mixnet/\">xx messenger</a> is free for consumers. Users running decentralized applications, smart contracts, and businesses on the xx network will be able to use <a href=\"/\">xx coins</a> to purchase higher bandwidth.</p>"
+          "html": "<p><a href=\"/messenger/\">xx messenger</a> is free for consumers. Users running decentralized applications, smart contracts, and businesses on the xx network will be able to use <a href=\"/coin/\">xx coins</a> to purchase higher bandwidth.</p>"
         },
         {
           "title": "How do I download xx messenger?",
-          "html": "<p>Downloading xx messenger is quick and easy. Visit the <a href=\"/developers-mixnet/\">xx messenger page</a> to get started.</p>"
+          "html": "<p>Downloading xx messenger is quick and easy. Visit the <a href=\"/messenger/\">xx messenger page</a> to get started.</p>"
         }
       ]
     },
@@ -106,7 +106,7 @@
       "items": [
         {
           "title": "What are dApps?",
-          "html": "<p>In the xx network, dApps (short for decentralized applications) refer to the numerous solutions we offer to those who require high-speed and secure transaction support.</p><p>Our flagship dApp, <a href=\"/developers-mixnet/\">xx messenger</a>, allows users to communicate without revealing their contact database, messaging activity, or content to third parties, including the network itself.</p><p>The xx network team is developing additional dApps that will use xx network’s cutting-edge technology to innovate new and exciting sectors. Areas of focus include decentralized fact-checking/content curation, the DeFi market, and better smart contracts.</p>"
+          "html": "<p>In the xx network, dApps (short for decentralized applications) refer to the numerous solutions we offer to those who require high-speed and secure transaction support.</p><p>Our flagship dApp, <a href=\"/messenger/\">xx messenger</a>, allows users to communicate without revealing their contact database, messaging activity, or content to third parties, including the network itself.</p><p>The xx network team is developing additional dApps that will use xx network’s cutting-edge technology to innovate new and exciting sectors. Areas of focus include decentralized fact-checking/content curation, the DeFi market, and better smart contracts.</p>"
         },
         {
           "title": "Why Blockchain? Why are blockchain-based services better than Venmo, Facebook, Paypal, WhatsApp, etc.?",
@@ -114,7 +114,7 @@
         },
         {
           "title": "What does decentralization mean for the xx network?",
-          "html": "<p>All xx network technology is proudly built by xx labs, <a href=\"/team/\">our team</a> of cryptography, digital currency, and telecommunication experts spread across the globe. The xx labs team built these platforms, including xx messenger, xx coin, and xx blockchain to be completely decentralized. Today, users from around the globe now oversee the xx network, helping to manage its governance and structure via their roles as coin holders or node operators.  </p>"
+          "html": "<p>All xx network technology is proudly built by xx labs, our team of cryptography, digital currency, and telecommunication experts spread across the globe. The xx labs team built these platforms, including xx messenger, xx coin, and xx blockchain to be completely decentralized. Today, users from around the globe now oversee the xx network, helping to manage its governance and structure via their roles as coin holders or node operators.  </p>"
         }
       ]
     },
@@ -132,7 +132,7 @@
         },
         {
           "title": "What do xx nodes do?",
-          "html": "<p>Small teams of nodes are randomly selected from the global population of hundreds of xx nodes to form mixing teams. These teams then precompute the mix and encryption we use for <a href=\"/wp-content/uploads/2021/10/xxcMixwhitepaper.pdf\">cMix processing</a>.</p><p>After completing the precomputation, each team advertises their availability to users so that each user can connect with a team.  These mixing teams then process user data in real time. Each user’s data is included in an “anonymity set” consisting of 1,000 pieces of data from other users that includes messages, payment instructions, and/or smart contract information.</p><p>These mixing teams are “temporal” because each team is disbanded after it processes its assigned batch. Team nodes return to the general node population, where they are randomly selected to process future batches by participating in another temporal team.</p><p>xx nodes also manage and execute <a href=\"/wp-content/uploads/2021/10/xx-consensus-whitepaper.pdf\">xx consensus</a>, where they can play two different roles:</p><p>— An xx node can be selected to participate in</p><p>an endorsing team that checks and confirms results and reaches consensus for each xx block.</p><p>Or</p><p>— An xx node can be selected to participate in a block producer team that produces each xx block and records it on the <a href=\"/blockchain/\">xx blockchain</a>.</p><p>As with <a href=\"/wp-content/uploads/2021/10/xxcMixwhitepaper.pdf\">xx cMix</a>, nodes are randomly selected to participate in these temporal consensus teams. After consensus, teams are disbanded, and new consensus teams are selected randomly for later blocks.</p><p>Each node runs the full suite of xx network software, giving the node an equal opportunity to participate as a member of a mixing team, an endorser team, and/or a block producer team for each processed xx block.</p>"
+          "html": "<p>Small teams of nodes are randomly selected from the global population of hundreds of xx nodes to form mixing teams. These teams then precompute the mix and encryption we use for <a href=\"/wp-content/uploads/2021/10/xxcMixwhitepaper.pdf\">cMix processing</a>.</p><p>After completing the precomputation, each team advertises their availability to users so that each user can connect with a team.  These mixing teams then process user data in real time. Each user’s data is included in an “anonymity set” consisting of 1,000 pieces of data from other users that includes messages, payment instructions, and/or smart contract information.</p><p>These mixing teams are “temporal” because each team is disbanded after it processes its assigned batch. Team nodes return to the general node population, where they are randomly selected to process future batches by participating in another temporal team.</p><p>xx nodes also manage and execute <a href=\"/wp-content/uploads/2021/10/xx-consensus-whitepaper.pdf\">xx consensus</a>, where they can play two different roles:</p><p>— An xx node can be selected to participate in</p><p>an endorsing team that checks and confirms results and reaches consensus for each xx block.</p><p>Or</p><p>— An xx node can be selected to participate in a block producer team that produces each xx block and records it on the xx blockchain.</p><p>As with <a href=\"/wp-content/uploads/2021/10/xxcMixwhitepaper.pdf\">xx cMix</a>, nodes are randomly selected to participate in these temporal consensus teams. After consensus, teams are disbanded, and new consensus teams are selected randomly for later blocks.</p><p>Each node runs the full suite of xx network software, giving the node an equal opportunity to participate as a member of a mixing team, an endorser team, and/or a block producer team for each processed xx block.</p>"
         },
         {
           "title": "How are nodes rewarded for running the network?",
@@ -148,7 +148,7 @@
         },
         {
           "title": "How does staking a node work?",
-          "html": "<p>Any <a href=\"/\">xx coin</a> holder can stake and help secure the network, support liquidity, or contribute to governance. xx coin holders that own and control coins with a wallet or an exchange supported by the xx network can easily stake an xx node with their coins. In return, they earn rewards. There are three purposes for staking nodes within the xx network.</p><ol><li>Securing the Network: Staking nodes helps secure the xx network by incentivising node operators and coin holders to perform their tasks efficiently.</li><li>Staking for Liquidity: Staking xx liquidity pools is critical to supporting healthy markets for <a href=\"/\">xx coin</a>. Staking ensures the coin can be circulated and helps support the xx network ecosystem and tokenomics.</li><li>Staking for Governance<br />Staking xx governance is critical to supporting the improvement and management of the xx network, ecosystem, and tokenomics.</li></ol>"
+          "html": "<p>Any <a href=\"/coin/\">xx coin</a> holder can stake and help secure the network, support liquidity, or contribute to governance. xx coin holders that own and control coins with a wallet or an exchange supported by the xx network can easily stake an xx node with their coins. In return, they earn rewards. There are three purposes for staking nodes within the xx network.</p><ol><li>Securing the Network: Staking nodes helps secure the xx network by incentivising node operators and coin holders to perform their tasks efficiently.</li><li>Staking for Liquidity: Staking xx liquidity pools is critical to supporting healthy markets for <a href=\"/coin/\">xx coin</a>. Staking ensures the coin can be circulated and helps support the xx network ecosystem and tokenomics.</li><li>Staking for Governance<br />Staking xx governance is critical to supporting the improvement and management of the xx network, ecosystem, and tokenomics.</li></ol>"
         }
       ]
     },
@@ -210,7 +210,7 @@
     {
       "kind": "button",
       "text": "Learn More",
-      "href": "https://xxfoundation.org/overview/"
+      "href": "/overview/"
     },
     {
       "kind": "heading",
@@ -224,7 +224,7 @@
     {
       "kind": "button",
       "text": "xx network",
-      "href": "/blockchain/"
+      "href": null
     }
   ]
 }

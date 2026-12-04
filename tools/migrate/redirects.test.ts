@@ -1,4 +1,4 @@
-import { buildRedirects, fileCopies, languageForwards, postAliases } from './redirects.ts';
+import { buildRedirects, fileCopies, languageForwards, mergeStage1, postAliases } from './redirects.ts';
 
 const r = (from: string, to: string) => ({ url: from, action_data: to, status: 'enabled', regex: '0', last_count: '10', last_access: '2025-06-01 00:00:00' });
 
@@ -74,4 +74,13 @@ test('file-like old addresses pointing at local documents are served as copies',
     { from: '/coin/', to: '/' },
     { from: '/old.pdf', to: 'https://example.org/x.pdf' },
   ])).toEqual([{ from: '/xx-whitepaper-v1.3.pdf', to: '/wp-content/uploads/2021/10/xx-whitepaper-v2.0.pdf' }]);
+});
+
+test('stage 1: specific rules win over language forwards, and land in one hop', () => {
+  const built = [{ from: '/de/developers/', to: '/de/developers-mixnet/' }, { from: '/coin/', to: '/' }];
+  const lang = languageForwards(['/', '/developers/', '/developers-mixnet/']);
+  const merged = mergeStage1(built, lang);
+  expect(merged.redirects).toEqual([{ from: '/de/developers/', to: '/developers-mixnet/' }, { from: '/coin/', to: '/' }]);
+  expect(merged.lang.some((r) => r.from === '/de/developers/')).toBe(false);
+  expect(merged.lang).toContainEqual({ from: '/de/developers-mixnet/', to: '/developers-mixnet/', note: 'stage1-lang' });
 });

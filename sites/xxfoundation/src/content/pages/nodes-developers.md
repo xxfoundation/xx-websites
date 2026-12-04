@@ -86,7 +86,7 @@ Deferred distribution of xx coin rewards for Canary Net Node participation prior
 
 <details><summary>Node and Gateway Tarballs</summary><p>[elementor-template id="8122"]</p></details>
 
--   [Wiki](https://xxnetwork.wiki/)
+-   Wiki
 
 -   [Forum](https://forum.xx.network/c/betanet/15)
 

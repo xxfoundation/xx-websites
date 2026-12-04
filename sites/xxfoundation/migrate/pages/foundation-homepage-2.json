@@ -42,7 +42,7 @@
     {
       "kind": "button",
       "text": "Learn More",
-      "href": "/new-xx-explorer-released/"
+      "href": "/new-xx-explorer/"
     },
     {
       "kind": "image",
@@ -61,7 +61,7 @@
     {
       "kind": "button",
       "text": "Learn More",
-      "href": "https://votexx.org/"
+      "href": null
     },
     {
       "kind": "image",
@@ -99,7 +99,7 @@
     {
       "kind": "button",
       "text": "Learn More",
-      "href": "/archive/xx-grants"
+      "href": null
     },
     {
       "kind": "heading",
@@ -118,7 +118,7 @@
     {
       "kind": "button",
       "text": "Apply Here",
-      "href": "/archive/xx-foundation-announces-the-xx-dapps-grant-program/"
+      "href": null
     },
     {
       "kind": "heading",

@@ -33,15 +33,18 @@ export function resolvesInDist(dist: string, href: string): boolean {
   return candidates.some((c) => existsSync(join(dist, c)) && statSync(join(dist, c)).isFile());
 }
 
-function refs(html: string): { tag: string; attr: string; value: string }[] {
+function refs(html: string): { tag: string; attr: string; value: string; rel: string }[] {
   const doc = parse(html);
-  const out: { tag: string; attr: string; value: string }[] = [];
+  const out: { tag: string; attr: string; value: string; rel: string }[] = [];
   for (const el of doc.querySelectorAll('a[href], link[href], img[src], script[src], iframe[src], source[src], video[src]')) {
     const attr = el.hasAttribute('href') ? 'href' : 'src';
-    out.push({ tag: el.tagName.toLowerCase(), attr, value: el.getAttribute(attr) ?? '' });
+    out.push({ tag: el.tagName.toLowerCase(), attr, value: el.getAttribute(attr) ?? '', rel: (el.getAttribute('rel') ?? '').toLowerCase() });
   }
   return out;
 }
+
+/** <link> elements that make the browser fetch something (not canonical/alternate). */
+const LOADING_REL = /stylesheet|preload|modulepreload|icon|manifest|mask-icon/;
 
 export function findBrokenInternal(dist: string): Finding[] {
   const out: Finding[] = [];
@@ -69,7 +72,7 @@ export function findForeignAssets(dist: string): Finding[] {
   for (const f of htmlFiles(dist)) {
     for (const r of refs(readFileSync(f, 'utf8'))) {
       if (!isExternal(r.value)) continue;
-      const loads = r.tag === 'script' || r.tag === 'link' || r.tag === 'img' || r.tag === 'iframe' || r.tag === 'source' || r.tag === 'video';
+      const loads = r.tag === 'script' || (r.tag === 'link' && LOADING_REL.test(r.rel)) || r.tag === 'img' || r.tag === 'iframe' || r.tag === 'source' || r.tag === 'video';
       if (!loads) continue;
       if (r.tag === 'iframe' && /^https:\/\/www\.youtube-nocookie\.com\/embed\//.test(r.value)) continue;
       out.push({ file: relative(dist, f), href: r.value });

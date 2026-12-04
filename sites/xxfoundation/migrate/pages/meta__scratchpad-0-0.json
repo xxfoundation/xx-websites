@@ -20,7 +20,7 @@
     {
       "kind": "button",
       "text": "+ LEARN MORE",
-      "href": "/join-the-network/"
+      "href": null
     },
     {
       "kind": "heading",
@@ -34,7 +34,7 @@
     {
       "kind": "button",
       "text": "+ SETUP AN XX NODE",
-      "href": "/join-the-network/"
+      "href": null
     },
     {
       "kind": "heading",
@@ -48,12 +48,12 @@
     {
       "kind": "button",
       "text": "+ LEARN MORE",
-      "href": "/david-chaum/"
+      "href": null
     },
     {
       "kind": "button",
       "text": "+ LEARN MORE",
-      "href": "/team/"
+      "href": null
     },
     {
       "kind": "heading",
@@ -67,7 +67,7 @@
     {
       "kind": "button",
       "text": "Join xx network",
-      "href": "/join-the-network/"
+      "href": null
     },
     {
       "kind": "heading",

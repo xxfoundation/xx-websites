@@ -38,7 +38,7 @@
     {
       "kind": "button",
       "text": "Visit the wiki",
-      "href": "https://xxnetwork.wiki/Main_Page"
+      "href": null
     },
     {
       "kind": "heading",
@@ -52,7 +52,7 @@
     {
       "kind": "button",
       "text": "Read Overview",
-      "href": "https://xxnetwork.wiki/index.php/Xx_network_Software_Overview"
+      "href": null
     },
     {
       "kind": "heading",
@@ -192,7 +192,7 @@
       "items": [
         {
           "text": "Technical Specifications",
-          "href": "/developers-mixnet/"
+          "href": "/messenger/tech-specs/"
         }
       ]
     },

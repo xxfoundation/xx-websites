@@ -44,7 +44,7 @@
       "kind": "card",
       "title": "Codebase Overview",
       "html": "",
-      "href": "https://xxnetwork.wiki/Xx_network_Software_Overview"
+      "href": "Change Codebase Overview link: https://xxnetwork.wiki/index.php/Xx_network_Software_Overview"
     },
     {
       "kind": "card",
@@ -143,7 +143,7 @@
       "items": [
         {
           "text": "Technical Specifications",
-          "href": "/developers-mixnet/"
+          "href": "/messenger/tech-specs/"
         }
       ]
     },
@@ -167,12 +167,12 @@
     },
     {
       "kind": "text",
-      "html": "<p>Join our communities on <a href=\"https://discord.com/invite/Y8pCkbK\">Discord</a>, <a href=\"https://t.me/xxnetwork\">Telegram</a>, the <a href=\"https://forum.xx.network/\">Technical Forum</a>, and <a href=\"/contact/\">more</a>.</p>"
+      "html": "<p>Join our communities on <a href=\"https://discord.com/invite/Y8pCkbK\">Discord</a>, <a href=\"https://t.me/xxnetwork\">Telegram</a>, the <a href=\"https://forum.xx.network/\">Technical Forum</a>, and <a href=\"https://xxfoundation.org/contact/\">more</a>.</p>"
     },
     {
       "kind": "button",
       "text": "Get in Touch",
-      "href": "/contact/"
+      "href": "https://xxfoundation.org/contact/"
     }
   ]
 }

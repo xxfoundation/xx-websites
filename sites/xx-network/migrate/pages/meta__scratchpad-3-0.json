@@ -55,7 +55,7 @@
     {
       "kind": "button",
       "text": "Learn More",
-      "href": "/projects/"
+      "href": null
     },
     {
       "kind": "heading",
@@ -156,7 +156,7 @@
     {
       "kind": "button",
       "text": "+ READ ALL",
-      "href": "/blog/"
+      "href": "/resources/"
     },
     {
       "kind": "heading",

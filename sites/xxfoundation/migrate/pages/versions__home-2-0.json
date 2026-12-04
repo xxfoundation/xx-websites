@@ -57,7 +57,7 @@
     {
       "kind": "button",
       "text": "Discover xx network",
-      "href": "/blockchain/"
+      "href": null
     },
     {
       "kind": "heading",
@@ -71,7 +71,7 @@
     {
       "kind": "button",
       "text": "See xx coin",
-      "href": "/"
+      "href": "/coin/"
     },
     {
       "kind": "heading",
@@ -85,7 +85,7 @@
     {
       "kind": "button",
       "text": "Read More",
-      "href": "/david-chaum/"
+      "href": null
     },
     {
       "kind": "heading",
@@ -140,7 +140,7 @@
     {
       "kind": "button",
       "text": "+ READ ALL",
-      "href": "/blog/"
+      "href": "/resources/"
     },
     {
       "kind": "card",

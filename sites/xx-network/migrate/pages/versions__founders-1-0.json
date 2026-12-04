@@ -18,35 +18,35 @@
       "title": "David Chaum",
       "html": "<p>Founder<br /> \nCryptographer, Visionary</p>",
       "image": "/wp-content/uploads/2021/10/team-photo-david-chaum@2x.png",
-      "href": "/david-chaum/"
+      "href": null
     },
     {
       "kind": "card",
       "title": "Richard T. Carback III, PhD",
       "html": "<p>Co-founder<br />\nEngineer, Cryptographer</p>",
       "image": "/wp-content/uploads/2021/10/team-photo-richard-carback@2x.png",
-      "href": "/rick-carback/"
+      "href": null
     },
     {
       "kind": "card",
       "title": "William Carter",
       "html": "<p>Co-founder<br />\nEngineer, Operations</p>",
       "image": "/wp-content/uploads/2021/10/team-photo-william-carter@2x.png",
-      "href": "/william-carter/"
+      "href": null
     },
     {
       "kind": "card",
       "title": "Jim Dolbear",
       "html": "<p>Co-founder<br />\nExecutive, Strategy</p>",
       "image": "/wp-content/uploads/2021/10/team-photo-jim-dolbear@2x.png",
-      "href": "/james-dolbear/"
+      "href": null
     },
     {
       "kind": "card",
       "title": "Benjamin Wenger",
       "html": "<p>Co-founder<br />\nEngineer, Systems Architect</p>",
       "image": "/wp-content/uploads/2021/10/team-photo-benjamin-wegner@2x.png",
-      "href": "/ben-wenger/"
+      "href": null
     },
     {
       "kind": "text",
@@ -64,7 +64,7 @@
     {
       "kind": "button",
       "text": "xx network",
-      "href": "/blockchain/"
+      "href": null
     }
   ]
 }

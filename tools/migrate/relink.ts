@@ -2,18 +2,27 @@ import { existsSync, readdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { pathToFileURL } from 'node:url';
 import type { Block } from './elementor.ts';
-import { blogPaths, currentPaths, type Redirect } from './redirects.ts';
+import { readCache } from './cache.ts';
+import { rewriteHref } from './links.ts';
+import { blogPaths, currentPaths, normalizePath, type Redirect } from './redirects.ts';
 import { REPO_ROOT, SITES, siteArg } from './sites.ts';
 import type { SiteId } from './types.ts';
 
 export interface RelinkContext {
   site: SiteId;
+  /** Addresses that answer on this site: pages, posts, redirect sources, files. */
   live: Set<string>;
   redirects: Map<string, string>;
+  /** The other site: content cloned from it links to its pages as if they were local. */
+  other?: { domain: string; live: Set<string> };
 }
 
-/** Point an internal link straight at the live page it ends up on; anything else is returned unchanged. */
-export function resolveInternal(href: string, ctx: RelinkContext): string {
+/**
+ * Where an internal link should point: a live address on this site (through old redirects and old post
+ * prefixes), else the same page on the other site as an absolute link, else null (the link goes, its text stays).
+ * External links are returned unchanged.
+ */
+export function resolveInternal(href: string, ctx: RelinkContext): string | null {
   if (!href.startsWith('/') || href.startsWith('//')) return href;
   const cut = href.search(/[?#]/);
   const path = cut === -1 ? href : href.slice(0, cut);
@@ -21,16 +30,24 @@ export function resolveInternal(href: string, ctx: RelinkContext): string {
   const candidates = [path];
   const old = /^\/(?:blog|archive)\/([^/]+)\/$/.exec(path);
   if (old) candidates.push(`/${old[1]}/`, `/blog/${old[1]}/`);
+  const ends: string[] = [];
   for (const c of candidates) {
     if (ctx.live.has(c)) return c + suffix;
     let cur = c;
     for (let i = 0; i < 5 && ctx.redirects.has(cur); i++) cur = ctx.redirects.get(cur)!;
-    if (cur !== c && (ctx.live.has(cur) || !cur.startsWith('/'))) return cur + (cur.startsWith('/') ? suffix : '');
+    if (!cur.startsWith('/')) return cur;
+    if (cur !== c && ctx.live.has(cur)) return cur + suffix;
+    ends.push(c, cur);
   }
-  return href;
+  if (ctx.other) for (const e of ends) if (ctx.other.live.has(e)) return `https://${ctx.other.domain}${e}${suffix}`;
+  return null;
 }
 
-const relinkHtml = (html: string, ctx: RelinkContext) => html.replace(/href="(\/[^"]*)"/g, (_m, h: string) => `href="${resolveInternal(h, ctx)}"`);
+const relinkHtml = (html: string, ctx: RelinkContext) =>
+  html.replace(/<a href="(\/[^"]*)">([\s\S]*?)<\/a>/g, (_m, h: string, text: string) => {
+    const to = resolveInternal(h, ctx);
+    return to === null ? text : `<a href="${to}">${text}</a>`;
+  });
 const relinkHref = (h: string | null, ctx: RelinkContext) => (h === null ? null : resolveInternal(h, ctx));
 
 export function relinkBlocks(blocks: Block[], ctx: RelinkContext): Block[] {
@@ -46,13 +63,49 @@ export function relinkBlocks(blocks: Block[], ctx: RelinkContext): Block[] {
   });
 }
 
+function publicFiles(site: SiteId): string[] {
+  const root = join(REPO_ROOT, SITES[site].dir, 'public');
+  const out: string[] = [];
+  const walk = (d: string) => {
+    for (const e of readdirSync(d, { withFileTypes: true })) {
+      const p = join(d, e.name);
+      if (e.isDirectory()) walk(p);
+      else { const rel = p.slice(root.length); out.push(rel, encodeURI(rel)); }
+    }
+  };
+  if (existsSync(root)) walk(root);
+  return out;
+}
+
+/** Markdown links and inline HTML anchors; dead internal links keep only their text. */
+export function relinkMarkdown(md: string, ctx: RelinkContext): string {
+  return relinkHtml(
+    md.replace(/\[([^\]]*)\]\((\/[^)\s]*)\)/g, (_m, text: string, h: string) => {
+      const to = resolveInternal(h, ctx);
+      return to === null ? text : `[${text}](${to})`;
+    }),
+    ctx,
+  );
+}
+
 function context(site: SiteId): RelinkContext {
   const dir = join(REPO_ROOT, SITES[site].dir);
   const read = (f: string): Redirect[] => (existsSync(join(dir, f)) ? JSON.parse(readFileSync(join(dir, f), 'utf8')) : []);
+  const kept = read('redirects.json');
+  // Every enabled exact rule of the old site counts for links in its own content (not only the ones still used in 2025).
+  const redirects = new Map<string, string>();
+  for (const r of readCache(site, 'redirection_items')) {
+    if (r.status !== 'enabled' || r.regex !== '0') continue;
+    const to = rewriteHref(r.action_data ?? '', site);
+    if (to) redirects.set(normalizePath(r.url ?? ''), /^[a-z][a-z0-9+.-]*:/i.test(to) ? to : normalizePath(to));
+  }
+  for (const r of kept) redirects.set(r.from, r.to);
+  const other: SiteId = site === 'xxn' ? 'xxf' : 'xxn';
   return {
     site,
-    live: new Set([...currentPaths(site), ...blogPaths(site)]),
-    redirects: new Map(read('redirects.json').map((r) => [r.from, r.to])),
+    live: new Set([...currentPaths(site), ...blogPaths(site), ...kept.map((r) => r.from), ...publicFiles(site), '/rss.xml', '/search/']),
+    redirects,
+    other: { domain: SITES[other].domain, live: new Set([...currentPaths(other), ...blogPaths(other)]) },
   };
 }
 
@@ -74,11 +127,9 @@ if (import.meta.url === pathToFileURL(process.argv[1] ?? '').href) {
     });
   for (const f of readdirSync(join(dir, 'migrate/pages'))) jsonBlocks(join(dir, 'migrate/pages', f));
   jsonBlocks(join(dir, 'migrate/footer.json'));
-  rewrite(join(dir, 'src/data/menus.json'), (s) => s.replace(/"href": "(\/[^"]*)"/g, (_m, h: string) => `"href": "${resolveInternal(h, ctx)}"`));
+  rewrite(join(dir, 'src/data/menus.json'), (s) => s.replace(/"href": "(\/[^"]*)"/g, (_m, h: string) => `"href": "${resolveInternal(h, ctx) ?? h}"`));
   for (const f of readdirSync(join(dir, 'src/content/blog')).filter((f) => f.endsWith('.md'))) {
-    rewrite(join(dir, 'src/content/blog', f), (s) =>
-      s.replace(/\]\((\/[^)\s]*)\)/g, (_m, h: string) => `](${resolveInternal(h, ctx)})`).replace(/href="(\/[^"]*)"/g, (_m, h: string) => `href="${resolveInternal(h, ctx)}"`),
-    );
+    rewrite(join(dir, 'src/content/blog', f), (s) => relinkMarkdown(s, ctx));
   }
   console.log(`${site}: relinked ${changed} files`);
 }

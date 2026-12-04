@@ -5,39 +5,39 @@
   },
   {
     "from": "/de/coin/",
-    "to": "/de/"
+    "to": "/"
   },
   {
     "from": "/es/coin/",
-    "to": "/es/"
+    "to": "/"
   },
   {
     "from": "/ja/coin/",
-    "to": "/ja/"
+    "to": "/"
   },
   {
     "from": "/ru/coin/",
-    "to": "/ru/"
+    "to": "/"
   },
   {
     "from": "/pt/coin/",
-    "to": "/pt/"
+    "to": "/"
   },
   {
     "from": "/zh/coin/",
-    "to": "/zh/"
+    "to": "/"
   },
   {
     "from": "/ko/coin/",
-    "to": "/ko/"
+    "to": "/"
   },
   {
     "from": "/uk/coin/",
-    "to": "/uk/"
+    "to": "/"
   },
   {
     "from": "/tr/coin/",
-    "to": "/tr/"
+    "to": "/"
   },
   {
     "from": "/new-xx-explorer/",

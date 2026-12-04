@@ -40,7 +40,7 @@ Stay up to date with xx network as we continue our work in the ecosystem.
 
 The first and only quantum-resistant and privacy-focused blockchain ecosystem.
 
-[xx network](/blockchain/)
+xx network
 
 #### OUR HISTORY
 
@@ -52,7 +52,7 @@ Building on his involvement in several successful and cutting-edge blockchain pr
 
 Over the next five years, the essential elements were developed in stealth as xx consensus (quantum-resistant blockchain protocol), xx cMix (privacy layer), and Praxxis. In 2020, these three innovations were merged to form the xx network.
 
-[\+ READ MORE](/david-chaum/)
+\+ READ MORE
 
 #### Creation of the xx network
 

@@ -65,3 +65,9 @@ test('mail links to dangerous domains are dropped too', () => {
 test('cleanHtml keeps details/summary disclosures', () => {
   expect(cleanHtml('<details><summary>Q</summary><p>A</p></details>', 'xxn')).toBe('<details><summary>Q</summary><p>A</p></details>');
 });
+
+test('domains found lapsed or re-registered on 2026-12-04 are dropped', () => {
+  expect(rewriteHref('https://votexx.org/', 'xxf')).toBeNull();
+  expect(rewriteHref('https://xxcollective.io/', 'xxn')).toBeNull();
+  expect(rewriteHref('https://xxnetwork.wiki/wiki/Main_Page', 'xxn')).toBeNull();
+});

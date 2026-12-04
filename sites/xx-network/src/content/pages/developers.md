@@ -20,7 +20,7 @@ Run your own local cMix network for the development and testing of next-generati
 
 ### [Integration](https://git.xx.network/elixxir/integration)
 
-### [Codebase Overview](https://xxnetwork.wiki/Xx_network_Software_Overview)
+### Codebase Overview
 
 ### [Source Code elixir (Git)](https://git.xx.network/elixxir)
 
@@ -56,6 +56,6 @@ Explore the MainNet dashboard to see the xx network operating in real time inclu
 
 ## Connect With Us
 
-Join our communities on [Discord](https://discord.com/invite/Y8pCkbK), [Telegram](https://t.me/xxnetwork), the [Technical Forum](https://forum.xx.network/), and [more](/contact/).
+Join our communities on [Discord](https://discord.com/invite/Y8pCkbK), [Telegram](https://t.me/xxnetwork), the [Technical Forum](https://forum.xx.network/), and [more](https://xxfoundation.org/contact/).
 
-[Get in Touch](/contact/)
+[Get in Touch](https://xxfoundation.org/contact/)

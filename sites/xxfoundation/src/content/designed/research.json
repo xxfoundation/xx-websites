@@ -105,7 +105,7 @@
       "items": [
         {
           "title": "Status",
-          "html": "<p>Paper submitted, waiting for potential acceptance. Published with multiple well-known academic authors. <a href=\"https://votexx.org/\">A useable voting system</a> has been developed based on this work.</p>"
+          "html": "<p>Paper submitted, waiting for potential acceptance. Published with multiple well-known academic authors. <span>A useable voting system</span> has been developed based on this work.</p>"
         }
       ]
     },
@@ -121,7 +121,7 @@
     {
       "kind": "button",
       "text": "Review guidelines HERE",
-      "href": "/xx-grants-program-reboot/"
+      "href": "/blog/xx-grants-program-reboot/"
     }
   ]
 }

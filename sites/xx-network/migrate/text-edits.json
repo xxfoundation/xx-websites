@@ -61,5 +61,11 @@
     "path": "/",
     "remove": "Nodes Worldwide: 367",
     "why": "a counter widget showing a number frozen in June 2025; the live count is on the dashboard"
+  },
+  {
+    "path": "*",
+    "find": "https://staking.xx.nework",
+    "replace": "https://staking.xx.network",
+    "why": "typo; xx.nework is unregistered, so anyone could take it (check-domains 2026-12-04)"
   }
 ]

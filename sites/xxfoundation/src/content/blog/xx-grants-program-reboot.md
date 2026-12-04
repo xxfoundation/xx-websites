@@ -19,7 +19,7 @@ Let's put that into perspective. Given the XX coin's current price, this enhance
 
 **Application Details**
 
-We welcome you to use your creativity to explore new ideas that utilize the xx network. Find out more details about how to apply for xx-Grants [here](/2024-privacy-grants-applications-are-live/).
+We welcome you to use your creativity to explore new ideas that utilize the xx network. Find out more details about how to apply for xx-Grants [here](/blog/2024-privacy-grants-applications-are-live/).
 
 You can help build the xxnetwork while doing what you love.
 
