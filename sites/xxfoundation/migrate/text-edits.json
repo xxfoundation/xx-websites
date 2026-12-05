@@ -124,5 +124,11 @@
     "find": "Using quantum cryptography and scalable consensus",
     "replace": "Designed for quantum-resistant cryptography and scalable consensus",
     "why": "quantum-resistant cryptography is a design goal in the whitepapers; the network does not use it today"
+  },
+  {
+    "path": "/welcome/",
+    "find": "create quantum-ready wallets, stake your xx coins",
+    "replace": "create wallets designed for a future quantum-secure upgrade, stake your xx coins",
+    "why": "wallets made with Sleeve hold a backup key for a quantum-secure upgrade that is not built yet, so \"quantum-ready\" overstates what they do today"
   }
 ]

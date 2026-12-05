@@ -1311,8 +1311,8 @@
     "t": "A menos que se indique lo contrario, todos los términos no definidos específicamente en esta Política tienen el significado que se les asigna en nuestras Condiciones de Uso. Esta Política forma parte de las Condiciones de Uso.",
     "src": "trp-machine"
   },
-  "Use the official web-based wallet app to create quantum-ready wallets, stake your xx coins, and vote on network issues.": {
-    "t": "Utilice la aplicación web oficial de monederos para crear monederos preparados para la computación cuántica, hacer staking de sus xx coins y votar sobre cuestiones de la red.",
+  "Use the official web-based wallet app to create wallets designed for a future quantum-secure upgrade, stake your xx coins, and vote on network issues.": {
+    "t": "Utilice la aplicación web oficial de monederos para crear monederos diseñados para una futura actualización con seguridad cuántica, hacer staking de sus xx coins y votar sobre cuestiones de la red.",
     "src": "machine"
   },
   "User Content": {

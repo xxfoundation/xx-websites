@@ -1323,8 +1323,12 @@
     "t": "在 xx network 上运行节点",
     "src": "machine"
   },
-  "Run your own local xx network blockchain for the development and testing of our groundbreaking quantum-ready wallets in a nPoS environment.": {
-    "t": "在 nPoS 环境中运行您自己的本地 xx network 区块链，用于开发和测试我们开创性的量子就绪钱包。",
+  "Run your own local xx network blockchain for the development and testing of our groundbreaking wallets, designed for a future quantum-secure upgrade, in a nPoS environment.": {
+    "t": "在 nPoS 环境中运行您自己的本地 xx network 区块链，用于开发和测试我们为将来的量子安全升级而设计的开创性钱包。",
+    "src": "machine"
+  },
+  "Run your own local xx network blockchain for the development and testing of our groundbreaking wallets, designed for a future quantum-secure upgrade, in a…": {
+    "t": "在 nPoS 环境中运行您自己的本地 xx network 区块链，用于开发和测试我们为将来的量子安全升级而设计的开创性钱包…",
     "src": "machine"
   },
   "Runs a local cMix network for testing": {
@@ -1687,8 +1691,8 @@
     "t": "2026年12月更新：下文所述的量子安全是一项目标，尚未成为现实。目前，cMixx 和 xx blockchain 依赖于大规模量子计算机能够破解的密码学，Sleeve 钱包的量子安全升级也尚未实现。",
     "src": "machine"
   },
-  "Use the official web-based wallet app to create quantum-ready wallets, stake your xx coins, and vote on network issues.": {
-    "t": "使用官方网页版钱包应用创建量子就绪的钱包、质押您的 xx coin，并就网络事务进行投票。",
+  "Use the official web-based wallet app to create wallets designed for a future quantum-secure upgrade, stake your xx coins, and vote on network issues.": {
+    "t": "使用官方网页版钱包应用创建为将来的量子安全升级而设计的钱包、质押您的 xx coin，并就网络事务进行投票。",
     "src": "machine"
   },
   "Visit the Technical Forum": {
@@ -1735,8 +1739,8 @@
     "t": "想通过运行 xx blockchain 验证人和 cMix 节点加入 xx network 吗？",
     "src": "machine"
   },
-  "Want to run your own local xx network blockchain for the development and testing of our groundbreaking quantum-ready wallets in a nPoS environment?": {
-    "t": "想在 nPoS 环境中运行您自己的本地 xx network 区块链，用于开发和测试我们开创性的量子就绪钱包吗？",
+  "Want to run your own local xx network blockchain for the development and testing of our groundbreaking wallets, designed for a future quantum-secure upgrade, in a nPoS environment?": {
+    "t": "想在 nPoS 环境中运行您自己的本地 xx network 区块链，用于开发和测试我们为将来的量子安全升级而设计的开创性钱包吗？",
     "src": "machine"
   },
   "Want to start developing your dApp on the xx network?": {

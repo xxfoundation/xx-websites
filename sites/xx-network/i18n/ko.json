@@ -1323,8 +1323,12 @@
     "t": "xx network에서 노드 운영하기",
     "src": "machine"
   },
-  "Run your own local xx network blockchain for the development and testing of our groundbreaking quantum-ready wallets in a nPoS environment.": {
-    "t": "nPoS 환경에서 획기적인 양자 대비 지갑을 개발하고 테스트할 수 있도록 자체 로컬 xx network 블록체인을 실행하십시오.",
+  "Run your own local xx network blockchain for the development and testing of our groundbreaking wallets, designed for a future quantum-secure upgrade, in a nPoS environment.": {
+    "t": "nPoS 환경에서, 향후 양자 보안 업그레이드를 위해 설계된 획기적인 지갑을 개발하고 테스트할 수 있도록 자체 로컬 xx network 블록체인을 실행하십시오.",
+    "src": "machine"
+  },
+  "Run your own local xx network blockchain for the development and testing of our groundbreaking wallets, designed for a future quantum-secure upgrade, in a…": {
+    "t": "nPoS 환경에서, 향후 양자 보안 업그레이드를 위해 설계된 획기적인 지갑을 개발하고 테스트할 수 있도록 자체 로컬 xx network 블록체인을…",
     "src": "machine"
   },
   "Runs a local cMix network for testing": {
@@ -1687,8 +1691,8 @@
     "t": "2026년 12월 업데이트: 아래에 설명된 양자 보안은 목표이며, 아직 실현되지 않았습니다. 현재 cMixx와 xx blockchain은 대규모 양자 컴퓨터가 깨뜨릴 수 있는 암호에 의존하며, Sleeve 지갑용 양자 보안 업그레이드는 아직 구현되지 않았습니다.",
     "src": "machine"
   },
-  "Use the official web-based wallet app to create quantum-ready wallets, stake your xx coins, and vote on network issues.": {
-    "t": "공식 웹 기반 지갑 앱을 사용하여 양자 대비 지갑을 만들고, xx coin을 스테이킹하고, 네트워크 안건에 투표하십시오.",
+  "Use the official web-based wallet app to create wallets designed for a future quantum-secure upgrade, stake your xx coins, and vote on network issues.": {
+    "t": "공식 웹 기반 지갑 앱을 사용하여 향후 양자 보안 업그레이드를 위해 설계된 지갑을 만들고, xx coin을 스테이킹하고, 네트워크 안건에 투표하십시오.",
     "src": "machine"
   },
   "Visit the Technical Forum": {
@@ -1735,8 +1739,8 @@
     "t": "xx blockchain 검증인과 cMix 노드를 실행하여 xx network에 참여하고 싶으십니까?",
     "src": "trp-machine"
   },
-  "Want to run your own local xx network blockchain for the development and testing of our groundbreaking quantum-ready wallets in a nPoS environment?": {
-    "t": "nPoS 환경에서 획기적인 양자 대비 지갑을 개발하고 테스트하기 위해 자체 로컬 xx network 블록체인을 실행하고 싶으십니까?",
+  "Want to run your own local xx network blockchain for the development and testing of our groundbreaking wallets, designed for a future quantum-secure upgrade, in a nPoS environment?": {
+    "t": "nPoS 환경에서, 향후 양자 보안 업그레이드를 위해 설계된 획기적인 지갑을 개발하고 테스트하기 위해 자체 로컬 xx network 블록체인을 실행하고 싶으십니까?",
     "src": "machine"
   },
   "Want to start developing your dApp on the xx network?": {

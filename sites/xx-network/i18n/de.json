@@ -1323,9 +1323,13 @@
     "t": "Betreibe einen Node im xx network",
     "src": "machine"
   },
-  "Run your own local xx network blockchain for the development and testing of our groundbreaking quantum-ready wallets in a nPoS environment.": {
-    "t": "Betreibe deine eigene lokale xx network-Blockchain für die Entwicklung und das Testen unserer bahnbrechenden quantenfähigen Wallets in einer nPoS-Umgebung.",
-    "src": "trp-machine"
+  "Run your own local xx network blockchain for the development and testing of our groundbreaking wallets, designed for a future quantum-secure upgrade, in a nPoS environment.": {
+    "t": "Betreibe deine eigene lokale xx network-Blockchain für die Entwicklung und das Testen unserer bahnbrechenden Wallets, die auf ein künftiges quantensicheres Upgrade ausgelegt sind, in einer nPoS-Umgebung.",
+    "src": "machine"
+  },
+  "Run your own local xx network blockchain for the development and testing of our groundbreaking wallets, designed for a future quantum-secure upgrade, in a…": {
+    "t": "Betreibe deine eigene lokale xx network-Blockchain für die Entwicklung und das Testen unserer bahnbrechenden Wallets, die auf ein künftiges quantensicheres Upgrade ausgelegt sind, in einer…",
+    "src": "machine"
   },
   "Runs a local cMix network for testing": {
     "t": "Betreibt ein lokales cMix-Netzwerk für Tests",
@@ -1687,8 +1691,8 @@
     "t": "Update, Dezember 2026: Die im Folgenden beschriebene Quantensicherheit ist ein Ziel und noch nicht umgesetzt. Heute beruhen cMixx und die xx blockchain auf Kryptografie, die ein ausreichend großer Quantencomputer brechen könnte, und das quantensichere Upgrade für Sleeve-Wallets wurde noch nicht entwickelt.",
     "src": "machine"
   },
-  "Use the official web-based wallet app to create quantum-ready wallets, stake your xx coins, and vote on network issues.": {
-    "t": "Mit der offiziellen webbasierten Wallet-App kannst du quantenfähige Wallets erstellen, deine xx coins staken und über Netzwerkfragen abstimmen.",
+  "Use the official web-based wallet app to create wallets designed for a future quantum-secure upgrade, stake your xx coins, and vote on network issues.": {
+    "t": "Mit der offiziellen webbasierten Wallet-App kannst du Wallets erstellen, die auf ein künftiges quantensicheres Upgrade ausgelegt sind, deine xx coins staken und über Netzwerkfragen abstimmen.",
     "src": "machine"
   },
   "Visit the Technical Forum": {
@@ -1735,9 +1739,9 @@
     "t": "Willst du dem xx network beitreten, indem du einen xx blockchain-Validator und einen cMix-Node betreibst?",
     "src": "machine"
   },
-  "Want to run your own local xx network blockchain for the development and testing of our groundbreaking quantum-ready wallets in a nPoS environment?": {
-    "t": "Möchtest du deine eigene lokale xx network-Blockchain für die Entwicklung und das Testen unserer bahnbrechenden quantenfähigen Wallets in einer nPoS-Umgebung betreiben?",
-    "src": "trp-machine"
+  "Want to run your own local xx network blockchain for the development and testing of our groundbreaking wallets, designed for a future quantum-secure upgrade, in a nPoS environment?": {
+    "t": "Möchtest du deine eigene lokale xx network-Blockchain für die Entwicklung und das Testen unserer bahnbrechenden Wallets, die auf ein künftiges quantensicheres Upgrade ausgelegt sind, in einer nPoS-Umgebung betreiben?",
+    "src": "machine"
   },
   "Want to start developing your dApp on the xx network?": {
     "t": "Du möchtest deine dApp im xx network entwickeln?",

@@ -1311,8 +1311,8 @@
     "t": "Aksi belirtilmedikçe, bu Politikada özel olarak tanımlanmayan tüm terimler, Kullanım Koşullarımızda kendilerine atfedilen anlama sahiptir. Bu Politika, Kullanım Koşullarının bir parçasını oluşturur.",
     "src": "trp-machine"
   },
-  "Use the official web-based wallet app to create quantum-ready wallets, stake your xx coins, and vote on network issues.": {
-    "t": "Kuantuma hazır cüzdanlar oluşturmak, xx coin'lerinizi stake etmek ve ağla ilgili konularda oy kullanmak için resmi web tabanlı cüzdan uygulamasını kullanın.",
+  "Use the official web-based wallet app to create wallets designed for a future quantum-secure upgrade, stake your xx coins, and vote on network issues.": {
+    "t": "Gelecekteki kuantuma karşı güvenli bir yükseltme için tasarlanmış cüzdanlar oluşturmak, xx coin'lerinizi stake etmek ve ağla ilgili konularda oy kullanmak için resmi web tabanlı cüzdan uygulamasını kullanın.",
     "src": "machine"
   },
   "User Content": {

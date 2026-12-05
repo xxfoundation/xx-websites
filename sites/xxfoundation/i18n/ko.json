@@ -1311,8 +1311,8 @@
     "t": "달리 명시되지 않는 한, 본 방침에서 구체적으로 정의되지 않은 모든 용어는 당사 이용약관에서 부여된 의미를 가집니다. 본 방침은 이용약관의 일부를 구성합니다.",
     "src": "machine"
   },
-  "Use the official web-based wallet app to create quantum-ready wallets, stake your xx coins, and vote on network issues.": {
-    "t": "공식 웹 기반 지갑 앱을 사용하여 양자 대비 지갑을 만들고, xx coin을 스테이킹하고, 네트워크 안건에 투표하십시오.",
+  "Use the official web-based wallet app to create wallets designed for a future quantum-secure upgrade, stake your xx coins, and vote on network issues.": {
+    "t": "공식 웹 기반 지갑 앱을 사용하여 향후 양자 보안 업그레이드를 위해 설계된 지갑을 만들고, xx coin을 스테이킹하고, 네트워크 안건에 투표하십시오.",
     "src": "machine"
   },
   "User Content": {

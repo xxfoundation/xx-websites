@@ -1323,9 +1323,13 @@
     "t": "xx network'te Düğüm Çalıştırın",
     "src": "machine"
   },
-  "Run your own local xx network blockchain for the development and testing of our groundbreaking quantum-ready wallets in a nPoS environment.": {
-    "t": "Çığır açan kuantuma hazır cüzdanlarımızın nPoS ortamında geliştirilmesi ve test edilmesi için kendi yerel xx network blok zincirinizi çalıştırın.",
-    "src": "trp-machine"
+  "Run your own local xx network blockchain for the development and testing of our groundbreaking wallets, designed for a future quantum-secure upgrade, in a nPoS environment.": {
+    "t": "Gelecekteki kuantuma karşı güvenli bir yükseltme için tasarlanmış çığır açan cüzdanlarımızın nPoS ortamında geliştirilmesi ve test edilmesi için kendi yerel xx network blok zincirinizi çalıştırın.",
+    "src": "machine"
+  },
+  "Run your own local xx network blockchain for the development and testing of our groundbreaking wallets, designed for a future quantum-secure upgrade, in a…": {
+    "t": "Gelecekteki kuantuma karşı güvenli bir yükseltme için tasarlanmış çığır açan cüzdanlarımızın nPoS ortamında geliştirilmesi ve test edilmesi için kendi yerel xx network blok zincirinizi…",
+    "src": "machine"
   },
   "Runs a local cMix network for testing": {
     "t": "Test için yerel bir cMix ağı çalıştırır",
@@ -1687,8 +1691,8 @@
     "t": "Güncelleme, Aralık 2026: Aşağıda açıklanan kuantum güvenliği bir hedeftir ve henüz hayata geçirilmemiştir. Bugün cMixx ve xx blockchain, yeterince güçlü bir kuantum bilgisayarın kırabileceği kriptografiye dayanır ve Sleeve cüzdanları için kuantuma karşı güvenli yükseltme henüz geliştirilmemiştir.",
     "src": "machine"
   },
-  "Use the official web-based wallet app to create quantum-ready wallets, stake your xx coins, and vote on network issues.": {
-    "t": "Kuantuma hazır cüzdanlar oluşturmak, xx coin'lerinizi stake etmek ve ağla ilgili konularda oy kullanmak için resmi web tabanlı cüzdan uygulamasını kullanın.",
+  "Use the official web-based wallet app to create wallets designed for a future quantum-secure upgrade, stake your xx coins, and vote on network issues.": {
+    "t": "Gelecekteki kuantuma karşı güvenli bir yükseltme için tasarlanmış cüzdanlar oluşturmak, xx coin'lerinizi stake etmek ve ağla ilgili konularda oy kullanmak için resmi web tabanlı cüzdan uygulamasını kullanın.",
     "src": "machine"
   },
   "Visit the Technical Forum": {
@@ -1735,9 +1739,9 @@
     "t": "Bir xx blockchain doğrulayıcısı ve cMix düğümü çalıştırarak xx network'e katılmak ister misiniz?",
     "src": "machine"
   },
-  "Want to run your own local xx network blockchain for the development and testing of our groundbreaking quantum-ready wallets in a nPoS environment?": {
-    "t": "Çığır açan kuantuma hazır cüzdanlarımızın nPoS ortamında geliştirilmesi ve test edilmesi için kendi yerel xx network blok zincirinizi çalıştırmak ister misiniz?",
-    "src": "trp-machine"
+  "Want to run your own local xx network blockchain for the development and testing of our groundbreaking wallets, designed for a future quantum-secure upgrade, in a nPoS environment?": {
+    "t": "Gelecekteki kuantuma karşı güvenli bir yükseltme için tasarlanmış çığır açan cüzdanlarımızın nPoS ortamında geliştirilmesi ve test edilmesi için kendi yerel xx network blok zincirinizi çalıştırmak ister misiniz?",
+    "src": "machine"
   },
   "Want to start developing your dApp on the xx network?": {
     "t": "xx network’te dApp’inizi geliştirmeye başlamak ister misiniz?",

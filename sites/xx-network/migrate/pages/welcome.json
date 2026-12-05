@@ -90,7 +90,7 @@
     {
       "kind": "card",
       "title": "Web Wallet",
-      "html": "<p>Use the official web-based wallet app to create quantum-ready wallets, stake your xx coins, and vote on network issues.</p>",
+      "html": "<p>Use the official web-based wallet app to create wallets designed for a future quantum-secure upgrade, stake your xx coins, and vote on network issues.</p>",
       "image": "/wp-content/uploads/2022/07/image-edit-3.png",
       "href": "https://wallet.xx.network"
     },
@@ -146,7 +146,7 @@
     },
     {
       "kind": "text",
-      "html": "<p>Want to run your own local xx network blockchain for the development and testing of our groundbreaking quantum-ready wallets in a nPoS environment?</p>"
+      "html": "<p>Want to run your own local xx network blockchain for the development and testing of our groundbreaking wallets, designed for a future quantum-secure upgrade, in a nPoS environment?</p>"
     },
     {
       "kind": "button",

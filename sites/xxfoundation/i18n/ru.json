@@ -1311,8 +1311,8 @@
     "t": "Если не указано иное, все термины, не определенные в настоящей Политике, имеют значение, присвоенное им в Условиях использования. Настоящая Политика является частью Условий использования.",
     "src": "trp-machine"
   },
-  "Use the official web-based wallet app to create quantum-ready wallets, stake your xx coins, and vote on network issues.": {
-    "t": "Используйте официальное веб-приложение кошелька, чтобы создавать квантово-устойчивые кошельки, вносить свои xx coin в стейк и голосовать по вопросам сети.",
+  "Use the official web-based wallet app to create wallets designed for a future quantum-secure upgrade, stake your xx coins, and vote on network issues.": {
+    "t": "Используйте официальное веб-приложение кошелька, чтобы создавать кошельки, рассчитанные на будущее квантово-защищенное обновление, вносить свои xx coin в стейк и голосовать по вопросам сети.",
     "src": "machine"
   },
   "User Content": {

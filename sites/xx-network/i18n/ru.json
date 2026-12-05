@@ -1323,8 +1323,12 @@
     "t": "Запустите узел в xx network",
     "src": "machine"
   },
-  "Run your own local xx network blockchain for the development and testing of our groundbreaking quantum-ready wallets in a nPoS environment.": {
-    "t": "Запустите собственный локальный блокчейн xx network для разработки и тестирования наших новаторских квантово-устойчивых кошельков в среде nPoS.",
+  "Run your own local xx network blockchain for the development and testing of our groundbreaking wallets, designed for a future quantum-secure upgrade, in a nPoS environment.": {
+    "t": "Запустите собственный локальный блокчейн xx network для разработки и тестирования наших новаторских кошельков, рассчитанных на будущее квантово-защищенное обновление, в среде nPoS.",
+    "src": "machine"
+  },
+  "Run your own local xx network blockchain for the development and testing of our groundbreaking wallets, designed for a future quantum-secure upgrade, in a…": {
+    "t": "Запустите собственный локальный блокчейн xx network для разработки и тестирования наших новаторских кошельков, рассчитанных на будущее квантово-защищенное обновление, в…",
     "src": "machine"
   },
   "Runs a local cMix network for testing": {
@@ -1687,8 +1691,8 @@
     "t": "Обновление, декабрь 2026 г.: описанная ниже квантовая безопасность — это цель, которая еще не достигнута. Сегодня cMixx и xx blockchain опираются на криптографию, которую мог бы взломать достаточно мощный квантовый компьютер, а квантово-защищенное обновление для кошельков Sleeve пока не реализовано.",
     "src": "machine"
   },
-  "Use the official web-based wallet app to create quantum-ready wallets, stake your xx coins, and vote on network issues.": {
-    "t": "Используйте официальное веб-приложение кошелька, чтобы создавать квантово-устойчивые кошельки, вносить свои xx coin в стейк и голосовать по вопросам сети.",
+  "Use the official web-based wallet app to create wallets designed for a future quantum-secure upgrade, stake your xx coins, and vote on network issues.": {
+    "t": "Используйте официальное веб-приложение кошелька, чтобы создавать кошельки, рассчитанные на будущее квантово-защищенное обновление, вносить свои xx coin в стейк и голосовать по вопросам сети.",
     "src": "machine"
   },
   "Visit the Technical Forum": {
@@ -1735,8 +1739,8 @@
     "t": "Хотите присоединиться к xx network, запустив валидатор xx blockchain и узел cMix?",
     "src": "trp-machine"
   },
-  "Want to run your own local xx network blockchain for the development and testing of our groundbreaking quantum-ready wallets in a nPoS environment?": {
-    "t": "Хотите запустить собственный локальный блокчейн xx network для разработки и тестирования наших новаторских квантово-устойчивых кошельков в среде nPoS?",
+  "Want to run your own local xx network blockchain for the development and testing of our groundbreaking wallets, designed for a future quantum-secure upgrade, in a nPoS environment?": {
+    "t": "Хотите запустить собственный локальный блокчейн xx network для разработки и тестирования наших новаторских кошельков, рассчитанных на будущее квантово-защищенное обновление, в среде nPoS?",
     "src": "machine"
   },
   "Want to start developing your dApp on the xx network?": {

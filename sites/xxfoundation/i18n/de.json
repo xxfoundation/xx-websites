@@ -1311,8 +1311,8 @@
     "t": "Sofern nicht anders angegeben, haben alle Begriffe, die in dieser Richtlinie nicht ausdrücklich definiert sind, die Bedeutung, die ihnen in unseren Nutzungsbedingungen zugewiesen wird. Diese Richtlinie ist Teil der Nutzungsbedingungen.",
     "src": "trp-machine"
   },
-  "Use the official web-based wallet app to create quantum-ready wallets, stake your xx coins, and vote on network issues.": {
-    "t": "Mit der offiziellen webbasierten Wallet-App kannst du quantenfähige Wallets erstellen, deine xx coins staken und über Netzwerkfragen abstimmen.",
+  "Use the official web-based wallet app to create wallets designed for a future quantum-secure upgrade, stake your xx coins, and vote on network issues.": {
+    "t": "Mit der offiziellen webbasierten Wallet-App kannst du Wallets erstellen, die auf ein künftiges quantensicheres Upgrade ausgelegt sind, deine xx coins staken und über Netzwerkfragen abstimmen.",
     "src": "machine"
   },
   "User Content": {

@@ -1311,8 +1311,8 @@
     "t": "除非另有说明，本政策中未具体定义的所有术语均具有我们《使用条款》中赋予的含义。本政策构成《使用条款》的一部分。",
     "src": "machine"
   },
-  "Use the official web-based wallet app to create quantum-ready wallets, stake your xx coins, and vote on network issues.": {
-    "t": "使用官方网页版钱包应用创建量子就绪的钱包、质押您的 xx coin，并就网络事务进行投票。",
+  "Use the official web-based wallet app to create wallets designed for a future quantum-secure upgrade, stake your xx coins, and vote on network issues.": {
+    "t": "使用官方网页版钱包应用创建为将来的量子安全升级而设计的钱包、质押您的 xx coin，并就网络事务进行投票。",
     "src": "machine"
   },
   "User Content": {

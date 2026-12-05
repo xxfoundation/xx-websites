@@ -381,5 +381,29 @@
       "description": "Discover how xx network aims to lead the way in quantum-resistant encryption, protecting data and blockchain security from future quantum threats."
     },
     "why": "the post's description presents quantum resistance as in place, and the blog list, search results and the feed show it without the note"
+  },
+  {
+    "path": "/welcome/",
+    "find": "create quantum-ready wallets, stake your xx coins",
+    "replace": "create wallets designed for a future quantum-secure upgrade, stake your xx coins",
+    "why": "wallets made with Sleeve hold a backup key for a quantum-secure upgrade that is not built yet, so \"quantum-ready\" overstates what they do today"
+  },
+  {
+    "path": "/welcome/",
+    "find": "our groundbreaking quantum-ready wallets in a nPoS environment?",
+    "replace": "our groundbreaking wallets, designed for a future quantum-secure upgrade, in a nPoS environment?",
+    "why": "wallets made with Sleeve hold a backup key for a quantum-secure upgrade that is not built yet, so \"quantum-ready\" overstates what they do today"
+  },
+  {
+    "path": "/nodes/",
+    "find": "create quantum-ready wallets, stake your xx coins",
+    "replace": "create wallets designed for a future quantum-secure upgrade, stake your xx coins",
+    "why": "wallets made with Sleeve hold a backup key for a quantum-secure upgrade that is not built yet, so \"quantum-ready\" overstates what they do today"
+  },
+  {
+    "path": "/developers-blockchain/",
+    "find": "our groundbreaking quantum-ready wallets in a nPoS environment.",
+    "replace": "our groundbreaking wallets, designed for a future quantum-secure upgrade, in a nPoS environment.",
+    "why": "wallets made with Sleeve hold a backup key for a quantum-secure upgrade that is not built yet, so \"quantum-ready\" overstates what they do today"
   }
 ]

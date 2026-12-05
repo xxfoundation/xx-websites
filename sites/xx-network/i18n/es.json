@@ -1323,8 +1323,12 @@
     "t": "Opere un nodo en la xx network",
     "src": "machine"
   },
-  "Run your own local xx network blockchain for the development and testing of our groundbreaking quantum-ready wallets in a nPoS environment.": {
-    "t": "Ejecute su propia blockchain local de la xx network para desarrollar y probar nuestros innovadores monederos preparados para la computación cuántica en un entorno nPoS.",
+  "Run your own local xx network blockchain for the development and testing of our groundbreaking wallets, designed for a future quantum-secure upgrade, in a nPoS environment.": {
+    "t": "Ejecute su propia blockchain local de la xx network para desarrollar y probar nuestros innovadores monederos, diseñados para una futura actualización con seguridad cuántica, en un entorno nPoS.",
+    "src": "machine"
+  },
+  "Run your own local xx network blockchain for the development and testing of our groundbreaking wallets, designed for a future quantum-secure upgrade, in a…": {
+    "t": "Ejecute su propia blockchain local de la xx network para desarrollar y probar nuestros innovadores monederos, diseñados para una futura actualización con seguridad cuántica, en un…",
     "src": "machine"
   },
   "Runs a local cMix network for testing": {
@@ -1687,8 +1691,8 @@
     "t": "Actualización, diciembre de 2026: la seguridad cuántica que se describe a continuación es un objetivo y todavía no está implementada. Hoy en día, cMixx y la xx blockchain se basan en una criptografía que una computadora cuántica suficientemente grande podría romper, y la actualización con seguridad cuántica para los monederos Sleeve aún no se ha desarrollado.",
     "src": "machine"
   },
-  "Use the official web-based wallet app to create quantum-ready wallets, stake your xx coins, and vote on network issues.": {
-    "t": "Utilice la aplicación web oficial de monederos para crear monederos preparados para la computación cuántica, hacer staking de sus xx coins y votar sobre cuestiones de la red.",
+  "Use the official web-based wallet app to create wallets designed for a future quantum-secure upgrade, stake your xx coins, and vote on network issues.": {
+    "t": "Utilice la aplicación web oficial de monederos para crear monederos diseñados para una futura actualización con seguridad cuántica, hacer staking de sus xx coins y votar sobre cuestiones de la red.",
     "src": "machine"
   },
   "Visit the Technical Forum": {
@@ -1735,8 +1739,8 @@
     "t": "¿Desea unirse a la xx network operando un validador de la xx blockchain y un nodo cMix?",
     "src": "machine"
   },
-  "Want to run your own local xx network blockchain for the development and testing of our groundbreaking quantum-ready wallets in a nPoS environment?": {
-    "t": "¿Desea ejecutar su propia blockchain local de la xx network para desarrollar y probar nuestros innovadores monederos preparados para la computación cuántica en un entorno nPoS?",
+  "Want to run your own local xx network blockchain for the development and testing of our groundbreaking wallets, designed for a future quantum-secure upgrade, in a nPoS environment?": {
+    "t": "¿Desea ejecutar su propia blockchain local de la xx network para desarrollar y probar nuestros innovadores monederos, diseñados para una futura actualización con seguridad cuántica, en un entorno nPoS?",
     "src": "machine"
   },
   "Want to start developing your dApp on the xx network?": {
