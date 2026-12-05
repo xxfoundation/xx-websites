@@ -1,5 +1,6 @@
 import type { Block } from './elementor.ts';
-import { applyEdits, htmlToBlocks } from './edits.ts';
+import { applyEdits, applySeoEdits, htmlToBlocks } from './edits.ts';
+import type { InventoryItem } from './inventory.ts';
 
 const blocks: Block[] = [
   { kind: 'heading', level: 2, text: 'Truly private messaging' },
@@ -68,4 +69,33 @@ test('a button that never had a link can be given one', () => {
     { kind: 'button', text: 'Join', href: '/x/' },
   ]);
   expect(() => applyEdits('/overview/', blocks, [{ path: '/overview/', linkText: 'Nope', href: '/y/', why: 't' }])).toThrow(/Nope/);
+});
+
+const item = (path: string, seoTitle: string, seoDescription: string): InventoryItem => ({
+  id: 1, type: 'page', slug: 'x', path, title: 'T', date: '2021-01-01 00:00:00', modified: '2021-01-01 00:00:00', seoTitle, seoDescription, inSitemap: true,
+});
+
+test("a recorded SEO edit sets a page's search title and description and leaves everything else", () => {
+  const items = [item('/', 'Old title | xx network', 'Old description.'), item('/faq/', 'FAQ', 'Questions.')];
+  const out = applySeoEdits(items, [
+    { path: '/', seo: { title: 'New title | xx network', description: 'New description.' }, why: 't' },
+    { path: '/faq/', find: 'Questions', replace: 'NOT APPLIED', why: 'a block edit, not an SEO edit' },
+  ]);
+  expect(out).toEqual([{ ...items[0], seoTitle: 'New title | xx network', seoDescription: 'New description.' }, items[1]]);
+  expect(items[0].seoTitle).toBe('Old title | xx network');
+});
+
+test('an SEO edit can set only the description (a post with none of its own)', () => {
+  const items = [item('/blog/a/', 'A', '')];
+  expect(applySeoEdits(items, [{ path: '/blog/a/', seo: { description: 'Its first two sentences.' }, why: 't' }])).toEqual([
+    { ...items[0], seoDescription: 'Its first two sentences.' },
+  ]);
+});
+
+test('an SEO edit for a page that is not in the inventory is an error, so stale edits are noticed', () => {
+  expect(() => applySeoEdits([item('/', 'T', 'D')], [{ path: '/gone/', seo: { title: 'X' }, why: 'stale' }])).toThrow(/\/gone\/.*stale/);
+});
+
+test("block edits leave a page alone for an entry that only sets its search title or description", () => {
+  expect(applyEdits('/faq/', blocks, [{ path: '/faq/', seo: { title: 'X' }, why: 't' }])).toEqual(blocks);
 });

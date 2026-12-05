@@ -2,6 +2,7 @@ import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { pathToFileURL } from 'node:url';
 import { readCache } from './cache.ts';
+import { applySeoEdits, loadEdits } from './edits.ts';
 import { REPO_ROOT, SITES, siteArg } from './sites.ts';
 import type { SiteId } from './types.ts';
 
@@ -95,7 +96,7 @@ export function readInventory(site: SiteId): InventoryItem[] {
 
 if (import.meta.url === pathToFileURL(process.argv[1] ?? '').href) {
   const site = siteArg();
-  const items = buildInventory(site);
+  const items = applySeoEdits(buildInventory(site), loadEdits(site));
   const dir = join(REPO_ROOT, SITES[site].dir, 'migrate');
   mkdirSync(dir, { recursive: true });
   writeFileSync(join(dir, 'inventory.json'), JSON.stringify(items, null, 2) + '\n');

@@ -2,12 +2,15 @@ import { existsSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { parse, type HTMLElement } from 'node-html-parser';
 import { plainText, type Block } from './elementor.ts';
+import type { InventoryItem } from './inventory.ts';
 import { REPO_ROOT, SITES } from './sites.ts';
 import type { SiteId } from './types.ts';
 
 /**
  * A recorded change to migrated content. `path` is a page path, a post's old path,
  * `footer`, or `*` (everywhere). Every edit carries the decision it implements.
+ * `seo` sets a page's or post's title for search results and its description, which come
+ * from the old site's SEO settings rather than its content (see applySeoEdits).
  */
 export type Edit = { path: string; why: string } & (
   | { find: string; replace: string }
@@ -17,6 +20,7 @@ export type Edit = { path: string; why: string } & (
   | { linkText: string; href: string }
   | { html: string }
   | { htmlFile: string }
+  | { seo: { title?: string; description?: string } }
 );
 
 const level = (tag: string) => Number(tag.slice(1)) as 1 | 2 | 3 | 4 | 5 | 6;
@@ -84,6 +88,22 @@ export function applyEdits(path: string, blocks: Block[], edits: Edit[]): Block[
     } else if ('html' in e) {
       out = htmlToBlocks(e.html);
     }
+  }
+  return out;
+}
+
+/**
+ * Recorded `seo` edits, applied to the inventory so every generated page and post uses them.
+ * An edit for a path that isn't in the inventory is an error, as with applyEdits.
+ */
+export function applySeoEdits(items: InventoryItem[], edits: Edit[]): InventoryItem[] {
+  const out = items.map((i) => ({ ...i }));
+  for (const e of edits) {
+    if (!('seo' in e)) continue;
+    const item = out.find((i) => i.path === e.path);
+    if (!item) throw new Error(`SEO edit for ${e.path} not found (${e.why})`);
+    if (e.seo.title !== undefined) item.seoTitle = e.seo.title;
+    if (e.seo.description !== undefined) item.seoDescription = e.seo.description;
   }
   return out;
 }
