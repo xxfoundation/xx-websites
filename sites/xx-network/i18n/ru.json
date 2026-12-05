@@ -679,9 +679,9 @@
     "t": "Discord: лучшее место для всех технических вопросов",
     "src": "machine"
   },
-  "Discover how xx network is leading the way in quantum-resistant encryption, protecting data and blockchain security from future quantum threats.": {
-    "t": "Узнайте, как xx network лидирует в области квантово-устойчивого шифрования, защищая данные и безопасность блокчейна от будущих квантовых угроз.",
-    "src": "trp-machine"
+  "Discover how xx network aims to lead the way in quantum-resistant encryption, protecting data and blockchain security from future quantum threats.": {
+    "t": "Узнайте, как xx network стремится лидировать в области квантово-устойчивого шифрования и защищать данные и безопасность блокчейна от будущих квантовых угроз.",
+    "src": "machine"
   },
   "Documentation": {
     "t": "Документация",

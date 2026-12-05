@@ -2,7 +2,7 @@
 title: "Quantum Hype or Quantum Hope? The Quantum Challenge and How xx Network Is Solving It."
 date: 2024-10-19T00:06:18Z
 updated: 2024-10-21T20:07:53Z
-description: "Discover how xx network is leading the way in quantum-resistant encryption, protecting data and blockchain security from future quantum threats."
+description: "Discover how xx network aims to lead the way in quantum-resistant encryption, protecting data and blockchain security from future quantum threats."
 image: /wp-content/uploads/2024/10/Quantum-computer-xx-1.png
 oldPath: /blog/quantum-hype-or-quantum-hope-the-quantum-challenge-and-how-xx-network-is-solving-it/
 ---

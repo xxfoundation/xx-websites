@@ -374,5 +374,12 @@
     "find": "<p>R<span>ecently</span><span>, there",
     "replace": "<p><em>Update, December 2026: the quantum security described below is a goal, not yet in place. Today cMixx and the xx blockchain rely on cryptography that a large quantum computer could break, and the quantum-secure upgrade for Sleeve wallets is not built yet.</em></p>\n<p>R<span>ecently</span><span>, there",
     "why": "the post describes quantum security as if it were in place; a dated note says it is a goal, and the post stays as published"
+  },
+  {
+    "path": "/blog/quantum-hype-or-quantum-hope-the-quantum-challenge-and-how-xx-network-is-solving-it/",
+    "seo": {
+      "description": "Discover how xx network aims to lead the way in quantum-resistant encryption, protecting data and blockchain security from future quantum threats."
+    },
+    "why": "the post's description presents quantum resistance as in place, and the blog list, search results and the feed show it without the note"
   }
 ]
