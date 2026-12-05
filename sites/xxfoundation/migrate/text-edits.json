@@ -122,7 +122,7 @@
   {
     "path": "/overview/",
     "find": "Using quantum cryptography and scalable consensus",
-    "replace": "Using quantum-resistant cryptography and scalable consensus",
-    "why": "the network uses quantum-resistant cryptography, not quantum cryptography"
+    "replace": "Designed for quantum-resistant cryptography and scalable consensus",
+    "why": "quantum-resistant cryptography is a design goal in the whitepapers; the network does not use it today"
   }
 ]

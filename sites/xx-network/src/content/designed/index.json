@@ -1,17 +1,17 @@
 {
   "title": "Home",
-  "description": "The xx network. A Quantum Resistant Decentralized Mixnet & Blockchain, providing secure, private communication for dApps and businesses.",
-  "seoTitle": "Quantum Resistant Decentralized Mixnet with Blockchain | xx network",
+  "description": "The xx network. Building a Quantum Resistant Decentralized Mixnet & Blockchain, providing secure, private communication for dApps and businesses.",
+  "seoTitle": "Building a Quantum Resistant Decentralized Mixnet with Blockchain | xx network",
   "path": "/",
   "blocks": [
     {
       "kind": "heading",
       "level": 2,
-      "text": "The First High-Speed Quantum Resistant Decentralized Mixnet with Blockchain."
+      "text": "Building the First High-Speed Quantum Resistant Decentralized Mixnet with Blockchain."
     },
     {
       "kind": "text",
-      "html": "<p>Protect metadata for dApps, chains, and businesses with advanced quantum-resistant security.</p>"
+      "html": "<p>Protect metadata for dApps, chains, and businesses.</p>"
     },
     {
       "kind": "text",

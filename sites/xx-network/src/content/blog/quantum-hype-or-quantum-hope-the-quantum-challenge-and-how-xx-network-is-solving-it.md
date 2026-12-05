@@ -7,6 +7,8 @@ image: /wp-content/uploads/2024/10/Quantum-computer-xx-1.png
 oldPath: /blog/quantum-hype-or-quantum-hope-the-quantum-challenge-and-how-xx-network-is-solving-it/
 ---
 
+_Update, December 2026: the quantum security described below is a goal, not yet in place. Today cMixx and the xx blockchain rely on cryptography that a large quantum computer could break, and the quantum-secure upgrade for Sleeve wallets is not built yet._
+
 Recently, there's been significant buzz about quantum computing potentially breaching cryptographic algorithms, causing concerns about the security of everything from banking to cryptocurrencies. While these developments are noteworthy, the situation is not as immediate or dire as some headlines suggest. Quantum computing is advancing, but it's not yet ready to pose a real threat to modern cryptographic systems. However, **the threat is growing**, and it's essential to start planning for the post-quantum future.
 
 This article explores how quantum computing is evolving and why it's important to pay attention. We also explain why the [**xx network**](/) is positioning itself to provide a proactive, quantum-resistant solution for all.

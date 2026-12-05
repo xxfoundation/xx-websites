@@ -555,8 +555,8 @@
     "t": "Действует с декабря 2026 г. Настоящая политика распространяется на сайты xx.network и xxfoundation.org, которыми управляет xx Foundation. Что собирают эти сайты. Ничего о вас…",
     "src": "machine"
   },
-  "Efficiency shouldn’t come at the cost of security. Using quantum-resistant cryptography and scalable consensus to provide an efficient decentralized network for developers.": {
-    "t": "Эффективность не должна достигаться ценой безопасности. Использование квантово-устойчивой криптографии и масштабируемого консенсуса для создания эффективной децентрализованной сети для разработчиков.",
+  "Efficiency shouldn’t come at the cost of security. Designed for quantum-resistant cryptography and scalable consensus to provide an efficient decentralized network for developers.": {
+    "t": "Эффективность не должна достигаться ценой безопасности. Спроектировано с расчетом на квантово-устойчивую криптографию и масштабируемый консенсус для создания эффективной децентрализованной сети для разработчиков.",
     "src": "machine"
   },
   "Efficient, Continuous Queryable Re-encrypted Codes": {

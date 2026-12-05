@@ -16,7 +16,7 @@ export const site: SiteConfig = {
   name: 'xx network',
   domain: 'xx.network',
   logo: '/images/xx-network-logo.svg',
-  description: 'The xx network. A Quantum Resistant Decentralized Mixnet & Blockchain, providing secure, private communication for dApps and businesses.',
+  description: 'The xx network. Building a Quantum Resistant Decentralized Mixnet & Blockchain, providing secure, private communication for dApps and businesses.',
   email: 'support@xx.network',
   menus: {
     header: insertAt(menus.header, '/contact-xx-network/', 0, blog),

@@ -1,7 +1,7 @@
 {
   "title": "Blockchain",
-  "description": "Explore the xx network's Quantum Resistant Decentralized Blockchain. With advanced consensus algorithms, energy efficiency, and scalability.",
-  "seoTitle": "Blockchain | xx network Quantum-Resistant-Decentralized-Blockchain",
+  "description": "Explore the xx network's Decentralized Blockchain. With advanced consensus algorithms, energy efficiency, and scalability.",
+  "seoTitle": "Blockchain | xx network",
   "path": "/quantum-resistant-decentralized-blockchain/",
   "blocks": [
     {
@@ -16,7 +16,7 @@
     },
     {
       "kind": "text",
-      "html": "<p>The first truly Quantum-Resistant Decentralized Blockchain system.</p>"
+      "html": "<p>Building the first truly Quantum-Resistant Decentralized Blockchain system.</p>"
     },
     {
       "kind": "button",
@@ -26,11 +26,11 @@
     {
       "kind": "heading",
       "level": 2,
-      "text": "The xx network is a quantum-resistant decentralized blockchain that facilitates thousands of transactions per second and protects against cryptography-breaking quantum computing."
+      "text": "The xx network is a decentralized blockchain that facilitates thousands of transactions per second and aims to protect against cryptography-breaking quantum computing."
     },
     {
       "kind": "text",
-      "html": "<p>The xx network’s blockchain enables digital sovereignty by putting the users in control of the messaging and payments infrastructure. The xx blockchain utilizes breakthroughs in stake-based consensus protocols to provide energy-efficient and quantum-secure transactions at a scale to meet the needs for global payments.</p>"
+      "html": "<p>The xx network’s blockchain enables digital sovereignty by putting the users in control of the messaging and payments infrastructure. The xx blockchain utilizes breakthroughs in stake-based consensus protocols to provide energy-efficient transactions at a scale to meet the needs for global payments.</p>"
     },
     {
       "kind": "text",
@@ -103,7 +103,7 @@
     },
     {
       "kind": "text",
-      "html": "<p>Building on the pioneering work of others in the blockchain space, the xx network has developed a new consensus protocol, called xxBFT consensus, that achieves linear scalability. xxBFT consensus has quantum resistance, high transaction throughput, and the ability to scale to thousands of nodes.</p>"
+      "html": "<p>Building on the pioneering work of others in the blockchain space, the xx network has developed a new consensus protocol, called xxBFT consensus, that achieves linear scalability. xxBFT consensus is designed for quantum resistance, high transaction throughput, and the ability to scale to thousands of nodes.</p>"
     },
     {
       "kind": "text",
@@ -148,11 +148,11 @@
     {
       "kind": "heading",
       "level": 3,
-      "text": "Quantum Secure"
+      "text": "Toward Quantum Security"
     },
     {
       "kind": "text",
-      "html": "<p>National-lab-level cryptography secures the network and consensus against emerging quantum computing.</p>"
+      "html": "<p>The goal is national-lab-level cryptography that secures the network and consensus against emerging quantum computing.</p>"
     },
     {
       "kind": "heading",

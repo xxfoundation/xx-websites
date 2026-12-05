@@ -555,8 +555,8 @@
     "t": "自2026年12月起生效。本政策适用于 xx Foundation 运营的 xx.network 和 xxfoundation.org。这些网站收集哪些信息 不收集任何关于您的信息……",
     "src": "machine"
   },
-  "Efficiency shouldn’t come at the cost of security. Using quantum-resistant cryptography and scalable consensus to provide an efficient decentralized network for developers.": {
-    "t": "效率不应以牺牲安全为代价。我们借助抗量子密码学和可扩展的共识机制，为开发者提供高效的去中心化网络。",
+  "Efficiency shouldn’t come at the cost of security. Designed for quantum-resistant cryptography and scalable consensus to provide an efficient decentralized network for developers.": {
+    "t": "效率不应以牺牲安全为代价。我们以抗量子密码学和可扩展的共识机制为设计目标，为开发者提供高效的去中心化网络。",
     "src": "machine"
   },
   "Efficient, Continuous Queryable Re-encrypted Codes": {

@@ -327,8 +327,8 @@
     "t": "<1>Quantum XX Wallet</1>:<2/> Incorpora criptografía WOTS+ para transacciones de nueva generación resistentes a la computación cuántica.",
     "src": "machine"
   },
-  "<1>Secure payments: </1>Every xx coin on the network is held in an account or wallet that is seeded with the strongest type of quantum-secure cryptography known. This ensures that, unlike traditional banking or other cryptocurrencies, not only are your individual coins protected from the rapid development of quantum computers, but just as importantly the infrastructure securing your coins is protected from systemic risk.": {
-    "t": "<1>Pagos seguros: </1>cada xx coin de la red se guarda en una cuenta o monedero generado con el tipo de criptografía con seguridad cuántica más sólido que se conoce. Esto garantiza que, a diferencia de la banca tradicional o de otras criptomonedas, no solo sus monedas individuales estén protegidas frente al rápido desarrollo de las computadoras cuánticas, sino que, igual de importante, la infraestructura que protege sus monedas esté protegida frente al riesgo sistémico.",
+  "<1>Secure payments: </1>Every xx coin is held in an account on the xx blockchain. Wallets created with Sleeve also hold a backup key, intended to allow a future upgrade to quantum-secure keys.": {
+    "t": "<1>Pagos seguros: </1>cada xx coin se guarda en una cuenta de la xx blockchain. Los monederos creados con Sleeve también contienen una clave de respaldo, destinada a permitir una futura actualización a claves seguras frente a la computación cuántica.",
     "src": "machine"
   },
   "<1>Secure payments:</1> Every xx coin on the network is held in an account or wallet that is seeded with the strongest type of quantum-secure cryptography known. This ensures that, unlike traditional banking or other cryptocurrencies, not only are your individual coins protected from the rapid development of quantum computers, but just as importantly the infrastructure securing your coins is protected from systemic risk.": {
@@ -495,10 +495,6 @@
     "t": "Desarrollo en blockchain",
     "src": "machine"
   },
-  "Blockchain | xx network Quantum-Resistant-Decentralized-Blockchain": {
-    "t": "Blockchain | xx network: blockchain descentralizada resistente a la computación cuántica",
-    "src": "machine"
-  },
   "Blog": {
     "t": "Blog",
     "src": "trp-machine"
@@ -511,12 +507,24 @@
     "t": "Innovador algoritmo de consenso",
     "src": "trp-machine"
   },
+  "Building a Quantum Resistant Decentralized Mixnet with Blockchain": {
+    "t": "Construyendo una mixnet descentralizada resistente a la computación cuántica, con blockchain",
+    "src": "machine"
+  },
   "Building on our founders' involvement in several successful and cutting-edge crypto projects, in 2016 we began designing a new protocol that would maintain the technology’s critical elements of decentralization and speed with even better user privacy and protection from hackers and data miners.": {
     "t": "Basándonos en la participación de nuestros fundadores en varios proyectos de criptomonedas de éxito y de vanguardia, en 2016 empezamos a diseñar un nuevo protocolo que mantuviera los elementos críticos de descentralización y velocidad de la tecnología con una privacidad del usuario y una protección frente a hackers y mineros de datos aún mejores.",
     "src": "trp-machine"
   },
-  "Building on the pioneering work of others in the blockchain space, the xx network has developed a new consensus protocol, called xxBFT consensus, that achieves linear scalability. xxBFT consensus has quantum resistance, high transaction throughput, and the ability to scale to thousands of nodes.": {
-    "t": "Basándose en el trabajo pionero de otros en el ámbito blockchain, la xx network ha desarrollado un nuevo protocolo de consenso, llamado consenso xxBFT, que logra una escalabilidad lineal. El consenso xxBFT ofrece resistencia cuántica, un alto rendimiento de transacciones y la capacidad de escalar a miles de nodos.",
+  "Building on the pioneering work of others in the blockchain space, the xx network has developed a new consensus protocol, called xxBFT consensus, that achieves linear scalability. xxBFT consensus is designed for quantum resistance, high transaction throughput, and the ability to scale to thousands of nodes.": {
+    "t": "Basándose en el trabajo pionero de otros en el ámbito blockchain, la xx network ha desarrollado un nuevo protocolo de consenso, llamado consenso xxBFT, que logra una escalabilidad lineal. El consenso xxBFT está diseñado para ofrecer resistencia cuántica, un alto rendimiento de transacciones y la capacidad de escalar a miles de nodos.",
+    "src": "machine"
+  },
+  "Building the First High-Speed Quantum Resistant Decentralized Mixnet with Blockchain.": {
+    "t": "Construyendo la primera mixnet descentralizada de alta velocidad resistente a la computación cuántica con blockchain.",
+    "src": "machine"
+  },
+  "Building the first truly Quantum-Resistant Decentralized Blockchain system.": {
+    "t": "Construyendo el primer sistema blockchain descentralizado verdaderamente resistente a la computación cuántica.",
     "src": "machine"
   },
   "By combining WOTS+ cryptography, cMixx, and cross-chain privacy solutions, the xx network ensures that not just its own native assets but potentially even <1>other blockchain ecosystems can plug into its quantum-safe security</1>. Whether you're a business, an individual user, or a blockchain project, the xx network offers tools that are future-proofing for the quantum era.": {
@@ -543,20 +551,16 @@
     "t": "Descripción general del código base",
     "src": "trp-human"
   },
+  "Communication is the foundation of the Internet. Social media, news, shopping, and educational platforms are all underpinned by the ability to communicate across the world, at any time, with anyone.": {
+    "t": "La comunicación es la base de Internet. Las redes sociales, las noticias, las compras y las plataformas educativas se sustentan en la capacidad de comunicarse con todo el mundo, en cualquier momento y con cualquier persona.",
+    "src": "machine"
+  },
   "Communication is the foundation of the Internet. Social media, news, shopping, and educational platforms are all underpinned by the ability to communicate across the world, at any time, with anyone. We form relationships, we learn, we grow, and we share our lives and our secrets online – and up until now, we’ve done it by selling our identities to the most powerful companies in the world.": {
     "t": "La comunicación es la base de Internet. Las redes sociales, las noticias, las compras y las plataformas educativas se sustentan en la capacidad de comunicarse en todo el mundo, en cualquier momento y con cualquier persona. Establecemos relaciones, aprendemos, crecemos y compartimos nuestras vidas y nuestros secretos en línea, y hasta ahora lo hemos hecho vendiendo nuestras identidades a las empresas más poderosas del mundo.",
     "src": "trp-machine"
   },
-  "Communication is the foundation of the Internet. Social media, news, shopping, and educational platforms are all underpinned by the ability to communicate across the world, at any time, with anyone. We form…": {
-    "t": "La comunicación es la base de Internet. Las redes sociales, las noticias, las compras y las plataformas educativas se sustentan en la capacidad de comunicarse con todo el mundo, en cualquier momento y con cualquier persona. Establecemos…",
-    "src": "machine"
-  },
   "Communication is the foundation of the Internet. Social media, news, shopping, and educational platforms are all underpinned by the ability to communicate across the world. We form relationships, we learn, we grow – and up until now, we’ve done it by selling our identities to the most powerful companies in the world.": {
     "t": "La comunicación es la base de Internet. Las redes sociales, las noticias, las compras y las plataformas educativas se sustentan en la capacidad de comunicarse con todo el mundo. Establecemos relaciones, aprendemos, crecemos y, hasta ahora, lo hemos hecho vendiendo nuestra identidad a las empresas más poderosas del mundo.",
-    "src": "machine"
-  },
-  "Communication is the foundation of the Internet. Social media, news, shopping, and educational platforms are all underpinned by the ability to communicate…": {
-    "t": "La comunicación es la base de Internet. Las redes sociales, las noticias, las compras y las plataformas educativas se sustentan en la capacidad de comunicarse…",
     "src": "machine"
   },
   "Community": {
@@ -703,12 +707,12 @@
     "t": "En vigor desde diciembre de 2026. Esta política se aplica a xx.network y xxfoundation.org, sitios gestionados por la xx Foundation. Qué recopilan estos sitios Nada sobre usted…",
     "src": "machine"
   },
-  "Efficiency shouldn’t come at the cost of security. Using quantum-resistant cryptography and scalable consensus to provide an efficient decentralized network for developers.": {
-    "t": "La eficiencia no debe lograrse a costa de la seguridad. Utilizamos criptografía resistente a la computación cuántica y un consenso escalable para ofrecer a los desarrolladores una red descentralizada eficiente.",
+  "Efficiency shouldn’t come at the cost of security. Designed for quantum-resistant cryptography and scalable consensus to provide an efficient decentralized network for developers.": {
+    "t": "La eficiencia no debe lograrse a costa de la seguridad. Diseñado para utilizar criptografía resistente a la computación cuántica y un consenso escalable para ofrecer a los desarrolladores una red descentralizada eficiente.",
     "src": "machine"
   },
-  "Efficiency shouldn’t come at the cost of security. Using quantum-resistant cryptography and scalable consensus to provide an efficient decentralized…": {
-    "t": "La eficiencia no debe lograrse a costa de la seguridad. Utilizamos criptografía resistente a la computación cuántica y un consenso escalable para ofrecer a los desarrolladores una red descentralizada eficiente.",
+  "Efficiency shouldn’t come at the cost of security. Designed for quantum-resistant cryptography and scalable consensus to provide an efficient…": {
+    "t": "La eficiencia no debe lograrse a costa de la seguridad. Diseñado para utilizar criptografía resistente a la computación cuántica y un consenso escalable para ofrecer a los desarrolladores una red…",
     "src": "machine"
   },
   "Email": {
@@ -751,8 +755,8 @@
     "t": "Explore la xx network",
     "src": "machine"
   },
-  "Explore the xx network's Quantum Resistant Decentralized Blockchain. With advanced consensus algorithms, energy efficiency, and scalability.": {
-    "t": "Explore la blockchain descentralizada resistente a la computación cuántica de la xx network. Con algoritmos de consenso avanzados, eficiencia energética y escalabilidad.",
+  "Explore the xx network's Decentralized Blockchain. With advanced consensus algorithms, energy efficiency, and scalability.": {
+    "t": "Explore la blockchain descentralizada de la xx network. Con algoritmos de consenso avanzados, eficiencia energética y escalabilidad.",
     "src": "machine"
   },
   "Explorer to learn more about xx network blockchain and to inspect on-chain data, such as transfers, votes and staking activity.": {
@@ -927,8 +931,8 @@
     "t": "En nuestro mundo actual, ni siquiera sus datos más personales están realmente bajo su control. Esto se aplica a todo, desde la comunicación en línea hasta la forma en que gasta su dinero. Su información no le pertenece y, además, está en venta.",
     "src": "machine"
   },
-  "In precomputation, after a new team of xx nodes is randomly selected, the nodes undertake a series of quantum resistant cryptographic computations to produce a template that dictates how the team must process information during mixing. The template is completely defined before the batch of messages arrives, ensuring confidentiality while dramatically increasing the speed at which information can be processed in the real time phase.": {
-    "t": "En la precomputación, tras la selección aleatoria de un nuevo equipo de nodos xx, estos realizan una serie de cálculos criptográficos resistentes a la computación cuántica para producir una plantilla que dicta cómo debe procesar el equipo la información durante la mezcla. La plantilla está completamente definida antes de que llegue el lote de mensajes, lo que garantiza la confidencialidad al tiempo que aumenta drásticamente la velocidad a la que puede procesarse la información en la fase de tiempo real.",
+  "In precomputation, after a new team of xx nodes is randomly selected, the nodes undertake a series of cryptographic computations to produce a template that dictates how the team must process information during mixing. The template is completely defined before the batch of messages arrives, ensuring confidentiality while dramatically increasing the speed at which information can be processed in the real time phase.": {
+    "t": "En la precomputación, tras la selección aleatoria de un nuevo equipo de nodos xx, estos realizan una serie de cálculos criptográficos para producir una plantilla que dicta cómo debe procesar el equipo la información durante la mezcla. La plantilla está completamente definida antes de que llegue el lote de mensajes, lo que garantiza la confidencialidad al tiempo que aumenta drásticamente la velocidad a la que puede procesarse la información en la fase de tiempo real.",
     "src": "machine"
   },
   "In real-time, senders query gateways and then send their data. Gateways then aggregate the data in anonymity sets. The network routes the data sets through a randomly selected team of nodes. The first team node uses the template to effectively encrypt each piece of data; the node also uses the template to change the order of data in the set. Successive team nodes repeat this process. The last node sends the anonymity set, of now encrypted data, out to a gateway. Recipients then query xx gateways to retrieve their data.": {
@@ -1103,10 +1107,6 @@
     "t": "Más concretamente, la xx network utilizará el staking nominado para incentivar a todos los poseedores de monedas a participar en la selección de nodos, su funcionamiento, el depósito de garantías y la gobernanza. Hay cuatro formas principales de contribuir a la xx network y empezar a ganar xx coins:",
     "src": "machine"
   },
-  "National-lab-level cryptography secures the network and consensus against emerging quantum computing.": {
-    "t": "Una criptografía de nivel de laboratorio nacional protege la red y el consenso frente a la emergente computación cuántica.",
-    "src": "machine"
-  },
   "Need Some Help?": {
     "t": "¿Necesita ayuda?",
     "src": "machine"
@@ -1115,12 +1115,8 @@
     "t": "Red",
     "src": "trp-machine"
   },
-  "Network security is guaranteed across three areas:": {
-    "t": "La seguridad de la red está garantizada en tres ámbitos:",
-    "src": "trp-machine"
-  },
-  "New quantum-secure signatures: The new compact, quantum-secure endorser group signatures used by xx network make it impossible for malicious nodes to control these signatures by breaking xx network’s hash-based quantum secure crypto.": {
-    "t": "Nuevas firmas seguras frente a la computación cuántica: las nuevas firmas de grupo de endosantes, compactas y seguras frente a la computación cuántica, que utiliza la xx network hacen imposible que los nodos malintencionados controlen estas firmas rompiendo la criptografía basada en hash y segura frente a la computación cuántica de la xx network.",
+  "Network security is guaranteed across two areas:": {
+    "t": "La seguridad de la red está garantizada en dos ámbitos:",
     "src": "machine"
   },
   "News and announcements from the xx network.": {
@@ -1247,20 +1243,12 @@
     "t": "La comunicación privada no es un lujo; es una piedra angular de la libertad humana, que permite la creatividad, la innovación y el crecimiento social. Sin ella, los individuos corren el riesgo de perder su voz, convirtiéndose en receptores pasivos de narrativas controladas por el gobierno. A medida que el mundo está cada vez más interconectado, la necesidad de una comunicación privada y segura no ha disminuido, sino que ha aumentado. El rápido intercambio de información es esencial tanto para el desarrollo personal como para el progreso de la sociedad.",
     "src": "trp-machine"
   },
-  "Protect metadata for dApps, chains, and businesses with advanced quantum-resistant security.": {
-    "t": "Proteja los metadatos de dApps, cadenas y empresas con seguridad avanzada resistente a la computación cuántica.",
+  "Protect metadata for dApps, chains, and businesses.": {
+    "t": "Proteja los metadatos de dApps, cadenas y empresas.",
     "src": "machine"
   },
   "Quantum Hype or Quantum Hope? The Quantum Challenge and How xx Network Is Solving It.": {
     "t": "¿Exageración cuántica o esperanza cuántica? El reto cuántico y cómo lo está resolviendo la xx Network.",
-    "src": "machine"
-  },
-  "Quantum Resistant Decentralized Mixnet with Blockchain": {
-    "t": "Mixnet descentralizada resistente a la computación cuántica, con blockchain",
-    "src": "machine"
-  },
-  "Quantum Secure": {
-    "t": "Seguridad cuántica",
     "src": "machine"
   },
   "Quantum computers remain limited by environmental factors and hardware restrictions. Breaking widely used cryptographic algorithms like <1><2>RSA</2></1> or <3><4>ECDSA</4></3>, which protects Bitcoin and other blockchains, would require stable, error-corrected quantum computers with estimates between <5>4100-10,000</5> stable logical qubits. We’re still years away from reaching that level of capability.": {
@@ -1467,10 +1455,6 @@
     "t": "El cambio",
     "src": "trp-machine"
   },
-  "The First High-Speed Quantum Resistant Decentralized Mixnet with Blockchain.": {
-    "t": "La primera mixnet descentralizada de alta velocidad resistente a la computación cuántica con blockchain.",
-    "src": "machine"
-  },
   "The Growing Threat: Why We Can't Ignore Quantum Computing": {
     "t": "La amenaza creciente: por qué no podemos ignorar la computación cuántica",
     "src": "machine"
@@ -1507,12 +1491,12 @@
     "t": "Los equipos de nodo y gateway cMixx ejecutan el <1>software cMixx</1>. Además, cada equipo de nodo cMixx actúa como validador de la <2>cadena de la xx network</2> y cada equipo gateway cMixx actúa como nodo de la <3>cadena de la xx network</3>.",
     "src": "machine"
   },
-  "The first truly Quantum-Resistant Decentralized Blockchain system.": {
-    "t": "El primer sistema blockchain descentralizado verdaderamente resistente a la computación cuántica.",
-    "src": "machine"
-  },
   "The full suite of xx network tech makes it easier than ever to connect with other like-minded individuals across the decentralized ecosystem. The future of privacy is calling–join us to reshape what this looks like in the tech world.": {
     "t": "El conjunto completo de tecnologías de la xx network hace que sea más fácil que nunca conectar con otras personas afines en todo el ecosistema descentralizado. El futuro de la privacidad nos llama: únase a nosotros para redefinir cómo será en el mundo de la tecnología.",
+    "src": "machine"
+  },
+  "The goal is national-lab-level cryptography that secures the network and consensus against emerging quantum computing.": {
+    "t": "El objetivo es una criptografía de nivel de laboratorio nacional que proteja la red y el consenso frente a la emergente computación cuántica.",
     "src": "machine"
   },
   "The key advantage of metadata shredding is that it offers comprehensive privacy protection. Both the content of the messages and the metadata are kept private, making it impossible to draw conclusions about who is communicating or when. While this technique has primarily been applied to messaging services, it also has potential applications in payment systems and other online activities where metadata exposure is a concern.": {
@@ -1599,8 +1583,8 @@
     "t": "El movimiento xx es un grupo diverso de personas de todo el mundo que se preocupan por proteger los datos personales en los mensajes y en la blockchain; ¡le invitamos a unirse a nosotros!",
     "src": "machine"
   },
-  "The xx network is a quantum-resistant decentralized blockchain that facilitates thousands of transactions per second and protects against cryptography-breaking quantum computing.": {
-    "t": "La xx network es una blockchain descentralizada y resistente a la computación cuántica que permite miles de transacciones por segundo y protege frente a la computación cuántica capaz de romper la criptografía.",
+  "The xx network is a decentralized blockchain that facilitates thousands of transactions per second and aims to protect against cryptography-breaking quantum computing.": {
+    "t": "La xx network es una blockchain descentralizada que permite miles de transacciones por segundo y tiene como objetivo proteger frente a la computación cuántica capaz de romper la criptografía.",
     "src": "machine"
   },
   "The xx network is a revolution in the way we build and use the communications platforms that make the Internet so ubiquitous in our daily lives. The xx network provides private communications infrastructure that isn’t owned by a corporation, individual, or government. On top of that, the xx network can’t scoop up your data or your identity, and it can’t be censored - nor be discovered - even by the most determined actors. Ensured by cryptography, the xx network is owned and operated by its users, meaning you can run the servers and make the decisions.": {
@@ -1623,12 +1607,12 @@
     "t": "El protocolo <1><2>cMixx</2></1> de la xx network ofrece una privacidad resistente a la computación cuántica al anonimizar tanto los metadatos como el contenido, lo que hace increíblemente difícil, incluso para las computadoras cuánticas, rastrear o descifrar las comunicaciones. Mientras que otras blockchains pueden proteger los datos, la xx network va más allá al garantizar que el contexto de sus comunicaciones (con quién habla, cuándo y dónde) también esté protegido.",
     "src": "machine"
   },
-  "The xx network. A Quantum Resistant Decentralized Mixnet & Blockchain, providing secure, private communication for dApps and businesses.": {
-    "t": "La xx network. Una mixnet y una blockchain descentralizadas y resistentes a la computación cuántica que proporcionan comunicaciones seguras y privadas para dApps y empresas.",
+  "The xx network. Building a Quantum Resistant Decentralized Mixnet & Blockchain, providing secure, private communication for dApps and businesses.": {
+    "t": "La xx network. Construyendo una mixnet y una blockchain descentralizadas y resistentes a la computación cuántica que proporcionan comunicaciones seguras y privadas para dApps y empresas.",
     "src": "machine"
   },
-  "The xx network’s blockchain enables digital sovereignty by putting the users in control of the messaging and payments infrastructure. The xx blockchain utilizes breakthroughs in stake-based consensus protocols to provide energy-efficient and quantum-secure transactions at a scale to meet the needs for global payments.": {
-    "t": "La blockchain de la xx network hace posible la soberanía digital al poner a los usuarios al mando de la infraestructura de mensajería y pagos. La xx blockchain aprovecha avances en los protocolos de consenso basados en participación (stake) para ofrecer transacciones energéticamente eficientes y seguras frente a la computación cuántica a una escala que satisface las necesidades de los pagos globales.",
+  "The xx network’s blockchain enables digital sovereignty by putting the users in control of the messaging and payments infrastructure. The xx blockchain utilizes breakthroughs in stake-based consensus protocols to provide energy-efficient transactions at a scale to meet the needs for global payments.": {
+    "t": "La blockchain de la xx network hace posible la soberanía digital al poner a los usuarios al mando de la infraestructura de mensajería y pagos. La xx blockchain aprovecha avances en los protocolos de consenso basados en participación (stake) para ofrecer transacciones energéticamente eficientes a una escala que satisface las necesidades de los pagos globales.",
     "src": "machine"
   },
   "The xx network’s “mixing” process breaks the link between senders and recipients, guaranteeing total anonymity and making it impossible to track interaction patterns or identify users. Unlike traditional communication or data transfer methods that expose metadata such as IP addresses and timestamps, cMixx effectively encrypts and randomizes data traffic, preventing any form of tracing. This level of privacy is crucial for securing sensitive data.": {
@@ -1691,13 +1675,17 @@
     "t": "Esta \"mezcla\" oculta los metadatos asociados a la actividad del usuario, creando un sistema de comunicación que protege la privacidad. Los metadatos son los detalles de quién, qué, cuándo, dónde y cómo asociados a cualquier mensaje o actividad.",
     "src": "trp-machine"
   },
+  "Toward Quantum Security": {
+    "t": "Hacia la seguridad cuántica",
+    "src": "machine"
+  },
   "Trading access remains available on our primary venues, including <1>MEXC (XX/USDT), LBANK (XX/USDT), Coinstore(XX/WXX/USDT), and Uniswap (WXX).</1>": {
     "t": "La negociación sigue disponible en nuestras plataformas principales, entre ellas <1>MEXC (XX/USDT), LBANK (XX/USDT), Coinstore (XX/WXX/USDT) y Uniswap (WXX).</1>",
     "src": "machine"
   },
-  "Unlike existing data transfer and communication software using legacy cryptography, cMixx is quantum-resistant, safeguarding data and content even against future quantum computing threats.": {
-    "t": "A diferencia del software de comunicación y transferencia de datos existente que utiliza criptografía heredada, cMixx es resistente a la computación cuántica, salvaguardando los datos y contenidos incluso frente a futuras amenazas de la computación cuántica.",
-    "src": "trp-machine"
+  "Update, December 2026: the quantum security described below is a goal, not yet in place. Today cMixx and the xx blockchain rely on cryptography that a large quantum computer could break, and the quantum-secure upgrade for Sleeve wallets is not built yet.": {
+    "t": "Actualización, diciembre de 2026: la seguridad cuántica que se describe a continuación es un objetivo y todavía no está implementada. Hoy en día, cMixx y la xx blockchain se basan en una criptografía que una computadora cuántica suficientemente grande podría romper, y la actualización con seguridad cuántica para los monederos Sleeve aún no se ha desarrollado.",
+    "src": "machine"
   },
   "Use the official web-based wallet app to create quantum-ready wallets, stake your xx coins, and vote on network issues.": {
     "t": "Utilice la aplicación web oficial de monederos para crear monederos preparados para la computación cuántica, hacer staking de sus xx coins y votar sobre cuestiones de la red.",
@@ -2007,6 +1995,10 @@
     "t": "cMixx es la clave.",
     "src": "machine"
   },
+  "cMixx aims to be quantum-resistant, safeguarding data and content even against future quantum computing threats.": {
+    "t": "cMixx tiene como objetivo ser resistente a la computación cuántica y salvaguardar los datos y contenidos incluso frente a futuras amenazas de la computación cuántica.",
+    "src": "machine"
+  },
   "cMixx is a very fast mixnet. More generally, mixnets, also known as mixing networks, were first described by xx network Founder David Chaum in 1979. A mixnet lays down cryptographic rules for messages or transactions to be relayed by a sequence of trusted intermediaries known as mix nodes. These mix nodes receive a batch of encrypted pieces of data from users, randomly permute or “mix” them, and then send the reordered, encrypted data forward to the next mix node.": {
     "t": "cMixx es una mixnet muy rápida. En términos más generales, las mixnets, también conocidas como redes de mezcla, fueron descritas por primera vez por David Chaum, fundador de la xx network, en 1979. Una mixnet establece reglas criptográficas para que los mensajes o las transacciones sean retransmitidos por una secuencia de intermediarios de confianza conocidos como nodos de mezcla. Estos nodos de mezcla reciben un lote de datos cifrados de los usuarios, los permutan o \"mezclan\" aleatoriamente y envían los datos reordenados y cifrados al siguiente nodo de mezcla.",
     "src": "machine"
@@ -2015,8 +2007,8 @@
     "t": "cMixx es el protocolo de privacidad avanzado de la xx network, diseñado para eliminar la exposición de metadatos en las interacciones en línea entre personas, cadenas y empresas.",
     "src": "machine"
   },
-  "cMixx is the xx network’s advanced privacy protocol designed to eliminate metadata exposure in online interactions among people, chains, and businesses. Senders query gateways sending their data. Gateways then aggregate the data in anonymity sets. The network routes the data in anonymity sets through a randomly selected team of nodes from the decentralized network. The first node encrypts each piece of data using quantum resistant cryptography while also changing the order of the set. Successive team nodes repeat this process. The last node sends the anonymity set of, now encrypted data, out to a gateway. Recipients then query xx gateways to retrieve their data.<1/><2/>Unlike existing data transfer and communication software using legacy cryptography, cMixx is quantum-resistant, safeguarding your data even against future quantum computing threats.<3/><4/>The \"mixing\" process breaks the link between senders and recipients, guaranteeing total anonymity and making it impossible to track interaction patterns or identify users. <5>Unlike traditional communication methods that expose metadata such as IP addresses and timestamps, cMixx encrypts and randomizes data traffic, effectively preventing any form of tracing. This level of privacy is crucial for securing sensitive data.</5>": {
-    "t": "cMixx es el protocolo de privacidad avanzado de la xx network, diseñado para eliminar la exposición de metadatos en las interacciones en línea entre personas, cadenas y empresas. Los remitentes se dirigen a los gateways para enviar sus datos. A continuación, los gateways agrupan los datos en conjuntos de anonimato. La red encamina los datos de los conjuntos de anonimato a través de un equipo de nodos seleccionado al azar dentro de la red descentralizada. El primer nodo cifra cada dato mediante criptografía resistente a la computación cuántica y, al mismo tiempo, cambia el orden del conjunto. Los siguientes nodos del equipo repiten este proceso. El último nodo envía el conjunto de anonimato, con los datos ya cifrados, a un gateway. A continuación, los destinatarios consultan los gateways de xx para recuperar sus datos.<1/><2/>A diferencia del software de transferencia de datos y comunicación existente, que utiliza criptografía heredada, cMixx es resistente a la computación cuántica y protege sus datos incluso frente a futuras amenazas de la computación cuántica.<3/><4/>El proceso de «mezcla» rompe el vínculo entre remitentes y destinatarios, lo que garantiza un anonimato total e imposibilita rastrear los patrones de interacción o identificar a los usuarios. <5>A diferencia de los métodos de comunicación tradicionales, que exponen metadatos como las direcciones IP y las marcas de tiempo, cMixx cifra y aleatoriza el tráfico de datos, lo que impide eficazmente cualquier forma de rastreo. Este nivel de privacidad es crucial para proteger los datos sensibles.</5>",
+  "cMixx is the xx network’s advanced privacy protocol designed to eliminate metadata exposure in online interactions among people, chains, and businesses. Senders query gateways sending their data. Gateways then aggregate the data in anonymity sets. The network routes the data in anonymity sets through a randomly selected team of nodes from the decentralized network. The first node encrypts each piece of data while also changing the order of the set. Successive team nodes repeat this process. The last node sends the anonymity set of, now encrypted data, out to a gateway. Recipients then query xx gateways to retrieve their data.<1/><2/>cMixx aims to be quantum-resistant, safeguarding your data even against future quantum computing threats.<3/><4/>The \"mixing\" process breaks the link between senders and recipients, guaranteeing total anonymity and making it impossible to track interaction patterns or identify users. <5>Unlike traditional communication methods that expose metadata such as IP addresses and timestamps, cMixx encrypts and randomizes data traffic, effectively preventing any form of tracing. This level of privacy is crucial for securing sensitive data.</5>": {
+    "t": "cMixx es el protocolo de privacidad avanzado de la xx network, diseñado para eliminar la exposición de metadatos en las interacciones en línea entre personas, cadenas y empresas. Los remitentes se dirigen a los gateways para enviar sus datos. A continuación, los gateways agrupan los datos en conjuntos de anonimato. La red encamina los datos de los conjuntos de anonimato a través de un equipo de nodos seleccionado al azar dentro de la red descentralizada. El primer nodo cifra cada dato y, al mismo tiempo, cambia el orden del conjunto. Los siguientes nodos del equipo repiten este proceso. El último nodo envía el conjunto de anonimato, con los datos ya cifrados, a un gateway. A continuación, los destinatarios consultan los gateways de xx para recuperar sus datos.<1/><2/>cMixx tiene como objetivo ser resistente a la computación cuántica y proteger sus datos incluso frente a futuras amenazas de la computación cuántica.<3/><4/>El proceso de «mezcla» rompe el vínculo entre remitentes y destinatarios, lo que garantiza un anonimato total e imposibilita rastrear los patrones de interacción o identificar a los usuarios. <5>A diferencia de los métodos de comunicación tradicionales, que exponen metadatos como las direcciones IP y las marcas de tiempo, cMixx cifra y aleatoriza el tráfico de datos, lo que impide eficazmente cualquier forma de rastreo. Este nivel de privacidad es crucial para proteger los datos sensibles.</5>",
     "src": "machine"
   },
   "xx Coins Secure The Network.": {
@@ -2123,8 +2115,8 @@
     "t": "La xx network implementa tecnología blockchain y un cifrado que oculta los metadatos para ofrecer una plataforma de mensajería y pagos verdaderamente privada y descentralizada. Con la tecnología de la xx network, ningún tercero, incluidos los gobiernos, las empresas tecnológicas o incluso la propia red, puede ver información sobre el remitente o los destinatarios de las comunicaciones o los pagos. Además, la xx network funciona sin interrupciones, de modo que los usuarios pueden enviar mensajes y pagos con la misma rapidez que con cualquier red tradicional.",
     "src": "machine"
   },
-  "xx network is the first blockchain to simultaneously achieve decentralization, speed, and privacy while maintaining quantum-secure technology. Rather than using PoS or PoW, xx network uses a <1>novel quantum-resistant consensus protocol</1> that enables maximum performance. Our <2>xx cMix</2> integrates metadata shredding to ensure privacy goes above and beyond simple message encryption.": {
-    "t": "La xx network es la primera blockchain que logra simultáneamente descentralización, velocidad y privacidad, manteniendo a la vez una tecnología con seguridad cuántica. En lugar de utilizar PoS o PoW, la xx network utiliza un <1>novedoso protocolo de consenso resistente a la computación cuántica</1> que permite el máximo rendimiento. Nuestro <2>xx cMix</2> integra la destrucción de metadatos para que la privacidad vaya mucho más allá del simple cifrado de mensajes.",
+  "xx network is the first blockchain to simultaneously achieve decentralization, speed, and privacy. It uses nominated proof of stake, and its <1>consensus whitepaper</1> describes a novel protocol designed for quantum resistance and maximum performance. Our <2>xx cMix</2> integrates metadata shredding to ensure privacy goes above and beyond simple message encryption.": {
+    "t": "La xx network es la primera blockchain que logra simultáneamente descentralización, velocidad y privacidad. Utiliza la prueba de participación nominada, y su <1>libro blanco del consenso</1> describe un novedoso protocolo diseñado para ofrecer resistencia cuántica y el máximo rendimiento. Nuestro <2>xx cMix</2> integra la destrucción de metadatos para que la privacidad vaya mucho más allá del simple cifrado de mensajes.",
     "src": "machine"
   },
   "xx network is the secure and efficient decentralized ecosystem of the future. The network combines the privacy-protecting cMixx mixnet to power a full suite of cutting-edge tech. The result is the first efficient online platform that supports secure communication and exchange of data and value without revealing associated metadata.": {
@@ -2147,8 +2139,8 @@
     "t": "Los nodos xx son esenciales para la seguridad y las operaciones básicas de la xx network, y las recompensas de los nodos se componen de una parte de las comisiones pagadas a la red más una recompensa inflacionaria en xx coins recién acuñados. Dicho esto, entendemos que operar un nodo completo requiere cierta experiencia, tiempo y dinero para adquirir y mantener el hardware informático necesario y el importe mínimo de garantía. Por eso hemos incorporado las nominaciones de nodos y otros mecanismos de recompensa, para que todos los usuarios activos de xx tengan la posibilidad de participar en la gobernanza y el desarrollo de la xx network y ganar xx coins por sus contribuciones.",
     "src": "machine"
   },
-  "xx nodes perform cMixx rounds in two phases: precomputation and real-time. During the precomputation phase, the mix nodes use quantum resistant cryptography to establish shared values to circumvent the need for real-time public key operations. Thus the precomputation phase is where most of the computing takes place.": {
-    "t": "Los nodos xx realizan las rondas de cMixx en dos fases: precomputación y tiempo real. Durante la fase de precomputación, los nodos de mezcla utilizan criptografía resistente a la computación cuántica para establecer valores compartidos que evitan la necesidad de operaciones de clave pública en tiempo real. Así, la fase de precomputación es donde tiene lugar la mayor parte del cálculo.",
+  "xx nodes perform cMixx rounds in two phases: precomputation and real-time. During the precomputation phase, the mix nodes establish shared values to circumvent the need for real-time public key operations. Thus the precomputation phase is where most of the computing takes place.": {
+    "t": "Los nodos xx realizan las rondas de cMixx en dos fases: precomputación y tiempo real. Durante la fase de precomputación, los nodos de mezcla establecen valores compartidos que evitan la necesidad de operaciones de clave pública en tiempo real. Así, la fase de precomputación es donde tiene lugar la mayor parte del cálculo.",
     "src": "machine"
   },
   "xx nodes run the xx network. Independent operators located around the world participate in an on-chain election for a slot in the xx network. Once elected, they are responsible for running the xx network blockchain and cMixx software. xx nodes keep a copy of the xx blockchain and make sure all operations function as intended. They work in teams to complete steps like approving blockchain transactions and transmitting cMixx messages.": {

@@ -327,8 +327,8 @@
     "t": "<1>Квантовый xx Wallet</1>:<2/> криптография WOTS+ для квантово-устойчивых транзакций нового поколения.",
     "src": "machine"
   },
-  "<1>Secure payments: </1>Every xx coin on the network is held in an account or wallet that is seeded with the strongest type of quantum-secure cryptography known. This ensures that, unlike traditional banking or other cryptocurrencies, not only are your individual coins protected from the rapid development of quantum computers, but just as importantly the infrastructure securing your coins is protected from systemic risk.": {
-    "t": "<1>Безопасные платежи: </1>каждая монета xx coin в сети хранится на счете или в кошельке, созданном с использованием самого стойкого из известных видов квантово-защищенной криптографии. Благодаря этому, в отличие от традиционных банков или других криптовалют, от быстрого развития квантовых компьютеров защищены не только ваши монеты, но и, что не менее важно, инфраструктура, обеспечивающая их безопасность, защищена от системного риска.",
+  "<1>Secure payments: </1>Every xx coin is held in an account on the xx blockchain. Wallets created with Sleeve also hold a backup key, intended to allow a future upgrade to quantum-secure keys.": {
+    "t": "<1>Безопасные платежи: </1>каждая монета xx coin хранится на счете в xx blockchain. Кошельки, созданные с помощью Sleeve, также содержат резервный ключ, предназначенный для того, чтобы в будущем можно было перейти на квантово-защищенные ключи.",
     "src": "machine"
   },
   "<1>Secure payments:</1> Every xx coin on the network is held in an account or wallet that is seeded with the strongest type of quantum-secure cryptography known. This ensures that, unlike traditional banking or other cryptocurrencies, not only are your individual coins protected from the rapid development of quantum computers, but just as importantly the infrastructure securing your coins is protected from systemic risk.": {
@@ -495,10 +495,6 @@
     "t": "Разработка на блокчейне",
     "src": "machine"
   },
-  "Blockchain | xx network Quantum-Resistant-Decentralized-Blockchain": {
-    "t": "Блокчейн | xx network — квантово-устойчивый децентрализованный блокчейн",
-    "src": "machine"
-  },
   "Blog": {
     "t": "Блог",
     "src": "trp-machine"
@@ -511,12 +507,24 @@
     "t": "Прорывной алгоритм консенсуса",
     "src": "trp-machine"
   },
+  "Building a Quantum Resistant Decentralized Mixnet with Blockchain": {
+    "t": "Строим квантово-устойчивую децентрализованную микс-сеть с блокчейном",
+    "src": "machine"
+  },
   "Building on our founders' involvement in several successful and cutting-edge crypto projects, in 2016 we began designing a new protocol that would maintain the technology’s critical elements of decentralization and speed with even better user privacy and protection from hackers and data miners.": {
     "t": "Опираясь на опыт участия наших основателей в нескольких успешных и передовых криптопроектах, в 2016 году мы начали разработку нового протокола, который сохранил бы такие важнейшие элементы технологии, как децентрализация и скорость, и при этом обеспечил бы еще более высокий уровень конфиденциальности пользователей и защиту от хакеров и сборщиков данных.",
     "src": "machine"
   },
-  "Building on the pioneering work of others in the blockchain space, the xx network has developed a new consensus protocol, called xxBFT consensus, that achieves linear scalability. xxBFT consensus has quantum resistance, high transaction throughput, and the ability to scale to thousands of nodes.": {
-    "t": "Опираясь на новаторские работы других участников блокчейн-индустрии, xx network разработала новый протокол консенсуса под названием xxBFT consensus, который обеспечивает линейную масштабируемость. xxBFT consensus обладает квантовой устойчивостью, высокой пропускной способностью транзакций и возможностью масштабирования до тысяч узлов.",
+  "Building on the pioneering work of others in the blockchain space, the xx network has developed a new consensus protocol, called xxBFT consensus, that achieves linear scalability. xxBFT consensus is designed for quantum resistance, high transaction throughput, and the ability to scale to thousands of nodes.": {
+    "t": "Опираясь на новаторские работы других участников блокчейн-индустрии, xx network разработала новый протокол консенсуса под названием xxBFT consensus, который обеспечивает линейную масштабируемость. xxBFT consensus рассчитан на квантовую устойчивость, высокую пропускную способность транзакций и возможность масштабирования до тысяч узлов.",
+    "src": "machine"
+  },
+  "Building the First High-Speed Quantum Resistant Decentralized Mixnet with Blockchain.": {
+    "t": "Строим первую высокоскоростную квантово-устойчивую децентрализованную микс-сеть с блокчейном.",
+    "src": "machine"
+  },
+  "Building the first truly Quantum-Resistant Decentralized Blockchain system.": {
+    "t": "Строим первую по-настоящему квантово-устойчивую децентрализованную блокчейн-систему.",
     "src": "machine"
   },
   "By combining WOTS+ cryptography, cMixx, and cross-chain privacy solutions, the xx network ensures that not just its own native assets but potentially even <1>other blockchain ecosystems can plug into its quantum-safe security</1>. Whether you're a business, an individual user, or a blockchain project, the xx network offers tools that are future-proofing for the quantum era.": {
@@ -543,20 +551,16 @@
     "t": "Обзор кодовой базы",
     "src": "trp-machine"
   },
+  "Communication is the foundation of the Internet. Social media, news, shopping, and educational platforms are all underpinned by the ability to communicate across the world, at any time, with anyone.": {
+    "t": "Коммуникация — основа интернета. Социальные сети, новости, онлайн-торговля и образовательные платформы — все они опираются на возможность общаться по всему миру, в любое время и с кем угодно.",
+    "src": "machine"
+  },
   "Communication is the foundation of the Internet. Social media, news, shopping, and educational platforms are all underpinned by the ability to communicate across the world, at any time, with anyone. We form relationships, we learn, we grow, and we share our lives and our secrets online – and up until now, we’ve done it by selling our identities to the most powerful companies in the world.": {
     "t": "Общение — это основа Интернета. Социальные сети, новостные, торговые и образовательные платформы — все они основаны на возможности общаться по всему миру, в любое время, с кем угодно. Мы строим отношения, учимся, растем, делимся своей жизнью и своими секретами в Интернете — и до сих пор мы делали это, продавая свои личные данные самым влиятельным компаниям в мире.",
     "src": "machine"
   },
-  "Communication is the foundation of the Internet. Social media, news, shopping, and educational platforms are all underpinned by the ability to communicate across the world, at any time, with anyone. We form…": {
-    "t": "Коммуникация — основа интернета. Социальные сети, новости, онлайн-торговля и образовательные платформы — все они опираются на возможность общаться по всему миру, в любое время и с кем угодно. Мы строим…",
-    "src": "machine"
-  },
   "Communication is the foundation of the Internet. Social media, news, shopping, and educational platforms are all underpinned by the ability to communicate across the world. We form relationships, we learn, we grow – and up until now, we’ve done it by selling our identities to the most powerful companies in the world.": {
     "t": "Коммуникация — основа интернета. Социальные сети, новости, онлайн-торговля и образовательные платформы — все они опираются на возможность общаться по всему миру. Мы строим отношения, учимся, развиваемся — и до сих пор платили за это, продавая свои личные данные самым влиятельным компаниям мира.",
-    "src": "machine"
-  },
-  "Communication is the foundation of the Internet. Social media, news, shopping, and educational platforms are all underpinned by the ability to communicate…": {
-    "t": "Коммуникация — основа интернета. Социальные сети, новости, онлайн-торговля и образовательные платформы — все они опираются на возможность общаться…",
     "src": "machine"
   },
   "Community": {
@@ -703,12 +707,12 @@
     "t": "Действует с декабря 2026 г. Настоящая политика распространяется на сайты xx.network и xxfoundation.org, которыми управляет xx Foundation. Что собирают эти сайты. Ничего о вас…",
     "src": "machine"
   },
-  "Efficiency shouldn’t come at the cost of security. Using quantum-resistant cryptography and scalable consensus to provide an efficient decentralized network for developers.": {
-    "t": "Эффективность не должна достигаться ценой безопасности. Использование квантово-устойчивой криптографии и масштабируемого консенсуса для создания эффективной децентрализованной сети для разработчиков.",
+  "Efficiency shouldn’t come at the cost of security. Designed for quantum-resistant cryptography and scalable consensus to provide an efficient decentralized network for developers.": {
+    "t": "Эффективность не должна достигаться ценой безопасности. Спроектировано с расчетом на квантово-устойчивую криптографию и масштабируемый консенсус для создания эффективной децентрализованной сети для разработчиков.",
     "src": "machine"
   },
-  "Efficiency shouldn’t come at the cost of security. Using quantum-resistant cryptography and scalable consensus to provide an efficient decentralized…": {
-    "t": "Эффективность не должна достигаться ценой безопасности. Использование квантово-устойчивой криптографии и масштабируемого консенсуса для создания эффективной децентрализованной сети для разработчиков.",
+  "Efficiency shouldn’t come at the cost of security. Designed for quantum-resistant cryptography and scalable consensus to provide an efficient…": {
+    "t": "Эффективность не должна достигаться ценой безопасности. Спроектировано с расчетом на квантово-устойчивую криптографию и масштабируемый консенсус для создания эффективной…",
     "src": "machine"
   },
   "Email": {
@@ -751,8 +755,8 @@
     "t": "Исследуйте xx network",
     "src": "trp-machine"
   },
-  "Explore the xx network's Quantum Resistant Decentralized Blockchain. With advanced consensus algorithms, energy efficiency, and scalability.": {
-    "t": "Изучите квантово-устойчивый децентрализованный блокчейн xx network с передовыми алгоритмами консенсуса, энергоэффективностью и масштабируемостью.",
+  "Explore the xx network's Decentralized Blockchain. With advanced consensus algorithms, energy efficiency, and scalability.": {
+    "t": "Изучите децентрализованный блокчейн xx network с передовыми алгоритмами консенсуса, энергоэффективностью и масштабируемостью.",
     "src": "machine"
   },
   "Explorer to learn more about xx network blockchain and to inspect on-chain data, such as transfers, votes and staking activity.": {
@@ -927,8 +931,8 @@
     "t": "В современном мире даже самые личные данные на самом деле не находятся под вашим контролем. Это касается всего — от общения в Интернете до того, как вы тратите свои деньги. Ваша информация не принадлежит вам, и более того — она продается.",
     "src": "machine"
   },
-  "In precomputation, after a new team of xx nodes is randomly selected, the nodes undertake a series of quantum resistant cryptographic computations to produce a template that dictates how the team must process information during mixing. The template is completely defined before the batch of messages arrives, ensuring confidentiality while dramatically increasing the speed at which information can be processed in the real time phase.": {
-    "t": "В ходе предварительных вычислений, после случайного выбора новой команды узлов xx, узлы проводят серию квантово-устойчивых криптографических вычислений для создания шаблона, который определяет, как команда должна обрабатывать информацию во время смешивания. Шаблон полностью определяется до поступления пакета сообщений, что обеспечивает конфиденциальность и значительно увеличивает скорость обработки информации в фазе реального времени.",
+  "In precomputation, after a new team of xx nodes is randomly selected, the nodes undertake a series of cryptographic computations to produce a template that dictates how the team must process information during mixing. The template is completely defined before the batch of messages arrives, ensuring confidentiality while dramatically increasing the speed at which information can be processed in the real time phase.": {
+    "t": "В ходе предварительных вычислений, после случайного выбора новой команды узлов xx, узлы проводят серию криптографических вычислений для создания шаблона, который определяет, как команда должна обрабатывать информацию во время смешивания. Шаблон полностью определяется до поступления пакета сообщений, что обеспечивает конфиденциальность и значительно увеличивает скорость обработки информации в фазе реального времени.",
     "src": "machine"
   },
   "In real-time, senders query gateways and then send their data. Gateways then aggregate the data in anonymity sets. The network routes the data sets through a randomly selected team of nodes. The first team node uses the template to effectively encrypt each piece of data; the node also uses the template to change the order of data in the set. Successive team nodes repeat this process. The last node sends the anonymity set, of now encrypted data, out to a gateway. Recipients then query xx gateways to retrieve their data.": {
@@ -1103,10 +1107,6 @@
     "t": "Более конкретно, xx network будет использовать номинированный стейкинг, чтобы стимулировать всех держателей монет участвовать в выборе узлов, их эксплуатации, блокировке средств (бондинге) и управлении. Существует четыре основных способа внести свой вклад в xx network и начать зарабатывать xx coin:",
     "src": "machine"
   },
-  "National-lab-level cryptography secures the network and consensus against emerging quantum computing.": {
-    "t": "Криптография уровня национальных лабораторий защищает сеть и консенсус от развивающихся квантовых вычислений.",
-    "src": "machine"
-  },
   "Need Some Help?": {
     "t": "Нужна помощь?",
     "src": "trp-machine"
@@ -1115,12 +1115,8 @@
     "t": "Сеть",
     "src": "trp-machine"
   },
-  "Network security is guaranteed across three areas:": {
-    "t": "Безопасность сети гарантируется в трех областях:",
-    "src": "trp-machine"
-  },
-  "New quantum-secure signatures: The new compact, quantum-secure endorser group signatures used by xx network make it impossible for malicious nodes to control these signatures by breaking xx network’s hash-based quantum secure crypto.": {
-    "t": "Новые квантово-безопасные подписи: новые компактные квантово-безопасные групповые подписи подтверждающих узлов, используемые в xx network, не позволяют вредоносным узлам получить контроль над этими подписями, взломав квантово-безопасную криптографию xx network на основе хеш-функций.",
+  "Network security is guaranteed across two areas:": {
+    "t": "Безопасность сети гарантируется в двух областях:",
     "src": "machine"
   },
   "News and announcements from the xx network.": {
@@ -1247,20 +1243,12 @@
     "t": "Приватное общение — это не роскошь, а краеугольный камень человеческой свободы, обеспечивающий творчество, инновации и развитие общества. Без него люди рискуют потерять свой голос и превратиться в пассивных получателей контролируемых правительством нарративов. По мере того как мир становится все более взаимосвязанным, потребность в приватной и безопасной связи не уменьшается, а только возрастает. Быстрый обмен информацией необходим как для личного развития, так и для общественного прогресса.",
     "src": "machine"
   },
-  "Protect metadata for dApps, chains, and businesses with advanced quantum-resistant security.": {
-    "t": "Защищайте метаданные dApp, блокчейнов и компаний с помощью передовой квантово-устойчивой защиты.",
+  "Protect metadata for dApps, chains, and businesses.": {
+    "t": "Защищайте метаданные dApp, блокчейнов и компаний.",
     "src": "machine"
   },
   "Quantum Hype or Quantum Hope? The Quantum Challenge and How xx Network Is Solving It.": {
     "t": "Квантовая шумиха или квантовая надежда? Квантовый вызов и как xx network на него отвечает.",
-    "src": "machine"
-  },
-  "Quantum Resistant Decentralized Mixnet with Blockchain": {
-    "t": "Квантово-устойчивая децентрализованная микс-сеть с блокчейном",
-    "src": "machine"
-  },
-  "Quantum Secure": {
-    "t": "Квантовая защищенность",
     "src": "machine"
   },
   "Quantum computers remain limited by environmental factors and hardware restrictions. Breaking widely used cryptographic algorithms like <1><2>RSA</2></1> or <3><4>ECDSA</4></3>, which protects Bitcoin and other blockchains, would require stable, error-corrected quantum computers with estimates between <5>4100-10,000</5> stable logical qubits. We’re still years away from reaching that level of capability.": {
@@ -1467,10 +1455,6 @@
     "t": "Перемены",
     "src": "machine"
   },
-  "The First High-Speed Quantum Resistant Decentralized Mixnet with Blockchain.": {
-    "t": "Первая высокоскоростная квантово-устойчивая децентрализованная микс-сеть с блокчейном.",
-    "src": "machine"
-  },
   "The Growing Threat: Why We Can't Ignore Quantum Computing": {
     "t": "Растущая угроза: почему мы не можем игнорировать квантовые вычисления",
     "src": "machine"
@@ -1507,12 +1491,12 @@
     "t": "На компьютерах узла и шлюза cMixx работает <1>программное обеспечение cMixx</1>. Кроме того, каждый компьютер узла cMixx выступает валидатором <2>блокчейна xx network</2>, а каждый компьютер шлюза cMixx — узлом <3>блокчейна xx network</3>.",
     "src": "machine"
   },
-  "The first truly Quantum-Resistant Decentralized Blockchain system.": {
-    "t": "Первая по-настоящему квантово-устойчивая децентрализованная блокчейн-система.",
-    "src": "trp-machine"
-  },
   "The full suite of xx network tech makes it easier than ever to connect with other like-minded individuals across the decentralized ecosystem. The future of privacy is calling–join us to reshape what this looks like in the tech world.": {
     "t": "Полный набор технологий xx network позволяет как никогда легко находить единомышленников в децентрализованной экосистеме. Будущее приватности зовет — присоединяйтесь к нам, чтобы изменить его облик в мире технологий.",
+    "src": "machine"
+  },
+  "The goal is national-lab-level cryptography that secures the network and consensus against emerging quantum computing.": {
+    "t": "Цель — криптография уровня национальных лабораторий, которая защищает сеть и консенсус от развивающихся квантовых вычислений.",
     "src": "machine"
   },
   "The key advantage of metadata shredding is that it offers comprehensive privacy protection. Both the content of the messages and the metadata are kept private, making it impossible to draw conclusions about who is communicating or when. While this technique has primarily been applied to messaging services, it also has potential applications in payment systems and other online activities where metadata exposure is a concern.": {
@@ -1599,8 +1583,8 @@
     "t": "Движение xx — это самые разные люди со всего мира, которым небезразлична защита персональных данных в сообщениях и блокчейне; приглашаем вас присоединиться к нам!",
     "src": "machine"
   },
-  "The xx network is a quantum-resistant decentralized blockchain that facilitates thousands of transactions per second and protects against cryptography-breaking quantum computing.": {
-    "t": "xx network — это квантово-устойчивый децентрализованный блокчейн, который обрабатывает тысячи транзакций в секунду и защищает от квантовых вычислений, способных взломать криптографию.",
+  "The xx network is a decentralized blockchain that facilitates thousands of transactions per second and aims to protect against cryptography-breaking quantum computing.": {
+    "t": "xx network — это децентрализованный блокчейн, который обрабатывает тысячи транзакций в секунду и стремится защищать от квантовых вычислений, способных взломать криптографию.",
     "src": "machine"
   },
   "The xx network is a revolution in the way we build and use the communications platforms that make the Internet so ubiquitous in our daily lives. The xx network provides private communications infrastructure that isn’t owned by a corporation, individual, or government. On top of that, the xx network can’t scoop up your data or your identity, and it can’t be censored - nor be discovered - even by the most determined actors. Ensured by cryptography, the xx network is owned and operated by its users, meaning you can run the servers and make the decisions.": {
@@ -1623,12 +1607,12 @@
     "t": "Протокол <1><2>cMixx</2></1> от xx network обеспечивает квантово-устойчивую конфиденциальность, анонимизируя не только содержимое, но и метаданные, поэтому отследить или расшифровать сообщения невероятно сложно даже для квантовых компьютеров. Другие блокчейны могут защищать данные, но xx network идет дальше и защищает также контекст вашего общения — с кем, когда и откуда вы общаетесь.",
     "src": "machine"
   },
-  "The xx network. A Quantum Resistant Decentralized Mixnet & Blockchain, providing secure, private communication for dApps and businesses.": {
-    "t": "xx network. Квантово-устойчивая децентрализованная микс-сеть и блокчейн, обеспечивающие безопасную и приватную связь для dApp и бизнеса.",
+  "The xx network. Building a Quantum Resistant Decentralized Mixnet & Blockchain, providing secure, private communication for dApps and businesses.": {
+    "t": "xx network. Строим квантово-устойчивую децентрализованную микс-сеть и блокчейн, обеспечивающие безопасную и приватную связь для dApp и бизнеса.",
     "src": "machine"
   },
-  "The xx network’s blockchain enables digital sovereignty by putting the users in control of the messaging and payments infrastructure. The xx blockchain utilizes breakthroughs in stake-based consensus protocols to provide energy-efficient and quantum-secure transactions at a scale to meet the needs for global payments.": {
-    "t": "Блокчейн xx network обеспечивает цифровой суверенитет, передавая пользователям контроль над инфраструктурой обмена сообщениями и платежей. В xx blockchain используются прорывные достижения в протоколах консенсуса на основе стейкинга, что позволяет проводить энергоэффективные и квантово-безопасные транзакции в масштабе, отвечающем потребностям глобальных платежей.",
+  "The xx network’s blockchain enables digital sovereignty by putting the users in control of the messaging and payments infrastructure. The xx blockchain utilizes breakthroughs in stake-based consensus protocols to provide energy-efficient transactions at a scale to meet the needs for global payments.": {
+    "t": "Блокчейн xx network обеспечивает цифровой суверенитет, передавая пользователям контроль над инфраструктурой обмена сообщениями и платежей. В xx blockchain используются прорывные достижения в протоколах консенсуса на основе стейкинга, что позволяет проводить энергоэффективные транзакции в масштабе, отвечающем потребностям глобальных платежей.",
     "src": "machine"
   },
   "The xx network’s “mixing” process breaks the link between senders and recipients, guaranteeing total anonymity and making it impossible to track interaction patterns or identify users. Unlike traditional communication or data transfer methods that expose metadata such as IP addresses and timestamps, cMixx effectively encrypts and randomizes data traffic, preventing any form of tracing. This level of privacy is crucial for securing sensitive data.": {
@@ -1691,12 +1675,16 @@
     "t": "Такое «смешивание» скрывает метаданные, связанные с действиями пользователей, и создает систему связи, защищающую конфиденциальность. Метаданные — это ответы на вопросы «кто», «что», «когда», «где» и «как», относящиеся к любому сообщению или действию.",
     "src": "machine"
   },
+  "Toward Quantum Security": {
+    "t": "На пути к квантовой защищенности",
+    "src": "machine"
+  },
   "Trading access remains available on our primary venues, including <1>MEXC (XX/USDT), LBANK (XX/USDT), Coinstore(XX/WXX/USDT), and Uniswap (WXX).</1>": {
     "t": "Торговля по-прежнему доступна на наших основных площадках, включая <1>MEXC (XX/USDT), LBANK (XX/USDT), Coinstore (XX/WXX/USDT) и Uniswap (WXX).</1>",
     "src": "machine"
   },
-  "Unlike existing data transfer and communication software using legacy cryptography, cMixx is quantum-resistant, safeguarding data and content even against future quantum computing threats.": {
-    "t": "В отличие от существующего программного обеспечения для передачи данных и связи, использующего устаревшую криптографию, cMixx является квантово-устойчивым и защищает данные и контент даже от будущих угроз со стороны квантовых вычислений.",
+  "Update, December 2026: the quantum security described below is a goal, not yet in place. Today cMixx and the xx blockchain rely on cryptography that a large quantum computer could break, and the quantum-secure upgrade for Sleeve wallets is not built yet.": {
+    "t": "Обновление, декабрь 2026 г.: описанная ниже квантовая безопасность — это цель, которая еще не достигнута. Сегодня cMixx и xx blockchain опираются на криптографию, которую мог бы взломать достаточно мощный квантовый компьютер, а квантово-защищенное обновление для кошельков Sleeve пока не реализовано.",
     "src": "machine"
   },
   "Use the official web-based wallet app to create quantum-ready wallets, stake your xx coins, and vote on network issues.": {
@@ -2007,6 +1995,10 @@
     "t": "cMixx - это то, что нужно.",
     "src": "trp-machine"
   },
+  "cMixx aims to be quantum-resistant, safeguarding data and content even against future quantum computing threats.": {
+    "t": "cMixx стремится стать квантово-устойчивым и защищать данные и контент даже от будущих угроз со стороны квантовых вычислений.",
+    "src": "machine"
+  },
   "cMixx is a very fast mixnet. More generally, mixnets, also known as mixing networks, were first described by xx network Founder David Chaum in 1979. A mixnet lays down cryptographic rules for messages or transactions to be relayed by a sequence of trusted intermediaries known as mix nodes. These mix nodes receive a batch of encrypted pieces of data from users, randomly permute or “mix” them, and then send the reordered, encrypted data forward to the next mix node.": {
     "t": "cMixx — это очень быстрая микс-сеть. В более общем смысле микс-сети, также известные как сети смешивания, впервые описал основатель xx network Дэвид Чаум в 1979 году. Микс-сеть задает криптографические правила, по которым сообщения или транзакции передаются через последовательность доверенных посредников, называемых микс-узлами. Эти микс-узлы получают от пользователей пакет зашифрованных фрагментов данных, случайным образом переставляют, или «перемешивают», их, а затем пересылают переупорядоченные зашифрованные данные следующему микс-узлу.",
     "src": "machine"
@@ -2015,8 +2007,8 @@
     "t": "cMixx — это усовершенствованный протокол конфиденциальности xx network, предназначенный для исключения раскрытия метаданных при онлайн-взаимодействии между людьми, блокчейнами и компаниями.",
     "src": "machine"
   },
-  "cMixx is the xx network’s advanced privacy protocol designed to eliminate metadata exposure in online interactions among people, chains, and businesses. Senders query gateways sending their data. Gateways then aggregate the data in anonymity sets. The network routes the data in anonymity sets through a randomly selected team of nodes from the decentralized network. The first node encrypts each piece of data using quantum resistant cryptography while also changing the order of the set. Successive team nodes repeat this process. The last node sends the anonymity set of, now encrypted data, out to a gateway. Recipients then query xx gateways to retrieve their data.<1/><2/>Unlike existing data transfer and communication software using legacy cryptography, cMixx is quantum-resistant, safeguarding your data even against future quantum computing threats.<3/><4/>The \"mixing\" process breaks the link between senders and recipients, guaranteeing total anonymity and making it impossible to track interaction patterns or identify users. <5>Unlike traditional communication methods that expose metadata such as IP addresses and timestamps, cMixx encrypts and randomizes data traffic, effectively preventing any form of tracing. This level of privacy is crucial for securing sensitive data.</5>": {
-    "t": "cMixx — передовой протокол конфиденциальности xx network, созданный для того, чтобы исключить раскрытие метаданных при онлайн-взаимодействии между людьми, блокчейнами и компаниями. Отправители обращаются к шлюзам и отправляют свои данные. Затем шлюзы объединяют данные в наборы анонимности. Сеть направляет наборы анонимности через случайно выбранную команду узлов децентрализованной сети. Первый узел шифрует каждый фрагмент данных с помощью квантово-устойчивой криптографии и одновременно меняет порядок элементов в наборе. Последующие узлы команды повторяют этот процесс. Последний узел отправляет набор анонимности, теперь уже с зашифрованными данными, на шлюз. Затем получатели обращаются к шлюзам xx, чтобы получить свои данные.<1/><2/>В отличие от существующих программ для передачи данных и связи, использующих устаревшую криптографию, cMixx устойчив к квантовым атакам и защищает ваши данные даже от будущих угроз со стороны квантовых вычислений.<3/><4/>Процесс «смешивания» разрывает связь между отправителями и получателями, гарантируя полную анонимность и делая невозможным отслеживание моделей взаимодействия или идентификацию пользователей. <5>В отличие от традиционных средств связи, которые раскрывают такие метаданные, как IP-адреса и временные метки, cMixx шифрует и рандомизирует трафик данных, эффективно предотвращая любое отслеживание. Такой уровень конфиденциальности крайне важен для защиты конфиденциальных данных.</5>",
+  "cMixx is the xx network’s advanced privacy protocol designed to eliminate metadata exposure in online interactions among people, chains, and businesses. Senders query gateways sending their data. Gateways then aggregate the data in anonymity sets. The network routes the data in anonymity sets through a randomly selected team of nodes from the decentralized network. The first node encrypts each piece of data while also changing the order of the set. Successive team nodes repeat this process. The last node sends the anonymity set of, now encrypted data, out to a gateway. Recipients then query xx gateways to retrieve their data.<1/><2/>cMixx aims to be quantum-resistant, safeguarding your data even against future quantum computing threats.<3/><4/>The \"mixing\" process breaks the link between senders and recipients, guaranteeing total anonymity and making it impossible to track interaction patterns or identify users. <5>Unlike traditional communication methods that expose metadata such as IP addresses and timestamps, cMixx encrypts and randomizes data traffic, effectively preventing any form of tracing. This level of privacy is crucial for securing sensitive data.</5>": {
+    "t": "cMixx — передовой протокол конфиденциальности xx network, созданный для того, чтобы исключить раскрытие метаданных при онлайн-взаимодействии между людьми, блокчейнами и компаниями. Отправители обращаются к шлюзам и отправляют свои данные. Затем шлюзы объединяют данные в наборы анонимности. Сеть направляет наборы анонимности через случайно выбранную команду узлов децентрализованной сети. Первый узел шифрует каждый фрагмент данных и одновременно меняет порядок элементов в наборе. Последующие узлы команды повторяют этот процесс. Последний узел отправляет набор анонимности, теперь уже с зашифрованными данными, на шлюз. Затем получатели обращаются к шлюзам xx, чтобы получить свои данные.<1/><2/>cMixx стремится стать устойчивым к квантовым атакам и защищать ваши данные даже от будущих угроз со стороны квантовых вычислений.<3/><4/>Процесс «смешивания» разрывает связь между отправителями и получателями, гарантируя полную анонимность и делая невозможным отслеживание моделей взаимодействия или идентификацию пользователей. <5>В отличие от традиционных средств связи, которые раскрывают такие метаданные, как IP-адреса и временные метки, cMixx шифрует и рандомизирует трафик данных, эффективно предотвращая любое отслеживание. Такой уровень конфиденциальности крайне важен для защиты конфиденциальных данных.</5>",
     "src": "machine"
   },
   "xx Coins Secure The Network.": {
@@ -2123,8 +2115,8 @@
     "t": "xx network использует технологию блокчейн и шифрование, скрывающее метаданные, чтобы предложить по-настоящему приватную и децентрализованную платформу для обмена сообщениями и платежей. Благодаря технологии xx network ни одна третья сторона — включая правительства, технологические компании или даже саму сеть — не может получить информацию об отправителе или получателе (получателях) сообщений или платежей. Кроме того, xx network работает бесперебойно, поэтому пользователи могут отправлять сообщения и платежи так же быстро, как и в любой традиционной сети.",
     "src": "machine"
   },
-  "xx network is the first blockchain to simultaneously achieve decentralization, speed, and privacy while maintaining quantum-secure technology. Rather than using PoS or PoW, xx network uses a <1>novel quantum-resistant consensus protocol</1> that enables maximum performance. Our <2>xx cMix</2> integrates metadata shredding to ensure privacy goes above and beyond simple message encryption.": {
-    "t": "xx network — первый блокчейн, которому удалось одновременно обеспечить децентрализацию, скорость и конфиденциальность, сохраняя при этом квантово-защищенную технологию. Вместо PoS или PoW xx network использует <1>новый квантово-устойчивый протокол консенсуса</1>, обеспечивающий максимальную производительность. Наш <2>xx cMix</2> применяет уничтожение метаданных, благодаря чему конфиденциальность выходит далеко за рамки простого шифрования сообщений.",
+  "xx network is the first blockchain to simultaneously achieve decentralization, speed, and privacy. It uses nominated proof of stake, and its <1>consensus whitepaper</1> describes a novel protocol designed for quantum resistance and maximum performance. Our <2>xx cMix</2> integrates metadata shredding to ensure privacy goes above and beyond simple message encryption.": {
+    "t": "xx network — первый блокчейн, которому удалось одновременно обеспечить децентрализацию, скорость и конфиденциальность. xx network использует номинированное доказательство доли, а ее <1>технический документ о консенсусе</1> описывает новый протокол, рассчитанный на квантовую устойчивость и максимальную производительность. Наш <2>xx cMix</2> применяет уничтожение метаданных, благодаря чему конфиденциальность выходит далеко за рамки простого шифрования сообщений.",
     "src": "machine"
   },
   "xx network is the secure and efficient decentralized ecosystem of the future. The network combines the privacy-protecting cMixx mixnet to power a full suite of cutting-edge tech. The result is the first efficient online platform that supports secure communication and exchange of data and value without revealing associated metadata.": {
@@ -2147,8 +2139,8 @@
     "t": "Узлы xx необходимы для обеспечения безопасности и основных операций xx network, а вознаграждение узлов состоит из доли комиссий, уплачиваемых в сети, и инфляционного вознаграждения в виде вновь выпущенных xx coin. При этом мы понимаем, что для запуска полноценного узла требуются определенный опыт, время и деньги на приобретение и обслуживание необходимого вычислительного оборудования, а также на минимальную сумму залога (бонда). Именно поэтому мы предусмотрели номинирование узлов и другие механизмы вознаграждения — чтобы каждый активный пользователь xx мог участвовать в управлении и развитии xx network и зарабатывать xx coin за свой вклад.",
     "src": "machine"
   },
-  "xx nodes perform cMixx rounds in two phases: precomputation and real-time. During the precomputation phase, the mix nodes use quantum resistant cryptography to establish shared values to circumvent the need for real-time public key operations. Thus the precomputation phase is where most of the computing takes place.": {
-    "t": "Узлы xx выполняют раунды cMixx в две фазы: фазу предварительных вычислений и фазу реального времени. Во время фазы предварительных вычислений микс-узлы используют квантово-устойчивую криптографию для создания общих значений, чтобы избежать необходимости в операциях с открытым ключом в реальном времени. Таким образом, большая часть вычислений происходит именно в фазе предварительных вычислений.",
+  "xx nodes perform cMixx rounds in two phases: precomputation and real-time. During the precomputation phase, the mix nodes establish shared values to circumvent the need for real-time public key operations. Thus the precomputation phase is where most of the computing takes place.": {
+    "t": "Узлы xx выполняют раунды cMixx в две фазы: фазу предварительных вычислений и фазу реального времени. Во время фазы предварительных вычислений микс-узлы создают общие значения, чтобы избежать необходимости в операциях с открытым ключом в реальном времени. Таким образом, большая часть вычислений происходит именно в фазе предварительных вычислений.",
     "src": "machine"
   },
   "xx nodes run the xx network. Independent operators located around the world participate in an on-chain election for a slot in the xx network. Once elected, they are responsible for running the xx network blockchain and cMixx software. xx nodes keep a copy of the xx blockchain and make sure all operations function as intended. They work in teams to complete steps like approving blockchain transactions and transmitting cMixx messages.": {

@@ -223,13 +223,156 @@
   {
     "path": "/whitepapers/",
     "find": "Using quantum cryptography and scalable consensus",
-    "replace": "Using quantum-resistant cryptography and scalable consensus",
-    "why": "the network uses quantum-resistant cryptography, not quantum cryptography"
+    "replace": "Designed for quantum-resistant cryptography and scalable consensus",
+    "why": "quantum-resistant cryptography is a design goal in the whitepapers; the network does not use it today"
   },
   {
     "path": "/faq/",
     "find": "participate in</p><p>an endorsing team",
     "replace": "participate in an endorsing team",
     "why": "one sentence was split over two paragraphs"
+  },
+  {
+    "path": "/",
+    "seo": {
+      "title": "Building a Quantum Resistant Decentralized Mixnet with Blockchain | xx network",
+      "description": "The xx network. Building a Quantum Resistant Decentralized Mixnet & Blockchain, providing secure, private communication for dApps and businesses."
+    },
+    "why": "quantum resistance is a goal: the network does not use quantum-resistant cryptography today"
+  },
+  {
+    "path": "/",
+    "find": "The First High-Speed Quantum Resistant Decentralized Mixnet",
+    "replace": "Building the First High-Speed Quantum Resistant Decentralized Mixnet",
+    "why": "quantum resistance is a goal: the network does not use quantum-resistant cryptography today"
+  },
+  {
+    "path": "/",
+    "find": "and businesses with advanced quantum-resistant security.",
+    "replace": "and businesses.",
+    "why": "the network does not use quantum-resistant cryptography today"
+  },
+  {
+    "path": "/",
+    "find": "the mix nodes use quantum resistant cryptography to establish shared values",
+    "replace": "the mix nodes establish shared values",
+    "why": "the network does not use quantum-resistant cryptography today (this answer moves to the FAQ)"
+  },
+  {
+    "path": "/cmixx/",
+    "find": "a series of quantum resistant cryptographic computations",
+    "replace": "a series of cryptographic computations",
+    "why": "the network does not use quantum-resistant cryptography today"
+  },
+  {
+    "path": "/cmixx/",
+    "find": "Unlike existing data transfer and communication software using legacy cryptography, cMixx is quantum-resistant",
+    "replace": "cMixx aims to be quantum-resistant",
+    "why": "quantum resistance is a goal for cMixx, which uses classical cryptography today"
+  },
+  {
+    "path": "/quantum-resistant-decentralized-blockchain/",
+    "seo": {
+      "title": "Blockchain | xx network",
+      "description": "Explore the xx network's Decentralized Blockchain. With advanced consensus algorithms, energy efficiency, and scalability."
+    },
+    "why": "the network does not use quantum-resistant cryptography today"
+  },
+  {
+    "path": "/quantum-resistant-decentralized-blockchain/",
+    "find": "<p>The first truly Quantum-Resistant Decentralized Blockchain system.</p>",
+    "replace": "<p>Building the first truly Quantum-Resistant Decentralized Blockchain system.</p>",
+    "why": "quantum resistance is a goal: the network does not use quantum-resistant cryptography today"
+  },
+  {
+    "path": "/quantum-resistant-decentralized-blockchain/",
+    "find": "The xx network is a quantum-resistant decentralized blockchain that facilitates thousands of transactions per second and protects against cryptography-breaking quantum computing.",
+    "replace": "The xx network is a decentralized blockchain that facilitates thousands of transactions per second and aims to protect against cryptography-breaking quantum computing.",
+    "why": "quantum resistance is a goal: the network does not use quantum-resistant cryptography today"
+  },
+  {
+    "path": "/quantum-resistant-decentralized-blockchain/",
+    "find": "energy-efficient and quantum-secure transactions",
+    "replace": "energy-efficient transactions",
+    "why": "the network does not use quantum-resistant cryptography today"
+  },
+  {
+    "path": "/quantum-resistant-decentralized-blockchain/",
+    "find": "xxBFT consensus has quantum resistance",
+    "replace": "xxBFT consensus is designed for quantum resistance",
+    "why": "xxBFT, the protocol in the consensus whitepaper, is designed for quantum resistance; the chain runs nominated proof of stake"
+  },
+  {
+    "path": "/quantum-resistant-decentralized-blockchain/",
+    "find": "Quantum Secure",
+    "replace": "Toward Quantum Security",
+    "why": "quantum security is a goal: the network and its consensus are not quantum-secure today"
+  },
+  {
+    "path": "/quantum-resistant-decentralized-blockchain/",
+    "find": "National-lab-level cryptography secures the network and consensus against emerging quantum computing.",
+    "replace": "The goal is national-lab-level cryptography that secures the network and consensus against emerging quantum computing.",
+    "why": "quantum security is a goal: the network and its consensus are not quantum-secure today"
+  },
+  {
+    "path": "/xx-coin/",
+    "find": "Every xx coin on the network is held in an account or wallet that is seeded with the strongest type of quantum-secure cryptography known. This ensures that, unlike traditional banking or other cryptocurrencies, not only are your individual coins protected from the rapid development of quantum computers, but just as importantly the infrastructure securing your coins is protected from systemic risk.",
+    "replace": "Every xx coin is held in an account on the xx blockchain. Wallets created with Sleeve also hold a backup key, intended to allow a future upgrade to quantum-secure keys.",
+    "why": "xx coin accounts are not quantum-secure today; wallets created with Sleeve carry a backup key for a future upgrade"
+  },
+  {
+    "path": "/faq/",
+    "find": "encrypts each piece of data using quantum resistant cryptography while also changing",
+    "replace": "encrypts each piece of data while also changing",
+    "why": "the network does not use quantum-resistant cryptography today"
+  },
+  {
+    "path": "/faq/",
+    "find": "Unlike existing data transfer and communication software using legacy cryptography, cMixx is quantum-resistant",
+    "replace": "cMixx aims to be quantum-resistant",
+    "why": "quantum resistance is a goal for cMixx, which uses classical cryptography today"
+  },
+  {
+    "path": "/faq/",
+    "find": "privacy while maintaining quantum-secure technology. Rather than using PoS or PoW, xx network uses a ",
+    "replace": "privacy. It uses nominated proof of stake, and its ",
+    "why": "the chain does not use quantum-resistant cryptography today, and it runs nominated proof of stake rather than the protocol in the consensus whitepaper"
+  },
+  {
+    "path": "/faq/",
+    "find": ">novel quantum-resistant consensus protocol</a> that enables maximum performance.",
+    "replace": ">consensus whitepaper</a> describes a novel protocol designed for quantum resistance and maximum performance.",
+    "why": "the chain does not use quantum-resistant cryptography today, and it runs nominated proof of stake rather than the protocol in the consensus whitepaper"
+  },
+  {
+    "path": "/faq/",
+    "find": "<p>Network security is guaranteed across three areas:</p>",
+    "replace": "<p>Network security is guaranteed across two areas:</p>",
+    "why": "the quantum-secure endorser signatures were never deployed, so their item is removed"
+  },
+  {
+    "path": "/faq/",
+    "find": "<li>New quantum-secure signatures: The new compact, quantum-secure endorser group signatures used by xx network make it impossible for malicious nodes to control these signatures by breaking xx network’s hash-based quantum secure crypto.</li>",
+    "replace": "",
+    "why": "the quantum-secure endorser signatures were never deployed"
+  },
+  {
+    "path": "/blog/the-xx-coin-what-is-it/",
+    "find": "<p>Communication is the foundation of the Internet.",
+    "replace": "<p><em>Update, December 2026: the quantum security described below is a goal, not yet in place. Today cMixx and the xx blockchain rely on cryptography that a large quantum computer could break, and the quantum-secure upgrade for Sleeve wallets is not built yet.</em></p>\n<p>Communication is the foundation of the Internet.",
+    "why": "the post describes quantum security as if it were in place; a dated note says it is a goal, and the post stays as published"
+  },
+  {
+    "path": "/blog/the-xx-coin-what-is-it/",
+    "seo": {
+      "description": "Communication is the foundation of the Internet. Social media, news, shopping, and educational platforms are all underpinned by the ability to communicate across the world, at any time, with anyone."
+    },
+    "why": "the post has no description of its own, so its summary on the blog list and in search results would otherwise be the note"
+  },
+  {
+    "path": "/blog/quantum-hype-or-quantum-hope-the-quantum-challenge-and-how-xx-network-is-solving-it/",
+    "find": "<p>R<span>ecently</span><span>, there",
+    "replace": "<p><em>Update, December 2026: the quantum security described below is a goal, not yet in place. Today cMixx and the xx blockchain rely on cryptography that a large quantum computer could break, and the quantum-secure upgrade for Sleeve wallets is not built yet.</em></p>\n<p>R<span>ecently</span><span>, there",
+    "why": "the post describes quantum security as if it were in place; a dated note says it is a goal, and the post stays as published"
   }
 ]

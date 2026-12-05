@@ -555,8 +555,8 @@
     "t": "En vigor desde diciembre de 2026. Esta política se aplica a xx.network y xxfoundation.org, sitios gestionados por la xx Foundation. Qué recopilan estos sitios Nada sobre usted…",
     "src": "machine"
   },
-  "Efficiency shouldn’t come at the cost of security. Using quantum-resistant cryptography and scalable consensus to provide an efficient decentralized network for developers.": {
-    "t": "La eficiencia no debe lograrse a costa de la seguridad. Utilizamos criptografía resistente a la computación cuántica y un consenso escalable para ofrecer a los desarrolladores una red descentralizada eficiente.",
+  "Efficiency shouldn’t come at the cost of security. Designed for quantum-resistant cryptography and scalable consensus to provide an efficient decentralized network for developers.": {
+    "t": "La eficiencia no debe lograrse a costa de la seguridad. Diseñado para utilizar criptografía resistente a la computación cuántica y un consenso escalable para ofrecer a los desarrolladores una red descentralizada eficiente.",
     "src": "machine"
   },
   "Efficient, Continuous Queryable Re-encrypted Codes": {

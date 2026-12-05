@@ -555,8 +555,8 @@
     "t": "2026年12月施行。本ポリシーは、xx Foundationが運営するxx.networkおよびxxfoundation.orgに適用されます。これらのサイトが収集する情報 利用者に関する情報は一切…",
     "src": "machine"
   },
-  "Efficiency shouldn’t come at the cost of security. Using quantum-resistant cryptography and scalable consensus to provide an efficient decentralized network for developers.": {
-    "t": "効率のためにセキュリティを犠牲にすべきではありません。耐量子暗号とスケーラブルなコンセンサスを用いて、開発者のための効率的な分散型ネットワークを提供します。",
+  "Efficiency shouldn’t come at the cost of security. Designed for quantum-resistant cryptography and scalable consensus to provide an efficient decentralized network for developers.": {
+    "t": "効率のためにセキュリティを犠牲にすべきではありません。耐量子暗号とスケーラブルなコンセンサスを目指して設計されており、開発者のための効率的な分散型ネットワークを提供します。",
     "src": "machine"
   },
   "Efficient, Continuous Queryable Re-encrypted Codes": {

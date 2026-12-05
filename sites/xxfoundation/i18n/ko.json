@@ -555,8 +555,8 @@
     "t": "2026년 12월부터 시행됩니다. 본 방침은 xx Foundation이 운영하는 xx.network와 xxfoundation.org에 적용됩니다. 이 사이트가 수집하는 정보 귀하에 관한 정보는 아무것도…",
     "src": "machine"
   },
-  "Efficiency shouldn’t come at the cost of security. Using quantum-resistant cryptography and scalable consensus to provide an efficient decentralized network for developers.": {
-    "t": "효율성을 위해 보안을 희생해서는 안 됩니다. 양자 내성 암호와 확장 가능한 합의를 사용하여 개발자에게 효율적인 탈중앙화 네트워크를 제공합니다.",
+  "Efficiency shouldn’t come at the cost of security. Designed for quantum-resistant cryptography and scalable consensus to provide an efficient decentralized network for developers.": {
+    "t": "효율성을 위해 보안을 희생해서는 안 됩니다. 양자 내성 암호와 확장 가능한 합의를 목표로 설계되어 개발자에게 효율적인 탈중앙화 네트워크를 제공합니다.",
     "src": "machine"
   },
   "Efficient, Continuous Queryable Re-encrypted Codes": {

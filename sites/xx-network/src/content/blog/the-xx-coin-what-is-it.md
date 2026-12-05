@@ -2,10 +2,12 @@
 title: "The xx coin: What Is It?"
 date: 2024-10-09T21:01:47Z
 updated: 2024-10-10T00:12:58Z
-description: ""
+description: "Communication is the foundation of the Internet. Social media, news, shopping, and educational platforms are all underpinned by the ability to communicate across the world, at any time, with anyone."
 image: /wp-content/uploads/2022/07/Announcement-Tokenomics-1120-x-540.png
 oldPath: /blog/the-xx-coin-what-is-it/
 ---
+
+_Update, December 2026: the quantum security described below is a goal, not yet in place. Today cMixx and the xx blockchain rely on cryptography that a large quantum computer could break, and the quantum-secure upgrade for Sleeve wallets is not built yet._
 
 Communication is the foundation of the Internet. Social media, news, shopping, and educational platforms are all underpinned by the ability to communicate across the world, at any time, with anyone. We form relationships, we learn, we grow, and we share our lives and our secrets online – and up until now, we’ve done it by selling our identities to the most powerful companies in the world.
 

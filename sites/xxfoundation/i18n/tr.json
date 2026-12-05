@@ -555,8 +555,8 @@
     "t": "Yürürlük tarihi: Aralık 2026. Bu politika, xx Foundation tarafından işletilen xx.network ve xxfoundation.org sitelerini kapsar. Bu sitelerin topladığı bilgiler Sizinle ilgili hiçbir şey…",
     "src": "machine"
   },
-  "Efficiency shouldn’t come at the cost of security. Using quantum-resistant cryptography and scalable consensus to provide an efficient decentralized network for developers.": {
-    "t": "Verimlilik, güvenlik pahasına elde edilmemeli. Kuantuma dayanıklı kriptografi ve ölçeklenebilir mutabakat kullanarak geliştiricilere verimli ve merkeziyetsiz bir ağ sunuyoruz.",
+  "Efficiency shouldn’t come at the cost of security. Designed for quantum-resistant cryptography and scalable consensus to provide an efficient decentralized network for developers.": {
+    "t": "Verimlilik, güvenlik pahasına elde edilmemeli. Kuantuma dayanıklı kriptografi ve ölçeklenebilir mutabakat için tasarlanmış bir mimariyle geliştiricilere verimli ve merkeziyetsiz bir ağ sunuyoruz.",
     "src": "machine"
   },
   "Efficient, Continuous Queryable Re-encrypted Codes": {
