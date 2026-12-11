@@ -339,6 +339,14 @@
     "t": "<1>质押</1><2/>质押需要一个原生 <3>xx network 钱包</3>，用于设置 stash 账户和 controller 账户，以便通过 <5>xx network 钱包</5>以最低质押额（15,000 xx）<4>为节点质押</4>。",
     "src": "machine"
   },
+  "<1>Tarball:</1> <2>https://docs.xx.network/mainnet/gateway.tar.gz</2><3/><4>Version:</4> <5/><6/><7>Date:</7> <8/><9/><10>SHA256 checksum:</10>": {
+    "t": "<1>Tarball 包：</1> <2>https://docs.xx.network/mainnet/gateway.tar.gz</2><3/><4>版本：</4> <5/><6/><7>日期：</7> <8/><9/><10>SHA256 Checksum：</10>",
+    "src": "machine"
+  },
+  "<1>Tarball:</1> <2>https://docs.xx.network/mainnet/node.tar.gz</2><3/><4>Version:</4> <5/><6/><7>Date:</7> <8/><9/><10>SHA256 checksum:</10>": {
+    "t": "<1>Tarball 包：</1> <2>https://docs.xx.network/mainnet/node.tar.gz</2><3/><4>版本：</4> <5/><6/><7>日期：</7> <8/><9/><10>SHA256 Checksum：</10>",
+    "src": "machine"
+  },
   "<1>Undermine blockchain security</1>: Blockchains rely on cryptography for security. Quantum computers could break this encryption, exposing entire networks to theft and manipulation.": {
     "t": "<1>削弱区块链安全</1>：区块链依靠密码学保障安全。量子计算机可能破解这种加密，使整个网络面临盗窃和操纵的风险。",
     "src": "machine"
@@ -819,6 +827,10 @@
     "t": "此外，私密通信的作用远不止于游戏或闲聊。它是记者、人权活动人士、举报人和政治异见人士的重要工具，他们依靠加密通信来揭露腐败、倡导正义、捍卫民主价值观。以“国家安全”为幌子压制这些声音，会造成一种只有国家控制的叙事才能大行其道的环境。",
     "src": "machine"
   },
+  "Gateway": {
+    "t": "网关",
+    "src": "machine"
+  },
   "Gateways aren't affected.": {
     "t": "网关不受影响。",
     "src": "machine"
@@ -1159,6 +1171,10 @@
     "t": "预计 PrivaTegrity 公司今后不会对 Google Play 或 Apple App Store 上发布的移动应用程序进行更新。",
     "src": "trp-machine"
   },
+  "Node": {
+    "t": "节点",
+    "src": "trp-machine"
+  },
   "Node Operator FAQ": {
     "t": "节点运营者常见问题",
     "src": "machine"
@@ -1469,6 +1485,10 @@
   },
   "TO THE MAXIMUM EXTENT PERMITTED BY LAW, NOTWITHSTANDING ANYTHING TO THE CONTRARY CONTAINED HEREIN, OUR LIABILITY TO YOU FOR ANY DAMAGES ARISING FROM OR RELATED TO THIS AGREEMENT (FOR ANY CAUSE WHATSOEVER AND REGARDLESS OF THE FORM OF THE ACTION), WILL AT ALL TIMES BE LIMITED TO A MAXIMUM OF FIFTY US DOLLARS (U.S. $50). THE EXISTENCE OF MORE THAN ONE CLAIM WILL NOT ENLARGE THIS LIMIT. YOU AGREE THAT OUR SUPPLIERS WILL HAVE NO LIABILITY OF ANY KIND ARISING FROM OR RELATING TO THIS AGREEMENT.": {
     "t": "在法律允许的最大范围内，尽管本协议中有任何相反规定，对于因本协议引起或与本协议相关的任何损害（无论出于何种原因，也无论诉讼形式如何），我们对您承担的责任在任何情况下均以五十美元（U.S. $50）为上限。存在多项索赔亦不会提高此上限。您同意，我们的供应商不对因本协议引起或与本协议相关的任何事项承担任何形式的责任。",
+    "src": "machine"
+  },
+  "Tarballs are designed for x86-64 Linux distributions and contain everything needed to run xx chain, xx cMixx, including CUDA support. Details of the deployment process can be found on the <1>Node Handbook.</1>": {
+    "t": "Tarball 包专为 x86-64 Linux 发行版设计，包含运行 xx chain 和 xx cMixx 所需的一切，包括 CUDA 支持。部署流程的详细信息请参阅<1>节点手册</1>。",
     "src": "machine"
   },
   "Teams are still drawn at random. A draw with two nodes on the same IP address is discarded and drawn again.": {

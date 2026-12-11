@@ -339,6 +339,14 @@
     "t": "<1>Стейкінг</1><2/>Для стейкінгу потрібен нативний <3>гаманець xx network</3> для рахунків stash і controller, щоб <4>застейкати вузол</4> з мінімальним стейком (15 000 xx) через <5>гаманець xx network</5>.",
     "src": "machine"
   },
+  "<1>Tarball:</1> <2>https://docs.xx.network/mainnet/gateway.tar.gz</2><3/><4>Version:</4> <5/><6/><7>Date:</7> <8/><9/><10>SHA256 checksum:</10>": {
+    "t": "<1>Tar-архів:</1> <2>https://docs.xx.network/mainnet/gateway.tar.gz</2><3/><4>Версія:</4> <5/><6/><7>Дата:</7> <8/><9/><10>SHA256 Checksum:</10>",
+    "src": "machine"
+  },
+  "<1>Tarball:</1> <2>https://docs.xx.network/mainnet/node.tar.gz</2><3/><4>Version:</4> <5/><6/><7>Date:</7> <8/><9/><10>SHA256 checksum:</10>": {
+    "t": "<1>Tar-архів:</1> <2>https://docs.xx.network/mainnet/node.tar.gz</2><3/><4>Версія:</4> <5/><6/><7>Дата:</7> <8/><9/><10>SHA256 Checksum:</10>",
+    "src": "machine"
+  },
   "<1>Undermine blockchain security</1>: Blockchains rely on cryptography for security. Quantum computers could break this encryption, exposing entire networks to theft and manipulation.": {
     "t": "<1>Підрив безпеки блокчейнів</1>: безпека блокчейнів ґрунтується на криптографії. Квантові комп’ютери можуть зламати це шифрування, наражаючи цілі мережі на крадіжки та маніпуляції.",
     "src": "machine"
@@ -819,6 +827,10 @@
     "t": "Крім того, приватне спілкування має вирішальне значення далеко не лише в іграх чи невимушених розмовах. Це важливий інструмент для журналістів, правозахисників, викривачів і політичних дисидентів, які покладаються на зашифроване спілкування, щоб викривати корупцію, обстоювати справедливість і захищати демократичні цінності. Заглушення цих голосів під приводом «національної безпеки» створює середовище, у якому може процвітати лише контрольований державою наратив.",
     "src": "machine"
   },
+  "Gateway": {
+    "t": "Шлюз",
+    "src": "trp-machine"
+  },
   "Gateways aren't affected.": {
     "t": "Шлюзів це не стосується.",
     "src": "machine"
@@ -1159,6 +1171,10 @@
     "t": "Жодних подальших оновлень від PrivaTegrity Corporation для мобільних застосунків, опублікованих у Google Play або Apple App Store, не очікується.",
     "src": "machine"
   },
+  "Node": {
+    "t": "Вузол",
+    "src": "trp-machine"
+  },
   "Node Operator FAQ": {
     "t": "Поширені запитання для операторів вузлів",
     "src": "machine"
@@ -1469,6 +1485,10 @@
   },
   "TO THE MAXIMUM EXTENT PERMITTED BY LAW, NOTWITHSTANDING ANYTHING TO THE CONTRARY CONTAINED HEREIN, OUR LIABILITY TO YOU FOR ANY DAMAGES ARISING FROM OR RELATED TO THIS AGREEMENT (FOR ANY CAUSE WHATSOEVER AND REGARDLESS OF THE FORM OF THE ACTION), WILL AT ALL TIMES BE LIMITED TO A MAXIMUM OF FIFTY US DOLLARS (U.S. $50). THE EXISTENCE OF MORE THAN ONE CLAIM WILL NOT ENLARGE THIS LIMIT. YOU AGREE THAT OUR SUPPLIERS WILL HAVE NO LIABILITY OF ANY KIND ARISING FROM OR RELATING TO THIS AGREEMENT.": {
     "t": "У МАКСИМАЛЬНОМУ ОБСЯЗІ, ДОЗВОЛЕНОМУ ЗАКОНОМ, НЕЗВАЖАЮЧИ НА БУДЬ-ЯКІ ПРОТИЛЕЖНІ ПОЛОЖЕННЯ ЦЬОГО ДОКУМЕНТА, НАША ВІДПОВІДАЛЬНІСТЬ ПЕРЕД ВАМИ ЗА БУДЬ-ЯКІ ЗБИТКИ, ЩО ВИНИКАЮТЬ З ЦІЄЇ УГОДИ АБО ПОВ'ЯЗАНІ З НЕЮ (З БУДЬ-ЯКОЇ ПРИЧИНИ І НЕЗАЛЕЖНО ВІД ФОРМИ ПОЗОВУ), ЗАВЖДИ ОБМЕЖУЄТЬСЯ МАКСИМАЛЬНОЮ СУМОЮ В П'ЯТДЕСЯТ ДОЛАРІВ США (U.S. $50). НАЯВНІСТЬ БІЛЬШ НІЖ ОДНІЄЇ ПРЕТЕНЗІЇ НЕ ЗБІЛЬШУЄ ЦЕЙ ЛІМІТ. ВИ ПОГОДЖУЄТЕСЯ З ТИМ, ЩО НАШІ ПОСТАЧАЛЬНИКИ НЕ НЕСУТЬ ЖОДНОЇ ВІДПОВІДАЛЬНОСТІ, ЩО ВИНИКАЄ З ЦІЄЇ УГОДИ АБО ПОВ'ЯЗАНА З НЕЮ.",
+    "src": "machine"
+  },
+  "Tarballs are designed for x86-64 Linux distributions and contain everything needed to run xx chain, xx cMixx, including CUDA support. Details of the deployment process can be found on the <1>Node Handbook.</1>": {
+    "t": "Tar-архіви призначені для дистрибутивів Linux x86-64 і містять усе необхідне для роботи xx chain і xx cMixx, зокрема підтримку CUDA. Докладніше про процес розгортання — у <1>Посібнику для вузлів.</1>",
     "src": "machine"
   },
   "Teams are still drawn at random. A draw with two nodes on the same IP address is discarded and drawn again.": {

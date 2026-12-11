@@ -339,6 +339,14 @@
     "t": "<1>Stake</1><2/>Staking için stash ve controller hesaplarına yönelik yerel bir <3>xx network cüzdanı</3> gerekir; bu hesaplarla <5>xx network cüzdanı</5> üzerinden minimum stake miktarıyla (15.000 xx) <4>düğüm stake edilir</4>.",
     "src": "machine"
   },
+  "<1>Tarball:</1> <2>https://docs.xx.network/mainnet/gateway.tar.gz</2><3/><4>Version:</4> <5/><6/><7>Date:</7> <8/><9/><10>SHA256 checksum:</10>": {
+    "t": "<1>Tarball:</1> <2>https://docs.xx.network/mainnet/gateway.tar.gz</2><3/><4>Sürüm:</4> <5/><6/><7>Tarih:</7> <8/><9/><10>SHA256 Checksum:</10>",
+    "src": "machine"
+  },
+  "<1>Tarball:</1> <2>https://docs.xx.network/mainnet/node.tar.gz</2><3/><4>Version:</4> <5/><6/><7>Date:</7> <8/><9/><10>SHA256 checksum:</10>": {
+    "t": "<1>Tarball:</1> <2>https://docs.xx.network/mainnet/node.tar.gz</2><3/><4>Sürüm:</4> <5/><6/><7>Tarih:</7> <8/><9/><10>SHA256 Checksum:</10>",
+    "src": "machine"
+  },
   "<1>Undermine blockchain security</1>: Blockchains rely on cryptography for security. Quantum computers could break this encryption, exposing entire networks to theft and manipulation.": {
     "t": "<1>Blok zinciri güvenliğini zayıflatmak</1>: Blok zincirleri, güvenlik için kriptografiye dayanır. Kuantum bilgisayarları bu şifrelemeyi kırarak ağların tamamını hırsızlığa ve manipülasyona açık hâle getirebilir.",
     "src": "machine"
@@ -819,6 +827,10 @@
     "t": "Dahası, özel iletişimin kullanımı oyun oynamanın veya gündelik sohbetlerin çok ötesinde bağlamlarda hayati önem taşımaktadır. Yolsuzluğu ifşa etmek, adaleti savunmak ve demokratik değerleri korumak için şifreli iletişime güvenen gazeteciler, insan hakları aktivistleri, ihbarcılar ve siyasi muhalifler için vazgeçilmez bir araçtır. Bu seslerin \"ulusal güvenlik\" kisvesi altında susturulması, yalnızca devlet kontrolündeki anlatının gelişebileceği bir ortam yaratır.",
     "src": "trp-machine"
   },
+  "Gateway": {
+    "t": "Ağ Geçidi",
+    "src": "trp-machine"
+  },
   "Gateways aren't affected.": {
     "t": "Ağ geçitleri bundan etkilenmez.",
     "src": "machine"
@@ -1159,6 +1171,10 @@
     "t": "Google Play veya Apple App Store'da yayınlanan mobil uygulamalar için PrivaTegrity Corporation tarafından gelecekte herhangi bir güncelleme yapılması beklenmemektedir.",
     "src": "trp-machine"
   },
+  "Node": {
+    "t": "Düğüm",
+    "src": "trp-machine"
+  },
   "Node Operator FAQ": {
     "t": "Düğüm Operatörü SSS",
     "src": "trp-machine"
@@ -1470,6 +1486,10 @@
   "TO THE MAXIMUM EXTENT PERMITTED BY LAW, NOTWITHSTANDING ANYTHING TO THE CONTRARY CONTAINED HEREIN, OUR LIABILITY TO YOU FOR ANY DAMAGES ARISING FROM OR RELATED TO THIS AGREEMENT (FOR ANY CAUSE WHATSOEVER AND REGARDLESS OF THE FORM OF THE ACTION), WILL AT ALL TIMES BE LIMITED TO A MAXIMUM OF FIFTY US DOLLARS (U.S. $50). THE EXISTENCE OF MORE THAN ONE CLAIM WILL NOT ENLARGE THIS LIMIT. YOU AGREE THAT OUR SUPPLIERS WILL HAVE NO LIABILITY OF ANY KIND ARISING FROM OR RELATING TO THIS AGREEMENT.": {
     "t": "YASALARIN İZİN VERDİĞİ AZAMİ ÖLÇÜDE, BURADA YER ALAN AKSİNE HERHANGİ BİR İFADEYE BAKILMAKSIZIN, BU SÖZLEŞMEDEN KAYNAKLANAN VEYA BU SÖZLEŞMEYLE İLGİLİ HERHANGİ BİR ZARAR İÇİN SİZE KARŞI SORUMLULUĞUMUZ (HER NE SEBEPLE OLURSA OLSUN VE EYLEMİN ŞEKLİNE BAKILMAKSIZIN) HER ZAMAN EN FAZLA ELLİ ABD DOLARI (ABD $50) İLE SINIRLI OLACAKTIR. BİRDEN FAZLA TALEBİN VARLIĞI BU SINIRI GENİŞLETMEYECEKTİR. TEDARİKÇİLERİMİZİN BU SÖZLEŞMEDEN KAYNAKLANAN VEYA BU SÖZLEŞMEYLE İLGİLİ HERHANGİ BİR SORUMLULUĞU OLMAYACAĞINI KABUL EDERSİNİZ.",
     "src": "trp-machine"
+  },
+  "Tarballs are designed for x86-64 Linux distributions and contain everything needed to run xx chain, xx cMixx, including CUDA support. Details of the deployment process can be found on the <1>Node Handbook.</1>": {
+    "t": "Tarball dosyaları x86-64 Linux dağıtımları için tasarlanmıştır ve CUDA desteği dahil olmak üzere xx chain ve xx cMixx'i çalıştırmak için gereken her şeyi içerir. Kurulum sürecinin ayrıntıları <1>Düğüm El Kitabı</1>'nda yer alır.",
+    "src": "machine"
   },
   "Teams are still drawn at random. A draw with two nodes on the same IP address is discarded and drawn again.": {
     "t": "Ekipler yine rastgele seçilir. Aynı IP adresinde iki düğüm içeren bir çekiliş iptal edilir ve yeniden yapılır.",

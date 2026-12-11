@@ -339,6 +339,14 @@
     "t": "<1>Стейкинг</1><2/>Для стейкинга нужен нативный <3>кошелек xx network</3> для счетов stash и controller, чтобы <4>выполнить стейкинг узла</4> с минимальной суммой (15 000 xx) через <5>кошелек xx network</5>.",
     "src": "machine"
   },
+  "<1>Tarball:</1> <2>https://docs.xx.network/mainnet/gateway.tar.gz</2><3/><4>Version:</4> <5/><6/><7>Date:</7> <8/><9/><10>SHA256 checksum:</10>": {
+    "t": "<1>Tar-архив:</1> <2>https://docs.xx.network/mainnet/gateway.tar.gz</2><3/><4>Версия:</4> <5/><6/><7>Дата:</7> <8/><9/><10>SHA256 Checksum:</10>",
+    "src": "machine"
+  },
+  "<1>Tarball:</1> <2>https://docs.xx.network/mainnet/node.tar.gz</2><3/><4>Version:</4> <5/><6/><7>Date:</7> <8/><9/><10>SHA256 checksum:</10>": {
+    "t": "<1>Tar-архив:</1> <2>https://docs.xx.network/mainnet/node.tar.gz</2><3/><4>Версия:</4> <5/><6/><7>Дата:</7> <8/><9/><10>SHA256 Checksum:</10>",
+    "src": "machine"
+  },
   "<1>Undermine blockchain security</1>: Blockchains rely on cryptography for security. Quantum computers could break this encryption, exposing entire networks to theft and manipulation.": {
     "t": "<1>Подорвать безопасность блокчейнов</1>: безопасность блокчейнов основана на криптографии. Квантовые компьютеры смогут взломать это шифрование, сделав целые сети уязвимыми для краж и манипуляций.",
     "src": "machine"
@@ -819,6 +827,10 @@
     "t": "Кроме того, приватное общение имеет огромное значение далеко за пределами игр или непринужденных бесед. Это важнейший инструмент для журналистов, правозащитников, информаторов и политических диссидентов, которые с помощью зашифрованной связи разоблачают коррупцию, выступают за справедливость и отстаивают демократические ценности. Заглушение этих голосов под предлогом «национальной безопасности» создает среду, в которой может процветать только контролируемый государством нарратив.",
     "src": "machine"
   },
+  "Gateway": {
+    "t": "Шлюз",
+    "src": "trp-machine"
+  },
   "Gateways aren't affected.": {
     "t": "Шлюзы это не затрагивает.",
     "src": "machine"
@@ -1159,6 +1171,10 @@
     "t": "Обновлений мобильных приложений, опубликованных в Google Play и Apple App Store, от корпорации PrivaTegrity в будущем не ожидается.",
     "src": "machine"
   },
+  "Node": {
+    "t": "Узел",
+    "src": "trp-machine"
+  },
   "Node Operator FAQ": {
     "t": "Вопросы и ответы для операторов узлов",
     "src": "machine"
@@ -1469,6 +1485,10 @@
   },
   "TO THE MAXIMUM EXTENT PERMITTED BY LAW, NOTWITHSTANDING ANYTHING TO THE CONTRARY CONTAINED HEREIN, OUR LIABILITY TO YOU FOR ANY DAMAGES ARISING FROM OR RELATED TO THIS AGREEMENT (FOR ANY CAUSE WHATSOEVER AND REGARDLESS OF THE FORM OF THE ACTION), WILL AT ALL TIMES BE LIMITED TO A MAXIMUM OF FIFTY US DOLLARS (U.S. $50). THE EXISTENCE OF MORE THAN ONE CLAIM WILL NOT ENLARGE THIS LIMIT. YOU AGREE THAT OUR SUPPLIERS WILL HAVE NO LIABILITY OF ANY KIND ARISING FROM OR RELATING TO THIS AGREEMENT.": {
     "t": "В МАКСИМАЛЬНОЙ СТЕПЕНИ, РАЗРЕШЕННОЙ ЗАКОНОМ, НЕЗАВИСИМО ОТ ЛЮБЫХ ПРОТИВОРЕЧАЩИХ ЭТОМУ ПОЛОЖЕНИЙ НАСТОЯЩЕГО ДОКУМЕНТА, НАША ОТВЕТСТВЕННОСТЬ ПЕРЕД ВАМИ ЗА ЛЮБОЙ УЩЕРБ, ВОЗНИКАЮЩИЙ ИЗ НАСТОЯЩЕГО СОГЛАШЕНИЯ ИЛИ В СВЯЗИ С НИМ (ПО ЛЮБОЙ ПРИЧИНЕ И НЕЗАВИСИМО ОТ ФОРМЫ ИСКА), ВО ВСЕХ СЛУЧАЯХ ОГРАНИЧИВАЕТСЯ МАКСИМАЛЬНОЙ СУММОЙ В ПЯТЬДЕСЯТ ДОЛЛАРОВ США (50 ДОЛЛ. США). НАЛИЧИЕ БОЛЕЕ ЧЕМ ОДНОЙ ПРЕТЕНЗИИ НЕ УВЕЛИЧИВАЕТ ЭТОТ ПРЕДЕЛ. ВЫ СОГЛАШАЕТЕСЬ С ТЕМ, ЧТО НАШИ ПОСТАВЩИКИ НЕ НЕСУТ НИКАКОЙ ОТВЕТСТВЕННОСТИ ЛЮБОГО РОДА, ВОЗНИКАЮЩЕЙ ИЗ НАСТОЯЩЕГО СОГЛАШЕНИЯ ИЛИ В СВЯЗИ С НИМ.",
+    "src": "machine"
+  },
+  "Tarballs are designed for x86-64 Linux distributions and contain everything needed to run xx chain, xx cMixx, including CUDA support. Details of the deployment process can be found on the <1>Node Handbook.</1>": {
+    "t": "Tar-архивы предназначены для дистрибутивов Linux x86-64 и содержат всё необходимое для работы xx chain и xx cMixx, включая поддержку CUDA. Подробности о процессе развёртывания приведены в <1>Руководстве оператора узла.</1>",
     "src": "machine"
   },
   "Teams are still drawn at random. A draw with two nodes on the same IP address is discarded and drawn again.": {

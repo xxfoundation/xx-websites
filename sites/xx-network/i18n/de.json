@@ -339,6 +339,14 @@
     "t": "<1>Staken</1><2/>Für das Staking brauchst du eine native <3>xx network Wallet</3> für das Stash- und das Controller-Konto, um über die <5>xx network Wallet</5> mit dem Mindest-Stake (15.000 xx) <4>den Node zu staken</4>.",
     "src": "machine"
   },
+  "<1>Tarball:</1> <2>https://docs.xx.network/mainnet/gateway.tar.gz</2><3/><4>Version:</4> <5/><6/><7>Date:</7> <8/><9/><10>SHA256 checksum:</10>": {
+    "t": "<1>Tarball:</1> <2>https://docs.xx.network/mainnet/gateway.tar.gz</2><3/><4>Version:</4> <5/><6/><7>Datum:</7> <8/><9/><10>SHA256-Checksum:</10>",
+    "src": "machine"
+  },
+  "<1>Tarball:</1> <2>https://docs.xx.network/mainnet/node.tar.gz</2><3/><4>Version:</4> <5/><6/><7>Date:</7> <8/><9/><10>SHA256 checksum:</10>": {
+    "t": "<1>Tarball:</1> <2>https://docs.xx.network/mainnet/node.tar.gz</2><3/><4>Version:</4> <5/><6/><7>Datum:</7> <8/><9/><10>SHA256-Checksum:</10>",
+    "src": "machine"
+  },
   "<1>Undermine blockchain security</1>: Blockchains rely on cryptography for security. Quantum computers could break this encryption, exposing entire networks to theft and manipulation.": {
     "t": "<1>Die Sicherheit von Blockchains untergraben</1>: Blockchains sind für ihre Sicherheit auf Kryptografie angewiesen. Quantencomputer könnten diese Verschlüsselung brechen und damit ganze Netzwerke Diebstahl und Manipulation aussetzen.",
     "src": "machine"
@@ -819,6 +827,10 @@
     "t": "Darüber hinaus ist private Kommunikation weit über das Spielen oder lockere Gespräche hinaus unverzichtbar. Sie ist ein wichtiges Instrument für Journalisten, Menschenrechtsaktivisten, Whistleblower und politische Dissidenten, die sich auf verschlüsselte Kommunikation verlassen, um Korruption aufzudecken, für Gerechtigkeit einzutreten und demokratische Werte zu verteidigen. Wenn diese Stimmen unter dem Deckmantel der „nationalen Sicherheit“ zum Schweigen gebracht werden, entsteht ein Umfeld, in dem nur noch die staatlich kontrollierte Darstellung gedeihen kann.",
     "src": "machine"
   },
+  "Gateway": {
+    "t": "Gateway",
+    "src": "trp-human"
+  },
   "Gateways aren't affected.": {
     "t": "Gateways sind nicht betroffen.",
     "src": "machine"
@@ -1159,6 +1171,10 @@
     "t": "Es sind keine weiteren Updates der PrivaTegrity Corporation für die bei Google Play oder im Apple App Store veröffentlichten mobilen Apps zu erwarten.",
     "src": "machine"
   },
+  "Node": {
+    "t": "Node",
+    "src": "trp-human"
+  },
   "Node Operator FAQ": {
     "t": "Häufig gestellte Fragen zu Nodes",
     "src": "trp-human"
@@ -1470,6 +1486,10 @@
   "TO THE MAXIMUM EXTENT PERMITTED BY LAW, NOTWITHSTANDING ANYTHING TO THE CONTRARY CONTAINED HEREIN, OUR LIABILITY TO YOU FOR ANY DAMAGES ARISING FROM OR RELATED TO THIS AGREEMENT (FOR ANY CAUSE WHATSOEVER AND REGARDLESS OF THE FORM OF THE ACTION), WILL AT ALL TIMES BE LIMITED TO A MAXIMUM OF FIFTY US DOLLARS (U.S. $50). THE EXISTENCE OF MORE THAN ONE CLAIM WILL NOT ENLARGE THIS LIMIT. YOU AGREE THAT OUR SUPPLIERS WILL HAVE NO LIABILITY OF ANY KIND ARISING FROM OR RELATING TO THIS AGREEMENT.": {
     "t": "SOWEIT GESETZLICH ZULÄSSIG UND UNGEACHTET GEGENTEILIGER ANGABEN IN DIESER VEREINBARUNG IST UNSERE HAFTUNG DIR GEGENÜBER FÜR SCHÄDEN, DIE SICH AUS DIESER VEREINBARUNG ERGEBEN ODER MIT IHR IN ZUSAMMENHANG STEHEN (UNABHÄNGIG VON DER URSACHE UND DER FORM DER KLAGE), ZU JEDER ZEIT AUF MAXIMAL FÜNFZIG US-DOLLAR (U.S. $50) BESCHRÄNKT. DAS VORHANDENSEIN VON MEHR ALS EINEM ANSPRUCH ERHÖHT DIESE GRENZE NICHT. DU ERKLÄRST DICH DAMIT EINVERSTANDEN, DASS UNSERE LIEFERANTEN KEINERLEI HAFTUNG ÜBERNEHMEN, DIE SICH AUS DIESER VEREINBARUNG ERGIBT ODER MIT IHR IN ZUSAMMENHANG STEHT.",
     "src": "trp-machine"
+  },
+  "Tarballs are designed for x86-64 Linux distributions and contain everything needed to run xx chain, xx cMixx, including CUDA support. Details of the deployment process can be found on the <1>Node Handbook.</1>": {
+    "t": "Die Tarballs sind für x86-64-Linux-Distributionen ausgelegt und enthalten alles, was du zum Betrieb von xx chain und xx cMixx brauchst, einschließlich CUDA-Unterstützung. Einzelheiten zum Deployment findest du im <1>Node Handbook.</1>",
+    "src": "machine"
   },
   "Teams are still drawn at random. A draw with two nodes on the same IP address is discarded and drawn again.": {
     "t": "Teams werden weiterhin zufällig gezogen. Eine Ziehung mit zwei Nodes unter derselben IP-Adresse wird verworfen und wiederholt.",

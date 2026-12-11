@@ -339,6 +339,14 @@
     "t": "<1>Staking</1><2/>O staking exige uma <3>carteira do xx network</3> nativa para as contas stash e controller, a fim de <4>fazer o staking do nó</4> com o stake mínimo (15.000 xx) pela <5>carteira do xx network</5>.",
     "src": "machine"
   },
+  "<1>Tarball:</1> <2>https://docs.xx.network/mainnet/gateway.tar.gz</2><3/><4>Version:</4> <5/><6/><7>Date:</7> <8/><9/><10>SHA256 checksum:</10>": {
+    "t": "<1>Tarball:</1> <2>https://docs.xx.network/mainnet/gateway.tar.gz</2><3/><4>Versão:</4> <5/><6/><7>Data:</7> <8/><9/><10>Checksum SHA256:</10>",
+    "src": "machine"
+  },
+  "<1>Tarball:</1> <2>https://docs.xx.network/mainnet/node.tar.gz</2><3/><4>Version:</4> <5/><6/><7>Date:</7> <8/><9/><10>SHA256 checksum:</10>": {
+    "t": "<1>Tarball:</1> <2>https://docs.xx.network/mainnet/node.tar.gz</2><3/><4>Versão:</4> <5/><6/><7>Data:</7> <8/><9/><10>Checksum SHA256:</10>",
+    "src": "machine"
+  },
   "<1>Undermine blockchain security</1>: Blockchains rely on cryptography for security. Quantum computers could break this encryption, exposing entire networks to theft and manipulation.": {
     "t": "<1>Minar a segurança das blockchains</1>: as blockchains dependem da criptografia para sua segurança. Os computadores quânticos poderiam quebrar essa criptografia, expondo redes inteiras a roubo e manipulação.",
     "src": "machine"
@@ -819,6 +827,10 @@
     "t": "Além disso, o uso da comunicação privada é fundamental em contextos que vão muito além de jogos ou conversas casuais. É uma ferramenta essencial para jornalistas, ativistas de direitos humanos, denunciantes e dissidentes políticos, que dependem da comunicação criptografada para expor a corrupção, lutar por justiça e defender os valores democráticos. Silenciar essas vozes sob o pretexto da \"segurança nacional\" cria um ambiente em que apenas a narrativa controlada pelo Estado pode prosperar.",
     "src": "machine"
   },
+  "Gateway": {
+    "t": "Gateway",
+    "src": "machine"
+  },
   "Gateways aren't affected.": {
     "t": "Os gateways não são afetados.",
     "src": "machine"
@@ -1159,6 +1171,10 @@
     "t": "Não há previsão de atualizações futuras da PrivaTegrity Corporation para os aplicativos móveis publicados no Google Play ou na Apple App Store.",
     "src": "trp-machine"
   },
+  "Node": {
+    "t": "Nó",
+    "src": "trp-machine"
+  },
   "Node Operator FAQ": {
     "t": "FAQ para operadores de nó",
     "src": "machine"
@@ -1469,6 +1485,10 @@
   },
   "TO THE MAXIMUM EXTENT PERMITTED BY LAW, NOTWITHSTANDING ANYTHING TO THE CONTRARY CONTAINED HEREIN, OUR LIABILITY TO YOU FOR ANY DAMAGES ARISING FROM OR RELATED TO THIS AGREEMENT (FOR ANY CAUSE WHATSOEVER AND REGARDLESS OF THE FORM OF THE ACTION), WILL AT ALL TIMES BE LIMITED TO A MAXIMUM OF FIFTY US DOLLARS (U.S. $50). THE EXISTENCE OF MORE THAN ONE CLAIM WILL NOT ENLARGE THIS LIMIT. YOU AGREE THAT OUR SUPPLIERS WILL HAVE NO LIABILITY OF ANY KIND ARISING FROM OR RELATING TO THIS AGREEMENT.": {
     "t": "NA MÁXIMA EXTENSÃO PERMITIDA POR LEI, NÃO OBSTANTE QUALQUER DISPOSIÇÃO EM CONTRÁRIO AQUI CONTIDA, NOSSA RESPONSABILIDADE PERANTE VOCÊ POR QUAISQUER DANOS DECORRENTES DESTE CONTRATO OU A ELE RELACIONADOS (POR QUALQUER CAUSA E INDEPENDENTEMENTE DA FORMA DA AÇÃO) SERÁ SEMPRE LIMITADA A UM MÁXIMO DE CINQUENTA DÓLARES AMERICANOS (US$ 50). A EXISTÊNCIA DE MAIS DE UMA RECLAMAÇÃO NÃO AMPLIARÁ ESSE LIMITE. VOCÊ CONCORDA QUE NOSSOS FORNECEDORES NÃO TERÃO QUALQUER TIPO DE RESPONSABILIDADE DECORRENTE DESTE CONTRATO OU A ELE RELACIONADA.",
+    "src": "machine"
+  },
+  "Tarballs are designed for x86-64 Linux distributions and contain everything needed to run xx chain, xx cMixx, including CUDA support. Details of the deployment process can be found on the <1>Node Handbook.</1>": {
+    "t": "Os tarballs foram projetados para distribuições Linux x86-64 e contêm tudo o que é necessário para executar a xx chain e o xx cMixx, incluindo suporte a CUDA. Os detalhes do processo de implantação estão no <1>Manual do Nó (Node Handbook).</1>",
     "src": "machine"
   },
   "Teams are still drawn at random. A draw with two nodes on the same IP address is discarded and drawn again.": {

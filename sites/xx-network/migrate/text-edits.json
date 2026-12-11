@@ -405,5 +405,60 @@
     "find": "our groundbreaking quantum-ready wallets in a nPoS environment.",
     "replace": "our groundbreaking wallets, designed for a future quantum-secure upgrade, in a nPoS environment.",
     "why": "wallets made with Sleeve hold a backup key for a quantum-secure upgrade that is not built yet, so \"quantum-ready\" overstates what they do today"
+  },
+  {
+    "path": "/nodes/",
+    "remove": "\"text\":\"Node and Gateway Tarballs\",\"href\":null",
+    "why": "the tarball entry in the resource list had no link; it is replaced by the same entry linking to the tarball section below"
+  },
+  {
+    "path": "/nodes/",
+    "after": "Joining the MainNet",
+    "insert": [
+      {
+        "kind": "list",
+        "items": [
+          {
+            "text": "Node and Gateway Tarballs",
+            "href": "#node-and-gateway-tarballs"
+          }
+        ]
+      }
+    ],
+    "why": "the tarball entry in the resource list, now linking to the tarball section below"
+  },
+  {
+    "path": "/nodes/",
+    "after": "Develop on xx network",
+    "insert": [
+      {
+        "kind": "heading",
+        "level": 2,
+        "text": "Node and Gateway Tarballs"
+      },
+      {
+        "kind": "text",
+        "html": "<p>Tarballs are designed for x86-64 Linux distributions and contain everything needed to run xx chain, xx cMixx, including CUDA support. Details of the deployment process can be found on the <a href=\"https://handbook.xx.network/\">Node Handbook.</a></p>"
+      },
+      {
+        "kind": "heading",
+        "level": 3,
+        "text": "Node"
+      },
+      {
+        "kind": "text",
+        "html": "<p><strong>Tarball:</strong> <a href=\"https://docs.xx.network/mainnet/node.tar.gz\">https://docs.xx.network/mainnet/node.tar.gz</a><br /><strong>Version:</strong> <code>12</code><br /><strong>Date:</strong> <code>2025-08-28</code><br /><strong>SHA256 checksum:</strong></p><pre><code>8a93167aa0fddb248e887a6b6b670c7e155a946ef21408b7adf0cc115770eede</code></pre>"
+      },
+      {
+        "kind": "heading",
+        "level": 3,
+        "text": "Gateway"
+      },
+      {
+        "kind": "text",
+        "html": "<p><strong>Tarball:</strong> <a href=\"https://docs.xx.network/mainnet/gateway.tar.gz\">https://docs.xx.network/mainnet/gateway.tar.gz</a><br /><strong>Version:</strong> <code>12</code><br /><strong>Date:</strong> <code>2025-08-28</code><br /><strong>SHA256 checksum:</strong></p><pre><code>222709765f1f210e55f385015344ff85ba6eaf8b4f4f2dcaac7643cd57d0289a</code></pre>"
+      }
+    ],
+    "why": "the old site listed each tarball's link, version, date and SHA-256 checksum here, filled from fields the migration could not read; operators following the Node Handbook compare their download against this checksum. Values are the files served on 2025-08-28 (version 12); version and date sit in <code> so the translations stay valid when they change"
   }
 ]

@@ -339,6 +339,14 @@
     "t": "<1>Staking</1><2/>El staking requiere un <3>monedero de la xx network</3> nativo para las cuentas stash y controller, con el fin de <4>hacer staking del nodo</4> con la participación mínima (15.000 xx) a través del <5>monedero de la xx network</5>.",
     "src": "machine"
   },
+  "<1>Tarball:</1> <2>https://docs.xx.network/mainnet/gateway.tar.gz</2><3/><4>Version:</4> <5/><6/><7>Date:</7> <8/><9/><10>SHA256 checksum:</10>": {
+    "t": "<1>Tarball:</1> <2>https://docs.xx.network/mainnet/gateway.tar.gz</2><3/><4>Versión:</4> <5/><6/><7>Fecha:</7> <8/><9/><10>Checksum SHA256:</10>",
+    "src": "machine"
+  },
+  "<1>Tarball:</1> <2>https://docs.xx.network/mainnet/node.tar.gz</2><3/><4>Version:</4> <5/><6/><7>Date:</7> <8/><9/><10>SHA256 checksum:</10>": {
+    "t": "<1>Tarball:</1> <2>https://docs.xx.network/mainnet/node.tar.gz</2><3/><4>Versión:</4> <5/><6/><7>Fecha:</7> <8/><9/><10>Checksum SHA256:</10>",
+    "src": "machine"
+  },
   "<1>Undermine blockchain security</1>: Blockchains rely on cryptography for security. Quantum computers could break this encryption, exposing entire networks to theft and manipulation.": {
     "t": "<1>Socavar la seguridad de las blockchains</1>: las blockchains dependen de la criptografía para su seguridad. Las computadoras cuánticas podrían romper este cifrado y exponer redes enteras al robo y la manipulación.",
     "src": "machine"
@@ -819,6 +827,10 @@
     "t": "Además, el uso de las comunicaciones privadas es crucial en contextos que van mucho más allá de los juegos o las conversaciones informales. Es una herramienta esencial para periodistas, activistas de derechos humanos, denunciantes de irregularidades y disidentes políticos que dependen de la comunicación cifrada para denunciar la corrupción, abogar por la justicia y defender los valores democráticos. Silenciar estas voces bajo el pretexto de la \"seguridad nacional\" crea un entorno en el que sólo puede prosperar la narrativa controlada por el Estado.",
     "src": "machine"
   },
+  "Gateway": {
+    "t": "Gateway",
+    "src": "trp-human"
+  },
   "Gateways aren't affected.": {
     "t": "Los gateways no se ven afectados.",
     "src": "machine"
@@ -1159,6 +1171,10 @@
     "t": "No se esperan futuras actualizaciones de PrivaTegrity Corporation para las aplicaciones móviles publicadas en Google Play o Apple App store.",
     "src": "trp-machine"
   },
+  "Node": {
+    "t": "Nodo",
+    "src": "trp-machine"
+  },
   "Node Operator FAQ": {
     "t": "Preguntas frecuentes de los operadores de nodos",
     "src": "trp-machine"
@@ -1470,6 +1486,10 @@
   "TO THE MAXIMUM EXTENT PERMITTED BY LAW, NOTWITHSTANDING ANYTHING TO THE CONTRARY CONTAINED HEREIN, OUR LIABILITY TO YOU FOR ANY DAMAGES ARISING FROM OR RELATED TO THIS AGREEMENT (FOR ANY CAUSE WHATSOEVER AND REGARDLESS OF THE FORM OF THE ACTION), WILL AT ALL TIMES BE LIMITED TO A MAXIMUM OF FIFTY US DOLLARS (U.S. $50). THE EXISTENCE OF MORE THAN ONE CLAIM WILL NOT ENLARGE THIS LIMIT. YOU AGREE THAT OUR SUPPLIERS WILL HAVE NO LIABILITY OF ANY KIND ARISING FROM OR RELATING TO THIS AGREEMENT.": {
     "t": "EN LA MEDIDA MÁXIMA PERMITIDA POR LA LEY, SIN PERJUICIO DE CUALQUIER DISPOSICIÓN EN CONTRARIO CONTENIDA EN EL PRESENTE DOCUMENTO, NUESTRA RESPONSABILIDAD ANTE USTED POR CUALQUIER DAÑO DERIVADO DE ESTE ACUERDO O RELACIONADO CON ÉL (POR CUALQUIER CAUSA E INDEPENDIENTEMENTE DE LA FORMA DE LA ACCIÓN), ESTARÁ LIMITADA EN TODO MOMENTO A UN MÁXIMO DE CINCUENTA DÓLARES ESTADOUNIDENSES ($50). LA EXISTENCIA DE MÁS DE UNA RECLAMACIÓN NO AMPLIARÁ ESTE LÍMITE. USTED ACEPTA QUE NUESTROS PROVEEDORES NO TENDRÁN NINGUNA RESPONSABILIDAD DE NINGÚN TIPO DERIVADA DE ESTE ACUERDO O RELACIONADA CON ÉL.",
     "src": "trp-machine"
+  },
+  "Tarballs are designed for x86-64 Linux distributions and contain everything needed to run xx chain, xx cMixx, including CUDA support. Details of the deployment process can be found on the <1>Node Handbook.</1>": {
+    "t": "Los tarballs están diseñados para distribuciones Linux x86-64 y contienen todo lo necesario para ejecutar xx chain y xx cMixx, incluida la compatibilidad con CUDA. Los detalles del proceso de despliegue se encuentran en el <1>Manual del nodo.</1>",
+    "src": "machine"
   },
   "Teams are still drawn at random. A draw with two nodes on the same IP address is discarded and drawn again.": {
     "t": "Los equipos se siguen eligiendo al azar. Un sorteo con dos nodos en la misma dirección IP se descarta y se repite.",

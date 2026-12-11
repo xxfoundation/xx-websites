@@ -339,6 +339,14 @@
     "t": "<1>스테이킹</1><2/>스테이킹하려면 <5>xx network 지갑</5>을 통해 최소 스테이크(15,000 xx)로 <4>노드를 스테이킹</4>할 수 있도록 스태시 계정과 컨트롤러 계정용 네이티브 <3>xx network 지갑</3>이 필요합니다.",
     "src": "machine"
   },
+  "<1>Tarball:</1> <2>https://docs.xx.network/mainnet/gateway.tar.gz</2><3/><4>Version:</4> <5/><6/><7>Date:</7> <8/><9/><10>SHA256 checksum:</10>": {
+    "t": "<1>타르볼:</1> <2>https://docs.xx.network/mainnet/gateway.tar.gz</2><3/><4>버전:</4> <5/><6/><7>날짜:</7> <8/><9/><10>SHA256 Checksum:</10>",
+    "src": "machine"
+  },
+  "<1>Tarball:</1> <2>https://docs.xx.network/mainnet/node.tar.gz</2><3/><4>Version:</4> <5/><6/><7>Date:</7> <8/><9/><10>SHA256 checksum:</10>": {
+    "t": "<1>타르볼:</1> <2>https://docs.xx.network/mainnet/node.tar.gz</2><3/><4>버전:</4> <5/><6/><7>날짜:</7> <8/><9/><10>SHA256 Checksum:</10>",
+    "src": "machine"
+  },
   "<1>Undermine blockchain security</1>: Blockchains rely on cryptography for security. Quantum computers could break this encryption, exposing entire networks to theft and manipulation.": {
     "t": "<1>블록체인 보안 약화</1>: 블록체인은 보안을 암호 기술에 의존합니다. 양자 컴퓨터가 이 암호화를 깨면 네트워크 전체가 도난과 조작에 노출될 수 있습니다.",
     "src": "machine"
@@ -819,6 +827,10 @@
     "t": "또한 프라이빗한 소통은 게임이나 일상적인 대화를 훨씬 넘어서는 맥락에서도 매우 중요합니다. 그것은 부패를 폭로하고 정의를 옹호하며 민주적 가치를 지키기 위해 암호화된 통신에 의존하는 언론인, 인권 운동가, 내부 고발자, 정치적 반체제 인사에게 필수적인 도구입니다. \"국가 안보\"라는 미명하에 이러한 목소리를 침묵시키면 국가가 통제하는 서사만 번성할 수 있는 환경이 만들어집니다.",
     "src": "machine"
   },
+  "Gateway": {
+    "t": "게이트웨이",
+    "src": "trp-machine"
+  },
   "Gateways aren't affected.": {
     "t": "게이트웨이는 영향을 받지 않습니다.",
     "src": "machine"
@@ -1159,6 +1171,10 @@
     "t": "Google Play 또는 Apple App store에 게시된 모바일 애플리케이션에 대한 PrivaTegrity Corporation의 향후 업데이트는 예정되어 있지 않습니다.",
     "src": "machine"
   },
+  "Node": {
+    "t": "노드",
+    "src": "machine"
+  },
   "Node Operator FAQ": {
     "t": "노드 운영자 FAQ",
     "src": "trp-machine"
@@ -1469,6 +1485,10 @@
   },
   "TO THE MAXIMUM EXTENT PERMITTED BY LAW, NOTWITHSTANDING ANYTHING TO THE CONTRARY CONTAINED HEREIN, OUR LIABILITY TO YOU FOR ANY DAMAGES ARISING FROM OR RELATED TO THIS AGREEMENT (FOR ANY CAUSE WHATSOEVER AND REGARDLESS OF THE FORM OF THE ACTION), WILL AT ALL TIMES BE LIMITED TO A MAXIMUM OF FIFTY US DOLLARS (U.S. $50). THE EXISTENCE OF MORE THAN ONE CLAIM WILL NOT ENLARGE THIS LIMIT. YOU AGREE THAT OUR SUPPLIERS WILL HAVE NO LIABILITY OF ANY KIND ARISING FROM OR RELATING TO THIS AGREEMENT.": {
     "t": "법률이 허용하는 최대 범위 내에서, 본 약관에 이와 상반되는 내용이 있더라도 본 계약으로 인해 발생하거나 이와 관련된 손해에 대한 당사의 귀하에 대한 책임은 (원인이 무엇이든, 소송의 형식과 관계없이) 항상 최대 오십 미국 달러(U.S. $50)로 제한됩니다. 둘 이상의 청구가 존재하더라도 이 한도는 늘어나지 않습니다. 귀하는 당사의 공급업체가 본 계약으로 인해 발생하거나 이와 관련된 어떠한 종류의 책임도 지지 않는다는 데 동의합니다.",
+    "src": "machine"
+  },
+  "Tarballs are designed for x86-64 Linux distributions and contain everything needed to run xx chain, xx cMixx, including CUDA support. Details of the deployment process can be found on the <1>Node Handbook.</1>": {
+    "t": "타르볼은 x86-64 Linux 배포판용으로 설계되었으며, CUDA 지원을 포함하여 xx chain과 xx cMixx 실행에 필요한 모든 것이 들어 있습니다. 배포 절차에 관한 자세한 내용은 <1>노드 핸드북</1>에서 확인할 수 있습니다.",
     "src": "machine"
   },
   "Teams are still drawn at random. A draw with two nodes on the same IP address is discarded and drawn again.": {

@@ -41,7 +41,7 @@
   },
   {
     "from": "/mainnet-tarballs/",
-    "to": "/nodes/"
+    "to": "/nodes/#node-and-gateway-tarballs"
   },
   {
     "from": "/xxcMixwhitepaper.pdf",

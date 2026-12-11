@@ -114,5 +114,10 @@
     "from": "/welcome/",
     "to": "/#join-xx",
     "why": "Home, Mission and Welcome are one landing page"
+  },
+  {
+    "from": "/mainnet-tarballs/",
+    "to": "/nodes/#node-and-gateway-tarballs",
+    "why": "the Node Handbook links this address for the tarball checksums, which are in this section of Nodes"
   }
 ]
