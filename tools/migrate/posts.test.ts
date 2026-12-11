@@ -1,5 +1,8 @@
+import { mkdirSync, mkdtempSync, readdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
+import { tmpdir } from 'node:os';
+import { join } from 'node:path';
 import type { InventoryItem } from './inventory.ts';
-import { autop, blocksToHtml, captureDescription, editedPostHtml, htmlToMarkdown, postToMarkdown } from './posts.ts';
+import { autop, blocksToHtml, captureDescription, copyNewPosts, editedPostHtml, htmlToMarkdown, postToMarkdown } from './posts.ts';
 
 const item = (over: Partial<InventoryItem>): InventoryItem => ({
   id: 1, type: 'post', slug: 'x', path: '/blog/x/', title: 'T', date: '2024-12-13 05:00:48', modified: '2024-12-14 01:00:00',
@@ -100,4 +103,37 @@ describe('autop: paragraphs for posts saved in the classic editor (blank lines, 
     expect(autop('<!-- wp:paragraph -->\n<p>A</p>\n<!-- /wp:paragraph -->')).toBe('<!-- wp:paragraph -->\n<p>A</p>\n<!-- /wp:paragraph -->');
     expect(autop('<p>A</p>\n\nB')).toBe('<p>A</p>\n\nB');
   });
+});
+
+describe('posts written for the new site (sites/<site>/posts/)', () => {
+  const withDirs = (run: (from: string, to: string) => void) => {
+    const root = mkdtempSync(join(tmpdir(), 'posts-'));
+    const from = join(root, 'posts');
+    const to = join(root, 'blog');
+    mkdirSync(from);
+    mkdirSync(to);
+    try { run(from, to); } finally { rmSync(root, { recursive: true, force: true }); }
+  };
+
+  test('each Markdown file is copied into the blog unchanged, after the migrated posts', () => withDirs((from, to) => {
+    writeFileSync(join(from, 'new-post.md'), '---\ntitle: "New"\n---\n\nBody.\n');
+    writeFileSync(join(from, 'notes.txt'), 'not a post');
+    writeFileSync(join(to, 'old-post.md'), 'migrated');
+    expect(copyNewPosts(from, to, ['old-post'])).toEqual(['new-post']);
+    expect(readdirSync(to).sort()).toEqual(['new-post.md', 'old-post.md']);
+    expect(readFileSync(join(to, 'new-post.md'), 'utf8')).toBe('---\ntitle: "New"\n---\n\nBody.\n');
+    expect(readFileSync(join(to, 'old-post.md'), 'utf8')).toBe('migrated');
+  }));
+
+  test('a site without a posts folder adds nothing', () => withDirs((from, to) => {
+    expect(copyNewPosts(join(from, 'missing'), to, [])).toEqual([]);
+    expect(readdirSync(to)).toEqual([]);
+  }));
+
+  test('a new post with a migrated post\'s file name stops the migration instead of replacing it', () => withDirs((from, to) => {
+    writeFileSync(join(from, 'old-post.md'), 'new');
+    writeFileSync(join(to, 'old-post.md'), 'migrated');
+    expect(() => copyNewPosts(from, to, ['old-post'])).toThrow(/old-post/);
+    expect(readFileSync(join(to, 'old-post.md'), 'utf8')).toBe('migrated');
+  }));
 });

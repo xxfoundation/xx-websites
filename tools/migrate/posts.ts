@@ -1,4 +1,4 @@
-import { mkdirSync, readdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
+import { copyFileSync, existsSync, mkdirSync, readdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { pathToFileURL } from 'node:url';
 import { parse } from 'node-html-parser';
@@ -154,6 +154,24 @@ export function editedPostHtml(path: string, html: string, edits: Edit[]): strin
   return blocksToHtml(edited);
 }
 
+/**
+ * Posts written for the new site, which the WordPress backups don't hold, live in sites/<site>/posts/ and are copied
+ * into the blog as they are, after the migrated ones (this step empties the blog folder first). A new post with a
+ * migrated post's file name is a mistake, not a replacement.
+ */
+export function copyNewPosts(from: string, to: string, migrated: string[]): string[] {
+  if (!existsSync(from)) return [];
+  const taken = new Set(migrated);
+  const copied: string[] = [];
+  for (const f of readdirSync(from).filter((f) => f.endsWith('.md')).sort()) {
+    const slug = f.slice(0, -'.md'.length);
+    if (taken.has(slug)) throw new Error(`${join(from, f)} has the same name as a migrated post`);
+    copyFileSync(join(from, f), join(to, f));
+    copied.push(slug);
+  }
+  return copied;
+}
+
 if (import.meta.url === pathToFileURL(process.argv[1] ?? '').href) {
   const site = siteArg();
   const dir = join(REPO_ROOT, SITES[site].dir, 'src/content/blog');
@@ -163,12 +181,14 @@ if (import.meta.url === pathToFileURL(process.argv[1] ?? '').href) {
   const images = featuredImages(site);
   const edits = loadEdits(site);
   const written: string[] = [];
+  const slugs: string[] = [];
   for (const item of readInventory(site).filter((i) => i.type === 'post')) {
     if (ARCHIVED_POSTS[site].includes(item.slug)) continue;
     const data = dataById.get(item.id);
     const html = data ? blocksToHtml(extractBlocks(data, ctx)) : autop(contentById.get(item.id) ?? '');
     writeFileSync(join(dir, `${item.slug}.md`), postToMarkdown(item, editedPostHtml(item.path, html, edits), site, images.get(item.id)));
     written.push(item.slug);
+    slugs.push(item.slug);
   }
   const waybackList = join(REPO_ROOT, 'tools/migrate/data', `${site}-wayback-posts.json`);
   let extra: WaybackPost[] = [];
@@ -179,6 +199,8 @@ if (import.meta.url === pathToFileURL(process.argv[1] ?? '').href) {
     const item: InventoryItem = { id: 0, type: 'post', slug: w.slug, path: w.oldPath, title: w.title, date: w.date, modified: w.updated, seoTitle: w.title, seoDescription: description, inSitemap: true };
     writeFileSync(join(dir, `${w.slug}.md`), postToMarkdown(item, blocksToHtml(blocksFromRenderedHtml(captured, site)), site));
     written.push(`${w.slug} (Internet Archive)`);
+    slugs.push(w.slug);
   }
+  for (const slug of copyNewPosts(join(REPO_ROOT, SITES[site].dir, 'posts'), dir, slugs)) written.push(`${slug} (new)`);
   console.log(`${site}: ${written.length} posts → ${written.join(', ')}`);
 }

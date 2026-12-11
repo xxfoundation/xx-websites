@@ -5,7 +5,7 @@ import { readCache } from './cache.ts';
 import { readInventory } from './inventory.ts';
 import { rewriteHref } from './links.ts';
 import { splitLocale } from '../../packages/design/src/i18n.ts';
-import { blogPaths, currentPaths, droppedPaths, LANGS, localizedPaths } from './paths.ts';
+import { blogPaths, currentPaths, droppedPaths, LANGS, localizedPaths, newPostPaths } from './paths.ts';
 import { REPO_ROOT, SITES, siteArg } from './sites.ts';
 import type { Row, SiteId } from './types.ts';
 
@@ -218,7 +218,9 @@ if (import.meta.url === pathToFileURL(process.argv[1] ?? '').href) {
   const lang = languageRedirects(built, droppedPaths(site), own, sister);
   const posts = readInventory(site).filter((i) => i.type === 'post');
   const oldSlugs = readCache(site, 'postmeta', (r) => r.meta_key === '_wp_old_slug');
-  const aliases = [...postAliases(site, blogPaths(site)), ...oldSlugAliases(site, posts, oldSlugs, new Set(blogPaths(site)))];
+  const newPosts = new Set(newPostPaths(site));
+  const migratedPosts = blogPaths(site).filter((p) => !newPosts.has(p));
+  const aliases = [...postAliases(site, migratedPosts), ...oldSlugAliases(site, posts, oldSlugs, new Set(blogPaths(site)))];
   const merged = mergeLang([...built, ...aliases.filter((a, i) => !taken.has(a.from) && aliases.findIndex((b) => b.from === a.from) === i)], lang, own, sister);
   const redirects = merged.redirects;
   for (const c of fileCopies(redirects)) {
