@@ -359,6 +359,10 @@
     "t": "<1>«Всем организациям, особенно объектам критической инфраструктуры, крайне необходимо уже сейчас начать подготовку к переходу на постквантовую криптографию».</1> <2><3>—</3></2> <4>Джен Истерли, директор Агентства по кибербезопасности и безопасности инфраструктуры США (CISA)</4>",
     "src": "machine"
   },
+  "A cMixx round keeps messages private as long as at least one node in its team is honest. Today, teams are drawn at random from the nodes waiting for a round, without regard to where they run. In a sample of about 20,000 rounds this month, 13.6% of teams had two or more nodes on the same IP address, and one team had all five nodes on a single address. Nodes on one address are likely run by the same operator, and a team run by a single operator loses that protection.": {
+    "t": "Раунд cMixx сохраняет сообщения конфиденциальными, пока хотя бы один узел в его команде честен. Сейчас команды выбираются случайным образом из узлов, ожидающих раунда, без учета того, где они работают. В выборке примерно из 20 000 раундов за этот месяц у 13,6% команд было два узла или более на одном IP-адресе, а в одной команде все пять узлов работали на одном адресе. Узлы на одном адресе, вероятно, принадлежат одному оператору, а команда, которой управляет один оператор, теряет эту защиту.",
+    "src": "machine"
+  },
   "A commitment to deeper liquidity and better price execution where the majority of trading already occurs": {
     "t": "Стремление к более глубокой ликвидности и лучшему исполнению по цене там, где уже проходит основная часть торгов",
     "src": "machine"
@@ -803,8 +807,20 @@
     "t": "Часто задаваемые вопросы о xx network. Лучшее место для всех технических вопросов. Общайтесь с другими участниками сообщества. Вопросы и ответы о xx. Что такое xx? xx…",
     "src": "machine"
   },
+  "From 21 December 2026, no two nodes in a cMixx team will share an IP address. What changes, and what it means for node operators.": {
+    "t": "С 21 декабря 2026 года в одной команде cMixx не будет двух узлов с одним и тем же IP-адресом. Что меняется и что это значит для операторов узлов.",
+    "src": "machine"
+  },
+  "From Monday 21 December 2026, 01:00 UTC, the scheduling server will put at most one node per IP address in each cMixx team.": {
+    "t": "С понедельника, 21 декабря 2026 года, 01:00 UTC сервер планирования будет включать в каждую команду cMixx не более одного узла с одного IP-адреса.",
+    "src": "machine"
+  },
   "Furthermore, the use of private communication is crucial in contexts far beyond gaming or casual conversation. It is an essential tool for journalists, human rights activists, whistleblowers, and political dissidents who rely on encrypted communication to expose corruption, advocate for justice, and uphold democratic values. Silencing these voices under the guise of \"national security\" creates an environment where only the state-controlled narrative can thrive.": {
     "t": "Кроме того, приватное общение имеет огромное значение далеко за пределами игр или непринужденных бесед. Это важнейший инструмент для журналистов, правозащитников, информаторов и политических диссидентов, которые с помощью зашифрованной связи разоблачают коррупцию, выступают за справедливость и отстаивают демократические ценности. Заглушение этих голосов под предлогом «национальной безопасности» создает среду, в которой может процветать только контролируемый государством нарратив.",
+    "src": "machine"
+  },
+  "Gateways aren't affected.": {
+    "t": "Шлюзы это не затрагивает.",
     "src": "machine"
   },
   "Get in Touch": {
@@ -895,6 +911,10 @@
     "t": "IP-адреса сами по себе являются еще одним источником уязвимости метаданных. Они могут не только раскрыть, кто общается, но и дать подсказки о физическом местонахождении пользователя. Проблема касается не только поставщиков услуг обмена сообщениями, но и любых третьих сторон, которые могут иметь доступ к этим данным.",
     "src": "machine"
   },
+  "If the waiting nodes ever cover too few addresses to fill a team, the team still forms. Rounds never wait on this rule.": {
+    "t": "Если ожидающие узлы когда-либо охватывают слишком мало адресов, чтобы заполнить команду, команда всё равно формируется. Раунды никогда не ждут из-за этого правила.",
+    "src": "machine"
+  },
   "If this policy changes, we will update this page and its date. Questions go to <1>support@xx.network</1>.": {
     "t": "Если эта политика изменится, мы обновим эту страницу и ее дату. Вопросы направляйте на <1>support@xx.network</1>.",
     "src": "machine"
@@ -905,6 +925,14 @@
   },
   "If you email us at <1>support@xx.network</1>, we use your address and message only to reply to you.": {
     "t": "Если вы напишете нам на <1>support@xx.network</1>, мы используем ваш адрес и сообщение только для того, чтобы ответить вам.",
+    "src": "machine"
+  },
+  "If you run one node per IP address, nothing changes, except that you'll get a slightly larger share of rounds.": {
+    "t": "Если вы запускаете один узел на IP-адрес, ничего не меняется, разве что вы получите немного большую долю раундов.",
+    "src": "machine"
+  },
+  "If you run several nodes on one address, each of them will get fewer rounds, because only one of them can join each team. In a simulation of the network as it ran in early December, a node on an address with 9 nodes got about 5% fewer rounds, and a node on an address with 13 nodes got about 10% fewer. Points are earned per round, so these nodes will earn fewer points.": {
+    "t": "Если вы запускаете несколько узлов на одном адресе, каждый из них будет получать меньше раундов, потому что в каждую команду может войти только один из них. В симуляции сети в том виде, в каком она работала в начале декабря, узел на адресе с 9 узлами получал примерно на 5% меньше раундов, а узел на адресе с 13 узлами — примерно на 10% меньше. Очки начисляются за каждый раунд, поэтому эти узлы будут получать меньше очков.",
     "src": "machine"
   },
   "Improved capital efficiency, allowing treasury resources to be deployed more effectively": {
@@ -1155,6 +1183,10 @@
     "t": "При присоединении узлы должны принять обязательство использовать не поддающуюся манипуляциям непредсказуемую случайность, тем самым отказываясь от возможности контролировать выбор узлов и подтверждающих узлов.",
     "src": "machine"
   },
+  "Nodes that share an address take turns: each team includes at most one of them.": {
+    "t": "Узлы с общим адресом участвуют по очереди: в каждую команду входит не более одного из них.",
+    "src": "machine"
+  },
   "Nothing about you. The sites have no accounts, no forms, no analytics and no advertising, and they set no cookies.": {
     "t": "Ничего о вас. На сайтах нет учетных записей, форм, аналитики и рекламы, и они не устанавливают файлы cookie.",
     "src": "machine"
@@ -1169,6 +1201,10 @@
   },
   "Once your node and gateway are live, you can see how your node is doing on the <1>cMixx Dashboard</1>.": {
     "t": "Когда ваши узел и шлюз заработают, вы сможете следить за работой узла на <1>панели мониторинга cMixx</1>.",
+    "src": "machine"
+  },
+  "One node per IP address in each cMixx team": {
+    "t": "Один узел на IP-адрес в каждой команде cMixx",
     "src": "machine"
   },
   "Onwards!": {
@@ -1253,6 +1289,10 @@
   },
   "Quantum computers remain limited by environmental factors and hardware restrictions. Breaking widely used cryptographic algorithms like <1><2>RSA</2></1> or <3><4>ECDSA</4></3>, which protects Bitcoin and other blockchains, would require stable, error-corrected quantum computers with estimates between <5>4100-10,000</5> stable logical qubits. We’re still years away from reaching that level of capability.": {
     "t": "Квантовые компьютеры по-прежнему ограничены факторами окружающей среды и возможностями оборудования. Для взлома широко используемых криптографических алгоритмов, таких как <1><2>RSA</2></1> или <3><4>ECDSA</4></3>, который защищает Bitcoin и другие блокчейны, потребуются стабильные квантовые компьютеры с коррекцией ошибок, имеющие, по оценкам, от <5>4100 до 10 000</5> стабильных логических кубитов. До достижения такого уровня возможностей еще годы.",
+    "src": "machine"
+  },
+  "Questions: <1>support@xx.network</1>": {
+    "t": "Вопросы: <1>support@xx.network</1>",
     "src": "machine"
   },
   "Quick Start": {
@@ -1431,6 +1471,10 @@
     "t": "В МАКСИМАЛЬНОЙ СТЕПЕНИ, РАЗРЕШЕННОЙ ЗАКОНОМ, НЕЗАВИСИМО ОТ ЛЮБЫХ ПРОТИВОРЕЧАЩИХ ЭТОМУ ПОЛОЖЕНИЙ НАСТОЯЩЕГО ДОКУМЕНТА, НАША ОТВЕТСТВЕННОСТЬ ПЕРЕД ВАМИ ЗА ЛЮБОЙ УЩЕРБ, ВОЗНИКАЮЩИЙ ИЗ НАСТОЯЩЕГО СОГЛАШЕНИЯ ИЛИ В СВЯЗИ С НИМ (ПО ЛЮБОЙ ПРИЧИНЕ И НЕЗАВИСИМО ОТ ФОРМЫ ИСКА), ВО ВСЕХ СЛУЧАЯХ ОГРАНИЧИВАЕТСЯ МАКСИМАЛЬНОЙ СУММОЙ В ПЯТЬДЕСЯТ ДОЛЛАРОВ США (50 ДОЛЛ. США). НАЛИЧИЕ БОЛЕЕ ЧЕМ ОДНОЙ ПРЕТЕНЗИИ НЕ УВЕЛИЧИВАЕТ ЭТОТ ПРЕДЕЛ. ВЫ СОГЛАШАЕТЕСЬ С ТЕМ, ЧТО НАШИ ПОСТАВЩИКИ НЕ НЕСУТ НИКАКОЙ ОТВЕТСТВЕННОСТИ ЛЮБОГО РОДА, ВОЗНИКАЮЩЕЙ ИЗ НАСТОЯЩЕГО СОГЛАШЕНИЯ ИЛИ В СВЯЗИ С НИМ.",
     "src": "machine"
   },
+  "Teams are still drawn at random. A draw with two nodes on the same IP address is discarded and drawn again.": {
+    "t": "Команды по-прежнему выбираются случайным образом. Выборка с двумя узлами на одном IP-адресе отбрасывается, и выбор повторяется.",
+    "src": "machine"
+  },
   "Tech. & User Docs.": {
     "t": "Техническая и пользовательская документация",
     "src": "machine"
@@ -1481,6 +1525,10 @@
   },
   "The Solution: Metadata Shredding": {
     "t": "Решение: уничтожение метаданных",
+    "src": "machine"
+  },
+  "The address that counts is the public IP the scheduling server sees when your node polls. Nodes behind the same NAT share one address. IPv6 addresses count by /64.": {
+    "t": "Учитывается публичный IP-адрес, который видит сервер планирования, когда ваш узел обращается к нему. Узлы за одним NAT имеют один общий адрес. Адреса IPv6 учитываются по /64.",
     "src": "machine"
   },
   "The aim of cryptocurrencies (and blockchain more generally) is to decentralize ownership and power, so that coin holders, nodes, and users have control, rather than entrenched, centralized entities. To a large extent, the blockchain movement is a reaction to a global history of self-serving groups attaining power at the expense of the individual.": {
@@ -1759,6 +1807,10 @@
     "t": "Смотрите: xx network поддерживает децентрализованный обмен сообщениями, платежи и dApp и создана в ответ на массовый сбор метаданных и угрозу квантовых…",
     "src": "machine"
   },
+  "We also expect fewer failed rounds. Some nodes that share an address can't reach each other through it, and teams of them fail. Those teams will no longer form.": {
+    "t": "Мы также ожидаем меньше неудавшихся раундов. Некоторые узлы с общим адресом не могут связаться друг с другом через него, и команды из таких узлов дают сбой. Такие команды больше не будут формироваться.",
+    "src": "machine"
+  },
   "We are building a world where your life belongs to you.": {
     "t": "Мы строим мир, в котором ваша жизнь принадлежит вам.",
     "src": "trp-machine"
@@ -1823,6 +1875,10 @@
     "t": "Что такое узлы xx?",
     "src": "machine"
   },
+  "What changes": {
+    "t": "Что меняется",
+    "src": "machine"
+  },
   "What do xx nodes do?": {
     "t": "Что делают узлы xx?",
     "src": "machine"
@@ -1870,6 +1926,10 @@
   "What is xx?": {
     "t": "Что такое xx?",
     "src": "trp-machine"
+  },
+  "What it means for node operators": {
+    "t": "Что это значит для операторов узлов",
+    "src": "machine"
   },
   "What language is the code written in?": {
     "t": "На каком языке написан код?",
@@ -1939,6 +1999,10 @@
     "t": "Технические документы",
     "src": "machine"
   },
+  "Why": {
+    "t": "Зачем",
+    "src": "machine"
+  },
   "Why Blockchain? Why are blockchain-based services better than Venmo, Facebook, Paypal, WhatsApp, etc.?": {
     "t": "Почему блокчейн? Почему услуги на основе блокчейна лучше, чем Venmo, Facebook, Paypal, WhatsApp и т. д.?",
     "src": "trp-machine"
@@ -1981,6 +2045,10 @@
   },
   "You can start a discussion in our software and network-focused communities in the <1>MainNet Forum</1> and <2>Discord</2>. In the event that you discover a critical security flaw, we request that you inform us as soon as possible so that we can correct the problem before it can negatively impact the network.": {
     "t": "Вы можете начать обсуждение в наших сообществах, посвященных программному обеспечению и сети, — на <1>форуме MainNet</1> и в <2>Discord</2>. Если вы обнаружите критическую уязвимость, просим как можно скорее сообщить нам о ней, чтобы мы могли устранить проблему до того, как она негативно повлияет на сеть.",
+    "src": "machine"
+  },
+  "You don't need to change anything. The scheduling server restarts when the change is switched on, so rounds will pause for a moment.": {
+    "t": "Вам ничего не нужно менять. Сервер планирования перезапускается при включении изменения, поэтому раунды ненадолго приостановятся.",
     "src": "machine"
   },
   "YouTube video": {

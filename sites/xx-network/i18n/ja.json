@@ -359,6 +359,10 @@
     "t": "<1>「すべての組織、とりわけ重要インフラは、ポスト量子暗号への移行に向けた準備を今すぐ始めることが不可欠です。」</1> <2><3>–</3></2> <4>Jen Easterly、米国サイバーセキュリティ・インフラストラクチャセキュリティ庁（CISA）長官</4>",
     "src": "machine"
   },
+  "A cMixx round keeps messages private as long as at least one node in its team is honest. Today, teams are drawn at random from the nodes waiting for a round, without regard to where they run. In a sample of about 20,000 rounds this month, 13.6% of teams had two or more nodes on the same IP address, and one team had all five nodes on a single address. Nodes on one address are likely run by the same operator, and a team run by a single operator loses that protection.": {
+    "t": "cMixxのラウンドは、チーム内の少なくとも一台のノードが誠実である限り、メッセージのプライバシーを保ちます。現在、チームはラウンドを待っているノードの中から、稼働場所に関係なくランダムに選ばれています。今月の約20,000ラウンドのサンプルでは、チームの13.6%で二台以上のノードが同じIPアドレス上にあり、五台すべてのノードが一つのアドレス上にあったチームも一つありました。一つのアドレス上のノードは同じオペレーターが運用している可能性が高く、単一のオペレーターが運用するチームではその保護が失われます。",
+    "src": "machine"
+  },
   "A commitment to deeper liquidity and better price execution where the majority of trading already occurs": {
     "t": "すでに取引の大部分が行われている場で、より厚い流動性とより良い価格での約定を実現するという方針",
     "src": "machine"
@@ -803,8 +807,20 @@
     "t": "xx networkに関するよくあるご質問です。技術的なことなら何でも話せる最適な場所 コミュニティの仲間とつながる xxのよくあるご質問 xxとは？ xx…",
     "src": "machine"
   },
+  "From 21 December 2026, no two nodes in a cMixx team will share an IP address. What changes, and what it means for node operators.": {
+    "t": "2026年12月21日から、同じIPアドレスを共有するノードが同じcMixxチームに入ることはなくなります。変更点と、ノードオペレーターにとっての意味をご説明します。",
+    "src": "machine"
+  },
+  "From Monday 21 December 2026, 01:00 UTC, the scheduling server will put at most one node per IP address in each cMixx team.": {
+    "t": "2026年12月21日（月）01:00（UTC）から、スケジューリングサーバーは各cMixxチームに入れるノードを、IPアドレスごとに最大一台までとします。",
+    "src": "machine"
+  },
   "Furthermore, the use of private communication is crucial in contexts far beyond gaming or casual conversation. It is an essential tool for journalists, human rights activists, whistleblowers, and political dissidents who rely on encrypted communication to expose corruption, advocate for justice, and uphold democratic values. Silencing these voices under the guise of \"national security\" creates an environment where only the state-controlled narrative can thrive.": {
     "t": "さらに、プライベートなコミュニケーションは、ゲームや気軽な会話をはるかに超える場面で極めて重要です。それは、汚職を暴き、正義を訴え、民主主義の価値を守るために暗号化された通信に頼るジャーナリスト、人権活動家、内部告発者、政治的反体制派にとって不可欠なツールです。「国家安全保障」を口実にこうした声を封じることは、国家が管理する言説だけが幅を利かせる環境を生み出します。",
+    "src": "machine"
+  },
+  "Gateways aren't affected.": {
+    "t": "ゲートウェイには影響ありません。",
     "src": "machine"
   },
   "Get in Touch": {
@@ -895,6 +911,10 @@
     "t": "IPアドレス自体も、メタデータに関する脆弱性の原因の一つです。IPアドレスは、誰が通信しているかを明らかにするだけでなく、ユーザーの物理的な所在地の手がかりにもなり得ます。これは、メッセージングサービスの提供者だけでなく、このデータにアクセスできる可能性のあるあらゆる第三者に関しても懸念となり得ます。",
     "src": "machine"
   },
+  "If the waiting nodes ever cover too few addresses to fill a team, the team still forms. Rounds never wait on this rule.": {
+    "t": "待機中のノードのアドレスが少なすぎてチームを埋められない場合でも、チームはそのまま編成されます。このルールのためにラウンドが待たされることはありません。",
+    "src": "machine"
+  },
   "If this policy changes, we will update this page and its date. Questions go to <1>support@xx.network</1>.": {
     "t": "本ポリシーを変更する場合は、このページとその日付を更新します。ご質問は<1>support@xx.network</1>までお寄せください。",
     "src": "machine"
@@ -905,6 +925,14 @@
   },
   "If you email us at <1>support@xx.network</1>, we use your address and message only to reply to you.": {
     "t": "<1>support@xx.network</1>宛てにメールをお送りいただいた場合、メールアドレスとメッセージは返信のためにのみ使用します。",
+    "src": "machine"
+  },
+  "If you run one node per IP address, nothing changes, except that you'll get a slightly larger share of rounds.": {
+    "t": "IPアドレスごとに一台のノードを運用している場合は何も変わりません。ただし、ラウンドの割り当てがわずかに増えます。",
+    "src": "machine"
+  },
+  "If you run several nodes on one address, each of them will get fewer rounds, because only one of them can join each team. In a simulation of the network as it ran in early December, a node on an address with 9 nodes got about 5% fewer rounds, and a node on an address with 13 nodes got about 10% fewer. Points are earned per round, so these nodes will earn fewer points.": {
+    "t": "一つのアドレスで複数のノードを運用している場合、各チームに参加できるのはそのうち一台だけなので、各ノードのラウンド数は減ります。12月初めのネットワークの状況を基にしたシミュレーションでは、ノードが9台あるアドレス上のノードはラウンド数が約5%減り、13台あるアドレス上のノードは約10%減りました。ポイントはラウンドごとに付与されるため、これらのノードが得るポイントは減ります。",
     "src": "machine"
   },
   "Improved capital efficiency, allowing treasury resources to be deployed more effectively": {
@@ -1155,6 +1183,10 @@
     "t": "ノードは参加時に、操作も予測もできないランダム性にコミットしなければなりません。これにより、ノードとエンドーサーの選出を操作する能力は放棄されます。",
     "src": "machine"
   },
+  "Nodes that share an address take turns: each team includes at most one of them.": {
+    "t": "アドレスを共有するノードは交代で参加します。各チームに含まれるのは、そのうち最大一台です。",
+    "src": "machine"
+  },
   "Nothing about you. The sites have no accounts, no forms, no analytics and no advertising, and they set no cookies.": {
     "t": "利用者に関する情報は一切収集しません。これらのサイトには、アカウント、フォーム、アクセス解析、広告は一切なく、Cookieも設定しません。",
     "src": "machine"
@@ -1169,6 +1201,10 @@
   },
   "Once your node and gateway are live, you can see how your node is doing on the <1>cMixx Dashboard</1>.": {
     "t": "ノードとゲートウェイが稼働したら、<1>cMixxダッシュボード</1>でノードの状況を確認できます。",
+    "src": "machine"
+  },
+  "One node per IP address in each cMixx team": {
+    "t": "各cMixxチームで同じIPアドレスのノードは一台まで",
     "src": "machine"
   },
   "Onwards!": {
@@ -1253,6 +1289,10 @@
   },
   "Quantum computers remain limited by environmental factors and hardware restrictions. Breaking widely used cryptographic algorithms like <1><2>RSA</2></1> or <3><4>ECDSA</4></3>, which protects Bitcoin and other blockchains, would require stable, error-corrected quantum computers with estimates between <5>4100-10,000</5> stable logical qubits. We’re still years away from reaching that level of capability.": {
     "t": "量子コンピューターは、依然として環境要因やハードウェアの制約によって制限されています。Bitcoinをはじめとするブロックチェーンを保護している<1><2>RSA</2></1>や<3><4>ECDSA</4></3>のような広く使われている暗号アルゴリズムを破るには、安定した誤り訂正済みの量子コンピューターが必要で、その規模は<5>4100～10,000</5>個の安定した論理量子ビットと見積もられています。そのレベルの能力に到達するまでには、まだ何年もかかります。",
+    "src": "machine"
+  },
+  "Questions: <1>support@xx.network</1>": {
+    "t": "お問い合わせ：<1>support@xx.network</1>",
     "src": "machine"
   },
   "Quick Start": {
@@ -1431,6 +1471,10 @@
     "t": "法律で認められる最大限の範囲において、本書に反する定めがある場合でも、本契約に起因または関連する損害（その原因の如何および訴訟の形式を問いません）に対する当社のお客様への責任は、常に最大五十米ドル（U.S. $50）に制限されるものとします。複数の請求が存在しても、この上限は拡大されません。お客様は、当社の供給業者が本契約に起因または関連するいかなる種類の責任も負わないことに同意するものとします。",
     "src": "machine"
   },
+  "Teams are still drawn at random. A draw with two nodes on the same IP address is discarded and drawn again.": {
+    "t": "チームは引き続きランダムに選ばれます。同じIPアドレス上のノードが二台含まれる抽選は破棄され、引き直されます。",
+    "src": "machine"
+  },
   "Tech. & User Docs.": {
     "t": "技術・ユーザー向けドキュメント",
     "src": "machine"
@@ -1481,6 +1525,10 @@
   },
   "The Solution: Metadata Shredding": {
     "t": "解決策：メタデータシュレッディング",
+    "src": "machine"
+  },
+  "The address that counts is the public IP the scheduling server sees when your node polls. Nodes behind the same NAT share one address. IPv6 addresses count by /64.": {
+    "t": "対象となるアドレスは、ノードがポーリングする際にスケジューリングサーバーから見えるパブリックIPです。同じNATの背後にあるノードは一つのアドレスを共有します。IPv6アドレスは/64単位で数えます。",
     "src": "machine"
   },
   "The aim of cryptocurrencies (and blockchain more generally) is to decentralize ownership and power, so that coin holders, nodes, and users have control, rather than entrenched, centralized entities. To a large extent, the blockchain movement is a reaction to a global history of self-serving groups attaining power at the expense of the individual.": {
@@ -1759,6 +1807,10 @@
     "t": "動画：xx networkは、メタデータの収集や量子…の脅威に対応して設計された、分散型のメッセージング、決済、dAppをサポートしています。",
     "src": "machine"
   },
+  "We also expect fewer failed rounds. Some nodes that share an address can't reach each other through it, and teams of them fail. Those teams will no longer form.": {
+    "t": "失敗するラウンドも減ると見込んでいます。アドレスを共有するノードの中には、そのアドレスを介して互いに接続できないものがあり、それらで構成されたチームは失敗します。そうしたチームは今後編成されなくなります。",
+    "src": "machine"
+  },
   "We are building a world where your life belongs to you.": {
     "t": "私たちは、あなたの人生があなた自身のものである世界を築いています。",
     "src": "machine"
@@ -1823,6 +1875,10 @@
     "t": "xxノードとは何ですか？",
     "src": "trp-machine"
   },
+  "What changes": {
+    "t": "変更点",
+    "src": "machine"
+  },
   "What do xx nodes do?": {
     "t": "xxノードは何をするのですか？",
     "src": "machine"
@@ -1869,6 +1925,10 @@
   },
   "What is xx?": {
     "t": "xxとは？",
+    "src": "machine"
+  },
+  "What it means for node operators": {
+    "t": "ノードオペレーターへの影響",
     "src": "machine"
   },
   "What language is the code written in?": {
@@ -1939,6 +1999,10 @@
     "t": "ホワイトペーパー",
     "src": "trp-machine"
   },
+  "Why": {
+    "t": "理由",
+    "src": "machine"
+  },
   "Why Blockchain? Why are blockchain-based services better than Venmo, Facebook, Paypal, WhatsApp, etc.?": {
     "t": "なぜブロックチェーンなのか？ブロックチェーンベースのサービスは、Venmo、Facebook、Paypal、WhatsAppなどと比べて何が優れているのでしょうか？",
     "src": "machine"
@@ -1981,6 +2045,10 @@
   },
   "You can start a discussion in our software and network-focused communities in the <1>MainNet Forum</1> and <2>Discord</2>. In the event that you discover a critical security flaw, we request that you inform us as soon as possible so that we can correct the problem before it can negatively impact the network.": {
     "t": "ソフトウェアとネットワークに特化した私たちのコミュニティである<1>MainNetフォーラム</1>や<2>Discord</2>で、議論を始めることができます。重大なセキュリティ上の欠陥を発見した場合は、ネットワークに悪影響が及ぶ前に問題を修正できるよう、できる限り早くお知らせください。",
+    "src": "machine"
+  },
+  "You don't need to change anything. The scheduling server restarts when the change is switched on, so rounds will pause for a moment.": {
+    "t": "変更の必要はありません。変更を有効にする際にスケジューリングサーバーが再起動するため、ラウンドが一時的に停止します。",
     "src": "machine"
   },
   "YouTube video": {

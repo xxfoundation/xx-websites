@@ -359,6 +359,10 @@
     "t": "<1>“Başta kritik altyapılar olmak üzere tüm kuruluşların kuantum sonrası kriptografiye geçişe şimdiden hazırlanmaya başlaması zorunludur.”</1> <2><3>–</3></2> <4>Jen Easterly, ABD Siber Güvenlik ve Altyapı Güvenliği Ajansı (CISA) Direktörü</4>",
     "src": "machine"
   },
+  "A cMixx round keeps messages private as long as at least one node in its team is honest. Today, teams are drawn at random from the nodes waiting for a round, without regard to where they run. In a sample of about 20,000 rounds this month, 13.6% of teams had two or more nodes on the same IP address, and one team had all five nodes on a single address. Nodes on one address are likely run by the same operator, and a team run by a single operator loses that protection.": {
+    "t": "Bir cMixx turu, ekibindeki en az bir düğüm dürüst olduğu sürece mesajları gizli tutar. Şu anda ekipler, bir tur bekleyen düğümler arasından, nerede çalıştıklarına bakılmaksızın rastgele seçiliyor. Bu ay yaklaşık 20.000 turluk bir örneklemde ekiplerin %13,6'sında aynı IP adresinde iki veya daha fazla düğüm vardı ve bir ekipte beş düğümün tamamı tek bir adresteydi. Aynı adresteki düğümler büyük olasılıkla aynı operatöre ait ve tek bir operatörün işlettiği bir ekip bu korumayı kaybeder.",
+    "src": "machine"
+  },
   "A commitment to deeper liquidity and better price execution where the majority of trading already occurs": {
     "t": "İşlemlerin büyük çoğunluğunun zaten gerçekleştiği yerlerde daha derin likidite ve daha iyi fiyat gerçekleşmesi sağlama taahhüdü",
     "src": "machine"
@@ -803,9 +807,21 @@
     "t": "xx network hakkında sıkça sorulan sorular. Teknik konular için en doğru adres Toplulukta diğer kişilerle bağlantı kurun xx SSS xx nedir? xx…",
     "src": "machine"
   },
+  "From 21 December 2026, no two nodes in a cMixx team will share an IP address. What changes, and what it means for node operators.": {
+    "t": "21 Aralık 2026'dan itibaren bir cMixx ekibindeki hiçbir iki düğüm aynı IP adresini paylaşmayacak. Neler değişiyor ve bunun düğüm operatörleri için anlamı ne?",
+    "src": "machine"
+  },
+  "From Monday 21 December 2026, 01:00 UTC, the scheduling server will put at most one node per IP address in each cMixx team.": {
+    "t": "21 Aralık 2026 Pazartesi, 01:00 UTC'den itibaren zamanlama sunucusu her cMixx ekibine IP adresi başına en fazla bir düğüm yerleştirecek.",
+    "src": "machine"
+  },
   "Furthermore, the use of private communication is crucial in contexts far beyond gaming or casual conversation. It is an essential tool for journalists, human rights activists, whistleblowers, and political dissidents who rely on encrypted communication to expose corruption, advocate for justice, and uphold democratic values. Silencing these voices under the guise of \"national security\" creates an environment where only the state-controlled narrative can thrive.": {
     "t": "Dahası, özel iletişimin kullanımı oyun oynamanın veya gündelik sohbetlerin çok ötesinde bağlamlarda hayati önem taşımaktadır. Yolsuzluğu ifşa etmek, adaleti savunmak ve demokratik değerleri korumak için şifreli iletişime güvenen gazeteciler, insan hakları aktivistleri, ihbarcılar ve siyasi muhalifler için vazgeçilmez bir araçtır. Bu seslerin \"ulusal güvenlik\" kisvesi altında susturulması, yalnızca devlet kontrolündeki anlatının gelişebileceği bir ortam yaratır.",
     "src": "trp-machine"
+  },
+  "Gateways aren't affected.": {
+    "t": "Ağ geçitleri bundan etkilenmez.",
+    "src": "machine"
   },
   "Get in Touch": {
     "t": "İletişime geçin",
@@ -895,6 +911,10 @@
     "t": "IP adreslerinin kendileri de meta veri güvenlik açığının bir başka kaynağıdır. Bunlar yalnızca kimin iletişim kurduğunu ortaya çıkarmakla kalmaz, aynı zamanda bir kullanıcının fiziksel konumu hakkında da ipuçları verebilir. Bu sadece mesajlaşma hizmeti sağlayıcıları için değil, aynı zamanda bu verilere erişimi olabilecek üçüncü taraflar için de bir endişe kaynağı olabilir.",
     "src": "trp-machine"
   },
+  "If the waiting nodes ever cover too few addresses to fill a team, the team still forms. Rounds never wait on this rule.": {
+    "t": "Bekleyen düğümler bir ekibi dolduracak kadar adres kapsamazsa ekip yine de oluşturulur. Turlar bu kural yüzünden asla beklemez.",
+    "src": "machine"
+  },
   "If this policy changes, we will update this page and its date. Questions go to <1>support@xx.network</1>.": {
     "t": "Bu politika değişirse bu sayfayı ve tarihini güncelleriz. Sorularınızı <1>support@xx.network</1> adresine iletebilirsiniz.",
     "src": "machine"
@@ -905,6 +925,14 @@
   },
   "If you email us at <1>support@xx.network</1>, we use your address and message only to reply to you.": {
     "t": "<1>support@xx.network</1> adresine e-posta gönderirseniz, adresinizi ve mesajınızı yalnızca size yanıt vermek için kullanırız.",
+    "src": "machine"
+  },
+  "If you run one node per IP address, nothing changes, except that you'll get a slightly larger share of rounds.": {
+    "t": "IP adresi başına bir düğüm çalıştırıyorsanız hiçbir şey değişmez; yalnızca turlardan biraz daha büyük bir pay alırsınız.",
+    "src": "machine"
+  },
+  "If you run several nodes on one address, each of them will get fewer rounds, because only one of them can join each team. In a simulation of the network as it ran in early December, a node on an address with 9 nodes got about 5% fewer rounds, and a node on an address with 13 nodes got about 10% fewer. Points are earned per round, so these nodes will earn fewer points.": {
+    "t": "Bir adreste birden fazla düğüm çalıştırıyorsanız, her ekibe bunlardan yalnızca biri katılabildiği için her biri daha az tur alır. Ağın Aralık ayı başındaki durumuna dayanan bir simülasyonda, 9 düğümlü bir adresteki bir düğüm yaklaşık %5, 13 düğümlü bir adresteki bir düğüm ise yaklaşık %10 daha az tur aldı. Puanlar tur başına kazanıldığından bu düğümler daha az puan kazanacak.",
     "src": "machine"
   },
   "Improved capital efficiency, allowing treasury resources to be deployed more effectively": {
@@ -1155,6 +1183,10 @@
     "t": "Düğümler ağa katılırken manipüle edilemez ve öngörülemez bir rastgeleliğe bağlanmak zorundadır; böylece düğüm ve onaylayıcı seçimini kontrol etme olanağından feragat ederler.",
     "src": "machine"
   },
+  "Nodes that share an address take turns: each team includes at most one of them.": {
+    "t": "Bir adresi paylaşan düğümler sırayla katılır: Her ekip bunlardan en fazla birini içerir.",
+    "src": "machine"
+  },
   "Nothing about you. The sites have no accounts, no forms, no analytics and no advertising, and they set no cookies.": {
     "t": "Sizinle ilgili hiçbir şey. Sitelerde hesap, form, analiz aracı veya reklam bulunmaz ve siteler çerez yerleştirmez.",
     "src": "machine"
@@ -1169,6 +1201,10 @@
   },
   "Once your node and gateway are live, you can see how your node is doing on the <1>cMixx Dashboard</1>.": {
     "t": "Düğümünüz ve ağ geçidiniz yayına girdikten sonra düğümünüzün durumunu <1>cMixx Paneli</1> üzerinden görebilirsiniz.",
+    "src": "machine"
+  },
+  "One node per IP address in each cMixx team": {
+    "t": "Her cMixx ekibinde IP adresi başına bir düğüm",
     "src": "machine"
   },
   "Onwards!": {
@@ -1253,6 +1289,10 @@
   },
   "Quantum computers remain limited by environmental factors and hardware restrictions. Breaking widely used cryptographic algorithms like <1><2>RSA</2></1> or <3><4>ECDSA</4></3>, which protects Bitcoin and other blockchains, would require stable, error-corrected quantum computers with estimates between <5>4100-10,000</5> stable logical qubits. We’re still years away from reaching that level of capability.": {
     "t": "Kuantum bilgisayarları hâlâ çevresel faktörler ve donanım kısıtlamalarıyla sınırlıdır. <1><2>RSA</2></1> veya Bitcoin'i ve diğer blok zincirlerini koruyan <3><4>ECDSA</4></3> gibi yaygın olarak kullanılan kriptografik algoritmaları kırmak için, tahminlere göre <5>4100-10.000</5> kararlı mantıksal kübite sahip, kararlı ve hata düzeltmeli kuantum bilgisayarları gerekir. Bu düzeyde bir yeteneğe ulaşmaktan hâlâ yıllarca uzağız.",
+    "src": "machine"
+  },
+  "Questions: <1>support@xx.network</1>": {
+    "t": "Sorularınız için: <1>support@xx.network</1>",
     "src": "machine"
   },
   "Quick Start": {
@@ -1431,6 +1471,10 @@
     "t": "YASALARIN İZİN VERDİĞİ AZAMİ ÖLÇÜDE, BURADA YER ALAN AKSİNE HERHANGİ BİR İFADEYE BAKILMAKSIZIN, BU SÖZLEŞMEDEN KAYNAKLANAN VEYA BU SÖZLEŞMEYLE İLGİLİ HERHANGİ BİR ZARAR İÇİN SİZE KARŞI SORUMLULUĞUMUZ (HER NE SEBEPLE OLURSA OLSUN VE EYLEMİN ŞEKLİNE BAKILMAKSIZIN) HER ZAMAN EN FAZLA ELLİ ABD DOLARI (ABD $50) İLE SINIRLI OLACAKTIR. BİRDEN FAZLA TALEBİN VARLIĞI BU SINIRI GENİŞLETMEYECEKTİR. TEDARİKÇİLERİMİZİN BU SÖZLEŞMEDEN KAYNAKLANAN VEYA BU SÖZLEŞMEYLE İLGİLİ HERHANGİ BİR SORUMLULUĞU OLMAYACAĞINI KABUL EDERSİNİZ.",
     "src": "trp-machine"
   },
+  "Teams are still drawn at random. A draw with two nodes on the same IP address is discarded and drawn again.": {
+    "t": "Ekipler yine rastgele seçilir. Aynı IP adresinde iki düğüm içeren bir çekiliş iptal edilir ve yeniden yapılır.",
+    "src": "machine"
+  },
   "Tech. & User Docs.": {
     "t": "Teknik ve Kullanıcı Belgeleri",
     "src": "machine"
@@ -1482,6 +1526,10 @@
   "The Solution: Metadata Shredding": {
     "t": "Çözüm: Meta Veri Parçalama",
     "src": "trp-machine"
+  },
+  "The address that counts is the public IP the scheduling server sees when your node polls. Nodes behind the same NAT share one address. IPv6 addresses count by /64.": {
+    "t": "Dikkate alınan adres, düğümünüz sorgu yaptığında zamanlama sunucusunun gördüğü genel IP adresidir. Aynı NAT arkasındaki düğümler tek bir adresi paylaşır. IPv6 adresleri /64 bazında sayılır.",
+    "src": "machine"
   },
   "The aim of cryptocurrencies (and blockchain more generally) is to decentralize ownership and power, so that coin holders, nodes, and users have control, rather than entrenched, centralized entities. To a large extent, the blockchain movement is a reaction to a global history of self-serving groups attaining power at the expense of the individual.": {
     "t": "Kripto paraların (ve daha genel olarak blok zincirinin) amacı, mülkiyeti ve gücü merkeziyetsiz hale getirmektir; böylece kontrol, köklü ve merkezi kuruluşlar yerine coin sahiplerinde, düğümlerde ve kullanıcılarda olur. Blok zinciri hareketi, büyük ölçüde, çıkarcı grupların bireyin aleyhine güç elde ettiği küresel tarihe bir tepkidir.",
@@ -1759,6 +1807,10 @@
     "t": "İzleyin: xx network, meta veri toplanmasına ve kuantum bilişim tehdidine yanıt olarak tasarlanmış merkeziyetsiz mesajlaşmayı, ödemeleri ve dApp'leri…",
     "src": "machine"
   },
+  "We also expect fewer failed rounds. Some nodes that share an address can't reach each other through it, and teams of them fail. Those teams will no longer form.": {
+    "t": "Başarısız turların da azalmasını bekliyoruz. Bir adresi paylaşan bazı düğümler bu adres üzerinden birbirine ulaşamıyor ve bunlardan oluşan ekipler başarısız oluyor. Bu tür ekipler artık oluşturulmayacak.",
+    "src": "machine"
+  },
   "We are building a world where your life belongs to you.": {
     "t": "Hayatınızın size ait olduğu bir dünya inşa ediyoruz.",
     "src": "trp-machine"
@@ -1823,6 +1875,10 @@
     "t": "xx düğümleri nedir?",
     "src": "trp-machine"
   },
+  "What changes": {
+    "t": "Neler değişiyor",
+    "src": "machine"
+  },
   "What do xx nodes do?": {
     "t": "xx düğümleri ne işe yarar?",
     "src": "trp-machine"
@@ -1870,6 +1926,10 @@
   "What is xx?": {
     "t": "xx nedir?",
     "src": "trp-machine"
+  },
+  "What it means for node operators": {
+    "t": "Düğüm operatörleri için anlamı",
+    "src": "machine"
   },
   "What language is the code written in?": {
     "t": "Kod hangi dilde yazılmıştır?",
@@ -1939,6 +1999,10 @@
     "t": "Teknik Dokümanlar",
     "src": "machine"
   },
+  "Why": {
+    "t": "Neden",
+    "src": "machine"
+  },
   "Why Blockchain? Why are blockchain-based services better than Venmo, Facebook, Paypal, WhatsApp, etc.?": {
     "t": "Neden Blok Zinciri? Blok zinciri tabanlı hizmetler neden Venmo, Facebook, Paypal, WhatsApp vb. hizmetlerden daha iyidir?",
     "src": "machine"
@@ -1981,6 +2045,10 @@
   },
   "You can start a discussion in our software and network-focused communities in the <1>MainNet Forum</1> and <2>Discord</2>. In the event that you discover a critical security flaw, we request that you inform us as soon as possible so that we can correct the problem before it can negatively impact the network.": {
     "t": "<1>MainNet Forumu</1> ve <2>Discord</2> üzerindeki yazılım ve ağ odaklı topluluklarımızda bir tartışma başlatabilirsiniz. Kritik bir güvenlik açığı keşfetmeniz durumunda, sorun ağı olumsuz etkilemeden önce düzeltebilmemiz için bizi en kısa sürede bilgilendirmenizi rica ederiz.",
+    "src": "machine"
+  },
+  "You don't need to change anything. The scheduling server restarts when the change is switched on, so rounds will pause for a moment.": {
+    "t": "Herhangi bir şeyi değiştirmeniz gerekmiyor. Değişiklik etkinleştirildiğinde zamanlama sunucusu yeniden başlatılacağından turlar kısa bir süre duraklayacak.",
     "src": "machine"
   },
   "YouTube video": {

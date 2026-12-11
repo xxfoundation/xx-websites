@@ -359,6 +359,10 @@
     "t": "<1>„Es ist für alle Organisationen, insbesondere für kritische Infrastrukturen, zwingend notwendig, sich bereits jetzt auf die Migration zur Post-Quanten-Kryptografie vorzubereiten.“</1> <2><3>–</3></2> <4>Jen Easterly, Direktorin der US Cybersecurity & Infrastructure Security Agency (CISA)</4>",
     "src": "machine"
   },
+  "A cMixx round keeps messages private as long as at least one node in its team is honest. Today, teams are drawn at random from the nodes waiting for a round, without regard to where they run. In a sample of about 20,000 rounds this month, 13.6% of teams had two or more nodes on the same IP address, and one team had all five nodes on a single address. Nodes on one address are likely run by the same operator, and a team run by a single operator loses that protection.": {
+    "t": "Eine cMixx-Runde hält Nachrichten privat, solange mindestens ein Node in ihrem Team ehrlich ist. Derzeit werden Teams zufällig aus den Nodes gezogen, die auf eine Runde warten, ohne Rücksicht darauf, wo sie laufen. In einer Stichprobe von etwa 20.000 Runden in diesem Monat hatten 13,6 % der Teams zwei oder mehr Nodes unter derselben IP-Adresse, und bei einem Team liefen alle fünf Nodes unter einer einzigen Adresse. Nodes unter einer Adresse gehören wahrscheinlich demselben Betreiber, und ein Team in der Hand eines einzigen Betreibers verliert diesen Schutz.",
+    "src": "machine"
+  },
   "A commitment to deeper liquidity and better price execution where the majority of trading already occurs": {
     "t": "Das Bekenntnis zu tieferer Liquidität und besserer Preisausführung dort, wo bereits der Großteil des Handels stattfindet",
     "src": "machine"
@@ -803,8 +807,20 @@
     "t": "Häufig gestellte Fragen zum xx network. Der Ort für alle technischen Themen Vernetze dich mit anderen in der Community xx FAQ Was ist xx? xx…",
     "src": "machine"
   },
+  "From 21 December 2026, no two nodes in a cMixx team will share an IP address. What changes, and what it means for node operators.": {
+    "t": "Ab dem 21. Dezember 2026 teilen sich keine zwei Nodes in einem cMixx-Team eine IP-Adresse. Was sich ändert und was das für Node-Betreiber bedeutet.",
+    "src": "machine"
+  },
+  "From Monday 21 December 2026, 01:00 UTC, the scheduling server will put at most one node per IP address in each cMixx team.": {
+    "t": "Ab Montag, 21. Dezember 2026, 01:00 UTC, setzt der Scheduling-Server höchstens einen Node pro IP-Adresse in jedes cMixx-Team.",
+    "src": "machine"
+  },
   "Furthermore, the use of private communication is crucial in contexts far beyond gaming or casual conversation. It is an essential tool for journalists, human rights activists, whistleblowers, and political dissidents who rely on encrypted communication to expose corruption, advocate for justice, and uphold democratic values. Silencing these voices under the guise of \"national security\" creates an environment where only the state-controlled narrative can thrive.": {
     "t": "Darüber hinaus ist private Kommunikation weit über das Spielen oder lockere Gespräche hinaus unverzichtbar. Sie ist ein wichtiges Instrument für Journalisten, Menschenrechtsaktivisten, Whistleblower und politische Dissidenten, die sich auf verschlüsselte Kommunikation verlassen, um Korruption aufzudecken, für Gerechtigkeit einzutreten und demokratische Werte zu verteidigen. Wenn diese Stimmen unter dem Deckmantel der „nationalen Sicherheit“ zum Schweigen gebracht werden, entsteht ein Umfeld, in dem nur noch die staatlich kontrollierte Darstellung gedeihen kann.",
+    "src": "machine"
+  },
+  "Gateways aren't affected.": {
+    "t": "Gateways sind nicht betroffen.",
     "src": "machine"
   },
   "Get in Touch": {
@@ -895,6 +911,10 @@
     "t": "Die IP-Adressen selbst sind eine weitere Quelle für die Verwundbarkeit von Metadaten. Sie können nicht nur verraten, wer kommuniziert, sondern auch Hinweise auf den Aufenthaltsort eines Nutzers geben. Dies kann nicht nur für Messaging-Anbieter ein Problem darstellen, sondern auch für Dritte, die Zugang zu diesen Daten haben.",
     "src": "trp-machine"
   },
+  "If the waiting nodes ever cover too few addresses to fill a team, the team still forms. Rounds never wait on this rule.": {
+    "t": "Falls die wartenden Nodes einmal zu wenige Adressen abdecken, um ein Team zu füllen, wird das Team trotzdem gebildet. Runden warten nie auf diese Regel.",
+    "src": "machine"
+  },
   "If this policy changes, we will update this page and its date. Questions go to <1>support@xx.network</1>.": {
     "t": "Wenn sich diese Richtlinie ändert, aktualisieren wir diese Seite und ihr Datum. Fragen richtest du bitte an <1>support@xx.network</1>.",
     "src": "machine"
@@ -905,6 +925,14 @@
   },
   "If you email us at <1>support@xx.network</1>, we use your address and message only to reply to you.": {
     "t": "Wenn du uns eine E-Mail an <1>support@xx.network</1> schreibst, verwenden wir deine Adresse und deine Nachricht nur, um dir zu antworten.",
+    "src": "machine"
+  },
+  "If you run one node per IP address, nothing changes, except that you'll get a slightly larger share of rounds.": {
+    "t": "Wenn du einen Node pro IP-Adresse betreibst, ändert sich nichts, außer dass du einen etwas größeren Anteil an Runden erhältst.",
+    "src": "machine"
+  },
+  "If you run several nodes on one address, each of them will get fewer rounds, because only one of them can join each team. In a simulation of the network as it ran in early December, a node on an address with 9 nodes got about 5% fewer rounds, and a node on an address with 13 nodes got about 10% fewer. Points are earned per round, so these nodes will earn fewer points.": {
+    "t": "Wenn du mehrere Nodes unter einer Adresse betreibst, erhält jeder von ihnen weniger Runden, weil nur einer von ihnen in jedes Team kommen kann. In einer Simulation des Netzwerks, wie es Anfang Dezember lief, erhielt ein Node unter einer Adresse mit 9 Nodes etwa 5 % weniger Runden und ein Node unter einer Adresse mit 13 Nodes etwa 10 % weniger. Punkte werden pro Runde vergeben, daher erhalten diese Nodes weniger Punkte.",
     "src": "machine"
   },
   "Improved capital efficiency, allowing treasury resources to be deployed more effectively": {
@@ -1155,6 +1183,10 @@
     "t": "Nodes müssen sich beim Beitritt zu nicht manipulierbarer, nicht vorhersagbarer Zufälligkeit verpflichten – und geben damit die Möglichkeit auf, die Auswahl von Nodes und Endorsern zu steuern.",
     "src": "machine"
   },
+  "Nodes that share an address take turns: each team includes at most one of them.": {
+    "t": "Nodes, die sich eine Adresse teilen, sind abwechselnd an der Reihe: Jedes Team enthält höchstens einen von ihnen.",
+    "src": "machine"
+  },
   "Nothing about you. The sites have no accounts, no forms, no analytics and no advertising, and they set no cookies.": {
     "t": "Nichts über dich. Die Websites haben keine Konten, keine Formulare, keine Analysetools und keine Werbung, und sie setzen keine Cookies.",
     "src": "machine"
@@ -1169,6 +1201,10 @@
   },
   "Once your node and gateway are live, you can see how your node is doing on the <1>cMixx Dashboard</1>.": {
     "t": "Sobald dein Node und dein Gateway live sind, kannst du auf dem <1>cMixx Dashboard</1> sehen, wie sich dein Node schlägt.",
+    "src": "machine"
+  },
+  "One node per IP address in each cMixx team": {
+    "t": "Ein Node pro IP-Adresse in jedem cMixx-Team",
     "src": "machine"
   },
   "Onwards!": {
@@ -1253,6 +1289,10 @@
   },
   "Quantum computers remain limited by environmental factors and hardware restrictions. Breaking widely used cryptographic algorithms like <1><2>RSA</2></1> or <3><4>ECDSA</4></3>, which protects Bitcoin and other blockchains, would require stable, error-corrected quantum computers with estimates between <5>4100-10,000</5> stable logical qubits. We’re still years away from reaching that level of capability.": {
     "t": "Quantencomputer sind weiterhin durch Umweltfaktoren und Hardwarebeschränkungen begrenzt. Um weit verbreitete kryptografische Algorithmen wie <1><2>RSA</2></1> oder <3><4>ECDSA</4></3>, das Bitcoin und andere Blockchains schützt, zu knacken, wären stabile, fehlerkorrigierte Quantencomputer mit schätzungsweise <5>4100–10.000</5> stabilen logischen Qubits nötig. Von diesem Leistungsniveau sind wir noch Jahre entfernt.",
+    "src": "machine"
+  },
+  "Questions: <1>support@xx.network</1>": {
+    "t": "Fragen: <1>support@xx.network</1>",
     "src": "machine"
   },
   "Quick Start": {
@@ -1431,6 +1471,10 @@
     "t": "SOWEIT GESETZLICH ZULÄSSIG UND UNGEACHTET GEGENTEILIGER ANGABEN IN DIESER VEREINBARUNG IST UNSERE HAFTUNG DIR GEGENÜBER FÜR SCHÄDEN, DIE SICH AUS DIESER VEREINBARUNG ERGEBEN ODER MIT IHR IN ZUSAMMENHANG STEHEN (UNABHÄNGIG VON DER URSACHE UND DER FORM DER KLAGE), ZU JEDER ZEIT AUF MAXIMAL FÜNFZIG US-DOLLAR (U.S. $50) BESCHRÄNKT. DAS VORHANDENSEIN VON MEHR ALS EINEM ANSPRUCH ERHÖHT DIESE GRENZE NICHT. DU ERKLÄRST DICH DAMIT EINVERSTANDEN, DASS UNSERE LIEFERANTEN KEINERLEI HAFTUNG ÜBERNEHMEN, DIE SICH AUS DIESER VEREINBARUNG ERGIBT ODER MIT IHR IN ZUSAMMENHANG STEHT.",
     "src": "trp-machine"
   },
+  "Teams are still drawn at random. A draw with two nodes on the same IP address is discarded and drawn again.": {
+    "t": "Teams werden weiterhin zufällig gezogen. Eine Ziehung mit zwei Nodes unter derselben IP-Adresse wird verworfen und wiederholt.",
+    "src": "machine"
+  },
   "Tech. & User Docs.": {
     "t": "Technik- & Nutzerdokumentation",
     "src": "machine"
@@ -1481,6 +1525,10 @@
   },
   "The Solution: Metadata Shredding": {
     "t": "Die Lösung: Metadaten-Shredding",
+    "src": "machine"
+  },
+  "The address that counts is the public IP the scheduling server sees when your node polls. Nodes behind the same NAT share one address. IPv6 addresses count by /64.": {
+    "t": "Maßgeblich ist die öffentliche IP-Adresse, die der Scheduling-Server sieht, wenn dein Node ihn abfragt. Nodes hinter demselben NAT teilen sich eine Adresse. IPv6-Adressen zählen nach /64.",
     "src": "machine"
   },
   "The aim of cryptocurrencies (and blockchain more generally) is to decentralize ownership and power, so that coin holders, nodes, and users have control, rather than entrenched, centralized entities. To a large extent, the blockchain movement is a reaction to a global history of self-serving groups attaining power at the expense of the individual.": {
@@ -1759,6 +1807,10 @@
     "t": "Video: Das xx network unterstützt dezentrales Messaging, Zahlungen und dApps – entwickelt als Antwort auf das Sammeln von Metadaten und die Bedrohung durch Quanten…",
     "src": "machine"
   },
+  "We also expect fewer failed rounds. Some nodes that share an address can't reach each other through it, and teams of them fail. Those teams will no longer form.": {
+    "t": "Wir erwarten außerdem weniger fehlgeschlagene Runden. Manche Nodes, die sich eine Adresse teilen, können einander darüber nicht erreichen, und Teams aus solchen Nodes scheitern. Diese Teams werden nicht mehr gebildet.",
+    "src": "machine"
+  },
   "We are building a world where your life belongs to you.": {
     "t": "Wir bauen eine Welt, in der dein Leben dir gehört.",
     "src": "trp-machine"
@@ -1823,6 +1875,10 @@
     "t": "Was sind xx Nodes?",
     "src": "trp-human"
   },
+  "What changes": {
+    "t": "Was sich ändert",
+    "src": "machine"
+  },
   "What do xx nodes do?": {
     "t": "Was machen xx Nodes?",
     "src": "trp-human"
@@ -1870,6 +1926,10 @@
   "What is xx?": {
     "t": "Was ist xx?",
     "src": "trp-machine"
+  },
+  "What it means for node operators": {
+    "t": "Was das für Node-Betreiber bedeutet",
+    "src": "machine"
   },
   "What language is the code written in?": {
     "t": "In welcher Sprache ist der Code geschrieben?",
@@ -1939,6 +1999,10 @@
     "t": "Whitepapers",
     "src": "trp-human"
   },
+  "Why": {
+    "t": "Warum",
+    "src": "machine"
+  },
   "Why Blockchain? Why are blockchain-based services better than Venmo, Facebook, Paypal, WhatsApp, etc.?": {
     "t": "Warum Blockchain? Warum sind Blockchain-basierte Dienste besser als Venmo, Facebook, Paypal, WhatsApp und Co.?",
     "src": "trp-human"
@@ -1981,6 +2045,10 @@
   },
   "You can start a discussion in our software and network-focused communities in the <1>MainNet Forum</1> and <2>Discord</2>. In the event that you discover a critical security flaw, we request that you inform us as soon as possible so that we can correct the problem before it can negatively impact the network.": {
     "t": "Du kannst in unseren software- und netzwerkorientierten Communities im <1>MainNet-Forum</1> und auf <2>Discord</2> eine Diskussion starten. Falls du eine kritische Sicherheitslücke entdeckst, bitten wir dich, uns so schnell wie möglich zu informieren, damit wir das Problem beheben können, bevor es sich negativ auf das Netzwerk auswirkt.",
+    "src": "machine"
+  },
+  "You don't need to change anything. The scheduling server restarts when the change is switched on, so rounds will pause for a moment.": {
+    "t": "Du musst nichts ändern. Der Scheduling-Server wird neu gestartet, wenn die Änderung eingeschaltet wird, daher pausieren die Runden kurz.",
     "src": "machine"
   },
   "YouTube video": {

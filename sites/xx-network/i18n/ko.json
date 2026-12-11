@@ -359,6 +359,10 @@
     "t": "<1>“모든 조직, 특히 핵심 기반 시설은 포스트 양자 암호로의 전환을 지금 바로 준비하기 시작해야 합니다.”</1> <2><3>–</3></2> <4>젠 이스털리(Jen Easterly), 미국 사이버보안·인프라보안국(CISA) 국장</4>",
     "src": "machine"
   },
+  "A cMixx round keeps messages private as long as at least one node in its team is honest. Today, teams are drawn at random from the nodes waiting for a round, without regard to where they run. In a sample of about 20,000 rounds this month, 13.6% of teams had two or more nodes on the same IP address, and one team had all five nodes on a single address. Nodes on one address are likely run by the same operator, and a team run by a single operator loses that protection.": {
+    "t": "cMixx 라운드는 팀에 정직한 노드가 하나라도 있는 한 메시지의 프라이버시를 지킵니다. 현재 팀은 라운드를 기다리는 노드 중에서, 노드가 어디에서 실행되는지와 관계없이 무작위로 선택됩니다. 이번 달 약 20,000개 라운드를 표본으로 조사한 결과, 팀의 13.6%에서 두 개 이상의 노드가 같은 IP 주소에 있었고, 다섯 노드가 모두 하나의 주소에 있었던 팀도 하나 있었습니다. 하나의 주소에 있는 노드는 같은 운영자가 운영할 가능성이 높으며, 한 운영자가 운영하는 팀에서는 그 보호가 사라집니다.",
+    "src": "machine"
+  },
   "A commitment to deeper liquidity and better price execution where the majority of trading already occurs": {
     "t": "이미 대부분의 거래가 이루어지는 곳에서 더 깊은 유동성과 더 나은 가격 체결을 제공하겠다는 의지",
     "src": "machine"
@@ -803,8 +807,20 @@
     "t": "xx network에 대해 자주 묻는 질문입니다. 기술에 관한 모든 것을 위한 최적의 장소 커뮤니티의 다른 사람들과 소통하십시오 xx 자주 묻는 질문 xx란 무엇입니까? xx…",
     "src": "machine"
   },
+  "From 21 December 2026, no two nodes in a cMixx team will share an IP address. What changes, and what it means for node operators.": {
+    "t": "2026년 12월 21일부터 같은 IP 주소를 공유하는 노드는 같은 cMixx 팀에 함께 배정되지 않습니다. 무엇이 바뀌는지, 노드 운영자에게 어떤 의미인지 알려 드립니다.",
+    "src": "machine"
+  },
+  "From Monday 21 December 2026, 01:00 UTC, the scheduling server will put at most one node per IP address in each cMixx team.": {
+    "t": "2026년 12월 21일 월요일 01:00(UTC)부터 스케줄링 서버는 각 cMixx 팀에 IP 주소당 최대 하나의 노드만 배정합니다.",
+    "src": "machine"
+  },
   "Furthermore, the use of private communication is crucial in contexts far beyond gaming or casual conversation. It is an essential tool for journalists, human rights activists, whistleblowers, and political dissidents who rely on encrypted communication to expose corruption, advocate for justice, and uphold democratic values. Silencing these voices under the guise of \"national security\" creates an environment where only the state-controlled narrative can thrive.": {
     "t": "또한 프라이빗한 소통은 게임이나 일상적인 대화를 훨씬 넘어서는 맥락에서도 매우 중요합니다. 그것은 부패를 폭로하고 정의를 옹호하며 민주적 가치를 지키기 위해 암호화된 통신에 의존하는 언론인, 인권 운동가, 내부 고발자, 정치적 반체제 인사에게 필수적인 도구입니다. \"국가 안보\"라는 미명하에 이러한 목소리를 침묵시키면 국가가 통제하는 서사만 번성할 수 있는 환경이 만들어집니다.",
+    "src": "machine"
+  },
+  "Gateways aren't affected.": {
+    "t": "게이트웨이는 영향을 받지 않습니다.",
     "src": "machine"
   },
   "Get in Touch": {
@@ -895,6 +911,10 @@
     "t": "IP 주소 자체도 메타데이터 취약성의 또 다른 원인입니다. IP 주소는 누가 소통하고 있는지 드러낼 뿐 아니라 사용자의 물리적 위치에 대한 단서도 제공할 수 있습니다. 이는 메시징 서비스 제공자뿐 아니라 이 데이터에 접근할 수 있는 모든 제삼자와 관련해서도 우려되는 부분입니다.",
     "src": "machine"
   },
+  "If the waiting nodes ever cover too few addresses to fill a team, the team still forms. Rounds never wait on this rule.": {
+    "t": "대기 중인 노드의 주소가 너무 적어 팀을 채울 수 없는 경우에도 팀은 그대로 구성됩니다. 이 규칙 때문에 라운드가 기다리는 일은 없습니다.",
+    "src": "machine"
+  },
   "If this policy changes, we will update this page and its date. Questions go to <1>support@xx.network</1>.": {
     "t": "본 방침이 변경되면 이 페이지와 시행일을 업데이트하겠습니다. 문의 사항은 <1>support@xx.network</1>로 보내 주십시오.",
     "src": "machine"
@@ -905,6 +925,14 @@
   },
   "If you email us at <1>support@xx.network</1>, we use your address and message only to reply to you.": {
     "t": "<1>support@xx.network</1>로 이메일을 보내시면 당사는 귀하의 주소와 메시지를 답장하는 용도로만 사용합니다.",
+    "src": "machine"
+  },
+  "If you run one node per IP address, nothing changes, except that you'll get a slightly larger share of rounds.": {
+    "t": "IP 주소당 노드를 하나씩 운영한다면 달라지는 것은 없으며, 라운드 배정이 약간 늘어날 뿐입니다.",
+    "src": "machine"
+  },
+  "If you run several nodes on one address, each of them will get fewer rounds, because only one of them can join each team. In a simulation of the network as it ran in early December, a node on an address with 9 nodes got about 5% fewer rounds, and a node on an address with 13 nodes got about 10% fewer. Points are earned per round, so these nodes will earn fewer points.": {
+    "t": "하나의 주소에서 여러 노드를 운영한다면, 각 팀에는 그중 하나만 참여할 수 있으므로 노드마다 라운드 수가 줄어듭니다. 12월 초의 네트워크 상황을 바탕으로 한 시뮬레이션에서, 노드가 9개인 주소의 노드는 라운드가 약 5% 줄었고, 노드가 13개인 주소의 노드는 약 10% 줄었습니다. 포인트는 라운드마다 주어지므로 이러한 노드가 받는 포인트도 줄어듭니다.",
     "src": "machine"
   },
   "Improved capital efficiency, allowing treasury resources to be deployed more effectively": {
@@ -1155,6 +1183,10 @@
     "t": "노드는 참여할 때 조작할 수 없고 예측할 수 없는 무작위성을 따르기로 약속해야 하며, 그 결과 노드 및 보증인 선정을 통제할 수 있는 능력을 포기하게 됩니다.",
     "src": "machine"
   },
+  "Nodes that share an address take turns: each team includes at most one of them.": {
+    "t": "주소를 공유하는 노드는 번갈아 참여합니다. 각 팀에는 그중 최대 하나만 포함됩니다.",
+    "src": "machine"
+  },
   "Nothing about you. The sites have no accounts, no forms, no analytics and no advertising, and they set no cookies.": {
     "t": "귀하에 관한 정보는 아무것도 수집하지 않습니다. 이 사이트에는 계정, 양식, 분석 도구, 광고가 없으며 쿠키도 설정하지 않습니다.",
     "src": "machine"
@@ -1169,6 +1201,10 @@
   },
   "Once your node and gateway are live, you can see how your node is doing on the <1>cMixx Dashboard</1>.": {
     "t": "노드와 게이트웨이가 가동되면 <1>cMixx 대시보드</1>에서 노드의 상태를 확인할 수 있습니다.",
+    "src": "machine"
+  },
+  "One node per IP address in each cMixx team": {
+    "t": "각 cMixx 팀에 IP 주소당 노드 하나",
     "src": "machine"
   },
   "Onwards!": {
@@ -1253,6 +1289,10 @@
   },
   "Quantum computers remain limited by environmental factors and hardware restrictions. Breaking widely used cryptographic algorithms like <1><2>RSA</2></1> or <3><4>ECDSA</4></3>, which protects Bitcoin and other blockchains, would require stable, error-corrected quantum computers with estimates between <5>4100-10,000</5> stable logical qubits. We’re still years away from reaching that level of capability.": {
     "t": "양자 컴퓨터는 여전히 환경 요인과 하드웨어 제약에 묶여 있습니다. <1><2>RSA</2></1>나 비트코인 및 기타 블록체인을 보호하는 <3><4>ECDSA</4></3>처럼 널리 쓰이는 암호 알고리즘을 깨려면, 추정치로 <5>4100~10,000</5>개의 안정적인 논리 큐비트를 갖춘, 안정적이고 오류가 정정된 양자 컴퓨터가 필요합니다. 그 수준의 능력에 도달하기까지는 아직 수년이 남아 있습니다.",
+    "src": "machine"
+  },
+  "Questions: <1>support@xx.network</1>": {
+    "t": "문의: <1>support@xx.network</1>",
     "src": "machine"
   },
   "Quick Start": {
@@ -1431,6 +1471,10 @@
     "t": "법률이 허용하는 최대 범위 내에서, 본 약관에 이와 상반되는 내용이 있더라도 본 계약으로 인해 발생하거나 이와 관련된 손해에 대한 당사의 귀하에 대한 책임은 (원인이 무엇이든, 소송의 형식과 관계없이) 항상 최대 오십 미국 달러(U.S. $50)로 제한됩니다. 둘 이상의 청구가 존재하더라도 이 한도는 늘어나지 않습니다. 귀하는 당사의 공급업체가 본 계약으로 인해 발생하거나 이와 관련된 어떠한 종류의 책임도 지지 않는다는 데 동의합니다.",
     "src": "machine"
   },
+  "Teams are still drawn at random. A draw with two nodes on the same IP address is discarded and drawn again.": {
+    "t": "팀은 계속 무작위로 선택됩니다. 같은 IP 주소의 노드가 두 개 포함된 추첨은 버리고 다시 추첨합니다.",
+    "src": "machine"
+  },
   "Tech. & User Docs.": {
     "t": "기술 및 사용자 문서",
     "src": "machine"
@@ -1481,6 +1525,10 @@
   },
   "The Solution: Metadata Shredding": {
     "t": "해법: 메타데이터 파쇄",
+    "src": "machine"
+  },
+  "The address that counts is the public IP the scheduling server sees when your node polls. Nodes behind the same NAT share one address. IPv6 addresses count by /64.": {
+    "t": "기준이 되는 주소는 노드가 폴링할 때 스케줄링 서버가 보는 공인 IP입니다. 같은 NAT 뒤에 있는 노드는 하나의 주소를 공유합니다. IPv6 주소는 /64 단위로 계산합니다.",
     "src": "machine"
   },
   "The aim of cryptocurrencies (and blockchain more generally) is to decentralize ownership and power, so that coin holders, nodes, and users have control, rather than entrenched, centralized entities. To a large extent, the blockchain movement is a reaction to a global history of self-serving groups attaining power at the expense of the individual.": {
@@ -1759,6 +1807,10 @@
     "t": "영상: 메타데이터 수집과 양자 컴퓨팅의 위협에 대응하여 설계된 xx network는 탈중앙화 메시징, 결제, dApp을 지원합니다…",
     "src": "machine"
   },
+  "We also expect fewer failed rounds. Some nodes that share an address can't reach each other through it, and teams of them fail. Those teams will no longer form.": {
+    "t": "실패하는 라운드도 줄어들 것으로 예상합니다. 주소를 공유하는 일부 노드는 그 주소를 통해 서로 연결할 수 없어, 이들로 구성된 팀은 실패합니다. 이런 팀은 더 이상 구성되지 않습니다.",
+    "src": "machine"
+  },
   "We are building a world where your life belongs to you.": {
     "t": "우리는 여러분의 삶이 여러분의 것인 세상을 만들어 가고 있습니다.",
     "src": "machine"
@@ -1823,6 +1875,10 @@
     "t": "xx 노드란 무엇입니까?",
     "src": "machine"
   },
+  "What changes": {
+    "t": "변경 사항",
+    "src": "machine"
+  },
   "What do xx nodes do?": {
     "t": "xx 노드는 무엇을 합니까?",
     "src": "trp-machine"
@@ -1869,6 +1925,10 @@
   },
   "What is xx?": {
     "t": "xx란 무엇입니까?",
+    "src": "machine"
+  },
+  "What it means for node operators": {
+    "t": "노드 운영자에게 미치는 영향",
     "src": "machine"
   },
   "What language is the code written in?": {
@@ -1939,6 +1999,10 @@
     "t": "백서",
     "src": "machine"
   },
+  "Why": {
+    "t": "이유",
+    "src": "machine"
+  },
   "Why Blockchain? Why are blockchain-based services better than Venmo, Facebook, Paypal, WhatsApp, etc.?": {
     "t": "왜 블록체인입니까? 블록체인 기반 서비스가 Venmo, Facebook, Paypal, WhatsApp 등보다 나은 이유는 무엇입니까?",
     "src": "machine"
@@ -1981,6 +2045,10 @@
   },
   "You can start a discussion in our software and network-focused communities in the <1>MainNet Forum</1> and <2>Discord</2>. In the event that you discover a critical security flaw, we request that you inform us as soon as possible so that we can correct the problem before it can negatively impact the network.": {
     "t": "<1>MainNet 포럼</1>과 <2>Discord</2>의 소프트웨어 및 네트워크 중심 커뮤니티에서 토론을 시작할 수 있습니다. 심각한 보안 결함을 발견한 경우, 네트워크에 부정적인 영향을 미치기 전에 문제를 수정할 수 있도록 최대한 빨리 알려 주시기 바랍니다.",
+    "src": "machine"
+  },
+  "You don't need to change anything. The scheduling server restarts when the change is switched on, so rounds will pause for a moment.": {
+    "t": "변경해야 할 것은 없습니다. 이 변경을 켤 때 스케줄링 서버가 다시 시작되므로 라운드가 잠시 멈춥니다.",
     "src": "machine"
   },
   "YouTube video": {

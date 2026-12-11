@@ -359,6 +359,10 @@
     "t": "<1>“所有组织，尤其是关键基础设施，都必须立即着手准备向后量子密码迁移。”</1> <2><3>——</3></2> <4>Jen Easterly，美国网络安全和基础设施安全局（CISA）局长</4>",
     "src": "machine"
   },
+  "A cMixx round keeps messages private as long as at least one node in its team is honest. Today, teams are drawn at random from the nodes waiting for a round, without regard to where they run. In a sample of about 20,000 rounds this month, 13.6% of teams had two or more nodes on the same IP address, and one team had all five nodes on a single address. Nodes on one address are likely run by the same operator, and a team run by a single operator loses that protection.": {
+    "t": "只要团队中至少有一个节点是诚实的，cMixx 轮次就能保持消息的私密性。目前，团队是从等待轮次的节点中随机抽取的，不考虑节点运行在哪里。在本月约 20,000 个轮次的样本中，13.6% 的团队有两个或更多节点位于同一 IP 地址，还有一个团队的五个节点全部位于同一地址。同一地址上的节点很可能属于同一运营者，而由单一运营者运行的团队会失去这种保护。",
+    "src": "machine"
+  },
   "A commitment to deeper liquidity and better price execution where the majority of trading already occurs": {
     "t": "致力于在大部分交易已集中发生的场所提供更深的流动性和更优的价格执行",
     "src": "machine"
@@ -803,8 +807,20 @@
     "t": "关于 xx network 的常见问题。技术问题的最佳交流场所 与社区中的其他人交流 xx 常见问题 什么是 xx？xx……",
     "src": "machine"
   },
+  "From 21 December 2026, no two nodes in a cMixx team will share an IP address. What changes, and what it means for node operators.": {
+    "t": "自 2026 年 12 月 21 日起，同一 cMixx 团队中不会再有两个节点共享同一 IP 地址。本文介绍有哪些变化，以及这对节点运营者意味着什么。",
+    "src": "machine"
+  },
+  "From Monday 21 December 2026, 01:00 UTC, the scheduling server will put at most one node per IP address in each cMixx team.": {
+    "t": "自 2026 年 12 月 21 日（星期一）01:00 UTC 起，调度服务器在每个 cMixx 团队中每个 IP 地址最多只安排一个节点。",
+    "src": "machine"
+  },
   "Furthermore, the use of private communication is crucial in contexts far beyond gaming or casual conversation. It is an essential tool for journalists, human rights activists, whistleblowers, and political dissidents who rely on encrypted communication to expose corruption, advocate for justice, and uphold democratic values. Silencing these voices under the guise of \"national security\" creates an environment where only the state-controlled narrative can thrive.": {
     "t": "此外，私密通信的作用远不止于游戏或闲聊。它是记者、人权活动人士、举报人和政治异见人士的重要工具，他们依靠加密通信来揭露腐败、倡导正义、捍卫民主价值观。以“国家安全”为幌子压制这些声音，会造成一种只有国家控制的叙事才能大行其道的环境。",
+    "src": "machine"
+  },
+  "Gateways aren't affected.": {
+    "t": "网关不受影响。",
     "src": "machine"
   },
   "Get in Touch": {
@@ -895,6 +911,10 @@
     "t": "IP 地址本身是元数据泄露风险的另一个来源。它们不仅能揭示谁在通信，还能提供有关用户实际位置的线索。令人担忧的不仅是消息服务提供商，还有任何可能获取这些数据的第三方。",
     "src": "machine"
   },
+  "If the waiting nodes ever cover too few addresses to fill a team, the team still forms. Rounds never wait on this rule.": {
+    "t": "如果等待中的节点所覆盖的地址太少，不足以组成一个团队，团队仍会照常组建。轮次绝不会因这条规则而等待。",
+    "src": "machine"
+  },
   "If this policy changes, we will update this page and its date. Questions go to <1>support@xx.network</1>.": {
     "t": "如本政策有所变更，我们将更新本页面及其日期。如有疑问，请联系 <1>support@xx.network</1>。",
     "src": "machine"
@@ -905,6 +925,14 @@
   },
   "If you email us at <1>support@xx.network</1>, we use your address and message only to reply to you.": {
     "t": "如果您发送电子邮件至 <1>support@xx.network</1>，我们仅会将您的邮箱地址和邮件内容用于回复您。",
+    "src": "machine"
+  },
+  "If you run one node per IP address, nothing changes, except that you'll get a slightly larger share of rounds.": {
+    "t": "如果您每个 IP 地址只运行一个节点，则不会有任何变化，只是您获得的轮次份额会略有增加。",
+    "src": "machine"
+  },
+  "If you run several nodes on one address, each of them will get fewer rounds, because only one of them can join each team. In a simulation of the network as it ran in early December, a node on an address with 9 nodes got about 5% fewer rounds, and a node on an address with 13 nodes got about 10% fewer. Points are earned per round, so these nodes will earn fewer points.": {
+    "t": "如果您在一个地址上运行多个节点，由于每个团队只能加入其中一个，这些节点各自获得的轮次会减少。在基于 12 月初网络运行情况的模拟中，所在地址有 9 个节点的节点获得的轮次减少约 5%，所在地址有 13 个节点的节点减少约 10%。积分按轮次获得，因此这些节点获得的积分会减少。",
     "src": "machine"
   },
   "Improved capital efficiency, allowing treasury resources to be deployed more effectively": {
@@ -1155,6 +1183,10 @@
     "t": "节点在加入时必须承诺采用不可操纵、不可预测的随机性——从而放弃了控制节点和背书者选择的能力。",
     "src": "machine"
   },
+  "Nodes that share an address take turns: each team includes at most one of them.": {
+    "t": "共享同一地址的节点轮流参与：每个团队最多包含其中一个。",
+    "src": "machine"
+  },
   "Nothing about you. The sites have no accounts, no forms, no analytics and no advertising, and they set no cookies.": {
     "t": "不收集任何关于您的信息。这些网站没有账户、表单、分析工具或广告，也不设置任何 Cookie。",
     "src": "machine"
@@ -1169,6 +1201,10 @@
   },
   "Once your node and gateway are live, you can see how your node is doing on the <1>cMixx Dashboard</1>.": {
     "t": "节点和网关上线后，您可以在 <1>cMixx 仪表板</1>上查看节点的运行情况。",
+    "src": "machine"
+  },
+  "One node per IP address in each cMixx team": {
+    "t": "每个 cMixx 团队中每个 IP 地址只有一个节点",
     "src": "machine"
   },
   "Onwards!": {
@@ -1253,6 +1289,10 @@
   },
   "Quantum computers remain limited by environmental factors and hardware restrictions. Breaking widely used cryptographic algorithms like <1><2>RSA</2></1> or <3><4>ECDSA</4></3>, which protects Bitcoin and other blockchains, would require stable, error-corrected quantum computers with estimates between <5>4100-10,000</5> stable logical qubits. We’re still years away from reaching that level of capability.": {
     "t": "量子计算机仍受环境因素和硬件条件的限制。要破解 <1><2>RSA</2></1> 或 <3><4>ECDSA</4></3>（后者保护着比特币和其他区块链）等广泛使用的密码算法，需要稳定且经过纠错的量子计算机，据估计需具备 <5>4100-10,000</5> 个稳定逻辑量子比特。距离达到这一能力水平，我们仍有数年之遥。",
+    "src": "machine"
+  },
+  "Questions: <1>support@xx.network</1>": {
+    "t": "如有疑问：<1>support@xx.network</1>",
     "src": "machine"
   },
   "Quick Start": {
@@ -1431,6 +1471,10 @@
     "t": "在法律允许的最大范围内，尽管本协议中有任何相反规定，对于因本协议引起或与本协议相关的任何损害（无论出于何种原因，也无论诉讼形式如何），我们对您承担的责任在任何情况下均以五十美元（U.S. $50）为上限。存在多项索赔亦不会提高此上限。您同意，我们的供应商不对因本协议引起或与本协议相关的任何事项承担任何形式的责任。",
     "src": "machine"
   },
+  "Teams are still drawn at random. A draw with two nodes on the same IP address is discarded and drawn again.": {
+    "t": "团队仍然随机抽取。如果抽到的团队中有两个节点位于同一 IP 地址，该次抽取将被丢弃并重新抽取。",
+    "src": "machine"
+  },
   "Tech. & User Docs.": {
     "t": "技术与用户文档",
     "src": "machine"
@@ -1482,6 +1526,10 @@
   "The Solution: Metadata Shredding": {
     "t": "解决方案：元数据粉碎",
     "src": "trp-machine"
+  },
+  "The address that counts is the public IP the scheduling server sees when your node polls. Nodes behind the same NAT share one address. IPv6 addresses count by /64.": {
+    "t": "计算依据是您的节点轮询时调度服务器看到的公网 IP。位于同一 NAT 之后的节点共享一个地址。IPv6 地址按 /64 计算。",
+    "src": "machine"
   },
   "The aim of cryptocurrencies (and blockchain more generally) is to decentralize ownership and power, so that coin holders, nodes, and users have control, rather than entrenched, centralized entities. To a large extent, the blockchain movement is a reaction to a global history of self-serving groups attaining power at the expense of the individual.": {
     "t": "加密货币（以及更广泛意义上的区块链）的目标是实现所有权和权力的去中心化，让持币人、节点和用户而不是根深蒂固的中心化实体拥有控制权。在很大程度上，区块链运动是对全球历史上谋求私利的集团以牺牲个人为代价攫取权力这一现象的回应。",
@@ -1759,6 +1807,10 @@
     "t": "观看：xx network 支持去中心化消息、支付和 dApp，其设计旨在应对元数据收集以及量子……",
     "src": "machine"
   },
+  "We also expect fewer failed rounds. Some nodes that share an address can't reach each other through it, and teams of them fail. Those teams will no longer form.": {
+    "t": "我们还预计失败的轮次会减少。一些共享同一地址的节点无法通过该地址相互连接，由它们组成的团队会失败。今后将不再组建这样的团队。",
+    "src": "machine"
+  },
   "We are building a world where your life belongs to you.": {
     "t": "我们正在构建一个让您的生活真正属于您自己的世界。",
     "src": "machine"
@@ -1823,6 +1875,10 @@
     "t": "什么是 xx 节点？",
     "src": "machine"
   },
+  "What changes": {
+    "t": "有哪些变化",
+    "src": "machine"
+  },
   "What do xx nodes do?": {
     "t": "xx 节点的作用是什么？",
     "src": "machine"
@@ -1870,6 +1926,10 @@
   "What is xx?": {
     "t": "什么是 xx？",
     "src": "trp-machine"
+  },
+  "What it means for node operators": {
+    "t": "这对节点运营者意味着什么",
+    "src": "machine"
   },
   "What language is the code written in?": {
     "t": "代码是用什么语言写的？",
@@ -1939,6 +1999,10 @@
     "t": "白皮书",
     "src": "trp-machine"
   },
+  "Why": {
+    "t": "原因",
+    "src": "machine"
+  },
   "Why Blockchain? Why are blockchain-based services better than Venmo, Facebook, Paypal, WhatsApp, etc.?": {
     "t": "为什么选择区块链？为什么基于区块链的服务优于 Venmo、Facebook、Paypal、WhatsApp 等？",
     "src": "machine"
@@ -1981,6 +2045,10 @@
   },
   "You can start a discussion in our software and network-focused communities in the <1>MainNet Forum</1> and <2>Discord</2>. In the event that you discover a critical security flaw, we request that you inform us as soon as possible so that we can correct the problem before it can negatively impact the network.": {
     "t": "您可以在 <1>MainNet 论坛</1>和 <2>Discord</2> 上专注于软件和网络的社区中发起讨论。如果您发现了严重的安全漏洞，请尽快告知我们，以便我们在问题对网络造成负面影响之前予以修复。",
+    "src": "machine"
+  },
+  "You don't need to change anything. The scheduling server restarts when the change is switched on, so rounds will pause for a moment.": {
+    "t": "您无需做任何更改。启用此项变更时调度服务器会重启，因此轮次会短暂暂停。",
     "src": "machine"
   },
   "YouTube video": {
