@@ -411,8 +411,8 @@
     "t": "先进的计算方法",
     "src": "trp-machine"
   },
-  "After completing the precomputation, each team advertises their availability to users so that each user can connect with a team. These mixing teams then process user data in real time. Each user’s data is included in an “anonymity set” consisting of 1,000 pieces of data from other users that includes messages, payment instructions, and/or smart contract information.": {
-    "t": "完成预计算后，每个团队会向用户公布其可用状态，以便每个用户都能连接到一个团队。随后，这些混合团队实时处理用户数据。每个用户的数据都会被纳入一个“匿名集”，该匿名集由来自其他用户的 1,000 条数据组成，包括消息、支付指令和/或智能合约信息。",
+  "After completing the precomputation, each team advertises their availability to users so that each user can connect with a team. These mixing teams then process user data in real time. Each user’s data is included in an “anonymity set” consisting of 1,000 pieces of data from other users.": {
+    "t": "完成预计算后，每个团队会向用户公布其可用状态，以便每个用户都能连接到一个团队。随后，这些混合团队实时处理用户数据。每个用户的数据都会被纳入一个“匿名集”，该匿名集由来自其他用户的 1,000 条数据组成。",
     "src": "machine"
   },
   "All xx network technology is proudly built by xx labs, our team of cryptography, digital currency, and telecommunication experts spread across the globe. The xx labs team built these platforms, including the xx blockchain and the cMixx mixnet, to be completely decentralized. Today, users from around the globe now oversee the xx network, helping to manage its governance and structure.": {
@@ -423,8 +423,8 @@
     "t": "cMixx 代码库组织方式介绍",
     "src": "trp-machine"
   },
-  "An unmanipulable and unpredictable node selection process for temporal xx node teams: We randomly select nodes for mixing, endorser, and block producer teams, making it almost impossible for malicious nodes to seize control of these teams.": {
-    "t": "用于临时 xx 节点团队的不可操纵、不可预测的节点选择流程：我们为混合团队、背书团队和出块团队随机选择节点，使恶意节点几乎不可能夺取这些团队的控制权。",
+  "An unmanipulable and unpredictable node selection process for temporal xx node teams: We randomly select nodes for mixing teams, making it almost impossible for malicious nodes to seize control of a team.": {
+    "t": "用于临时 xx 节点团队的不可操纵、不可预测的节点选择流程：我们为混合团队随机选择节点，使恶意节点几乎不可能夺取团队的控制权。",
     "src": "machine"
   },
   "And don’t forget to check out the xx Foundation’s <1>privacy dApp grants</1> to learn just a little more about how you can help build out the xx network platform!": {
@@ -439,8 +439,8 @@
     "t": "2025年4月——XX Network 自豪地宣布发布其 <1>2025 年路线图</1>，重点介绍一系列关键进展，旨在加快面向去中心化网络的量子安全、尊重隐私的技术的发展。",
     "src": "machine"
   },
-  "As a result of the precomputation phase, the real-time phase of the system is very fast. There is very little latency, two to three seconds at most, in cMixx’s ultimate processing of messages, transactions and data.": {
-    "t": "得益于预计算阶段，系统的实时阶段速度非常快。cMixx 最终处理消息、交易和数据的延迟极低，最多只有两到三秒。",
+  "As a result of the precomputation phase, the real-time phase of the system is very fast. There is very little latency, two to three seconds at most, in cMixx’s ultimate processing of messages and data.": {
+    "t": "得益于预计算阶段，系统的实时阶段速度非常快。cMixx 最终处理消息和数据的延迟极低，最多只有两到三秒。",
     "src": "machine"
   },
   "As privacy becomes an increasing concern in today’s digital age, metadata shredding offers a promising solution to one of the more subtle but serious risks associated with online communication.": {
@@ -453,10 +453,6 @@
   },
   "As we continue to expand our ecosystem and empower developers, users, and partners, the roadmap outlines new features, critical infrastructure upgrades, and global community initiatives.": {
     "t": "随着我们不断扩展生态系统，并为开发者、用户和合作伙伴赋能，该路线图概述了新功能、关键基础设施升级以及全球社区计划。",
-    "src": "machine"
-  },
-  "As with <1>xx cMix</1>, nodes are randomly selected to participate in these temporal consensus teams. After consensus, teams are disbanded, and new consensus teams are selected randomly for later blocks.": {
-    "t": "与 <1>xx cMix</1> 一样，参与这些临时共识团队的节点也是随机选出的。达成共识后，团队即解散，并为后续区块随机选出新的共识团队。",
     "src": "machine"
   },
   "Attention: Legal Department": {
@@ -511,10 +507,6 @@
     "t": "博客",
     "src": "trp-machine"
   },
-  "Breakthrough compact signatures support unprecedented efficiency in endorsing blocks. Signatures can easily be created, sent, and checked even by smartphones for each block.": {
-    "t": "突破性的紧凑签名为区块背书带来前所未有的效率。即使是智能手机，也能轻松地为每个区块创建、发送和验证签名。",
-    "src": "machine"
-  },
   "Breakthrough consensus algorithm​": {
     "t": "突破性的共识算法",
     "src": "trp-machine"
@@ -527,8 +519,8 @@
     "t": "我们的创始人曾参与多个成功的前沿加密项目。在此基础上，我们于 2016 年开始设计一种新的协议，既保留这项技术去中心化和高速度这两大关键要素，又能更好地保护用户隐私，使其免受黑客和数据挖掘者的侵害。",
     "src": "machine"
   },
-  "Building on the pioneering work of others in the blockchain space, the xx network has developed a new consensus protocol, called xxBFT consensus, that achieves linear scalability. xxBFT consensus is designed for quantum resistance, high transaction throughput, and the ability to scale to thousands of nodes.": {
-    "t": "在区块链领域其他开创性工作的基础上，xx network 开发了一种名为 xxBFT 共识的新共识协议，实现了线性可扩展性。xxBFT 共识是为实现抗量子能力、高交易吞吐量以及扩展至数千个节点的能力而设计的。",
+  "Building on the pioneering work of others in the blockchain space, the xx network has developed a new consensus protocol, called xxBFT consensus, that aims for linear scalability. xxBFT consensus is designed for quantum resistance, high transaction throughput, and the ability to scale to thousands of nodes. It is not yet deployed: today the xx blockchain uses nominated proof of stake.": {
+    "t": "在区块链领域其他开创性工作的基础上，xx network 开发了一种名为 xxBFT 共识的新共识协议，以实现线性可扩展性为目标。xxBFT 共识是为实现抗量子能力、高交易吞吐量以及扩展至数千个节点的能力而设计的。它尚未部署：目前 xx blockchain 采用提名权益证明。",
     "src": "machine"
   },
   "Building the First High-Speed Quantum Resistant Decentralized Mixnet with Blockchain.": {
@@ -582,6 +574,10 @@
   "Compact Signatures": {
     "t": "紧凑型签名",
     "src": "trp-machine"
+  },
+  "Compact signatures are designed to support efficient endorsing of blocks, so that signatures can be created, sent, and checked even by smartphones for each block.": {
+    "t": "紧凑签名的设计目的是支持高效的区块背书，以便即使是智能手机，也能为每个区块创建、发送和验证签名。",
+    "src": "machine"
   },
   "Company respects the intellectual property of others and asks that users of our Services do the same. In connection with our Services, we have adopted and implemented a policy respecting copyright law that provides for the removal of any infringing materials and for the termination, in appropriate circumstances, of users of our online Services who are repeat infringers of intellectual property rights, including copyrights. If you believe that one of our users is, through the use of our Services, unlawfully infringing the copyright(s) in a work, and wish to have the allegedly infringing material removed, the following information in the form of a written notification (pursuant to 17 U.S.C. § 512(c)) must be provided to our designated Copyright Agent:": {
     "t": "公司尊重他人的知识产权，并要求我们服务的用户同样尊重他人的知识产权。就我们的服务而言，我们已采纳并实施一项遵守版权法的政策，规定删除任何侵权材料，并在适当情况下终止反复侵犯知识产权（包括版权）的在线服务用户的使用资格。如果您认为我们的某个用户正在通过使用我们的服务非法侵犯某一作品的版权，并希望删除涉嫌侵权的材料，则必须以书面通知的形式（根据 17 U.S.C. § 512(c)）向我们指定的版权代理人提供以下信息：",
@@ -663,6 +659,10 @@
     "t": "由密码学、区块链技术和隐私领域的顶尖专家设计。欢迎阅读我们的白皮书，了解更多内容。",
     "src": "machine"
   },
+  "Designed to slash communication/time requirements, aiming for linear scaling for the network.": {
+    "t": "为大幅削减通信/时间需求而设计，以实现网络的线性扩展为目标。",
+    "src": "machine"
+  },
   "Despite its potential to penetrate our day-to-day lives, blockchain remains a mysterious technology to many. It doesn’t need to be that way!": {
     "t": "尽管区块链有望深入我们的日常生活，但对许多人来说，它仍然是一项神秘的技术。其实大可不必如此！",
     "src": "machine"
@@ -702,10 +702,6 @@
   "Download Media Kit": {
     "t": "下载媒体资料",
     "src": "trp-machine"
-  },
-  "Each node runs the full suite of xx network software, giving the node an equal opportunity to participate as a member of a mixing team, an endorser team, and/or a block producer team for each processed xx block.": {
-    "t": "每个节点都运行全套 xx network 软件，因此对于所处理的每一个 xx 区块，每个节点都有同等的机会成为混合团队、背书团队和/或出块团队的成员。",
-    "src": "machine"
   },
   "Economics": {
     "t": "经济学",
@@ -767,8 +763,8 @@
     "t": "探索 xx network",
     "src": "machine"
   },
-  "Explore the xx network's Decentralized Blockchain. With advanced consensus algorithms, energy efficiency, and scalability.": {
-    "t": "探索 xx network 的去中心化区块链，它具备先进的共识算法、高能效和可扩展性。",
+  "Explore the xx network's decentralized blockchain: nominated proof of stake, on-chain governance, and energy efficiency.": {
+    "t": "探索 xx network 的去中心化区块链，它具备提名权益证明、链上治理和高能效。",
     "src": "machine"
   },
   "Explorer to learn more about xx network blockchain and to inspect on-chain data, such as transfers, votes and staking activity.": {
@@ -995,8 +991,12 @@
     "t": "在消息传递和在线通信领域，元数据包括谁在与谁通信、通信发生的时间以及交换了多少数据等细节。虽然元数据不会泄露通信内容，但它仍然可能暴露大量信息。仅仅知道谁在何时与谁交谈，就足以对一个人的生活、社交网络和日常作息得出详细的结论。",
     "src": "machine"
   },
-  "In the xx network, dApps (short for decentralized applications) refer to the numerous solutions we offer to those who require high-speed and secure transaction support.": {
-    "t": "在 xx network 中，dApp（去中心化应用的简称）是指我们为需要高速、安全交易支持的用户提供的众多解决方案。",
+  "In the xx network, dApps (short for decentralized applications) are applications that use the network’s private communication layer.": {
+    "t": "在 xx network 中，dApp（去中心化应用的简称）是指使用该网络私密通信层的应用。",
+    "src": "machine"
+  },
+  "In the xxBFT design, nodes commit to unmanipulatable, unpredictable randomness when joining – thereby sacrificing the ability to control node and endorser selection.": {
+    "t": "在 xxBFT 设计中，节点在加入时承诺采用不可操纵、不可预测的随机性——从而放弃了控制节点和背书者选择的能力。",
     "src": "machine"
   },
   "Incentivization of the xx Network": {
@@ -1011,8 +1011,8 @@
     "t": "xx Coin 简介",
     "src": "machine"
   },
-  "Introducing a revolutionary metadata shredding technology that obscures information that is typically revealed when messages are sent, payments are made, or data is transferred. cMixx uses unprecedented “precomputation” to prepare teams of nodes before a mix is actually needed. Then user data is aggregated into batches or “anonymity sets”, which are mixed and processed all at once in real time. As a result cMixx denies third parties the ability to analyze activity patterns, preventing them from connecting senders to recipients.": {
-    "t": "隆重推出一项革命性的元数据粉碎技术，它能掩盖通常在发送消息、付款或传输数据时暴露的信息。cMixx 采用前所未有的“预计算”技术，在真正需要混合之前就预先准备好节点团队。随后，用户数据被汇聚成批次，即“匿名集”，并一次性实时完成混合与处理。因此，cMixx 使第三方无法分析活动模式，也就无法将发送方与接收方关联起来。",
+  "Introducing a revolutionary metadata shredding technology that obscures information that is typically revealed when messages are sent or data is transferred. cMixx uses unprecedented “precomputation” to prepare teams of nodes before a mix is actually needed. Then user data is aggregated into batches or “anonymity sets”, which are mixed and processed all at once in real time. As a result cMixx denies third parties the ability to analyze activity patterns, preventing them from connecting senders to recipients.": {
+    "t": "隆重推出一项革命性的元数据粉碎技术，它能掩盖通常在发送消息或传输数据时暴露的信息。cMixx 采用前所未有的“预计算”技术，在真正需要混合之前就预先准备好节点团队。随后，用户数据被汇聚成批次，即“匿名集”，并一次性实时完成混合与处理。因此，cMixx 使第三方无法分析活动模式，也就无法将发送方与接收方关联起来。",
     "src": "machine"
   },
   "Is there a bounty program?": {
@@ -1031,8 +1031,8 @@
     "t": "欢迎加入我们在 <1>Discord</1>、<2>Telegram</2>、<3>技术论坛</3>及<4>其他平台</4>上的社区。",
     "src": "machine"
   },
-  "Join the fully decentralized xx network with 350+ independently operated nodes across 50+ countries.": {
-    "t": "加入完全去中心化的 xx network，其 350 多个独立运营的节点遍布 50 多个国家。",
+  "Join the decentralized xx network, run by independently operated nodes around the world.": {
+    "t": "加入去中心化的 xx network，它由遍布世界各地、独立运营的节点运行。",
     "src": "machine"
   },
   "Join the xx network": {
@@ -1183,8 +1183,8 @@
     "t": "节点和网关 Tarball 包",
     "src": "machine"
   },
-  "Node operators are a valuable part of the xx ecosystem. Nodes receive a share of the reward generated for each block. Assuming that each node performs well in every role it plays, then, over time, the network will allocate the same amount of block rewards to each node. This is due to the random selection of nodes participating in mixing, endorser, and block producer teams.": {
-    "t": "节点运营者是 xx 生态系统的重要组成部分。节点会获得每个区块所产生奖励的一部分。假设每个节点在其承担的每个角色中都表现良好，那么随着时间的推移，网络将向每个节点分配等量的区块奖励。这是因为参与混合团队、背书团队和出块团队的节点都是随机选出的。",
+  "Node operators are a valuable part of the xx ecosystem. Nodes receive a share of the reward generated for each block. Assuming that each node performs well in every role it plays, then, over time, the network will allocate the same amount of block rewards to each node. This is due to the random selection of nodes for mixing teams and the rotation of block production.": {
+    "t": "节点运营者是 xx 生态系统的重要组成部分。节点会获得每个区块所产生奖励的一部分。假设每个节点在其承担的每个角色中都表现良好，那么随着时间的推移，网络将向每个节点分配等量的区块奖励。这是因为混合团队的节点是随机选出的，而出块是轮流进行的。",
     "src": "machine"
   },
   "Node staking: node operators are highly motivated to fulfill their roles. They can stake their nodes, earn block rewards, or lose rewards in case of poor performance, which encourages efficient work in the network.": {
@@ -1194,10 +1194,6 @@
   "Nodes": {
     "t": "节点",
     "src": "trp-machine"
-  },
-  "Nodes must commit to unmanipulatable, unpredictable randomness when joining – thereby sacrificing the ability to control node and endorser selection.": {
-    "t": "节点在加入时必须承诺采用不可操纵、不可预测的随机性——从而放弃了控制节点和背书者选择的能力。",
-    "src": "machine"
   },
   "Nodes that share an address take turns: each team includes at most one of them.": {
     "t": "共享同一地址的节点轮流参与：每个团队最多包含其中一个。",
@@ -1225,10 +1221,6 @@
   },
   "Onwards!": {
     "t": "前进！",
-    "src": "trp-machine"
-  },
-  "Or": {
-    "t": "或",
     "src": "trp-machine"
   },
   "Our Mission:": {
@@ -1435,10 +1427,6 @@
     "t": "自比特币早期以来，许多项目都试图开发能够支持全球支付系统的去中心化平台。",
     "src": "trp-machine"
   },
-  "Slashes communication/time requirements, resulting in linear scaling for the network.": {
-    "t": "大幅削减通信/时间需求，使网络实现线性扩展。",
-    "src": "machine"
-  },
   "Small teams of nodes are randomly selected from the global population of hundreds of xx nodes to form mixing teams. These teams then precompute the mix and encryption we use for <1>cMix processing</1>.": {
     "t": "系统从全球数百个 xx 节点中随机选出若干节点，组成小型混合团队。这些团队随后对我们在 <1>cMix 处理</1>中使用的混合与加密进行预计算。",
     "src": "machine"
@@ -1515,8 +1503,8 @@
     "t": "<1>节点手册</1>详细介绍了配置操作系统、安装 cMixx 和 xx network 链软件所需依赖项以及为节点质押的流程和说明。",
     "src": "machine"
   },
-  "The <1>xx network Foundation</1> and it's <2>partners</2> are developing additional dApps that will use xx network’s cutting-edge technology to innovate new and exciting sectors. Areas of focus include decentralized fact-checking/content curation, the DeFi market, and better smart contracts.": {
-    "t": "<1>xx network Foundation</1> 及其<2>合作伙伴</2>正在开发更多 dApp，利用 xx network 的前沿技术在令人振奋的新领域进行创新。重点领域包括去中心化事实核查/内容策展、DeFi 市场以及更完善的智能合约。",
+  "The <1>xx Foundation</1> supports the development of more dApps on the xx network.": {
+    "t": "<1>xx Foundation</1> 支持在 xx network 上开发更多 dApp。",
     "src": "machine"
   },
   "The Change": {
@@ -1627,6 +1615,10 @@
     "t": "xx Coin",
     "src": "machine"
   },
+  "The xx blockchain is secured by nominated proof of stake: elected xx nodes produce blocks, confirm transactions and add them to the xx blockchain. xx consensus is a consensus protocol designed for the xx network that is not yet deployed. Learn more in the <1>xx consensus whitepaper</1>.": {
+    "t": "xx blockchain 由提名权益证明保障安全：当选的 xx 节点生成区块、确认交易，并将其添加到 xx blockchain 上。xx 共识是为 xx network 设计的共识协议，尚未部署。详情请参阅<1>xx 共识白皮书</1>。",
+    "src": "machine"
+  },
   "The xx blockchain uses a Nominated Proof of Stake (NPoS) protocol to secure the network economically. The network’s decentralized governance mechanisms allow every xx coin holder to propose, second, and vote in the referendums that shape the network. These referendums may modify the code of the network, add new features, change economic structures, and control just about every aspect of the platform.": {
     "t": "xx blockchain 采用提名权益证明（NPoS）协议，从经济层面保障网络安全。网络的去中心化治理机制允许每一位 xx coin 持有者对塑造网络的公投进行提议、附议和投票。这些公投可以修改网络代码、添加新功能、改变经济结构，几乎能够决定平台的方方面面。",
     "src": "machine"
@@ -1655,8 +1647,8 @@
     "t": "xx 运动由来自全球各地、关心保护消息和区块链中个人数据的多元人群组成；我们诚邀您加入我们！",
     "src": "machine"
   },
-  "The xx network is a decentralized blockchain that facilitates thousands of transactions per second and aims to protect against cryptography-breaking quantum computing.": {
-    "t": "xx network 是一个去中心化区块链，每秒可处理数千笔交易，并旨在抵御可破解密码的量子计算。",
+  "The xx network is a decentralized blockchain designed to scale to thousands of transactions per second, and it aims to protect against cryptography-breaking quantum computing.": {
+    "t": "xx network 是一个去中心化区块链，为扩展至每秒数千笔交易而设计，并旨在抵御可破解密码的量子计算。",
     "src": "machine"
   },
   "The xx network is a revolution in the way we build and use the communications platforms that make the Internet so ubiquitous in our daily lives. The xx network provides private communications infrastructure that isn’t owned by a corporation, individual, or government. On top of that, the xx network can’t scoop up your data or your identity, and it can’t be censored - nor be discovered - even by the most determined actors. Ensured by cryptography, the xx network is owned and operated by its users, meaning you can run the servers and make the decisions.": {
@@ -1683,8 +1675,8 @@
     "t": "xx network：正在构建抗量子的去中心化混合网络与区块链，为 dApp 和企业提供安全、私密的通信。",
     "src": "machine"
   },
-  "The xx network’s blockchain enables digital sovereignty by putting the users in control of the messaging and payments infrastructure. The xx blockchain utilizes breakthroughs in stake-based consensus protocols to provide energy-efficient transactions at a scale to meet the needs for global payments.": {
-    "t": "xx network 的区块链让用户掌控消息传递和支付基础设施，从而实现数字主权。xx blockchain 利用基于质押的共识协议所取得的突破，提供节能的交易，其规模足以满足全球支付的需求。",
+  "The xx network’s blockchain enables digital sovereignty by putting the users in control of the messaging and payments infrastructure. The xx blockchain uses nominated proof of stake to provide energy-efficient transactions, and it is designed to scale to meet the needs of global payments.": {
+    "t": "xx network 的区块链让用户掌控消息传递和支付基础设施，从而实现数字主权。xx blockchain 采用提名权益证明来提供节能的交易，并为扩展至足以满足全球支付需求的规模而设计。",
     "src": "machine"
   },
   "The xx network’s “mixing” process breaks the link between senders and recipients, guaranteeing total anonymity and making it impossible to track interaction patterns or identify users. Unlike traditional communication or data transfer methods that expose metadata such as IP addresses and timestamps, cMixx effectively encrypts and randomizes data traffic, preventing any form of tracing. This level of privacy is crucial for securing sensitive data.": {
@@ -1991,8 +1983,8 @@
     "t": "尽管量子计算机尚不足以破解现代密码学，但它们构成严重威胁的那一天终将到来。所幸，xx network 正致力于成为抗量子技术的引领者。凭借 Sleeve、cMixx 和量子安全钱包迁移等解决方案，xx network 已做好准备，在后量子世界中保护您的数据和通信。随着量子威胁不断加剧，<1><2>xx network</2></1> 提供了下一个互联网时代所需的前瞻性、强健的安全保障。",
     "src": "machine"
   },
-  "While xx network messaging is currently free to use, the xx community may adopt a postage system in which all xx coin holders would have rate-limited access to the network depending on their needs. As envisioned, all xx accounts would automatically accrue free postage gradually over time to ensure that xx network remains universally accessible. Advanced messaging functionality, enterprise adoption, and integration with other blockchains or dApps will require additional postage gained by purchasing xx coins. The xx network’s unique network architecture is structured in a way that enables every new node to provide additional transaction processing power and relay capacity. This means that as the number of xx nodes increases, both security and performance improve. These scaling characteristics thereby enable a virtuous cycle of <1>growth, in which validator revenue increases as network utilization increases, which then allows the network to onboard and support additional nodes and further increase capacity.</1>": {
-    "t": "尽管 xx network 的消息服务目前可免费使用，但 xx 社区未来可能会采用一种邮资制度，让所有 xx coin 持有者根据自身需求以限速方式访问网络。按照设想，所有 xx 账户都会随着时间推移自动逐步累积免费邮资，以确保 xx network 始终对所有人开放。高级消息功能、企业级应用以及与其他区块链或 dApp 的集成，则需要通过购买 xx coin 来获取额外邮资。xx network 独特的网络架构使每个新加入的节点都能提供额外的交易处理能力和中继容量。这意味着，随着 xx 节点数量的增加，安全性和性能都会随之提升。这些扩展特性由此形成一个良性<1>增长循环：验证人收入随网络使用率的提高而增加，进而使网络能够接纳和支持更多节点，并进一步提升容量。</1>",
+  "While xx network messaging is currently free to use, the xx community may adopt a postage system in which all xx coin holders would have rate-limited access to the network depending on their needs. As envisioned, all xx accounts would automatically accrue free postage gradually over time to ensure that xx network remains universally accessible. Advanced messaging functionality, enterprise adoption, and integration with other blockchains or dApps will require additional postage gained by purchasing xx coins. The xx network’s architecture is designed so that every new node provides additional transaction processing power and relay capacity. The aim is that as the number of xx nodes increases, both security and performance improve. These scaling characteristics are intended to enable a virtuous cycle of <1>growth, in which validator revenue increases as network utilization increases, which then allows the network to onboard and support additional nodes and further increase capacity.</1>": {
+    "t": "尽管 xx network 的消息服务目前可免费使用，但 xx 社区未来可能会采用一种邮资制度，让所有 xx coin 持有者根据自身需求以限速方式访问网络。按照设想，所有 xx 账户都会随着时间推移自动逐步累积免费邮资，以确保 xx network 始终对所有人开放。高级消息功能、企业级应用以及与其他区块链或 dApp 的集成，则需要通过购买 xx coin 来获取额外邮资。xx network 的架构旨在让每个新加入的节点都提供额外的交易处理能力和中继容量。其目标是，随着 xx 节点数量的增加，安全性和性能都会随之提升。这些扩展特性意在形成一个良性<1>增长循环：验证人收入随网络使用率的提高而增加，进而使网络能够接纳和支持更多节点，并进一步提升容量。</1>",
     "src": "machine"
   },
   "While xx network messaging is currently free to use, the xx community may adopt a postage system in which all xx coin holders would have rate-limited access to the network depending on their needs. As envisioned, all xx accounts would automatically accrue free postage gradually over time to ensure that xx network remains universally accessible. Advanced messaging functionality, enterprise adoption, and integration with other blockchains or dApps will require additional postage gained by purchasing xx coins. The xx network’s unique network architecture is structured in a way that enables every new node to provide additional transaction processing power and relay capacity. This means that as the number of xx nodes increases, both security and performance improve. These scaling characteristics thereby enable a virtuous cycle of growth, in which validator revenue increases as network utilization increases, which then allows the network to onboard and support additional nodes and further increase capacity.": {
@@ -2139,8 +2131,8 @@
     "t": "xx Network 提供无跟踪、无监视、无广告的平台。现在，无论您身处世界何处，都可以安全地进行通信和交易，并完全掌控谁可以访问您的数据——您可以高枕无忧，您的数字足迹不会受到广告商和不法分子的侵害。",
     "src": "machine"
   },
-  "xx cMix is the end-to-end encryption tool we use to protect your privacy. It uses a revolutionary metadata shredding technology that obscures the metadata you share when sending messages, making payments, and transferring data. xx cMix does this by mixing all transactions together in batches or “anonymity sets” and processing them simultaneously, which shreds all metadata and prevents third parties from analyzing activity patterns and connecting senders to recipients. Read more about it in the <1>xx cMix whitepaper</1>.": {
-    "t": "xx cMix 是我们用来保护您隐私的端到端加密工具。它采用革命性的元数据粉碎技术，隐藏您在发送消息、付款和传输数据时所暴露的元数据。xx cMix 将所有交易分批混合成“匿名集”并同时处理，从而粉碎全部元数据，防止第三方分析活动模式、将发送者与接收者关联起来。详情请参阅<1>xx cMix 白皮书</1>。",
+  "xx cMix is the end-to-end encryption tool we use to protect your privacy. It uses a revolutionary metadata shredding technology that obscures the metadata you share when sending messages and transferring data. xx cMix does this by mixing all messages together in batches or “anonymity sets” and processing them simultaneously, which shreds all metadata and prevents third parties from analyzing activity patterns and connecting senders to recipients. Read more about it in the <1>xx cMix whitepaper</1>.": {
+    "t": "xx cMix 是我们用来保护您隐私的端到端加密工具。它采用革命性的元数据粉碎技术，隐藏您在发送消息和传输数据时所暴露的元数据。xx cMix 将所有消息分批混合成“匿名集”并同时处理，从而粉碎全部元数据，防止第三方分析活动模式、将发送者与接收者关联起来。详情请参阅<1>xx cMix 白皮书</1>。",
     "src": "machine"
   },
   "xx cMix whitepaper": {
@@ -2171,10 +2163,6 @@
     "t": "xx coin 还用于让节点运行者和节点提名人作出经济承诺，以确保 xx 节点诚实行事并遵守网络规则。如果某个节点出现恶意行为，其绑定的 xx coin 可能会被部分或全部罚没。",
     "src": "machine"
   },
-  "xx consensus is the unique consensus protocol that protects and secures the xx network blockchain. After transactional data is neutralized through <1>xx cMix</1>, payments are passed to the decentralized xx nodes running the xx consensus protocol. The nodes then confirm transactions and add them to the xx blockchain. Learn more in the <2>xx consensus whitepaper</2>.": {
-    "t": "xx 共识是保护 xx network 区块链安全的独特共识协议。交易数据经 <1>xx cMix</1> 处理、去除可识别信息后，支付会被传递给运行 xx 共识协议的去中心化 xx 节点。节点随后确认交易，并将其添加到 xx blockchain 上。详情请参阅<2>xx 共识白皮书</2>。",
-    "src": "machine"
-  },
   "xx consensus whitepaper": {
     "t": "xx 共识白皮书",
     "src": "machine"
@@ -2203,17 +2191,17 @@
     "t": "xx network 首页",
     "src": "machine"
   },
-  "xx network implements blockchain technology and encryption that obscures metadata to offer a truly private and decentralized messaging and payment platform. With xx network technology, there is no way for any third party — including governments, tech companies, or even the network itself — to see information about the sender or recipient(s) of communications or payments. Plus, the xx network operates seamlessly so that users can send messages and payments just as quickly as they can with any traditional network.": {
-    "t": "xx network 运用区块链技术以及能够掩盖元数据的加密技术，提供真正私密且去中心化的消息和支付平台。借助 xx network 技术，任何第三方——包括政府、科技公司，甚至网络本身——都无法看到通信或支付的发送方或接收方的信息。此外，xx network 运行流畅，用户发送消息和付款的速度与使用任何传统网络一样快。",
+  "xx network implements blockchain technology and encryption that obscures metadata to offer a truly private and decentralized messaging platform, alongside a decentralized payment platform. With xx network technology, there is no way for any third party — including governments, tech companies, or even the network itself — to see information about the sender or recipient(s) of communications. Payments are recorded on the public xx blockchain today; private payments are a design goal. Plus, the xx network operates seamlessly so that users can send messages and payments just as quickly as they can with any traditional network.": {
+    "t": "xx network 运用区块链技术以及能够掩盖元数据的加密技术，提供真正私密且去中心化的消息平台，以及去中心化的支付平台。借助 xx network 技术，任何第三方——包括政府、科技公司，甚至网络本身——都无法看到通信的发送方或接收方的信息。目前，支付记录在公开的 xx blockchain 上；私密支付是一项设计目标。此外，xx network 运行流畅，用户发送消息和付款的速度与使用任何传统网络一样快。",
     "src": "machine"
   },
   "xx network is the first blockchain to simultaneously achieve decentralization, speed, and privacy. It uses nominated proof of stake, and its <1>consensus whitepaper</1> describes a novel protocol designed for quantum resistance and maximum performance. Our <2>xx cMix</2> integrates metadata shredding to ensure privacy goes above and beyond simple message encryption.": {
     "t": "xx network 是首个兼顾去中心化、速度和隐私的区块链。它采用提名权益证明，其<1>共识白皮书</1>介绍了一种为实现抗量子能力和最高性能而设计的新颖协议。我们的 <2>xx cMix</2> 集成了元数据粉碎技术，确保隐私保护远远超出简单的消息加密。",
     "src": "machine"
   },
-  "xx network is the secure and efficient decentralized ecosystem of the future. The network combines the privacy-protecting cMixx mixnet to power a full suite of cutting-edge tech. The result is the first efficient online platform that supports secure communication and exchange of data and value without revealing associated metadata.": {
-    "t": "xx network 是未来安全高效的去中心化生态系统。该网络结合了保护隐私的 cMixx 混合网络，为一整套尖端技术提供动力。它是首个高效的在线平台，支持数据和价值的安全通信和交换，同时不会泄露相关元数据。",
-    "src": "trp-machine"
+  "xx network is the secure and efficient decentralized ecosystem of the future. The network combines the privacy-protecting cMixx mixnet to power a full suite of cutting-edge tech. The result is the first efficient online platform that supports secure communication and exchange of data without revealing associated metadata, alongside a blockchain for exchanging value.": {
+    "t": "xx network 是未来安全高效的去中心化生态系统。该网络结合了保护隐私的 cMixx 混合网络，为一整套尖端技术提供动力。它是首个高效的在线平台，支持数据的安全通信和交换，同时不会泄露相关元数据，并配有一条用于交换价值的区块链。",
+    "src": "machine"
   },
   "xx network provides the most private communications infrastructure in the world. It isn’t owned by a corporation, individual, or government.": {
     "t": "xx network 提供世界上最私密的通信基础设施。它不属于任何公司、个人或政府。",
@@ -2223,8 +2211,8 @@
     "t": "xx network 白皮书",
     "src": "machine"
   },
-  "xx nodes also manage and execute <1>xx consensus</1>, where they can play two different roles:": {
-    "t": "xx 节点还负责管理和执行 <1>xx 共识</1>，并可在其中担任两种不同的角色：",
+  "xx nodes are also validators on the xx blockchain: they take turns producing blocks and together finalize them. Each node runs the full suite of xx network software. The <1>xx consensus whitepaper</1> describes a design in which randomly selected endorser and block producer teams reach consensus on each block; it is not yet deployed.": {
+    "t": "xx 节点同时也是 xx blockchain 上的验证人：它们轮流生成区块，并共同最终确定这些区块。每个节点都运行全套 xx network 软件。<1>xx 共识白皮书</1>描述了一种设计：由随机选出的背书团队和出块团队就每个区块达成共识；该设计尚未部署。",
     "src": "machine"
   },
   "xx nodes are essential to the security and core operations of the xx network, and node rewards are composed of a share of the fees paid into the network plus an inflationary reward of newly minted xx coins. That said, we understand that running a full node requires some expertise, time, and money to acquire and maintain the requisite computing hardware and minimum bond amount. That’s why we’ve incorporated node nominations and other reward mechanisms – so every active xx user has the ability to participate in xx network’s governance and development and earn xx coins for their contributions.": {
@@ -2235,8 +2223,8 @@
     "t": "xx 节点分两个阶段执行 cMixx 轮次：预计算阶段和实时阶段。在预计算阶段，混合节点建立共享值，从而无需在实时阶段进行公钥运算。因此，大部分计算都在预计算阶段完成。",
     "src": "machine"
   },
-  "xx nodes run the xx network. Independent operators located around the world participate in an on-chain election for a slot in the xx network. Once elected, they are responsible for running the xx network blockchain and cMixx software. xx nodes keep a copy of the xx blockchain and make sure all operations function as intended. They work in teams to complete steps like approving blockchain transactions and transmitting cMixx messages.": {
-    "t": "xx 节点运行着 xx network。分布在世界各地的独立运营者通过链上选举竞争 xx network 中的席位。当选后，他们负责运行 xx network 区块链和 cMixx 软件。xx 节点保存一份 xx blockchain 的副本，并确保所有操作按预期运行。节点以团队形式完成批准区块链交易、传输 cMixx 消息等步骤。",
+  "xx nodes run the xx network. Independent operators located around the world participate in an on-chain election for a slot in the xx network. Once elected, they are responsible for running the xx network blockchain and cMixx software. xx nodes keep a copy of the xx blockchain and make sure all operations function as intended. They produce and finalize blocks on the xx blockchain, and they work in teams to transmit cMixx messages.": {
+    "t": "xx 节点运行着 xx network。分布在世界各地的独立运营者通过链上选举竞争 xx network 中的席位。当选后，他们负责运行 xx network 区块链和 cMixx 软件。xx 节点保存一份 xx blockchain 的副本，并确保所有操作按预期运行。节点在 xx blockchain 上生成并最终确定区块，并以团队形式传输 cMixx 消息。",
     "src": "machine"
   },
   "xx revolutionizes the platforms that make the Internet so ubiquitous in our daily lives.": {
@@ -2255,16 +2243,8 @@
     "t": "xxDK - Go 库",
     "src": "machine"
   },
-  "xxMPC is our approach to multiparty computation, a form of data validation that ensures security and privacy. Unlike traditional smart contracts, xxMPC does not disclose confidential information to undesired parties. Your data has never been safer.": {
-    "t": "xxMPC 是我们实现多方计算的方式，这是一种确保安全和隐私的数据验证形式。与传统智能合约不同，xxMPC 不会向不应知情的各方披露机密信息。您的数据从未如此安全。",
-    "src": "machine"
-  },
-  "— An xx node can be selected to participate in a block producer team that produces each xx block and records it on the xx blockchain.": {
-    "t": "—— xx 节点可被选入出块团队，负责生成每个 xx 区块并将其记录在 xx blockchain 上。",
-    "src": "machine"
-  },
-  "— An xx node can be selected to participate in an endorsing team that checks and confirms results and reaches consensus for each xx block.": {
-    "t": "—— xx 节点可被选入背书团队，负责检查和确认结果，并就每个 xx 区块达成共识。",
+  "xxMPC is our design for multiparty computation, a form of data validation that aims to ensure security and privacy. Unlike traditional smart contracts, xxMPC is designed not to disclose confidential information to undesired parties. It is not yet built.": {
+    "t": "xxMPC 是我们为多方计算所做的设计，这是一种旨在确保安全和隐私的数据验证形式。与传统智能合约不同，xxMPC 被设计为不向不应知情的各方披露机密信息。它尚未实现。",
     "src": "machine"
   },
   "“The 2025 roadmap represents the next phase in our mission to deliver real privacy, decentralization, and quantum-ready infrastructure to users around the globe,” said Aaron Welwood - xx Foundation Co-director.”": {

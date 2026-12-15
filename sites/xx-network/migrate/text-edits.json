@@ -274,9 +274,9 @@
     "path": "/quantum-resistant-decentralized-blockchain/",
     "seo": {
       "title": "Blockchain | xx network",
-      "description": "Explore the xx network's Decentralized Blockchain. With advanced consensus algorithms, energy efficiency, and scalability."
+      "description": "Explore the xx network's decentralized blockchain: nominated proof of stake, on-chain governance, and energy efficiency."
     },
-    "why": "the network does not use quantum-resistant cryptography today"
+    "why": "the network does not use quantum-resistant cryptography today, and the chain runs nominated proof of stake rather than the protocol in the consensus whitepaper"
   },
   {
     "path": "/quantum-resistant-decentralized-blockchain/",
@@ -460,5 +460,143 @@
       }
     ],
     "why": "the old site listed each tarball's link, version, date and SHA-256 checksum here, filled from fields the migration could not read; operators following the Node Handbook compare their download against this checksum. Values are the files served on 2025-08-28 (version 12); version and date sit in <code> so the translations stay valid when they change"
+  },
+  {
+    "path": "/quantum-resistant-decentralized-blockchain/",
+    "find": "that facilitates thousands of transactions per second and aims to protect",
+    "replace": "designed to scale to thousands of transactions per second, and it aims to protect",
+    "why": "thousands of transactions per second is the design target in the consensus whitepaper, not what the chain does today"
+  },
+  {
+    "path": "/quantum-resistant-decentralized-blockchain/",
+    "find": "The xx blockchain utilizes breakthroughs in stake-based consensus protocols to provide energy-efficient transactions at a scale to meet the needs for global payments.",
+    "replace": "The xx blockchain uses nominated proof of stake to provide energy-efficient transactions, and it is designed to scale to meet the needs of global payments.",
+    "why": "the chain runs nominated proof of stake; throughput at the scale of global payments is a design goal"
+  },
+  {
+    "path": "/quantum-resistant-decentralized-blockchain/",
+    "find": "that achieves linear scalability. xxBFT consensus is designed for quantum resistance, high transaction throughput, and the ability to scale to thousands of nodes.",
+    "replace": "that aims for linear scalability. xxBFT consensus is designed for quantum resistance, high transaction throughput, and the ability to scale to thousands of nodes. It is not yet deployed: today the xx blockchain uses nominated proof of stake.",
+    "why": "xxBFT, the protocol in the consensus whitepaper, is not deployed; the chain runs nominated proof of stake"
+  },
+  {
+    "path": "/quantum-resistant-decentralized-blockchain/",
+    "find": "<p>Nodes must commit to",
+    "replace": "<p>In the xxBFT design, nodes commit to",
+    "why": "this card describes xxBFT, which is not deployed, so it reads as a design"
+  },
+  {
+    "path": "/quantum-resistant-decentralized-blockchain/",
+    "find": "<p>Slashes communication/time requirements, resulting in linear scaling for the network.</p>",
+    "replace": "<p>Designed to slash communication/time requirements, aiming for linear scaling for the network.</p>",
+    "why": "this card describes xxBFT, which is not deployed, so it reads as a design"
+  },
+  {
+    "path": "/quantum-resistant-decentralized-blockchain/",
+    "find": "<p>Breakthrough compact signatures support unprecedented efficiency in endorsing blocks. Signatures can easily be created, sent, and checked even by smartphones for each block.</p>",
+    "replace": "<p>Compact signatures are designed to support efficient endorsing of blocks, so that signatures can be created, sent, and checked even by smartphones for each block.</p>",
+    "why": "this card describes xxBFT, which is not deployed, so it reads as a design"
+  },
+  {
+    "path": "/quantum-resistant-decentralized-blockchain/",
+    "find": "xxMPC is our approach to multiparty computation, a form of data validation that ensures security and privacy. Unlike traditional smart contracts, xxMPC does not disclose confidential information to undesired parties. Your data has never been safer.",
+    "replace": "xxMPC is our design for multiparty computation, a form of data validation that aims to ensure security and privacy. Unlike traditional smart contracts, xxMPC is designed not to disclose confidential information to undesired parties. It is not yet built.",
+    "why": "xxMPC is a design described in its whitepaper; it has not been built"
+  },
+  {
+    "path": "/xx-coin/",
+    "find": "The xx network’s unique network architecture is structured in a way that enables every new node to provide additional transaction processing power and relay capacity. This means that as the number of xx nodes increases, both security and performance improve. These scaling characteristics thereby enable a virtuous cycle",
+    "replace": "The xx network’s architecture is designed so that every new node provides additional transaction processing power and relay capacity. The aim is that as the number of xx nodes increases, both security and performance improve. These scaling characteristics are intended to enable a virtuous cycle",
+    "why": "transaction capacity that grows with the number of nodes is the design in the consensus whitepaper, which is not deployed"
+  },
+  {
+    "path": "/faq/",
+    "find": "xx consensus is the unique consensus protocol that protects and secures the xx network blockchain. After transactional data is neutralized through <a href=\"/wp-content/uploads/2021/10/xxcMixwhitepaper.pdf\">xx cMix</a>, payments are passed to the decentralized xx nodes running the xx consensus protocol. The nodes then confirm transactions and add them to the xx blockchain.",
+    "replace": "The xx blockchain is secured by nominated proof of stake: elected xx nodes produce blocks, confirm transactions and add them to the xx blockchain. xx consensus is a consensus protocol designed for the xx network that is not yet deployed.",
+    "why": "xx consensus (xxBFT) is not deployed, and payments do not pass through the mixnet before they reach the chain"
+  },
+  {
+    "path": "/faq/",
+    "find": "They work in teams to complete steps like approving blockchain transactions and transmitting cMixx messages.",
+    "replace": "They produce and finalize blocks on the xx blockchain, and they work in teams to transmit cMixx messages.",
+    "why": "endorser and block producer teams belong to xxBFT, which is not deployed; validators produce and finalize blocks under nominated proof of stake"
+  },
+  {
+    "path": "/faq/",
+    "find": " from other users that includes messages, payment instructions, and/or smart contract information.</p>",
+    "replace": " from other users.</p>",
+    "why": "payments are recorded on the public blockchain and do not pass through the mixnet; metadata protection applies to messages"
+  },
+  {
+    "path": "/faq/",
+    "find": "<p>xx nodes also manage and execute <a href=\"/wp-content/uploads/2022/03/xxBFT-March-2022.pdf\">xx consensus</a>, where they can play two different roles:</p><p>— An xx node can be selected to participate in an endorsing team that checks and confirms results and reaches consensus for each xx block.</p><p>Or</p><p>— An xx node can be selected to participate in a block producer team that produces each xx block and records it on the <a href=\"/blockchain/\">xx blockchain</a>.</p><p>As with <a href=\"/wp-content/uploads/2021/10/xxcMixwhitepaper.pdf\">xx cMix</a>, nodes are randomly selected to participate in these temporal consensus teams. After consensus, teams are disbanded, and new consensus teams are selected randomly for later blocks.</p><p>Each node runs the full suite of xx network software, giving the node an equal opportunity to participate as a member of a mixing team, an endorser team, and/or a block producer team for each processed xx block.</p>",
+    "replace": "<p>xx nodes are also validators on the xx blockchain: they take turns producing blocks and together finalize them. Each node runs the full suite of xx network software. The <a href=\"/wp-content/uploads/2022/03/xxBFT-March-2022.pdf\">xx consensus whitepaper</a> describes a design in which randomly selected endorser and block producer teams reach consensus on each block; it is not yet deployed.</p>",
+    "why": "endorser and block producer teams belong to xxBFT, which is not deployed; validators produce and finalize blocks under nominated proof of stake"
+  },
+  {
+    "path": "/faq/",
+    "find": "nodes participating in mixing, endorser, and block producer teams.",
+    "replace": "nodes for mixing teams and the rotation of block production.",
+    "why": "endorser and block producer teams belong to xxBFT, which is not deployed; validators produce and finalize blocks under nominated proof of stake"
+  },
+  {
+    "path": "/faq/",
+    "find": "We randomly select nodes for mixing, endorser, and block producer teams, making it almost impossible for malicious nodes to seize control of these teams.",
+    "replace": "We randomly select nodes for mixing teams, making it almost impossible for malicious nodes to seize control of a team.",
+    "why": "endorser and block producer teams belong to xxBFT, which is not deployed; validators produce and finalize blocks under nominated proof of stake"
+  },
+  {
+    "path": "/faq/",
+    "find": "messaging and payment platform.",
+    "replace": "messaging platform, alongside a decentralized payment platform.",
+    "why": "payments are recorded on the public blockchain and do not pass through the mixnet; metadata protection applies to messages"
+  },
+  {
+    "path": "/faq/",
+    "find": "of communications or payments. Plus,",
+    "replace": "of communications. Payments are recorded on the public xx blockchain today; private payments are a design goal. Plus,",
+    "why": "payments are recorded on the public blockchain and do not pass through the mixnet; metadata protection applies to messages"
+  },
+  {
+    "path": "/faq/",
+    "find": "and exchange of data and value without revealing associated metadata.",
+    "replace": "and exchange of data without revealing associated metadata, alongside a blockchain for exchanging value.",
+    "why": "payments are recorded on the public blockchain and do not pass through the mixnet; metadata protection applies to messages"
+  },
+  {
+    "path": "/",
+    "find": "when messages are sent, payments are made, or data is transferred.",
+    "replace": "when messages are sent or data is transferred.",
+    "why": "payments are recorded on the public blockchain and do not pass through the mixnet; metadata protection applies to messages"
+  },
+  {
+    "path": "/faq/",
+    "find": "when sending messages, making payments, and transferring data. xx cMix does this by mixing all transactions together",
+    "replace": "when sending messages and transferring data. xx cMix does this by mixing all messages together",
+    "why": "payments are recorded on the public blockchain and do not pass through the mixnet; metadata protection applies to messages"
+  },
+  {
+    "path": "/",
+    "find": "processing of messages, transactions and data.",
+    "replace": "processing of messages and data.",
+    "why": "payments are recorded on the public blockchain and do not pass through the mixnet; metadata protection applies to messages"
+  },
+  {
+    "path": "/faq/",
+    "find": "refer to the numerous solutions we offer to those who require high-speed and secure transaction support.",
+    "replace": "are applications that use the network’s private communication layer.",
+    "why": "dApps on the network are applications built on its private communication layer"
+  },
+  {
+    "path": "/faq/",
+    "find": "xx network Foundation</a> and it's <a href=\"https://hub.xx.network/partners\">partners</a> are developing additional dApps that will use xx network’s cutting-edge technology to innovate new and exciting sectors. Areas of focus include decentralized fact-checking/content curation, the DeFi market, and better smart contracts.",
+    "replace": "xx Foundation</a> supports the development of more dApps on the xx network.",
+    "why": "no work is underway on the fact-checking, DeFi and smart-contract dApps this paragraph announced"
+  },
+  {
+    "path": "/",
+    "find": "Join the fully decentralized xx network with 350+ independently operated nodes across 50+ countries.",
+    "replace": "Join the decentralized xx network, run by independently operated nodes around the world.",
+    "why": "a fixed node count goes stale (the live count is on the dashboard), and round scheduling is not yet decentralized"
   }
 ]

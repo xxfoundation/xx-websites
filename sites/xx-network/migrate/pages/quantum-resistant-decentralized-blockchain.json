@@ -25,11 +25,11 @@
     {
       "kind": "heading",
       "level": 2,
-      "text": "The xx network is a decentralized blockchain that facilitates thousands of transactions per second and aims to protect against cryptography-breaking quantum computing."
+      "text": "The xx network is a decentralized blockchain designed to scale to thousands of transactions per second, and it aims to protect against cryptography-breaking quantum computing."
     },
     {
       "kind": "text",
-      "html": "<p>The xx network’s blockchain enables digital sovereignty by putting the users in control of the messaging and payments infrastructure. The xx blockchain utilizes breakthroughs in stake-based consensus protocols to provide energy-efficient transactions at a scale to meet the needs for global payments.</p>"
+      "html": "<p>The xx network’s blockchain enables digital sovereignty by putting the users in control of the messaging and payments infrastructure. The xx blockchain uses nominated proof of stake to provide energy-efficient transactions, and it is designed to scale to meet the needs of global payments.</p>"
     },
     {
       "kind": "text",
@@ -102,7 +102,7 @@
     },
     {
       "kind": "text",
-      "html": "<p>Building on the pioneering work of others in the blockchain space, the xx network has developed a new consensus protocol, called xxBFT consensus, that achieves linear scalability. xxBFT consensus is designed for quantum resistance, high transaction throughput, and the ability to scale to thousands of nodes.</p>"
+      "html": "<p>Building on the pioneering work of others in the blockchain space, the xx network has developed a new consensus protocol, called xxBFT consensus, that aims for linear scalability. xxBFT consensus is designed for quantum resistance, high transaction throughput, and the ability to scale to thousands of nodes. It is not yet deployed: today the xx blockchain uses nominated proof of stake.</p>"
     },
     {
       "kind": "text",
@@ -124,7 +124,7 @@
     },
     {
       "kind": "text",
-      "html": "<p>Nodes must commit to unmanipulatable, unpredictable randomness when joining – thereby sacrificing the ability to control node and endorser selection.</p>"
+      "html": "<p>In the xxBFT design, nodes commit to unmanipulatable, unpredictable randomness when joining – thereby sacrificing the ability to control node and endorser selection.</p>"
     },
     {
       "kind": "heading",
@@ -133,7 +133,7 @@
     },
     {
       "kind": "text",
-      "html": "<p>Slashes communication/time requirements, resulting in linear scaling for the network.</p>"
+      "html": "<p>Designed to slash communication/time requirements, aiming for linear scaling for the network.</p>"
     },
     {
       "kind": "heading",
@@ -142,7 +142,7 @@
     },
     {
       "kind": "text",
-      "html": "<p>Breakthrough compact signatures support unprecedented efficiency in endorsing blocks. Signatures can easily be created, sent, and checked even by smartphones for each block.</p>"
+      "html": "<p>Compact signatures are designed to support efficient endorsing of blocks, so that signatures can be created, sent, and checked even by smartphones for each block.</p>"
     },
     {
       "kind": "heading",
@@ -160,7 +160,7 @@
     },
     {
       "kind": "text",
-      "html": "<p>xxMPC is our approach to multiparty computation, a form of data validation that ensures security and privacy. Unlike traditional smart contracts, xxMPC does not disclose confidential information to undesired parties. Your data has never been safer.</p>"
+      "html": "<p>xxMPC is our design for multiparty computation, a form of data validation that aims to ensure security and privacy. Unlike traditional smart contracts, xxMPC is designed not to disclose confidential information to undesired parties. It is not yet built.</p>"
     },
     {
       "kind": "text",

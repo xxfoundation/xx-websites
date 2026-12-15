@@ -411,8 +411,8 @@
     "t": "Enfoque computacional avanzado",
     "src": "trp-machine"
   },
-  "After completing the precomputation, each team advertises their availability to users so that each user can connect with a team. These mixing teams then process user data in real time. Each user’s data is included in an “anonymity set” consisting of 1,000 pieces of data from other users that includes messages, payment instructions, and/or smart contract information.": {
-    "t": "Después de completar la precomputación, cada equipo anuncia su disponibilidad a los usuarios para que cada usuario pueda conectarse con un equipo. A continuación, estos equipos de mezcla procesan los datos de los usuarios en tiempo real. Los datos de cada usuario se incluyen en un \"conjunto de anonimato\" formado por 1000 datos de otros usuarios que incluye mensajes, instrucciones de pago y/o información de contratos inteligentes.",
+  "After completing the precomputation, each team advertises their availability to users so that each user can connect with a team. These mixing teams then process user data in real time. Each user’s data is included in an “anonymity set” consisting of 1,000 pieces of data from other users.": {
+    "t": "Después de completar la precomputación, cada equipo anuncia su disponibilidad a los usuarios para que cada usuario pueda conectarse con un equipo. A continuación, estos equipos de mezcla procesan los datos de los usuarios en tiempo real. Los datos de cada usuario se incluyen en un \"conjunto de anonimato\" formado por 1000 datos de otros usuarios.",
     "src": "machine"
   },
   "All xx network technology is proudly built by xx labs, our team of cryptography, digital currency, and telecommunication experts spread across the globe. The xx labs team built these platforms, including the xx blockchain and the cMixx mixnet, to be completely decentralized. Today, users from around the globe now oversee the xx network, helping to manage its governance and structure.": {
@@ -423,8 +423,8 @@
     "t": "Introducción a la organización del código cMixx",
     "src": "trp-machine"
   },
-  "An unmanipulable and unpredictable node selection process for temporal xx node teams: We randomly select nodes for mixing, endorser, and block producer teams, making it almost impossible for malicious nodes to seize control of these teams.": {
-    "t": "Un proceso de selección de nodos no manipulable e impredecible para los equipos temporales de nodos xx: seleccionamos nodos al azar para los equipos de mezcla, de endosantes y de productores de bloques, lo que hace casi imposible que los nodos malintencionados tomen el control de estos equipos.",
+  "An unmanipulable and unpredictable node selection process for temporal xx node teams: We randomly select nodes for mixing teams, making it almost impossible for malicious nodes to seize control of a team.": {
+    "t": "Un proceso de selección de nodos no manipulable e impredecible para los equipos temporales de nodos xx: seleccionamos nodos al azar para los equipos de mezcla, lo que hace casi imposible que los nodos malintencionados tomen el control de un equipo.",
     "src": "machine"
   },
   "And don’t forget to check out the xx Foundation’s <1>privacy dApp grants</1> to learn just a little more about how you can help build out the xx network platform!": {
@@ -439,9 +439,9 @@
     "t": "Abril de 2025 — XX Network se enorgullece de anunciar la publicación de su <1>hoja de ruta para 2025</1>, que destaca una serie de avances clave orientados a acelerar el desarrollo de tecnologías con seguridad cuántica y respetuosas con la privacidad para la web descentralizada.",
     "src": "machine"
   },
-  "As a result of the precomputation phase, the real-time phase of the system is very fast. There is very little latency, two to three seconds at most, in cMixx’s ultimate processing of messages, transactions and data.": {
-    "t": "Como resultado de la fase de precomputación, la fase en tiempo real del sistema es muy rápida. Hay muy poca latencia, de dos a tres segundos como máximo, en el procesamiento final de mensajes, transacciones y datos de cMixx.",
-    "src": "trp-machine"
+  "As a result of the precomputation phase, the real-time phase of the system is very fast. There is very little latency, two to three seconds at most, in cMixx’s ultimate processing of messages and data.": {
+    "t": "Como resultado de la fase de precomputación, la fase en tiempo real del sistema es muy rápida. Hay muy poca latencia, de dos a tres segundos como máximo, en el procesamiento final de mensajes y datos de cMixx.",
+    "src": "machine"
   },
   "As privacy becomes an increasing concern in today’s digital age, metadata shredding offers a promising solution to one of the more subtle but serious risks associated with online communication.": {
     "t": "A medida que la privacidad se convierte en una preocupación creciente en la era digital actual, la destrucción de metadatos ofrece una solución prometedora a uno de los riesgos más sutiles pero graves asociados a la comunicación en línea.",
@@ -453,10 +453,6 @@
   },
   "As we continue to expand our ecosystem and empower developers, users, and partners, the roadmap outlines new features, critical infrastructure upgrades, and global community initiatives.": {
     "t": "A medida que seguimos ampliando nuestro ecosistema y dotando de herramientas a desarrolladores, usuarios y socios, la hoja de ruta describe nuevas funciones, mejoras críticas de la infraestructura e iniciativas comunitarias a escala mundial.",
-    "src": "machine"
-  },
-  "As with <1>xx cMix</1>, nodes are randomly selected to participate in these temporal consensus teams. After consensus, teams are disbanded, and new consensus teams are selected randomly for later blocks.": {
-    "t": "Al igual que en <1>xx cMix</1>, los nodos se seleccionan al azar para participar en estos equipos de consenso temporales. Tras el consenso, los equipos se disuelven y se seleccionan al azar nuevos equipos de consenso para los bloques siguientes.",
     "src": "machine"
   },
   "Attention: Legal Department": {
@@ -511,10 +507,6 @@
     "t": "Blog",
     "src": "trp-machine"
   },
-  "Breakthrough compact signatures support unprecedented efficiency in endorsing blocks. Signatures can easily be created, sent, and checked even by smartphones for each block.": {
-    "t": "Las innovadoras firmas compactas respaldan una eficiencia sin precedentes en la aprobación de bloques. Las firmas se pueden crear, enviar y verificar fácilmente para cada bloque incluso con teléfonos inteligentes.",
-    "src": "trp-human"
-  },
   "Breakthrough consensus algorithm​": {
     "t": "Innovador algoritmo de consenso",
     "src": "trp-machine"
@@ -527,8 +519,8 @@
     "t": "Basándonos en la participación de nuestros fundadores en varios proyectos de criptomonedas de éxito y de vanguardia, en 2016 empezamos a diseñar un nuevo protocolo que mantuviera los elementos críticos de descentralización y velocidad de la tecnología con una privacidad del usuario y una protección frente a hackers y mineros de datos aún mejores.",
     "src": "trp-machine"
   },
-  "Building on the pioneering work of others in the blockchain space, the xx network has developed a new consensus protocol, called xxBFT consensus, that achieves linear scalability. xxBFT consensus is designed for quantum resistance, high transaction throughput, and the ability to scale to thousands of nodes.": {
-    "t": "Basándose en el trabajo pionero de otros en el ámbito blockchain, la xx network ha desarrollado un nuevo protocolo de consenso, llamado consenso xxBFT, que logra una escalabilidad lineal. El consenso xxBFT está diseñado para ofrecer resistencia cuántica, un alto rendimiento de transacciones y la capacidad de escalar a miles de nodos.",
+  "Building on the pioneering work of others in the blockchain space, the xx network has developed a new consensus protocol, called xxBFT consensus, that aims for linear scalability. xxBFT consensus is designed for quantum resistance, high transaction throughput, and the ability to scale to thousands of nodes. It is not yet deployed: today the xx blockchain uses nominated proof of stake.": {
+    "t": "Basándose en el trabajo pionero de otros en el ámbito blockchain, la xx network ha desarrollado un nuevo protocolo de consenso, llamado consenso xxBFT, que tiene como objetivo una escalabilidad lineal. El consenso xxBFT está diseñado para ofrecer resistencia cuántica, un alto rendimiento de transacciones y la capacidad de escalar a miles de nodos. Todavía no se ha desplegado: hoy la xx blockchain utiliza la prueba de participación nominada.",
     "src": "machine"
   },
   "Building the First High-Speed Quantum Resistant Decentralized Mixnet with Blockchain.": {
@@ -582,6 +574,10 @@
   "Compact Signatures": {
     "t": "Firmas compactas",
     "src": "trp-machine"
+  },
+  "Compact signatures are designed to support efficient endorsing of blocks, so that signatures can be created, sent, and checked even by smartphones for each block.": {
+    "t": "Las firmas compactas están diseñadas para respaldar una aprobación eficiente de los bloques, de modo que las firmas se puedan crear, enviar y verificar para cada bloque incluso con teléfonos inteligentes.",
+    "src": "machine"
   },
   "Company respects the intellectual property of others and asks that users of our Services do the same. In connection with our Services, we have adopted and implemented a policy respecting copyright law that provides for the removal of any infringing materials and for the termination, in appropriate circumstances, of users of our online Services who are repeat infringers of intellectual property rights, including copyrights. If you believe that one of our users is, through the use of our Services, unlawfully infringing the copyright(s) in a work, and wish to have the allegedly infringing material removed, the following information in the form of a written notification (pursuant to 17 U.S.C. § 512(c)) must be provided to our designated Copyright Agent:": {
     "t": "La Compañía respeta la propiedad intelectual de otros y pide a los usuarios de nuestros Servicios que hagan lo mismo. En relación con nuestros Servicios, hemos adoptado y aplicado una política de respeto a la ley de derechos de autor que prevé la eliminación de cualquier material infractor y la terminación, en las circunstancias apropiadas, de los usuarios de nuestros Servicios en línea que sean infractores reincidentes de los derechos de propiedad intelectual, incluidos los derechos de autor. Si usted cree que uno de nuestros usuarios, a través del uso de nuestros Servicios, está infringiendo ilegalmente los derechos de autor de una obra, y desea que el material supuestamente infractor sea retirado, debe proporcionar la siguiente información en forma de notificación escrita (de acuerdo con el 17 U.S.C. § 512(c)) a nuestro Agente de Derechos de Autor designado:",
@@ -663,6 +659,10 @@
     "t": "Diseñada por destacados expertos en criptografía, tecnología blockchain y privacidad. Obtenga más información en nuestros libros blancos.",
     "src": "machine"
   },
+  "Designed to slash communication/time requirements, aiming for linear scaling for the network.": {
+    "t": "Diseñado para reducir los requisitos de comunicación/tiempo, con el objetivo de lograr un escalado lineal de la red.",
+    "src": "machine"
+  },
   "Despite its potential to penetrate our day-to-day lives, blockchain remains a mysterious technology to many. It doesn’t need to be that way!": {
     "t": "A pesar del potencial que tiene para penetrar en nuestra vida cotidiana, blockchain sigue siendo una tecnología misteriosa para muchos. ¡No tiene por qué ser así!",
     "src": "trp-human"
@@ -702,10 +702,6 @@
   "Download Media Kit": {
     "t": "Descargar el kit de prensa",
     "src": "trp-machine"
-  },
-  "Each node runs the full suite of xx network software, giving the node an equal opportunity to participate as a member of a mixing team, an endorser team, and/or a block producer team for each processed xx block.": {
-    "t": "Cada nodo ejecuta el conjunto completo de software de la xx network, lo que le da la misma oportunidad de participar como miembro de un equipo de mezcla, un equipo de endosantes y/o un equipo de productores de bloques para cada bloque xx procesado.",
-    "src": "machine"
   },
   "Economics": {
     "t": "Economía",
@@ -767,8 +763,8 @@
     "t": "Explore la xx network",
     "src": "machine"
   },
-  "Explore the xx network's Decentralized Blockchain. With advanced consensus algorithms, energy efficiency, and scalability.": {
-    "t": "Explore la blockchain descentralizada de la xx network. Con algoritmos de consenso avanzados, eficiencia energética y escalabilidad.",
+  "Explore the xx network's decentralized blockchain: nominated proof of stake, on-chain governance, and energy efficiency.": {
+    "t": "Explore la blockchain descentralizada de la xx network: prueba de participación nominada, gobernanza en la cadena y eficiencia energética.",
     "src": "machine"
   },
   "Explorer to learn more about xx network blockchain and to inspect on-chain data, such as transfers, votes and staking activity.": {
@@ -995,8 +991,12 @@
     "t": "En el mundo de la mensajería y la comunicación en línea, los metadatos incluyen detalles sobre quién se comunica con quién, cuándo se produce la comunicación y cuántos datos se intercambian. Aunque no revelan el contenido de la comunicación, pueden ser increíblemente reveladores. Saber quién habló con quién y cuándo puede bastar para sacar conclusiones detalladas sobre la vida, la red social y las rutinas diarias de alguien.",
     "src": "trp-machine"
   },
-  "In the xx network, dApps (short for decentralized applications) refer to the numerous solutions we offer to those who require high-speed and secure transaction support.": {
-    "t": "En la xx network, las dApps (abreviatura de «aplicaciones descentralizadas») son las numerosas soluciones que ofrecemos a quienes necesitan transacciones rápidas y seguras.",
+  "In the xx network, dApps (short for decentralized applications) are applications that use the network’s private communication layer.": {
+    "t": "En la xx network, las dApps (abreviatura de «aplicaciones descentralizadas») son aplicaciones que utilizan la capa de comunicación privada de la red.",
+    "src": "machine"
+  },
+  "In the xxBFT design, nodes commit to unmanipulatable, unpredictable randomness when joining – thereby sacrificing the ability to control node and endorser selection.": {
+    "t": "En el diseño de xxBFT, los nodos, al unirse, se comprometen con una aleatoriedad impredecible y no manipulable, renunciando así a la capacidad de controlar la selección de nodos y endosantes.",
     "src": "machine"
   },
   "Incentivization of the xx Network": {
@@ -1011,9 +1011,9 @@
     "t": "Le presentamos el xx Coin.",
     "src": "machine"
   },
-  "Introducing a revolutionary metadata shredding technology that obscures information that is typically revealed when messages are sent, payments are made, or data is transferred. cMixx uses unprecedented “precomputation” to prepare teams of nodes before a mix is actually needed. Then user data is aggregated into batches or “anonymity sets”, which are mixed and processed all at once in real time. As a result cMixx denies third parties the ability to analyze activity patterns, preventing them from connecting senders to recipients.": {
-    "t": "Presentamos una revolucionaria tecnología de destrucción de metadatos que oculta la información que suele revelarse cuando se envían mensajes, se realizan pagos o se transfieren datos. cMixx utiliza una \"precomputación\" sin precedentes para preparar equipos de nodos antes de que se necesite realmente una mezcla. A continuación, los datos de los usuarios se agregan en lotes o \"conjuntos de anonimato\", que se mezclan y procesan todos a la vez en tiempo real. Como resultado, cMixx niega a terceros la capacidad de analizar patrones de actividad, impidiéndoles conectar remitentes con destinatarios.",
-    "src": "trp-machine"
+  "Introducing a revolutionary metadata shredding technology that obscures information that is typically revealed when messages are sent or data is transferred. cMixx uses unprecedented “precomputation” to prepare teams of nodes before a mix is actually needed. Then user data is aggregated into batches or “anonymity sets”, which are mixed and processed all at once in real time. As a result cMixx denies third parties the ability to analyze activity patterns, preventing them from connecting senders to recipients.": {
+    "t": "Presentamos una revolucionaria tecnología de destrucción de metadatos que oculta la información que suele revelarse cuando se envían mensajes o se transfieren datos. cMixx utiliza una \"precomputación\" sin precedentes para preparar equipos de nodos antes de que se necesite realmente una mezcla. A continuación, los datos de los usuarios se agregan en lotes o \"conjuntos de anonimato\", que se mezclan y procesan todos a la vez en tiempo real. Como resultado, cMixx niega a terceros la capacidad de analizar patrones de actividad, impidiéndoles conectar remitentes con destinatarios.",
+    "src": "machine"
   },
   "Is there a bounty program?": {
     "t": "¿Hay un programa de recompensas?",
@@ -1031,8 +1031,8 @@
     "t": "Únase a nuestras comunidades en <1>Discord</1>, <2>Telegram</2>, el <3>foro técnico</3> y <4>más</4>.",
     "src": "machine"
   },
-  "Join the fully decentralized xx network with 350+ independently operated nodes across 50+ countries.": {
-    "t": "Únase a la xx network, totalmente descentralizada, con más de 350 nodos operados de forma independiente en más de 50 países.",
+  "Join the decentralized xx network, run by independently operated nodes around the world.": {
+    "t": "Únase a la xx network descentralizada, que hacen funcionar nodos operados de forma independiente en todo el mundo.",
     "src": "machine"
   },
   "Join the xx network": {
@@ -1183,8 +1183,8 @@
     "t": "Tarballs de nodo y gateway",
     "src": "trp-human"
   },
-  "Node operators are a valuable part of the xx ecosystem. Nodes receive a share of the reward generated for each block. Assuming that each node performs well in every role it plays, then, over time, the network will allocate the same amount of block rewards to each node. This is due to the random selection of nodes participating in mixing, endorser, and block producer teams.": {
-    "t": "Los operadores de nodos son una parte valiosa del ecosistema xx. Los nodos reciben una parte de la recompensa generada por cada bloque. Suponiendo que cada nodo tenga un buen rendimiento en cada función que desempeña, con el tiempo la red asignará la misma cantidad de recompensas por bloque a cada nodo. Esto se debe a la selección aleatoria de los nodos que participan en los equipos de mezcla, de endosantes y de productores de bloques.",
+  "Node operators are a valuable part of the xx ecosystem. Nodes receive a share of the reward generated for each block. Assuming that each node performs well in every role it plays, then, over time, the network will allocate the same amount of block rewards to each node. This is due to the random selection of nodes for mixing teams and the rotation of block production.": {
+    "t": "Los operadores de nodos son una parte valiosa del ecosistema xx. Los nodos reciben una parte de la recompensa generada por cada bloque. Suponiendo que cada nodo tenga un buen rendimiento en cada función que desempeña, con el tiempo la red asignará la misma cantidad de recompensas por bloque a cada nodo. Esto se debe a la selección aleatoria de los nodos para los equipos de mezcla y a la rotación de la producción de bloques.",
     "src": "machine"
   },
   "Node staking: node operators are highly motivated to fulfill their roles. They can stake their nodes, earn block rewards, or lose rewards in case of poor performance, which encourages efficient work in the network.": {
@@ -1194,10 +1194,6 @@
   "Nodes": {
     "t": "Nodos",
     "src": "trp-machine"
-  },
-  "Nodes must commit to unmanipulatable, unpredictable randomness when joining – thereby sacrificing the ability to control node and endorser selection.": {
-    "t": "Al unirse, los nodos deben comprometerse con una aleatoriedad impredecible y no manipulable, renunciando así a la capacidad de controlar la selección de nodos y endosantes.",
-    "src": "machine"
   },
   "Nodes that share an address take turns: each team includes at most one of them.": {
     "t": "Los nodos que comparten una dirección se turnan: cada equipo incluye como máximo uno de ellos.",
@@ -1225,10 +1221,6 @@
   },
   "Onwards!": {
     "t": "¡Adelante!",
-    "src": "trp-machine"
-  },
-  "Or": {
-    "t": "O",
     "src": "trp-machine"
   },
   "Our Mission:": {
@@ -1435,10 +1427,6 @@
     "t": "Desde el inicio de bitcoin, muchos proyectos han intentado desarrollar plataformas descentralizadas capaces de proporcionar sistemas de pagos a escala global.",
     "src": "trp-human"
   },
-  "Slashes communication/time requirements, resulting in linear scaling for the network.": {
-    "t": "Reduce los requisitos de comunicación/tiempo, lo que da lugar a un escalado lineal de la red.",
-    "src": "trp-machine"
-  },
   "Small teams of nodes are randomly selected from the global population of hundreds of xx nodes to form mixing teams. These teams then precompute the mix and encryption we use for <1>cMix processing</1>.": {
     "t": "Se seleccionan al azar pequeños equipos de nodos de entre los cientos de nodos xx de todo el mundo para formar equipos de mezcla. A continuación, estos equipos precalculan la mezcla y el cifrado que utilizamos para el <1>procesamiento de cMix</1>.",
     "src": "machine"
@@ -1515,8 +1503,8 @@
     "t": "El <1>Manual del nodo</1> detalla el procedimiento y las instrucciones para configurar el sistema operativo, instalar las dependencias necesarias del software cMixx y de la cadena de la xx network, y hacer staking del nodo.",
     "src": "machine"
   },
-  "The <1>xx network Foundation</1> and it's <2>partners</2> are developing additional dApps that will use xx network’s cutting-edge technology to innovate new and exciting sectors. Areas of focus include decentralized fact-checking/content curation, the DeFi market, and better smart contracts.": {
-    "t": "La <1>xx network Foundation</1> y sus <2>socios</2> están desarrollando nuevas dApps que utilizarán la tecnología de vanguardia de la xx network para innovar en sectores nuevos y apasionantes. Entre las áreas de interés figuran la verificación de datos y la curación de contenidos descentralizadas, el mercado DeFi y mejores contratos inteligentes.",
+  "The <1>xx Foundation</1> supports the development of more dApps on the xx network.": {
+    "t": "La <1>xx Foundation</1> apoya el desarrollo de más dApps en la xx network.",
     "src": "machine"
   },
   "The Change": {
@@ -1627,6 +1615,10 @@
     "t": "El xx Coin",
     "src": "machine"
   },
+  "The xx blockchain is secured by nominated proof of stake: elected xx nodes produce blocks, confirm transactions and add them to the xx blockchain. xx consensus is a consensus protocol designed for the xx network that is not yet deployed. Learn more in the <1>xx consensus whitepaper</1>.": {
+    "t": "La xx blockchain está protegida mediante la prueba de participación nominada: los nodos xx elegidos producen bloques, confirman las transacciones y las añaden a la xx blockchain. xx consensus es un protocolo de consenso diseñado para la xx network que todavía no se ha desplegado. Obtenga más información en el <1>libro blanco de xx consensus</1>.",
+    "src": "machine"
+  },
   "The xx blockchain uses a Nominated Proof of Stake (NPoS) protocol to secure the network economically. The network’s decentralized governance mechanisms allow every xx coin holder to propose, second, and vote in the referendums that shape the network. These referendums may modify the code of the network, add new features, change economic structures, and control just about every aspect of the platform.": {
     "t": "La xx blockchain utiliza un protocolo de prueba de participación nominada (Nominated Proof of Stake, NPoS) para proteger la red desde el punto de vista económico. Los mecanismos de gobernanza descentralizada de la red permiten a todo poseedor de xx coins proponer, secundar y votar en los referendos que dan forma a la red. Estos referendos pueden modificar el código de la red, añadir nuevas funciones, cambiar las estructuras económicas y controlar prácticamente todos los aspectos de la plataforma.",
     "src": "machine"
@@ -1655,8 +1647,8 @@
     "t": "El movimiento xx es un grupo diverso de personas de todo el mundo que se preocupan por proteger los datos personales en los mensajes y en la blockchain; ¡le invitamos a unirse a nosotros!",
     "src": "machine"
   },
-  "The xx network is a decentralized blockchain that facilitates thousands of transactions per second and aims to protect against cryptography-breaking quantum computing.": {
-    "t": "La xx network es una blockchain descentralizada que permite miles de transacciones por segundo y tiene como objetivo proteger frente a la computación cuántica capaz de romper la criptografía.",
+  "The xx network is a decentralized blockchain designed to scale to thousands of transactions per second, and it aims to protect against cryptography-breaking quantum computing.": {
+    "t": "La xx network es una blockchain descentralizada diseñada para escalar a miles de transacciones por segundo, y tiene como objetivo proteger frente a la computación cuántica capaz de romper la criptografía.",
     "src": "machine"
   },
   "The xx network is a revolution in the way we build and use the communications platforms that make the Internet so ubiquitous in our daily lives. The xx network provides private communications infrastructure that isn’t owned by a corporation, individual, or government. On top of that, the xx network can’t scoop up your data or your identity, and it can’t be censored - nor be discovered - even by the most determined actors. Ensured by cryptography, the xx network is owned and operated by its users, meaning you can run the servers and make the decisions.": {
@@ -1683,8 +1675,8 @@
     "t": "La xx network. Construyendo una mixnet y una blockchain descentralizadas y resistentes a la computación cuántica que proporcionan comunicaciones seguras y privadas para dApps y empresas.",
     "src": "machine"
   },
-  "The xx network’s blockchain enables digital sovereignty by putting the users in control of the messaging and payments infrastructure. The xx blockchain utilizes breakthroughs in stake-based consensus protocols to provide energy-efficient transactions at a scale to meet the needs for global payments.": {
-    "t": "La blockchain de la xx network hace posible la soberanía digital al poner a los usuarios al mando de la infraestructura de mensajería y pagos. La xx blockchain aprovecha avances en los protocolos de consenso basados en participación (stake) para ofrecer transacciones energéticamente eficientes a una escala que satisface las necesidades de los pagos globales.",
+  "The xx network’s blockchain enables digital sovereignty by putting the users in control of the messaging and payments infrastructure. The xx blockchain uses nominated proof of stake to provide energy-efficient transactions, and it is designed to scale to meet the needs of global payments.": {
+    "t": "La blockchain de la xx network hace posible la soberanía digital al poner a los usuarios al mando de la infraestructura de mensajería y pagos. La xx blockchain utiliza la prueba de participación nominada para ofrecer transacciones energéticamente eficientes, y está diseñada para escalar hasta satisfacer las necesidades de los pagos globales.",
     "src": "machine"
   },
   "The xx network’s “mixing” process breaks the link between senders and recipients, guaranteeing total anonymity and making it impossible to track interaction patterns or identify users. Unlike traditional communication or data transfer methods that expose metadata such as IP addresses and timestamps, cMixx effectively encrypts and randomizes data traffic, preventing any form of tracing. This level of privacy is crucial for securing sensitive data.": {
@@ -1991,8 +1983,8 @@
     "t": "Aunque las computadoras cuánticas todavía no están preparadas para romper la criptografía moderna, se acerca el día en que supondrán una amenaza grave. Afortunadamente, la xx network se está posicionando como líder en tecnologías resistentes a la computación cuántica. Con soluciones como Sleeve, cMixx y la migración a monederos seguros frente a la computación cuántica, la xx network está preparada para proteger sus datos y comunicaciones en un mundo poscuántico. A medida que crece la amenaza cuántica, la <1><2>xx network</2></1> ofrece la seguridad proactiva y sólida que exigirá la próxima era de Internet.",
     "src": "machine"
   },
-  "While xx network messaging is currently free to use, the xx community may adopt a postage system in which all xx coin holders would have rate-limited access to the network depending on their needs. As envisioned, all xx accounts would automatically accrue free postage gradually over time to ensure that xx network remains universally accessible. Advanced messaging functionality, enterprise adoption, and integration with other blockchains or dApps will require additional postage gained by purchasing xx coins. The xx network’s unique network architecture is structured in a way that enables every new node to provide additional transaction processing power and relay capacity. This means that as the number of xx nodes increases, both security and performance improve. These scaling characteristics thereby enable a virtuous cycle of <1>growth, in which validator revenue increases as network utilization increases, which then allows the network to onboard and support additional nodes and further increase capacity.</1>": {
-    "t": "Aunque actualmente la mensajería de la xx network es gratuita, la comunidad xx podría adoptar un sistema de franqueo en el que todos los poseedores de xx coins tendrían un acceso a la red con límite de velocidad en función de sus necesidades. Según lo previsto, todas las cuentas xx acumularían automáticamente franqueo gratuito de forma gradual con el tiempo, para garantizar que la xx network siga siendo universalmente accesible. Las funciones de mensajería avanzadas, la adopción empresarial y la integración con otras blockchains o dApps requerirán franqueo adicional, que se obtendrá comprando xx coins. La arquitectura única de la xx network está estructurada de forma que cada nuevo nodo aporta capacidad adicional de procesamiento de transacciones y de retransmisión. Esto significa que, a medida que aumenta el número de nodos xx, mejoran tanto la seguridad como el rendimiento. Así, estas características de escalado hacen posible un círculo virtuoso de <1>crecimiento, en el que los ingresos de los validadores aumentan a medida que aumenta el uso de la red, lo que a su vez permite a la red incorporar y admitir nodos adicionales y seguir aumentando su capacidad.</1>",
+  "While xx network messaging is currently free to use, the xx community may adopt a postage system in which all xx coin holders would have rate-limited access to the network depending on their needs. As envisioned, all xx accounts would automatically accrue free postage gradually over time to ensure that xx network remains universally accessible. Advanced messaging functionality, enterprise adoption, and integration with other blockchains or dApps will require additional postage gained by purchasing xx coins. The xx network’s architecture is designed so that every new node provides additional transaction processing power and relay capacity. The aim is that as the number of xx nodes increases, both security and performance improve. These scaling characteristics are intended to enable a virtuous cycle of <1>growth, in which validator revenue increases as network utilization increases, which then allows the network to onboard and support additional nodes and further increase capacity.</1>": {
+    "t": "Aunque actualmente la mensajería de la xx network es gratuita, la comunidad xx podría adoptar un sistema de franqueo en el que todos los poseedores de xx coins tendrían un acceso a la red con límite de velocidad en función de sus necesidades. Según lo previsto, todas las cuentas xx acumularían automáticamente franqueo gratuito de forma gradual con el tiempo, para garantizar que la xx network siga siendo universalmente accesible. Las funciones de mensajería avanzadas, la adopción empresarial y la integración con otras blockchains o dApps requerirán franqueo adicional, que se obtendrá comprando xx coins. La arquitectura de la xx network está diseñada de forma que cada nuevo nodo aporte capacidad adicional de procesamiento de transacciones y de retransmisión. El objetivo es que, a medida que aumente el número de nodos xx, mejoren tanto la seguridad como el rendimiento. Estas características de escalado están destinadas a hacer posible un círculo virtuoso de <1>crecimiento, en el que los ingresos de los validadores aumentan a medida que aumenta el uso de la red, lo que a su vez permite a la red incorporar y admitir nodos adicionales y seguir aumentando su capacidad.</1>",
     "src": "machine"
   },
   "While xx network messaging is currently free to use, the xx community may adopt a postage system in which all xx coin holders would have rate-limited access to the network depending on their needs. As envisioned, all xx accounts would automatically accrue free postage gradually over time to ensure that xx network remains universally accessible. Advanced messaging functionality, enterprise adoption, and integration with other blockchains or dApps will require additional postage gained by purchasing xx coins. The xx network’s unique network architecture is structured in a way that enables every new node to provide additional transaction processing power and relay capacity. This means that as the number of xx nodes increases, both security and performance improve. These scaling characteristics thereby enable a virtuous cycle of growth, in which validator revenue increases as network utilization increases, which then allows the network to onboard and support additional nodes and further increase capacity.": {
@@ -2139,8 +2131,8 @@
     "t": "La xx Network ofrece una plataforma libre de rastreo, espionaje y anunciantes. Ahora, esté donde esté en el mundo, puede comunicarse y realizar transacciones de forma segura y con pleno control sobre quién tiene acceso a sus datos, con la tranquilidad de que su huella digital está a salvo de anunciantes y actores malintencionados.",
     "src": "machine"
   },
-  "xx cMix is the end-to-end encryption tool we use to protect your privacy. It uses a revolutionary metadata shredding technology that obscures the metadata you share when sending messages, making payments, and transferring data. xx cMix does this by mixing all transactions together in batches or “anonymity sets” and processing them simultaneously, which shreds all metadata and prevents third parties from analyzing activity patterns and connecting senders to recipients. Read more about it in the <1>xx cMix whitepaper</1>.": {
-    "t": "xx cMix es la herramienta de cifrado de extremo a extremo que utilizamos para proteger su privacidad. Utiliza una revolucionaria tecnología de destrucción de metadatos que oculta los metadatos que usted comparte al enviar mensajes, realizar pagos y transferir datos. Para ello, xx cMix mezcla todas las transacciones en lotes o «conjuntos de anonimato» y las procesa simultáneamente, lo que destruye todos los metadatos e impide que terceros analicen los patrones de actividad y vinculen a los remitentes con los destinatarios. Lea más al respecto en el <1>libro blanco de xx cMix</1>.",
+  "xx cMix is the end-to-end encryption tool we use to protect your privacy. It uses a revolutionary metadata shredding technology that obscures the metadata you share when sending messages and transferring data. xx cMix does this by mixing all messages together in batches or “anonymity sets” and processing them simultaneously, which shreds all metadata and prevents third parties from analyzing activity patterns and connecting senders to recipients. Read more about it in the <1>xx cMix whitepaper</1>.": {
+    "t": "xx cMix es la herramienta de cifrado de extremo a extremo que utilizamos para proteger su privacidad. Utiliza una revolucionaria tecnología de destrucción de metadatos que oculta los metadatos que usted comparte al enviar mensajes y transferir datos. Para ello, xx cMix mezcla todos los mensajes en lotes o «conjuntos de anonimato» y los procesa simultáneamente, lo que destruye todos los metadatos e impide que terceros analicen los patrones de actividad y vinculen a los remitentes con los destinatarios. Lea más al respecto en el <1>libro blanco de xx cMix</1>.",
     "src": "machine"
   },
   "xx cMix whitepaper": {
@@ -2171,10 +2163,6 @@
     "t": "Los xx coins también se utilizan para comprometer económicamente a los operadores de nodos y a sus nominadores, lo que garantiza que los nodos xx actúen con honestidad y conforme a las reglas de la red. Si un nodo se comporta de forma maliciosa, puede perder como sanción una parte o la totalidad de los xx coins depositados en garantía.",
     "src": "machine"
   },
-  "xx consensus is the unique consensus protocol that protects and secures the xx network blockchain. After transactional data is neutralized through <1>xx cMix</1>, payments are passed to the decentralized xx nodes running the xx consensus protocol. The nodes then confirm transactions and add them to the xx blockchain. Learn more in the <2>xx consensus whitepaper</2>.": {
-    "t": "xx consensus es el protocolo de consenso exclusivo que protege y asegura la blockchain de la xx network. Una vez que los datos de las transacciones se neutralizan mediante <1>xx cMix</1>, los pagos pasan a los nodos xx descentralizados que ejecutan el protocolo xx consensus. A continuación, los nodos confirman las transacciones y las añaden a la xx blockchain. Obtenga más información en el <2>libro blanco de xx consensus</2>.",
-    "src": "machine"
-  },
   "xx consensus whitepaper": {
     "t": "Libro blanco de xx consensus",
     "src": "machine"
@@ -2203,16 +2191,16 @@
     "t": "Inicio de xx network",
     "src": "machine"
   },
-  "xx network implements blockchain technology and encryption that obscures metadata to offer a truly private and decentralized messaging and payment platform. With xx network technology, there is no way for any third party — including governments, tech companies, or even the network itself — to see information about the sender or recipient(s) of communications or payments. Plus, the xx network operates seamlessly so that users can send messages and payments just as quickly as they can with any traditional network.": {
-    "t": "La xx network implementa tecnología blockchain y un cifrado que oculta los metadatos para ofrecer una plataforma de mensajería y pagos verdaderamente privada y descentralizada. Con la tecnología de la xx network, ningún tercero, incluidos los gobiernos, las empresas tecnológicas o incluso la propia red, puede ver información sobre el remitente o los destinatarios de las comunicaciones o los pagos. Además, la xx network funciona sin interrupciones, de modo que los usuarios pueden enviar mensajes y pagos con la misma rapidez que con cualquier red tradicional.",
+  "xx network implements blockchain technology and encryption that obscures metadata to offer a truly private and decentralized messaging platform, alongside a decentralized payment platform. With xx network technology, there is no way for any third party — including governments, tech companies, or even the network itself — to see information about the sender or recipient(s) of communications. Payments are recorded on the public xx blockchain today; private payments are a design goal. Plus, the xx network operates seamlessly so that users can send messages and payments just as quickly as they can with any traditional network.": {
+    "t": "La xx network implementa tecnología blockchain y un cifrado que oculta los metadatos para ofrecer una plataforma de mensajería verdaderamente privada y descentralizada, junto con una plataforma de pagos descentralizada. Con la tecnología de la xx network, ningún tercero, incluidos los gobiernos, las empresas tecnológicas o incluso la propia red, puede ver información sobre el remitente o los destinatarios de las comunicaciones. Hoy en día, los pagos se registran en la xx blockchain pública; los pagos privados son un objetivo de diseño. Además, la xx network funciona sin interrupciones, de modo que los usuarios pueden enviar mensajes y pagos con la misma rapidez que con cualquier red tradicional.",
     "src": "machine"
   },
   "xx network is the first blockchain to simultaneously achieve decentralization, speed, and privacy. It uses nominated proof of stake, and its <1>consensus whitepaper</1> describes a novel protocol designed for quantum resistance and maximum performance. Our <2>xx cMix</2> integrates metadata shredding to ensure privacy goes above and beyond simple message encryption.": {
     "t": "La xx network es la primera blockchain que logra simultáneamente descentralización, velocidad y privacidad. Utiliza la prueba de participación nominada, y su <1>libro blanco del consenso</1> describe un novedoso protocolo diseñado para ofrecer resistencia cuántica y el máximo rendimiento. Nuestro <2>xx cMix</2> integra la destrucción de metadatos para que la privacidad vaya mucho más allá del simple cifrado de mensajes.",
     "src": "machine"
   },
-  "xx network is the secure and efficient decentralized ecosystem of the future. The network combines the privacy-protecting cMixx mixnet to power a full suite of cutting-edge tech. The result is the first efficient online platform that supports secure communication and exchange of data and value without revealing associated metadata.": {
-    "t": "La xx network es el ecosistema descentralizado seguro y eficiente del futuro. La red se apoya en la mixnet cMixx, que protege la privacidad, para impulsar un conjunto completo de tecnología de vanguardia. El resultado es la primera plataforma en línea eficiente que permite la comunicación segura y el intercambio de datos y valor sin revelar los metadatos asociados.",
+  "xx network is the secure and efficient decentralized ecosystem of the future. The network combines the privacy-protecting cMixx mixnet to power a full suite of cutting-edge tech. The result is the first efficient online platform that supports secure communication and exchange of data without revealing associated metadata, alongside a blockchain for exchanging value.": {
+    "t": "La xx network es el ecosistema descentralizado seguro y eficiente del futuro. La red se apoya en la mixnet cMixx, que protege la privacidad, para impulsar un conjunto completo de tecnología de vanguardia. El resultado es la primera plataforma en línea eficiente que permite la comunicación segura y el intercambio de datos sin revelar los metadatos asociados, junto con una blockchain para el intercambio de valor.",
     "src": "machine"
   },
   "xx network provides the most private communications infrastructure in the world. It isn’t owned by a corporation, individual, or government.": {
@@ -2223,8 +2211,8 @@
     "t": "Libro blanco de la xx network",
     "src": "machine"
   },
-  "xx nodes also manage and execute <1>xx consensus</1>, where they can play two different roles:": {
-    "t": "Los nodos xx también gestionan y ejecutan <1>xx consensus</1>, donde pueden desempeñar dos funciones distintas:",
+  "xx nodes are also validators on the xx blockchain: they take turns producing blocks and together finalize them. Each node runs the full suite of xx network software. The <1>xx consensus whitepaper</1> describes a design in which randomly selected endorser and block producer teams reach consensus on each block; it is not yet deployed.": {
+    "t": "Los nodos xx también son validadores en la xx blockchain: se turnan para producir bloques y los finalizan conjuntamente. Cada nodo ejecuta el conjunto completo de software de la xx network. El <1>libro blanco de xx consensus</1> describe un diseño en el que equipos de endosantes y de productores de bloques seleccionados al azar alcanzan un consenso sobre cada bloque; ese diseño todavía no se ha desplegado.",
     "src": "machine"
   },
   "xx nodes are essential to the security and core operations of the xx network, and node rewards are composed of a share of the fees paid into the network plus an inflationary reward of newly minted xx coins. That said, we understand that running a full node requires some expertise, time, and money to acquire and maintain the requisite computing hardware and minimum bond amount. That’s why we’ve incorporated node nominations and other reward mechanisms – so every active xx user has the ability to participate in xx network’s governance and development and earn xx coins for their contributions.": {
@@ -2235,8 +2223,8 @@
     "t": "Los nodos xx realizan las rondas de cMixx en dos fases: precomputación y tiempo real. Durante la fase de precomputación, los nodos de mezcla establecen valores compartidos que evitan la necesidad de operaciones de clave pública en tiempo real. Así, la fase de precomputación es donde tiene lugar la mayor parte del cálculo.",
     "src": "machine"
   },
-  "xx nodes run the xx network. Independent operators located around the world participate in an on-chain election for a slot in the xx network. Once elected, they are responsible for running the xx network blockchain and cMixx software. xx nodes keep a copy of the xx blockchain and make sure all operations function as intended. They work in teams to complete steps like approving blockchain transactions and transmitting cMixx messages.": {
-    "t": "Los nodos xx hacen funcionar la xx network. Operadores independientes de todo el mundo participan en una elección en la cadena para obtener un puesto en la xx network. Una vez elegidos, son responsables de ejecutar la blockchain de la xx network y el software cMixx. Los nodos xx conservan una copia de la xx blockchain y se aseguran de que todas las operaciones funcionen según lo previsto. Trabajan en equipo para completar pasos como la aprobación de transacciones de la blockchain y la transmisión de mensajes cMixx.",
+  "xx nodes run the xx network. Independent operators located around the world participate in an on-chain election for a slot in the xx network. Once elected, they are responsible for running the xx network blockchain and cMixx software. xx nodes keep a copy of the xx blockchain and make sure all operations function as intended. They produce and finalize blocks on the xx blockchain, and they work in teams to transmit cMixx messages.": {
+    "t": "Los nodos xx hacen funcionar la xx network. Operadores independientes de todo el mundo participan en una elección en la cadena para obtener un puesto en la xx network. Una vez elegidos, son responsables de ejecutar la blockchain de la xx network y el software cMixx. Los nodos xx conservan una copia de la xx blockchain y se aseguran de que todas las operaciones funcionen según lo previsto. Producen y finalizan bloques en la xx blockchain, y trabajan en equipo para transmitir mensajes cMixx.",
     "src": "machine"
   },
   "xx revolutionizes the platforms that make the Internet so ubiquitous in our daily lives.": {
@@ -2255,16 +2243,8 @@
     "t": "xxDK - biblioteca para Go",
     "src": "machine"
   },
-  "xxMPC is our approach to multiparty computation, a form of data validation that ensures security and privacy. Unlike traditional smart contracts, xxMPC does not disclose confidential information to undesired parties. Your data has never been safer.": {
-    "t": "xxMPC es nuestro enfoque de la computación multiparte, una forma de validación de datos que garantiza la seguridad y la privacidad. A diferencia de los contratos inteligentes tradicionales, xxMPC no divulga información confidencial a terceros no deseados. Sus datos nunca han estado tan seguros.",
-    "src": "machine"
-  },
-  "— An xx node can be selected to participate in a block producer team that produces each xx block and records it on the xx blockchain.": {
-    "t": "— Un nodo xx puede ser seleccionado para participar en un equipo productor de bloques que produce cada bloque xx y lo registra en la xx blockchain.",
-    "src": "machine"
-  },
-  "— An xx node can be selected to participate in an endorsing team that checks and confirms results and reaches consensus for each xx block.": {
-    "t": "— Un nodo xx puede ser seleccionado para participar en un equipo de endosantes que verifica y confirma los resultados y alcanza un consenso para cada bloque xx.",
+  "xxMPC is our design for multiparty computation, a form of data validation that aims to ensure security and privacy. Unlike traditional smart contracts, xxMPC is designed not to disclose confidential information to undesired parties. It is not yet built.": {
+    "t": "xxMPC es nuestro diseño para la computación multiparte, una forma de validación de datos que tiene como objetivo garantizar la seguridad y la privacidad. A diferencia de los contratos inteligentes tradicionales, xxMPC está diseñado para no divulgar información confidencial a terceros no deseados. Todavía no se ha construido.",
     "src": "machine"
   },
   "“The 2025 roadmap represents the next phase in our mission to deliver real privacy, decentralization, and quantum-ready infrastructure to users around the globe,” said Aaron Welwood - xx Foundation Co-director.”": {

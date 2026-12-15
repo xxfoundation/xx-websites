@@ -130,5 +130,11 @@
     "find": "create quantum-ready wallets, stake your xx coins",
     "replace": "create wallets designed for a future quantum-secure upgrade, stake your xx coins",
     "why": "wallets made with Sleeve hold a backup key for a quantum-secure upgrade that is not built yet, so \"quantum-ready\" overstates what they do today"
+  },
+  {
+    "path": "/welcome/",
+    "find": "Send secure messages and complete transactions on the xx network, all while knowing your metadata is safe from third parties.",
+    "replace": "Send secure messages on the xx network knowing your metadata is safe from third parties, and complete transactions on the xx blockchain.",
+    "why": "transactions are recorded on the public blockchain; metadata protection applies to messages"
   }
 ]

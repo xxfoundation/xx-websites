@@ -411,8 +411,8 @@
     "t": "高度な計算アプローチ",
     "src": "machine"
   },
-  "After completing the precomputation, each team advertises their availability to users so that each user can connect with a team. These mixing teams then process user data in real time. Each user’s data is included in an “anonymity set” consisting of 1,000 pieces of data from other users that includes messages, payment instructions, and/or smart contract information.": {
-    "t": "事前計算が完了すると、各チームはユーザーに対して受け付け可能であることを通知し、各ユーザーがいずれかのチームに接続できるようにします。その後、これらのミキシングチームがユーザーのデータをリアルタイムで処理します。各ユーザーのデータは、メッセージ、支払い指示、スマートコントラクト情報などを含む、他のユーザーからの1,000件のデータで構成される「匿名集合」に組み込まれます。",
+  "After completing the precomputation, each team advertises their availability to users so that each user can connect with a team. These mixing teams then process user data in real time. Each user’s data is included in an “anonymity set” consisting of 1,000 pieces of data from other users.": {
+    "t": "事前計算が完了すると、各チームはユーザーに対して受け付け可能であることを通知し、各ユーザーがいずれかのチームに接続できるようにします。その後、これらのミキシングチームがユーザーのデータをリアルタイムで処理します。各ユーザーのデータは、他のユーザーからの1,000件のデータで構成される「匿名集合」に組み込まれます。",
     "src": "machine"
   },
   "All xx network technology is proudly built by xx labs, our team of cryptography, digital currency, and telecommunication experts spread across the globe. The xx labs team built these platforms, including the xx blockchain and the cMixx mixnet, to be completely decentralized. Today, users from around the globe now oversee the xx network, helping to manage its governance and structure.": {
@@ -423,8 +423,8 @@
     "t": "cMixxコードベースがどのように構成されているかの紹介",
     "src": "trp-machine"
   },
-  "An unmanipulable and unpredictable node selection process for temporal xx node teams: We randomly select nodes for mixing, endorser, and block producer teams, making it almost impossible for malicious nodes to seize control of these teams.": {
-    "t": "一時的なxxノードチームのための、操作も予測もできないノード選出プロセス：ミキシングチーム、エンドーサーチーム、ブロックプロデューサーチームのノードをランダムに選出することで、悪意のあるノードがこれらのチームを掌握することをほぼ不可能にしています。",
+  "An unmanipulable and unpredictable node selection process for temporal xx node teams: We randomly select nodes for mixing teams, making it almost impossible for malicious nodes to seize control of a team.": {
+    "t": "一時的なxxノードチームのための、操作も予測もできないノード選出プロセス：ミキシングチームのノードをランダムに選出することで、悪意のあるノードがチームを掌握することをほぼ不可能にしています。",
     "src": "machine"
   },
   "And don’t forget to check out the xx Foundation’s <1>privacy dApp grants</1> to learn just a little more about how you can help build out the xx network platform!": {
@@ -439,8 +439,8 @@
     "t": "2025年4月 — XX Networkは、<1>2025年ロードマップ</1>の公開を発表いたします。本ロードマップでは、分散型ウェブのための量子セキュアでプライバシーを尊重する技術の開発を加速させることを目指した、一連の重要な進展を紹介しています。",
     "src": "machine"
   },
-  "As a result of the precomputation phase, the real-time phase of the system is very fast. There is very little latency, two to three seconds at most, in cMixx’s ultimate processing of messages, transactions and data.": {
-    "t": "事前計算フェーズのおかげで、システムのリアルタイムフェーズは非常に高速です。cMixxがメッセージ、トランザクション、データを最終的に処理する際の遅延はごくわずかで、長くても二、三秒程度です。",
+  "As a result of the precomputation phase, the real-time phase of the system is very fast. There is very little latency, two to three seconds at most, in cMixx’s ultimate processing of messages and data.": {
+    "t": "事前計算フェーズのおかげで、システムのリアルタイムフェーズは非常に高速です。cMixxがメッセージとデータを最終的に処理する際の遅延はごくわずかで、長くても二、三秒程度です。",
     "src": "machine"
   },
   "As privacy becomes an increasing concern in today’s digital age, metadata shredding offers a promising solution to one of the more subtle but serious risks associated with online communication.": {
@@ -453,10 +453,6 @@
   },
   "As we continue to expand our ecosystem and empower developers, users, and partners, the roadmap outlines new features, critical infrastructure upgrades, and global community initiatives.": {
     "t": "エコシステムを拡大し、開発者、ユーザー、パートナーの力を高めていくなかで、ロードマップには新機能、重要なインフラのアップグレード、グローバルなコミュニティイニシアチブが示されています。",
-    "src": "machine"
-  },
-  "As with <1>xx cMix</1>, nodes are randomly selected to participate in these temporal consensus teams. After consensus, teams are disbanded, and new consensus teams are selected randomly for later blocks.": {
-    "t": "<1>xx cMix</1>と同様に、ノードはこうした一時的なコンセンサスチームに参加するようランダムに選ばれます。コンセンサスの後、チームは解散し、以降のブロックのために新しいコンセンサスチームがランダムに選ばれます。",
     "src": "machine"
   },
   "Attention: Legal Department": {
@@ -511,10 +507,6 @@
     "t": "ブログ",
     "src": "trp-machine"
   },
-  "Breakthrough compact signatures support unprecedented efficiency in endorsing blocks. Signatures can easily be created, sent, and checked even by smartphones for each block.": {
-    "t": "画期的なコンパクト署名により、ブロックの承認をかつてない効率で行えます。スマートフォンでも、ブロックごとに署名を簡単に作成・送信・確認できます。",
-    "src": "machine"
-  },
   "Breakthrough consensus algorithm​": {
     "t": "画期的なコンセンサスアルゴリズム",
     "src": "trp-machine"
@@ -527,8 +519,8 @@
     "t": "創設者たちがいくつかの成功した最先端の暗号プロジェクトに携わってきた経験を基に、私たちは2016年、分散化とスピードという技術の重要な要素を維持しつつ、ユーザーのプライバシーとハッカーやデータマイナーからの保護をさらに強化する新しいプロトコルの設計を開始しました。",
     "src": "machine"
   },
-  "Building on the pioneering work of others in the blockchain space, the xx network has developed a new consensus protocol, called xxBFT consensus, that achieves linear scalability. xxBFT consensus is designed for quantum resistance, high transaction throughput, and the ability to scale to thousands of nodes.": {
-    "t": "xx networkは、ブロックチェーン分野における先人たちの先駆的な成果を基に、線形スケーラビリティを実現するxxBFTコンセンサスという新しいコンセンサスプロトコルを開発しました。xxBFTコンセンサスは、耐量子性、高いトランザクションスループット、数千ノードへのスケーラビリティを目指して設計されています。",
+  "Building on the pioneering work of others in the blockchain space, the xx network has developed a new consensus protocol, called xxBFT consensus, that aims for linear scalability. xxBFT consensus is designed for quantum resistance, high transaction throughput, and the ability to scale to thousands of nodes. It is not yet deployed: today the xx blockchain uses nominated proof of stake.": {
+    "t": "xx networkは、ブロックチェーン分野における先人たちの先駆的な成果を基に、線形スケーラビリティを目指すxxBFTコンセンサスという新しいコンセンサスプロトコルを開発しました。xxBFTコンセンサスは、耐量子性、高いトランザクションスループット、数千ノードへのスケーラビリティを目指して設計されています。これはまだ導入されていません。現在、xx blockchainはノミネーテッド・プルーフ・オブ・ステークを使用しています。",
     "src": "machine"
   },
   "Building the First High-Speed Quantum Resistant Decentralized Mixnet with Blockchain.": {
@@ -581,6 +573,10 @@
   },
   "Compact Signatures": {
     "t": "コンパクトな署名",
+    "src": "machine"
+  },
+  "Compact signatures are designed to support efficient endorsing of blocks, so that signatures can be created, sent, and checked even by smartphones for each block.": {
+    "t": "コンパクト署名は、スマートフォンでもブロックごとに署名を作成・送信・確認できるよう、ブロックの効率的な承認を支えるように設計されています。",
     "src": "machine"
   },
   "Company respects the intellectual property of others and asks that users of our Services do the same. In connection with our Services, we have adopted and implemented a policy respecting copyright law that provides for the removal of any infringing materials and for the termination, in appropriate circumstances, of users of our online Services who are repeat infringers of intellectual property rights, including copyrights. If you believe that one of our users is, through the use of our Services, unlawfully infringing the copyright(s) in a work, and wish to have the allegedly infringing material removed, the following information in the form of a written notification (pursuant to 17 U.S.C. § 512(c)) must be provided to our designated Copyright Agent:": {
@@ -663,6 +659,10 @@
     "t": "暗号技術、ブロックチェーン技術、プライバシーの第一人者による設計。詳しくはホワイトペーパーをご覧ください。",
     "src": "trp-machine"
   },
+  "Designed to slash communication/time requirements, aiming for linear scaling for the network.": {
+    "t": "通信と時間の要件を大幅に削減するよう設計されており、ネットワークの線形スケーリングを目指しています。",
+    "src": "machine"
+  },
   "Despite its potential to penetrate our day-to-day lives, blockchain remains a mysterious technology to many. It doesn’t need to be that way!": {
     "t": "ブロックチェーンは私たちの日常生活に浸透する可能性を秘めているにもかかわらず、多くの人にとって今なお謎めいた技術です。でも、そうである必要はありません！",
     "src": "machine"
@@ -702,10 +702,6 @@
   "Download Media Kit": {
     "t": "メディアキットをダウンロード",
     "src": "trp-machine"
-  },
-  "Each node runs the full suite of xx network software, giving the node an equal opportunity to participate as a member of a mixing team, an endorser team, and/or a block producer team for each processed xx block.": {
-    "t": "各ノードはxx networkのソフトウェア一式を実行しているため、処理される各xxブロックについて、ミキシングチーム、エンドーサーチーム、ブロックプロデューサーチームのいずれか、または複数のメンバーとして参加する機会が均等に与えられています。",
-    "src": "machine"
   },
   "Economics": {
     "t": "経済モデル",
@@ -767,8 +763,8 @@
     "t": "xx networkを探る",
     "src": "trp-machine"
   },
-  "Explore the xx network's Decentralized Blockchain. With advanced consensus algorithms, energy efficiency, and scalability.": {
-    "t": "xx networkの分散型ブロックチェーンをご紹介します。高度なコンセンサスアルゴリズム、エネルギー効率、スケーラビリティを備えています。",
+  "Explore the xx network's decentralized blockchain: nominated proof of stake, on-chain governance, and energy efficiency.": {
+    "t": "xx networkの分散型ブロックチェーンをご紹介します。ノミネーテッド・プルーフ・オブ・ステーク、オンチェーンガバナンス、エネルギー効率を備えています。",
     "src": "machine"
   },
   "Explorer to learn more about xx network blockchain and to inspect on-chain data, such as transfers, votes and staking activity.": {
@@ -995,9 +991,13 @@
     "t": "メッセージングやオンラインコミュニケーションの世界では、メタデータには、誰が誰と通信しているか、通信がいつ行われたか、どれだけのデータがやり取りされたかといった詳細が含まれます。メタデータは通信の内容を明らかにするものではありませんが、それでも驚くほど多くのことを明らかにします。誰がいつ誰と話したかがわかるだけで、その人の生活、人間関係、日々の習慣について詳しい結論を導き出せる場合があります。",
     "src": "machine"
   },
-  "In the xx network, dApps (short for decentralized applications) refer to the numerous solutions we offer to those who require high-speed and secure transaction support.": {
-    "t": "xx networkでは、dApps（decentralized applicationsの略）とは、高速で安全な取引サポートを必要とする方々に提供する数々のソリューションのことを指します。",
-    "src": "trp-machine"
+  "In the xx network, dApps (short for decentralized applications) are applications that use the network’s private communication layer.": {
+    "t": "xx networkでは、dApps（decentralized applicationsの略）とは、ネットワークのプライベート通信レイヤーを利用するアプリケーションのことです。",
+    "src": "machine"
+  },
+  "In the xxBFT design, nodes commit to unmanipulatable, unpredictable randomness when joining – thereby sacrificing the ability to control node and endorser selection.": {
+    "t": "xxBFTの設計では、ノードは参加時に、操作も予測もできないランダム性にコミットします。これにより、ノードとエンドーサーの選出を操作する能力は放棄されます。",
+    "src": "machine"
   },
   "Incentivization of the xx Network": {
     "t": "xx Networkのインセンティブ設計",
@@ -1011,8 +1011,8 @@
     "t": "xx Coinのご紹介",
     "src": "machine"
   },
-  "Introducing a revolutionary metadata shredding technology that obscures information that is typically revealed when messages are sent, payments are made, or data is transferred. cMixx uses unprecedented “precomputation” to prepare teams of nodes before a mix is actually needed. Then user data is aggregated into batches or “anonymity sets”, which are mixed and processed all at once in real time. As a result cMixx denies third parties the ability to analyze activity patterns, preventing them from connecting senders to recipients.": {
-    "t": "メッセージの送信、支払い、データ転送の際に通常明らかになってしまう情報を見えなくする、画期的なメタデータシュレッディング技術をご紹介します。cMixxは前例のない「事前計算」を用いて、実際にミックスが必要になる前にノードのチームを準備します。その後、ユーザーデータはバッチ、すなわち「匿名セット」に集約され、リアルタイムで一括して混合・処理されます。その結果、cMixxは第三者が活動パターンを分析できないようにし、送信者と受信者が結び付けられるのを防ぎます。",
+  "Introducing a revolutionary metadata shredding technology that obscures information that is typically revealed when messages are sent or data is transferred. cMixx uses unprecedented “precomputation” to prepare teams of nodes before a mix is actually needed. Then user data is aggregated into batches or “anonymity sets”, which are mixed and processed all at once in real time. As a result cMixx denies third parties the ability to analyze activity patterns, preventing them from connecting senders to recipients.": {
+    "t": "メッセージの送信やデータ転送の際に通常明らかになってしまう情報を見えなくする、画期的なメタデータシュレッディング技術をご紹介します。cMixxは前例のない「事前計算」を用いて、実際にミックスが必要になる前にノードのチームを準備します。その後、ユーザーデータはバッチ、すなわち「匿名セット」に集約され、リアルタイムで一括して混合・処理されます。その結果、cMixxは第三者が活動パターンを分析できないようにし、送信者と受信者が結び付けられるのを防ぎます。",
     "src": "machine"
   },
   "Is there a bounty program?": {
@@ -1031,8 +1031,8 @@
     "t": "<1>Discord</1>、<2>Telegram</2>、<3>技術フォーラム</3>、<4>その他</4>のコミュニティにご参加ください。",
     "src": "machine"
   },
-  "Join the fully decentralized xx network with 350+ independently operated nodes across 50+ countries.": {
-    "t": "50か国以上で350を超えるノードが独立して運営されている、完全分散型のxx networkに参加しましょう。",
+  "Join the decentralized xx network, run by independently operated nodes around the world.": {
+    "t": "世界各地で独立して運営されているノードが運用する、分散型のxx networkに参加しましょう。",
     "src": "machine"
   },
   "Join the xx network": {
@@ -1183,8 +1183,8 @@
     "t": "ノードとゲートウェイのtarball",
     "src": "machine"
   },
-  "Node operators are a valuable part of the xx ecosystem. Nodes receive a share of the reward generated for each block. Assuming that each node performs well in every role it plays, then, over time, the network will allocate the same amount of block rewards to each node. This is due to the random selection of nodes participating in mixing, endorser, and block producer teams.": {
-    "t": "ノードオペレーターは、xxのエコシステムの貴重な一員です。ノードは各ブロックで生成される報酬の一部を受け取ります。各ノードが担うすべての役割で優れたパフォーマンスを発揮すると仮定すると、時間の経過とともに、ネットワークは各ノードに同じ量のブロック報酬を割り当てることになります。これは、ミキシングチーム、エンドーサーチーム、ブロックプロデューサーチームに参加するノードがランダムに選択されるためです。",
+  "Node operators are a valuable part of the xx ecosystem. Nodes receive a share of the reward generated for each block. Assuming that each node performs well in every role it plays, then, over time, the network will allocate the same amount of block rewards to each node. This is due to the random selection of nodes for mixing teams and the rotation of block production.": {
+    "t": "ノードオペレーターは、xxのエコシステムの貴重な一員です。ノードは各ブロックで生成される報酬の一部を受け取ります。各ノードが担うすべての役割で優れたパフォーマンスを発揮すると仮定すると、時間の経過とともに、ネットワークは各ノードに同じ量のブロック報酬を割り当てることになります。これは、ミキシングチームのノードがランダムに選択され、ブロック生成が持ち回りで行われるためです。",
     "src": "machine"
   },
   "Node staking: node operators are highly motivated to fulfill their roles. They can stake their nodes, earn block rewards, or lose rewards in case of poor performance, which encourages efficient work in the network.": {
@@ -1194,10 +1194,6 @@
   "Nodes": {
     "t": "ノード",
     "src": "trp-machine"
-  },
-  "Nodes must commit to unmanipulatable, unpredictable randomness when joining – thereby sacrificing the ability to control node and endorser selection.": {
-    "t": "ノードは参加時に、操作も予測もできないランダム性にコミットしなければなりません。これにより、ノードとエンドーサーの選出を操作する能力は放棄されます。",
-    "src": "machine"
   },
   "Nodes that share an address take turns: each team includes at most one of them.": {
     "t": "アドレスを共有するノードは交代で参加します。各チームに含まれるのは、そのうち最大一台です。",
@@ -1226,10 +1222,6 @@
   "Onwards!": {
     "t": "さあ、前へ進みましょう！",
     "src": "machine"
-  },
-  "Or": {
-    "t": "または",
-    "src": "trp-machine"
   },
   "Our Mission:": {
     "t": "私たちの使命",
@@ -1435,10 +1427,6 @@
     "t": "ビットコインの初期から、多くのプロジェクトがグローバルな決済システムをサポートできる分散型プラットフォームを開発しようと試みてきました。",
     "src": "trp-machine"
   },
-  "Slashes communication/time requirements, resulting in linear scaling for the network.": {
-    "t": "通信と時間の要件を大幅に削減し、ネットワークの線形スケーリングを実現します。",
-    "src": "machine"
-  },
   "Small teams of nodes are randomly selected from the global population of hundreds of xx nodes to form mixing teams. These teams then precompute the mix and encryption we use for <1>cMix processing</1>.": {
     "t": "世界中にある数百のxxノードの中から少数のノードがランダムに選ばれ、ミキシングチームが編成されます。これらのチームが、<1>cMix処理</1>に用いるミキシングと暗号化を事前計算します。",
     "src": "machine"
@@ -1515,8 +1503,8 @@
     "t": "<1>ノードハンドブック</1>には、OSの設定、cMixxおよびxx network chainソフトウェアに必要な依存関係のインストール、ノードのステーキングについて、手順と説明が詳しく記載されています。",
     "src": "machine"
   },
-  "The <1>xx network Foundation</1> and it's <2>partners</2> are developing additional dApps that will use xx network’s cutting-edge technology to innovate new and exciting sectors. Areas of focus include decentralized fact-checking/content curation, the DeFi market, and better smart contracts.": {
-    "t": "<1>xx network Foundation</1>とその<2>パートナー</2>は、xx networkの最先端技術を活用して新しくエキサイティングな分野を切り拓く、さらなるdAppを開発しています。重点分野には、分散型のファクトチェック／コンテンツキュレーション、DeFi市場、より優れたスマートコントラクトなどがあります。",
+  "The <1>xx Foundation</1> supports the development of more dApps on the xx network.": {
+    "t": "<1>xx Foundation</1>は、xx network上でのさらなるdAppの開発を支援しています。",
     "src": "machine"
   },
   "The Change": {
@@ -1627,6 +1615,10 @@
     "t": "xx Coin",
     "src": "machine"
   },
+  "The xx blockchain is secured by nominated proof of stake: elected xx nodes produce blocks, confirm transactions and add them to the xx blockchain. xx consensus is a consensus protocol designed for the xx network that is not yet deployed. Learn more in the <1>xx consensus whitepaper</1>.": {
+    "t": "xx blockchainは、ノミネーテッド・プルーフ・オブ・ステークによって安全性が確保されています。選出されたxxノードがブロックを生成し、トランザクションを承認して、xx blockchainに追加します。xxコンセンサスは、xx networkのために設計されたコンセンサスプロトコルで、まだ導入されていません。詳しくは<1>xxコンセンサスのホワイトペーパー</1>をご覧ください。",
+    "src": "machine"
+  },
   "The xx blockchain uses a Nominated Proof of Stake (NPoS) protocol to secure the network economically. The network’s decentralized governance mechanisms allow every xx coin holder to propose, second, and vote in the referendums that shape the network. These referendums may modify the code of the network, add new features, change economic structures, and control just about every aspect of the platform.": {
     "t": "xx blockchainは、ノミネーテッド・プルーフ・オブ・ステーク（NPoS）プロトコルを用いて、ネットワークを経済的に保護しています。ネットワークの分散型ガバナンスの仕組みにより、すべてのxx coin保有者は、ネットワークのあり方を決めるレファレンダムで提案、支持、投票を行うことができます。これらのレファレンダムでは、ネットワークのコードの変更、新機能の追加、経済構造の変更など、プラットフォームのほぼあらゆる側面を管理できます。",
     "src": "machine"
@@ -1655,8 +1647,8 @@
     "t": "xxムーブメントは、メッセージやブロックチェーンにおける個人データの保護に関心を持つ世界中の多様な個人の集まりです。私たちの仲間になりませんか？",
     "src": "trp-machine"
   },
-  "The xx network is a decentralized blockchain that facilitates thousands of transactions per second and aims to protect against cryptography-breaking quantum computing.": {
-    "t": "xx networkは、毎秒数千件のトランザクションを処理し、暗号を破る量子コンピューティングからの保護を目指す分散型ブロックチェーンです。",
+  "The xx network is a decentralized blockchain designed to scale to thousands of transactions per second, and it aims to protect against cryptography-breaking quantum computing.": {
+    "t": "xx networkは、毎秒数千件のトランザクションにまでスケールするよう設計され、暗号を破る量子コンピューティングからの保護を目指す分散型ブロックチェーンです。",
     "src": "machine"
   },
   "The xx network is a revolution in the way we build and use the communications platforms that make the Internet so ubiquitous in our daily lives. The xx network provides private communications infrastructure that isn’t owned by a corporation, individual, or government. On top of that, the xx network can’t scoop up your data or your identity, and it can’t be censored - nor be discovered - even by the most determined actors. Ensured by cryptography, the xx network is owned and operated by its users, meaning you can run the servers and make the decisions.": {
@@ -1683,8 +1675,8 @@
     "t": "xx network。dAppや企業に安全でプライベートな通信を提供する、耐量子分散型ミックスネット＆ブロックチェーンを構築しています。",
     "src": "machine"
   },
-  "The xx network’s blockchain enables digital sovereignty by putting the users in control of the messaging and payments infrastructure. The xx blockchain utilizes breakthroughs in stake-based consensus protocols to provide energy-efficient transactions at a scale to meet the needs for global payments.": {
-    "t": "xx networkのブロックチェーンは、メッセージングと決済のインフラをユーザーがコントロールすることで、デジタル主権を実現します。xx blockchainは、ステークベースのコンセンサスプロトコルのブレークスルーを活用し、エネルギー効率の高いトランザクションを、グローバルな決済のニーズを満たすスケールで提供します。",
+  "The xx network’s blockchain enables digital sovereignty by putting the users in control of the messaging and payments infrastructure. The xx blockchain uses nominated proof of stake to provide energy-efficient transactions, and it is designed to scale to meet the needs of global payments.": {
+    "t": "xx networkのブロックチェーンは、メッセージングと決済のインフラをユーザーがコントロールすることで、デジタル主権を実現します。xx blockchainは、ノミネーテッド・プルーフ・オブ・ステークを用いてエネルギー効率の高いトランザクションを提供し、グローバルな決済のニーズを満たす規模までスケールするよう設計されています。",
     "src": "machine"
   },
   "The xx network’s “mixing” process breaks the link between senders and recipients, guaranteeing total anonymity and making it impossible to track interaction patterns or identify users. Unlike traditional communication or data transfer methods that expose metadata such as IP addresses and timestamps, cMixx effectively encrypts and randomizes data traffic, preventing any form of tracing. This level of privacy is crucial for securing sensitive data.": {
@@ -1991,8 +1983,8 @@
     "t": "量子コンピューターはまだ現代の暗号を破る段階にはありませんが、深刻な脅威となる日は近づいています。幸いなことに、xx networkは耐量子技術のリーダーとしての地位を築きつつあります。Sleeve、cMixx、量子安全なウォレット移行といったソリューションにより、xx networkはポスト量子の世界においてあなたのデータと通信を守る準備ができています。量子の脅威が高まるなか、<1><2>xx network</2></1>は、次の時代のインターネットが求める、先を見越した強固なセキュリティを提供します。",
     "src": "machine"
   },
-  "While xx network messaging is currently free to use, the xx community may adopt a postage system in which all xx coin holders would have rate-limited access to the network depending on their needs. As envisioned, all xx accounts would automatically accrue free postage gradually over time to ensure that xx network remains universally accessible. Advanced messaging functionality, enterprise adoption, and integration with other blockchains or dApps will require additional postage gained by purchasing xx coins. The xx network’s unique network architecture is structured in a way that enables every new node to provide additional transaction processing power and relay capacity. This means that as the number of xx nodes increases, both security and performance improve. These scaling characteristics thereby enable a virtuous cycle of <1>growth, in which validator revenue increases as network utilization increases, which then allows the network to onboard and support additional nodes and further increase capacity.</1>": {
-    "t": "xx networkのメッセージングは現在無料で利用できますが、xxコミュニティは今後、すべてのxx coin保有者がそれぞれのニーズに応じてレート制限付きでネットワークにアクセスできる郵便料金システムを採用する可能性があります。構想では、すべてのxxアカウントに無料の郵便料金が時間とともに自動的に少しずつ付与され、xx networkが誰にとっても利用しやすい状態を保てるようにします。高度なメッセージング機能、企業での採用、他のブロックチェーンやdAppとの統合には、xx coinの購入によって得られる追加の郵便料金が必要になります。xx network独自のネットワークアーキテクチャは、新しいノードが加わるたびにトランザクション処理能力と中継容量が追加される構造になっています。つまり、xxノードの数が増えるほど、セキュリティとパフォーマンスの両方が向上します。こうしたスケーリング特性により、<1>ネットワークの利用が増えるにつれてバリデーターの収益が増加し、それによってネットワークがさらに多くのノードを迎え入れて支え、容量をさらに拡大できるという成長</1>の好循環が生まれます。",
+  "While xx network messaging is currently free to use, the xx community may adopt a postage system in which all xx coin holders would have rate-limited access to the network depending on their needs. As envisioned, all xx accounts would automatically accrue free postage gradually over time to ensure that xx network remains universally accessible. Advanced messaging functionality, enterprise adoption, and integration with other blockchains or dApps will require additional postage gained by purchasing xx coins. The xx network’s architecture is designed so that every new node provides additional transaction processing power and relay capacity. The aim is that as the number of xx nodes increases, both security and performance improve. These scaling characteristics are intended to enable a virtuous cycle of <1>growth, in which validator revenue increases as network utilization increases, which then allows the network to onboard and support additional nodes and further increase capacity.</1>": {
+    "t": "xx networkのメッセージングは現在無料で利用できますが、xxコミュニティは今後、すべてのxx coin保有者がそれぞれのニーズに応じてレート制限付きでネットワークにアクセスできる郵便料金システムを採用する可能性があります。構想では、すべてのxxアカウントに無料の郵便料金が時間とともに自動的に少しずつ付与され、xx networkが誰にとっても利用しやすい状態を保てるようにします。高度なメッセージング機能、企業での採用、他のブロックチェーンやdAppとの統合には、xx coinの購入によって得られる追加の郵便料金が必要になります。xx networkのアーキテクチャは、新しいノードが加わるたびにトランザクション処理能力と中継容量が追加されるよう設計されています。狙いは、xxノードの数が増えるほど、セキュリティとパフォーマンスの両方が向上することです。こうしたスケーリング特性は、<1>ネットワークの利用が増えるにつれてバリデーターの収益が増加し、それによってネットワークがさらに多くのノードを迎え入れて支え、容量をさらに拡大できるという成長</1>の好循環を可能にすることを意図したものです。",
     "src": "machine"
   },
   "While xx network messaging is currently free to use, the xx community may adopt a postage system in which all xx coin holders would have rate-limited access to the network depending on their needs. As envisioned, all xx accounts would automatically accrue free postage gradually over time to ensure that xx network remains universally accessible. Advanced messaging functionality, enterprise adoption, and integration with other blockchains or dApps will require additional postage gained by purchasing xx coins. The xx network’s unique network architecture is structured in a way that enables every new node to provide additional transaction processing power and relay capacity. This means that as the number of xx nodes increases, both security and performance improve. These scaling characteristics thereby enable a virtuous cycle of growth, in which validator revenue increases as network utilization increases, which then allows the network to onboard and support additional nodes and further increase capacity.": {
@@ -2139,8 +2131,8 @@
     "t": "xx Networkは、トラッキングもスパイ行為も広告もないプラットフォームを提供します。世界のどこにいても、自分のデータに誰がアクセスできるかを完全にコントロールしながら、安全にコミュニケーションや取引ができます。あなたのデジタルフットプリントは広告主や悪意ある者から守られているので、安心です。",
     "src": "machine"
   },
-  "xx cMix is the end-to-end encryption tool we use to protect your privacy. It uses a revolutionary metadata shredding technology that obscures the metadata you share when sending messages, making payments, and transferring data. xx cMix does this by mixing all transactions together in batches or “anonymity sets” and processing them simultaneously, which shreds all metadata and prevents third parties from analyzing activity patterns and connecting senders to recipients. Read more about it in the <1>xx cMix whitepaper</1>.": {
-    "t": "xx cMixは、あなたのプライバシーを守るために私たちが使用しているエンドツーエンド暗号化ツールです。革新的なメタデータシュレッディング技術を用いて、メッセージの送信、決済、データ転送の際に共有されるメタデータを秘匿します。xx cMixは、すべてのトランザクションをバッチ、すなわち「匿名集合」としてまとめて混ぜ合わせ、同時に処理することでこれを実現します。これによりすべてのメタデータがシュレッドされ、第三者が活動パターンを分析したり、送信者と受信者を結びつけたりすることを防ぎます。詳しくは<1>xx cMixのホワイトペーパー</1>をご覧ください。",
+  "xx cMix is the end-to-end encryption tool we use to protect your privacy. It uses a revolutionary metadata shredding technology that obscures the metadata you share when sending messages and transferring data. xx cMix does this by mixing all messages together in batches or “anonymity sets” and processing them simultaneously, which shreds all metadata and prevents third parties from analyzing activity patterns and connecting senders to recipients. Read more about it in the <1>xx cMix whitepaper</1>.": {
+    "t": "xx cMixは、あなたのプライバシーを守るために私たちが使用しているエンドツーエンド暗号化ツールです。革新的なメタデータシュレッディング技術を用いて、メッセージの送信やデータ転送の際に共有されるメタデータを秘匿します。xx cMixは、すべてのメッセージをバッチ、すなわち「匿名集合」としてまとめて混ぜ合わせ、同時に処理することでこれを実現します。これによりすべてのメタデータがシュレッドされ、第三者が活動パターンを分析したり、送信者と受信者を結びつけたりすることを防ぎます。詳しくは<1>xx cMixのホワイトペーパー</1>をご覧ください。",
     "src": "machine"
   },
   "xx cMix whitepaper": {
@@ -2171,10 +2163,6 @@
     "t": "xx coinは、ノードオペレーターとノードのノミネーターに経済的なコミットメントを求めるためにも使われ、xxノードが誠実に、ネットワークのルールに従って行動することを担保します。ノードが悪意のある行動をとった場合、ボンドされたxx coinの一部または全部がペナルティとして没収されることがあります。",
     "src": "machine"
   },
-  "xx consensus is the unique consensus protocol that protects and secures the xx network blockchain. After transactional data is neutralized through <1>xx cMix</1>, payments are passed to the decentralized xx nodes running the xx consensus protocol. The nodes then confirm transactions and add them to the xx blockchain. Learn more in the <2>xx consensus whitepaper</2>.": {
-    "t": "xxコンセンサスは、xx networkブロックチェーンを保護し、その安全性を確保する独自のコンセンサスプロトコルです。トランザクションデータが<1>xx cMix</1>によって無害化された後、決済はxxコンセンサスプロトコルを実行する分散型のxxノードに渡されます。その後、ノードはトランザクションを承認し、xx blockchainに追加します。詳しくは<2>xxコンセンサスのホワイトペーパー</2>をご覧ください。",
-    "src": "machine"
-  },
   "xx consensus whitepaper": {
     "t": "xxコンセンサスのホワイトペーパー",
     "src": "machine"
@@ -2203,16 +2191,16 @@
     "t": "xx networkホーム",
     "src": "machine"
   },
-  "xx network implements blockchain technology and encryption that obscures metadata to offer a truly private and decentralized messaging and payment platform. With xx network technology, there is no way for any third party — including governments, tech companies, or even the network itself — to see information about the sender or recipient(s) of communications or payments. Plus, the xx network operates seamlessly so that users can send messages and payments just as quickly as they can with any traditional network.": {
-    "t": "xx networkは、ブロックチェーン技術とメタデータを見えなくする暗号化を実装し、真にプライベートで分散型のメッセージングと決済のプラットフォームを提供します。xx networkの技術により、政府、技術企業、ネットワーク自体を含むいかなる第三者も、通信や支払いの送信者や受信者の情報を見ることはできません。また、xx networkはシームレスに動作するため、ユーザーは従来のネットワークと同じように素早くメッセージや決済を行うことができます。",
-    "src": "trp-machine"
+  "xx network implements blockchain technology and encryption that obscures metadata to offer a truly private and decentralized messaging platform, alongside a decentralized payment platform. With xx network technology, there is no way for any third party — including governments, tech companies, or even the network itself — to see information about the sender or recipient(s) of communications. Payments are recorded on the public xx blockchain today; private payments are a design goal. Plus, the xx network operates seamlessly so that users can send messages and payments just as quickly as they can with any traditional network.": {
+    "t": "xx networkは、ブロックチェーン技術とメタデータを見えなくする暗号化を実装し、真にプライベートで分散型のメッセージングプラットフォームを、分散型の決済プラットフォームとともに提供します。xx networkの技術により、政府、技術企業、ネットワーク自体を含むいかなる第三者も、通信の送信者や受信者の情報を見ることはできません。決済は現在、パブリックなxx blockchainに記録されており、プライベートな決済は設計上の目標です。また、xx networkはシームレスに動作するため、ユーザーは従来のネットワークと同じように素早くメッセージや決済を行うことができます。",
+    "src": "machine"
   },
   "xx network is the first blockchain to simultaneously achieve decentralization, speed, and privacy. It uses nominated proof of stake, and its <1>consensus whitepaper</1> describes a novel protocol designed for quantum resistance and maximum performance. Our <2>xx cMix</2> integrates metadata shredding to ensure privacy goes above and beyond simple message encryption.": {
     "t": "xx networkは、分散化、スピード、プライバシーを同時に実現した初のブロックチェーンです。ノミネーテッド・プルーフ・オブ・ステークを採用しており、その<1>コンセンサスのホワイトペーパー</1>では、耐量子性と最高のパフォーマンスを目指して設計された新しいプロトコルについて説明しています。私たちの<2>xx cMix</2>はメタデータシュレッディングを組み込むことで、単なるメッセージの暗号化をはるかに超えるプライバシーを確保します。",
     "src": "machine"
   },
-  "xx network is the secure and efficient decentralized ecosystem of the future. The network combines the privacy-protecting cMixx mixnet to power a full suite of cutting-edge tech. The result is the first efficient online platform that supports secure communication and exchange of data and value without revealing associated metadata.": {
-    "t": "xx networkは、安全で効率的な未来の分散型エコシステムです。このネットワークは、プライバシーを保護するcMixxミックスネットを組み合わせて、一連の最先端技術を支えています。その結果、関連するメタデータを明かすことなく、データと価値の安全な通信と交換を可能にする、初の効率的なオンラインプラットフォームが誕生しました。",
+  "xx network is the secure and efficient decentralized ecosystem of the future. The network combines the privacy-protecting cMixx mixnet to power a full suite of cutting-edge tech. The result is the first efficient online platform that supports secure communication and exchange of data without revealing associated metadata, alongside a blockchain for exchanging value.": {
+    "t": "xx networkは、安全で効率的な未来の分散型エコシステムです。このネットワークは、プライバシーを保護するcMixxミックスネットを組み合わせて、一連の最先端技術を支えています。その結果、関連するメタデータを明かすことなく、データの安全な通信と交換を可能にする、初の効率的なオンラインプラットフォームが、価値を交換するためのブロックチェーンとともに誕生しました。",
     "src": "machine"
   },
   "xx network provides the most private communications infrastructure in the world. It isn’t owned by a corporation, individual, or government.": {
@@ -2223,8 +2211,8 @@
     "t": "xx networkのホワイトペーパー",
     "src": "machine"
   },
-  "xx nodes also manage and execute <1>xx consensus</1>, where they can play two different roles:": {
-    "t": "xxノードは<1>xxコンセンサス</1>の管理と実行も担い、そこでは二つの異なる役割を果たすことができます：",
+  "xx nodes are also validators on the xx blockchain: they take turns producing blocks and together finalize them. Each node runs the full suite of xx network software. The <1>xx consensus whitepaper</1> describes a design in which randomly selected endorser and block producer teams reach consensus on each block; it is not yet deployed.": {
+    "t": "xxノードはxx blockchainのバリデーターでもあり、交代でブロックを生成し、共同でそれを確定します。各ノードはxx networkのソフトウェア一式を実行しています。<1>xxコンセンサスのホワイトペーパー</1>には、ランダムに選ばれたエンドーサーチームとブロックプロデューサーチームが各ブロックについてコンセンサスに達する設計が記述されていますが、これはまだ導入されていません。",
     "src": "machine"
   },
   "xx nodes are essential to the security and core operations of the xx network, and node rewards are composed of a share of the fees paid into the network plus an inflationary reward of newly minted xx coins. That said, we understand that running a full node requires some expertise, time, and money to acquire and maintain the requisite computing hardware and minimum bond amount. That’s why we’ve incorporated node nominations and other reward mechanisms – so every active xx user has the ability to participate in xx network’s governance and development and earn xx coins for their contributions.": {
@@ -2235,8 +2223,8 @@
     "t": "xxノードは、事前計算とリアルタイムの二つのフェーズでcMixxラウンドを実行します。事前計算フェーズでは、ミックスノードが共有値を確立し、リアルタイムでの公開鍵演算を不要にします。そのため、計算の大部分は事前計算フェーズで行われます。",
     "src": "machine"
   },
-  "xx nodes run the xx network. Independent operators located around the world participate in an on-chain election for a slot in the xx network. Once elected, they are responsible for running the xx network blockchain and cMixx software. xx nodes keep a copy of the xx blockchain and make sure all operations function as intended. They work in teams to complete steps like approving blockchain transactions and transmitting cMixx messages.": {
-    "t": "xx networkを運用しているのはxxノードです。世界各地にいる独立したオペレーターが、xx networkの枠を得るためのオンチェーン選挙に参加します。選出されると、xx networkのブロックチェーンとcMixxソフトウェアを運用する責任を負います。xxノードはxx blockchainのコピーを保持し、すべての処理が意図したとおりに機能するようにします。また、チームを組んで、ブロックチェーンのトランザクションの承認やcMixxメッセージの送信といった処理を行います。",
+  "xx nodes run the xx network. Independent operators located around the world participate in an on-chain election for a slot in the xx network. Once elected, they are responsible for running the xx network blockchain and cMixx software. xx nodes keep a copy of the xx blockchain and make sure all operations function as intended. They produce and finalize blocks on the xx blockchain, and they work in teams to transmit cMixx messages.": {
+    "t": "xx networkを運用しているのはxxノードです。世界各地にいる独立したオペレーターが、xx networkの枠を得るためのオンチェーン選挙に参加します。選出されると、xx networkのブロックチェーンとcMixxソフトウェアを運用する責任を負います。xxノードはxx blockchainのコピーを保持し、すべての処理が意図したとおりに機能するようにします。また、xx blockchain上でブロックを生成して確定し、チームを組んでcMixxメッセージを送信します。",
     "src": "machine"
   },
   "xx revolutionizes the platforms that make the Internet so ubiquitous in our daily lives.": {
@@ -2255,16 +2243,8 @@
     "t": "xxDK - Goライブラリ",
     "src": "machine"
   },
-  "xxMPC is our approach to multiparty computation, a form of data validation that ensures security and privacy. Unlike traditional smart contracts, xxMPC does not disclose confidential information to undesired parties. Your data has never been safer.": {
-    "t": "xxMPCは、セキュリティとプライバシーを確保するデータ検証の一形態である、マルチパーティ計算に対する私たちのアプローチです。従来のスマートコントラクトとは異なり、xxMPCは機密情報を意図しない相手に開示しません。あなたのデータは、かつてないほど安全です。",
-    "src": "machine"
-  },
-  "— An xx node can be selected to participate in a block producer team that produces each xx block and records it on the xx blockchain.": {
-    "t": "— xxノードは、各xxブロックを生成してxx blockchainに記録するブロック生成チームに参加するよう選ばれることがあります。",
-    "src": "machine"
-  },
-  "— An xx node can be selected to participate in an endorsing team that checks and confirms results and reaches consensus for each xx block.": {
-    "t": "— xxノードは、各xxブロックについて結果をチェック・確認し、コンセンサスに達するエンドーサーチームに参加するよう選ばれることがあります。",
+  "xxMPC is our design for multiparty computation, a form of data validation that aims to ensure security and privacy. Unlike traditional smart contracts, xxMPC is designed not to disclose confidential information to undesired parties. It is not yet built.": {
+    "t": "xxMPCは、セキュリティとプライバシーの確保を目指すデータ検証の一形態である、マルチパーティ計算のための私たちの設計です。従来のスマートコントラクトとは異なり、xxMPCは機密情報を意図しない相手に開示しないよう設計されています。これはまだ実装されていません。",
     "src": "machine"
   },
   "“The 2025 roadmap represents the next phase in our mission to deliver real privacy, decentralization, and quantum-ready infrastructure to users around the globe,” said Aaron Welwood - xx Foundation Co-director.”": {
